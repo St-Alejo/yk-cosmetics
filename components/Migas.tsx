@@ -21,7 +21,7 @@ export function Migas({ pasos }: { pasos: { nombre: string; href: string }[] }) 
                 </span>
               ) : (
                 <>
-                  <Link href={p.href} className="inline-flex min-h-8 items-center hover:text-beso hover:underline">
+                  <Link href={p.href} className="inline-flex min-h-11 min-w-11 items-center hover:text-beso hover:underline">
                     {p.nombre}
                   </Link>
                   <span aria-hidden>/</span>

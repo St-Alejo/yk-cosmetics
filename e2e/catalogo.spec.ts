@@ -9,8 +9,18 @@ import { expect, test, type Page } from "@playwright/test";
 
 const campo = (page: Page) => page.getByRole("combobox", { name: "Buscar en el catálogo" });
 
+/** En el celular el buscador va plegado bajo la lupa de la cabecera (PLAN-R8 §C). */
+async function abrirBuscador(page: Page) {
+  const lupa = page.getByRole("button", { name: "Buscar en el catálogo" });
+  if (await lupa.isVisible()) {
+    await lupa.click();
+    await expect(campo(page)).toBeFocused();
+  }
+}
+
 test("buscar «rímel» trae las pestañinas", async ({ page }) => {
   await page.goto("/");
+  await abrirBuscador(page);
   await campo(page).fill("rímel");
   // Las sugerencias ya muestran la sección.
   await expect(page.getByRole("option", { name: /Pestañinas/ }).first()).toBeVisible();
@@ -26,6 +36,7 @@ test("buscar «rímel» trae las pestañinas", async ({ page }) => {
 
 test("buscar «P034» abre su ficha", async ({ page }) => {
   await page.goto("/");
+  await abrirBuscador(page);
   await campo(page).fill("P034");
   await expect(page.getByRole("option", { name: /Pestañina Sky High/ })).toBeVisible();
   await campo(page).press("Enter");

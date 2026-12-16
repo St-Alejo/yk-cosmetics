@@ -1,10 +1,11 @@
 "use client";
 
 import Link from "next/link";
-import { useState, type MouseEvent } from "react";
+import { useEffect, useRef, useState, type MouseEvent } from "react";
 import { agregarABolsa, unidades, useBolsa } from "@/lib/bolsa";
 import { enlaceWhatsApp } from "@/lib/contacto";
 import { useModo } from "@/lib/modo";
+import { formatoCOP } from "@/lib/precios";
 import { volarABolsa } from "@/lib/vuelo";
 import { Cantidad } from "./Cantidad";
 import { Rueda } from "@/components/Rueda";
@@ -13,20 +14,37 @@ interface Props {
   codigo: string;
   nombre: string;
   variantes?: string[];
+  /** Precios para la barra fija del celular. */
+  precio?: { detal: number; mayor: number };
 }
 
 /**
  * Compra desde la ficha: tono (si hay), cantidad y «Agregar a la bolsa». Debajo queda el
  * pedido directo por WhatsApp de esta sola referencia, que también funciona sin JavaScript.
+ *
+ * En el celular (PLAN-R8 §C), cuando el botón sale de la pantalla aparece abajo una barra con
+ * el precio y «Agregar», encima de la barra al pulgar: se compra sin volver a subir.
  */
-export function ComprarFicha({ codigo, nombre, variantes = [] }: Props) {
+export function ComprarFicha({ codigo, nombre, variantes = [], precio }: Props) {
   const [tono, setTono] = useState<string | null>(null);
   const [cantidad, setCantidad] = useState(1);
   const [agregadas, setAgregadas] = useState(0);
   const [sellos, setSellos] = useState(0);
+  const [fuera, setFuera] = useState(false);
+  const fila = useRef<HTMLDivElement>(null);
+  const tonos = useRef<HTMLFieldSetElement>(null);
   const modo = useModo();
   const bolsa = useBolsa();
   const enBolsa = bolsa ? unidades(bolsa) : 0;
+
+  // La barra del celular sale solo cuando la fila de compra no se ve (por arriba o por abajo).
+  useEffect(() => {
+    const el = fila.current;
+    if (!el) return;
+    const io = new IntersectionObserver(([e]) => setFuera(!e.isIntersecting), { rootMargin: "0px 0px -60px 0px" });
+    io.observe(el);
+    return () => io.disconnect();
+  }, []);
 
   const mensaje = [
     "Hola YK, quiero pedir:",
@@ -42,10 +60,18 @@ export function ComprarFicha({ codigo, nombre, variantes = [] }: Props) {
     setSellos((n) => n + 1);
   }
 
+  // Con tonos y ninguno elegido, la barra lleva a elegirlo en vez de agregar a ciegas.
+  const faltaTono = variantes.length > 0 && !tono;
+  function irATonos() {
+    const quieto = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    tonos.current?.scrollIntoView({ block: "center", behavior: quieto ? "instant" : "smooth" });
+    tonos.current?.querySelector<HTMLInputElement>("input")?.focus({ preventScroll: true });
+  }
+
   return (
     <div className="mt-8">
       {variantes.length > 0 && (
-        <fieldset className="mb-6">
+        <fieldset ref={tonos} className="mb-6">
           <legend className="mb-3 text-base font-semibold">
             Tono o variante{tono ? <span className="font-normal">: {tono}</span> : ""}
           </legend>
@@ -53,7 +79,7 @@ export function ComprarFicha({ codigo, nombre, variantes = [] }: Props) {
             {variantes.map((v) => (
               <label
                 key={v}
-                className={`flex min-h-11 cursor-pointer items-center px-4 text-base font-medium transition-colors has-[:focus-visible]:outline-3 has-[:focus-visible]:outline-beso ${tono === v ? "bg-tinta text-fondo" : "bg-fondo-hondo hover:bg-rosa"}`}
+                className={`flex min-h-12 cursor-pointer items-center px-5 text-[1.0625rem] font-medium transition-colors has-[:focus-visible]:outline-3 has-[:focus-visible]:outline-beso sm:min-h-11 sm:px-4 sm:text-base ${tono === v ? "bg-tinta text-fondo" : "bg-fondo-hondo hover:bg-rosa"}`}
               >
                 <input
                   type="radio"
@@ -73,7 +99,7 @@ export function ComprarFicha({ codigo, nombre, variantes = [] }: Props) {
         </fieldset>
       )}
 
-      <div className="flex gap-2">
+      <div ref={fila} className="flex gap-2">
         <Cantidad
           valor={cantidad}
           alCambiar={(n) => {
@@ -110,6 +136,47 @@ export function ComprarFicha({ codigo, nombre, variantes = [] }: Props) {
         Pedir solo esta por WhatsApp
       </a>
       <p className="mt-3 text-base text-tinta-suave">Te confirmamos disponibilidad y total por WhatsApp antes de pagar.</p>
+
+      {precio && (
+        <div
+          data-barra-ficha
+          data-visible={fuera ? "" : undefined}
+          inert={!fuera}
+          className="barra-ficha fixed inset-x-0 z-40 bg-tinta text-fondo md:hidden"
+        >
+          <div className="marco flex min-h-16 items-center justify-between gap-4 py-2">
+            <p className="cifras min-w-0 leading-tight">
+              <span className="block text-xl font-semibold">
+                <span className="solo-detal">{formatoCOP(precio.detal)}</span>
+                <span className="solo-mayor">{formatoCOP(precio.mayor)}</span>
+                {cantidad > 1 && <span className="text-base font-normal text-fondo/80"> × {cantidad}</span>}
+              </span>
+              <span className="block truncate text-sm text-fondo/80">
+                {tono ?? `Ref. ${codigo}`}
+                <span className="solo-detal"> · al detal</span>
+                <span className="solo-mayor"> · por mayor</span>
+              </span>
+            </p>
+            {faltaTono ? (
+              <button
+                type="button"
+                onClick={irATonos}
+                className="min-h-12 shrink-0 bg-fondo px-5 font-semibold text-tinta transition-colors hover:bg-rosa"
+              >
+                Elegir tono
+              </button>
+            ) : (
+              <button
+                type="button"
+                onClick={agregar}
+                className="min-h-12 shrink-0 bg-beso px-5 font-semibold text-white transition-colors hover:bg-beso-hondo"
+              >
+                Agregar
+              </button>
+            )}
+          </div>
+        </div>
+      )}
     </div>
   );
 }

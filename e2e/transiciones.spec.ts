@@ -128,7 +128,7 @@ test.describe("con «reducir movimiento»", () => {
     await expect(page.getByText("Listo: 1 en tu bolsa")).toBeVisible();
     await expect(page.locator(".vuelo")).toHaveCount(0);
 
-    await page.locator(".segmento-mayor").first().click();
+    await page.locator(".segmento-mayor").filter({ visible: true }).first().click();
     await expect(page.locator("html")).toHaveAttribute("data-modo", "mayor");
     await expect(page.locator("html")).not.toHaveAttribute("data-rueda", /.*/);
 

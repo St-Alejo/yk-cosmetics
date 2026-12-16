@@ -187,13 +187,13 @@ export default function PaginaKits() {
                     <table className="cifras mt-6 w-full text-left text-base">
                       <thead className="text-base text-tinta-suave">
                         <tr>
-                          <th scope="col" className="py-2 pr-4 font-normal">
+                          <th scope="col" className="py-2 pr-2 sm:pr-4 font-normal">
                             Producto
                           </th>
-                          <th scope="col" className="py-2 pr-4 text-right font-normal">
+                          <th scope="col" className="py-2 pr-2 sm:pr-4 text-right font-normal">
                             Cantidad
                           </th>
-                          <th scope="col" className="py-2 pr-4 text-right font-normal">
+                          <th scope="col" className="py-2 pr-2 sm:pr-4 text-right font-normal">
                             Pagas
                           </th>
                           <th scope="col" className="py-2 text-right font-normal">
@@ -204,7 +204,7 @@ export default function PaginaKits() {
                       <tbody>
                         {r.lineas.map((l) => (
                           <tr key={l.ref} className="odd:bg-fondo-hondo">
-                            <td className="py-2 pr-4 pl-2">
+                            <td className="py-2 pr-2 sm:pr-4 pl-2">
                               {l.nombre} <span className="text-[0.9375rem] text-tinta-suave">{l.ref}</span>
                               {l.bloquesPromo > 0 && (
                                 <span className="block text-[0.9375rem] text-beso-hondo">
@@ -212,19 +212,19 @@ export default function PaginaKits() {
                                 </span>
                               )}
                             </td>
-                            <td className="py-2 pr-4 text-right">{l.cantidad}</td>
-                            <td className="py-2 pr-4 text-right">{formatoCOP(l.subtotalMayor)}</td>
+                            <td className="py-2 pr-2 sm:pr-4 text-right">{l.cantidad}</td>
+                            <td className="py-2 pr-2 sm:pr-4 text-right">{formatoCOP(l.subtotalMayor)}</td>
                             <td className="py-2 pr-2 text-right">{formatoCOP(l.subtotalDetal)}</td>
                           </tr>
                         ))}
                       </tbody>
                       <tfoot className="font-semibold">
                         <tr>
-                          <th scope="row" className="pt-3 pr-4 pl-2 text-left">
+                          <th scope="row" className="pt-3 pr-2 sm:pr-4 pl-2 text-left">
                             Total
                           </th>
-                          <td className="pt-3 pr-4 text-right">{r.unidades}</td>
-                          <td className="pt-3 pr-4 text-right">
+                          <td className="pt-3 pr-2 sm:pr-4 text-right">{r.unidades}</td>
+                          <td className="pt-3 pr-2 sm:pr-4 text-right">
                             <span className="cifra-una">{formatoCOP(r.subtotalMayor)}</span>
                           </td>
                           <td className="pt-3 pr-2 text-right">

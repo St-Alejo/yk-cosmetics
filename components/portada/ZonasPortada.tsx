@@ -18,6 +18,8 @@ export interface ZonaVista {
 /**
  * Las 8 zonas del catálogo (dirección: «object on a disc»). El disco es el beso del logo: al
  * elegir una zona cambian su color y la pieza que tiene delante. Cada nombre lleva a su zona.
+ * En el celular (PLAN-R8 §C) el disco no tiene cómo cambiar (no hay «pasar por encima»): las
+ * zonas van en un carrusel, cada una con su pieza sobre su color.
  */
 export function ZonasPortada({ zonas }: { zonas: ZonaVista[] }) {
   const [activa, setActiva] = useState(0);
@@ -25,7 +27,7 @@ export function ZonasPortada({ zonas }: { zonas: ZonaVista[] }) {
   return (
     <section id="zonas" aria-labelledby="titulo-zonas" className="marco mt-24 scroll-mt-6 sm:mt-32">
       <div data-entra className="grid items-end gap-x-10 gap-y-8 lg:grid-cols-12">
-        <div className="relative lg:order-2 lg:col-span-7">
+        <div className="relative hidden md:block lg:order-2 lg:col-span-7">
           <Link
             href={`/${z.slug}`}
             tabIndex={-1}
@@ -65,7 +67,7 @@ export function ZonasPortada({ zonas }: { zonas: ZonaVista[] }) {
           >
             Compra por zonas
           </h2>
-          <ul className="mt-1 grid grid-cols-2 gap-x-6 lg:max-w-md lg:grid-cols-1">
+          <ul className="mt-1 hidden grid-cols-2 gap-x-6 md:grid lg:max-w-md lg:grid-cols-1">
             {zonas.map((zona, i) => (
               <li key={zona.slug}>
                 <Link
@@ -81,6 +83,37 @@ export function ZonasPortada({ zonas }: { zonas: ZonaVista[] }) {
                     className={`cifras font-texto text-sm font-semibold tracking-normal ${i === activa ? "text-beso-hondo" : "text-tinta-suave"}`}
                   >
                     {zona.productos}
+                  </span>
+                </Link>
+              </li>
+            ))}
+          </ul>
+          <ul className="carrusel-movil mt-5 md:hidden">
+            {zonas.map((zona, i) => (
+              <li key={zona.slug}>
+                <Link href={`/${zona.slug}`} className="group block">
+                  <span className={`relative block aspect-[4/5] overflow-hidden ${BALDOSAS[i % BALDOSAS.length]}`}>
+                    {zona.foto && (
+                      // eslint-disable-next-line @next/next/no-img-element -- fotos pregeneradas en 400 y 800 px
+                      <img
+                        src={srcFoto(zona.foto.base, 400)}
+                        srcSet={srcSetFoto(zona.foto.base)}
+                        sizes="64vw"
+                        width={800}
+                        height={1000}
+                        alt=""
+                        loading="lazy"
+                        className="absolute inset-x-0 bottom-[4%] mx-auto h-[92%] w-auto object-contain"
+                      />
+                    )}
+                  </span>
+                  <span className="mt-3 flex items-baseline justify-between gap-3">
+                    <span className="font-titular text-2xl leading-tight font-semibold group-hover:underline">{zona.nombre}</span>
+                    <span className="cifras text-sm font-semibold text-beso-hondo">{zona.productos}</span>
+                  </span>
+                  <span className="cifras mt-1 block text-base text-tinta-suave">
+                    Desde <span className="solo-detal">{formatoCOP(zona.desde.detal)}</span>
+                    <span className="solo-mayor">{formatoCOP(zona.desde.mayor)}</span>
                   </span>
                 </Link>
               </li>

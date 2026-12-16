@@ -21,7 +21,7 @@ export function FilaProductos({ titulo, items, enlace, morph = true }: Props) {
           {titulo}
         </h2>
         {enlace && (
-          <Link href={enlace.href} className="cifras text-base font-semibold underline hover:text-beso">
+          <Link href={enlace.href} className="cifras inline-flex min-h-11 items-center text-base font-semibold underline hover:text-beso">
             {enlace.texto}
           </Link>
         )}

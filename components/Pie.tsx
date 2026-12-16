@@ -11,7 +11,7 @@ const COMPRAR = [
   { href: "/contacto", nombre: "Contacto" },
 ];
 
-const ENLACE = "inline-flex min-h-10 items-center hover:text-beso-hondo hover:underline";
+const ENLACE = "inline-flex min-h-11 min-w-11 items-center hover:text-beso-hondo hover:underline";
 
 /** Cierre de la tienda: el beso del logo en grande (PLAN §3.1) y los enlaces de siempre. */
 export function Pie() {

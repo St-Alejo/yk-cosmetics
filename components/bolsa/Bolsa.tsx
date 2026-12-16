@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { useId, useState } from "react";
+import { useEffect, useId, useRef, useState } from "react";
 import type { Indice, ProductoBuscable } from "@/lib/buscar";
 import {
   fijarCantidad,
@@ -63,6 +63,7 @@ function BolsaLlena({ bolsa, indice }: { bolsa: EstadoBolsa; indice: Indice }) {
   const entrega = opcionEntrega(bolsa.entrega);
   const total = entrega.costo === null ? null : r.total + entrega.costo;
   const mensaje = mensajePedido(r, { entrega: bolsa.entrega, ciudad: bolsa.ciudad, recompra: bolsa.recompra });
+  const enviar = useRef<HTMLAnchorElement>(null);
 
   return (
     <div className="mt-8 grid gap-x-12 gap-y-12 lg:grid-cols-12">
@@ -183,6 +184,7 @@ function BolsaLlena({ bolsa, indice }: { bolsa: EstadoBolsa; indice: Indice }) {
           </dl>
 
           <a
+            ref={enviar}
             href={enlaceWhatsApp(mensaje)}
             className="mt-6 flex min-h-14 items-center justify-center bg-beso px-6 text-center text-lg font-semibold text-white transition-colors hover:bg-beso-hondo active:translate-y-px"
           >
@@ -202,6 +204,61 @@ function BolsaLlena({ bolsa, indice }: { bolsa: EstadoBolsa; indice: Indice }) {
           </details>
         </div>
       </section>
+
+      <BarraBolsa
+        objetivo={enviar}
+        total={total === null ? `${formatoCOP(r.total)} + envío` : formatoCOP(total)}
+        unidades={r.unidades}
+        href={enlaceWhatsApp(mensaje)}
+      />
+    </div>
+  );
+}
+
+/**
+ * Resumen fijo del celular (PLAN-R8 §C): el total y «Enviar por WhatsApp» quedan abajo, encima de
+ * la barra al pulgar, mientras el botón del resumen no se ve. Envía el mismo mensaje.
+ */
+function BarraBolsa({
+  objetivo,
+  total,
+  unidades,
+  href,
+}: {
+  objetivo: React.RefObject<HTMLAnchorElement | null>;
+  total: string;
+  unidades: number;
+  href: string;
+}) {
+  const [fuera, setFuera] = useState(false);
+  useEffect(() => {
+    const el = objetivo.current;
+    if (!el) return;
+    const io = new IntersectionObserver(([e]) => setFuera(!e.isIntersecting), { rootMargin: "0px 0px -60px 0px" });
+    io.observe(el);
+    return () => io.disconnect();
+  }, [objetivo]);
+  return (
+    <div
+      data-barra-bolsa
+      data-visible={fuera ? "" : undefined}
+      inert={!fuera}
+      className="barra-ficha fixed inset-x-0 z-40 bg-tinta text-fondo md:hidden"
+    >
+      <div className="marco flex min-h-16 items-center justify-between gap-4 py-2">
+        <p className="cifras min-w-0 leading-tight">
+          <span className="block text-xl font-semibold">{total}</span>
+          <span className="block text-sm text-fondo/80">
+            {unidades} {unidades === 1 ? "unidad" : "unidades"}
+          </span>
+        </p>
+        <a
+          href={href}
+          className="flex min-h-12 shrink-0 items-center bg-beso px-5 font-semibold text-white transition-colors hover:bg-beso-hondo"
+        >
+          Enviar por WhatsApp
+        </a>
+      </div>
     </div>
   );
 }

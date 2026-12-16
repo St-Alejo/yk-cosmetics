@@ -16,6 +16,22 @@ interface Violacion {
 }
 
 async function graves(page: Page): Promise<string[]> {
+  // Las baldosas entran con opacidad al aparecer: axe mediría el contraste a mitad del fundido.
+  // Se espera a que terminen las animaciones finitas de reloj; las infinitas (el beso del pie) y
+  // las que van con el scroll (siempre «running») no cuentan.
+  await page.waitForFunction(
+    () =>
+      document
+        .getAnimations()
+        .every(
+          (a) =>
+            a.playState !== "running" ||
+            a.timeline !== document.timeline ||
+            a.effect?.getComputedTiming().endTime === Infinity,
+        ),
+    undefined,
+    { timeout: 5000 },
+  );
   await page.addScriptTag({ path: AXE });
   const violaciones = await page.evaluate(async () => {
     // @ts-expect-error axe llega por la etiqueta de script

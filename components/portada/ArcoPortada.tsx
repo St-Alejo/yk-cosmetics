@@ -5,6 +5,7 @@ import { useEffect, useLayoutEffect, useRef, useState, type KeyboardEvent, type 
 import { formatoCOP } from "@/lib/precios";
 import { baldosa, rutaProducto, srcFoto, srcSetFoto, type Tarjeta } from "@/lib/tarjeta";
 import { AccionPortada } from "./AccionPortada";
+import { InterruptorModo } from "@/components/InterruptorModo";
 import { TitularLineas } from "@/components/TitularLineas";
 
 interface Props {
@@ -131,11 +132,11 @@ export function ArcoPortada({ items, inicial }: Props) {
       aria-labelledby="titulo-portada"
       className={`relative overflow-clip transition-colors duration-300 ease-[var(--ease-sello)] ${baldosa(t.ref)}`}
     >
-      <div className="marco flex flex-col gap-6 pt-8 sm:pt-10 lg:flex-row lg:items-start lg:justify-between">
+      <div className="marco flex flex-col gap-6 pt-6 sm:pt-10 lg:flex-row lg:items-start lg:justify-between">
         <div className="max-w-[36rem] lg:max-w-[52rem]">
           <h1
             id="titulo-portada"
-            className="titular-lineas text-[clamp(1.875rem,8vw,2.75rem)] font-semibold lg:text-[clamp(3rem,4.8vw,5rem)] lg:leading-[1.02]"
+            className="titular-lineas text-[clamp(2rem,9.2vw,2.75rem)] font-semibold lg:text-[clamp(3rem,4.8vw,5rem)] lg:leading-[1.02]"
           >
             <TitularLineas partes={["Maquillaje en Pasto,", "al detal y por mayor"]} />
           </h1>
@@ -144,6 +145,17 @@ export function ArcoPortada({ items, inicial }: Props) {
             653 referencias de maquillaje, cuidado facial, brochas y accesorios. Lleva una sola pieza o surte tu
             negocio desde {formatoCOP(150_000)}, y haz tu pedido por WhatsApp.
           </p>
+          {/* En el celular y la tableta el botón va aquí, a la vista sin bajar (PLAN-R8 §C). */}
+          <div className="mt-5 lg:hidden">
+            <AccionPortada ancho />
+          </div>
+          {/* En el celular el interruptor de precios no está en la cabecera: va bajo el botón, que cambia con él. */}
+          <div className="mt-3 flex items-center gap-3 md:hidden">
+            <span aria-hidden className="text-base">
+              Precios
+            </span>
+            <InterruptorModo grupo="modo-compra-contenido" />
+          </div>
         </div>
         <div className="hidden lg:block">
           <AccionPortada />
@@ -174,7 +186,7 @@ export function ArcoPortada({ items, inicial }: Props) {
                 <img
                   src={srcFoto(p.foto.base, 800)}
                   srcSet={srcSetFoto(p.foto.base)}
-                  sizes="(min-width: 1024px) 22vw, (min-width: 640px) 31vw, 50vw"
+                  sizes="(min-width: 1024px) 22vw, (min-width: 640px) 31vw, 72vw"
                   width={800}
                   height={1000}
                   alt={p.nombre}
@@ -189,7 +201,7 @@ export function ArcoPortada({ items, inicial }: Props) {
         ))}
       </ul>
 
-      <div className="marco pt-2 pb-4 text-center sm:pb-10 lg:pt-0 lg:pb-8" aria-hidden>
+      <div className="marco pt-2 pb-8 text-center sm:pb-10 lg:pt-0 lg:pb-8" aria-hidden>
         <div className="flex min-h-[2em] flex-col justify-end text-[clamp(1.5rem,6vw,2.5rem)] lg:text-[clamp(1.75rem,2.6vw,2.5rem)]">
           <p className="mx-auto max-w-[13.25em] font-titular leading-none font-semibold tracking-[-0.02em] text-balance">
             {t.nombre}
@@ -202,9 +214,6 @@ export function ArcoPortada({ items, inicial }: Props) {
         </p>
       </div>
 
-      <div className="marco pb-5 lg:hidden">
-        <AccionPortada ancho />
-      </div>
     </section>
   );
 }

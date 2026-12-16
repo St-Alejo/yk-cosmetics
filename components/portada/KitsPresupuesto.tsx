@@ -46,39 +46,45 @@ export function KitsPresupuesto({ kits }: { kits: KitConFotos[] }) {
             inventados, y cabe en el presupuesto.
           </p>
         </div>
-        {kits.map((k, i) => {
-          const tam = TAMANOS[i];
-          return (
-            <div key={k.slug} className="contents">
-              <Link
-                href={`/kits#${k.slug}`}
-                aria-hidden
-                tabIndex={-1}
-                className={`relative block overflow-hidden ${tam.baldosa} ${tam.alto} ${tam.lugar} self-end transition-transform duration-500 hover:scale-[0.99]`}
-              >
-                <FotosKit tarjetas={k.tarjetas} />
-              </Link>
-              <div className={`pt-3 pb-8 lg:pb-0 ${tam.texto}`}>
-                <h3 className="font-texto text-xl font-medium tracking-normal">
-                  <Link href={`/kits#${k.slug}`} className="hover:underline">
-                    Hasta {formatoCOP(k.tope)}: {k.nombre.toLowerCase()}
-                  </Link>
-                </h3>
-                <p className="mt-1 text-base text-tinta-suave">{k.productos.map((p) => p.nombre).join(", ")}.</p>
-                <p className="cifras mt-2 text-base">
-                  <span className="solo-detal">
-                    Suma <strong className="cifra-una font-semibold">{formatoCOP(k.totalDetal)}</strong>
-                    {k.sobra > 0 ? `, te sobran ${formatoCOP(k.sobra)}` : ", justo el tope"}.
-                  </span>
-                  <span className="solo-mayor">
-                    Por mayor <strong className="cifra-una font-semibold">{formatoCOP(k.totalMayor)}</strong>: ahorras{" "}
-                    {formatoCOP(k.ahorroMayor)} dentro de tu pedido surtido.
-                  </span>
-                </p>
+        {/*
+          En el celular los tres kits van en un carrusel (PLAN-R8 §C): cada baldosa se apoya abajo
+          en una fila de 62vw, así siguen creciendo con el presupuesto de izquierda a derecha.
+        */}
+        <div className="carrusel-movil [--ancho-carrusel:78%] lg:contents">
+          {kits.map((k, i) => {
+            const tam = TAMANOS[i];
+            return (
+              <div key={k.slug} className="max-md:grid max-md:grid-rows-[62vw_auto] lg:contents">
+                <Link
+                  href={`/kits#${k.slug}`}
+                  aria-hidden
+                  tabIndex={-1}
+                  className={`relative block overflow-hidden ${tam.baldosa} ${tam.alto} ${tam.lugar} self-end transition-transform duration-500 hover:scale-[0.99]`}
+                >
+                  <FotosKit tarjetas={k.tarjetas} />
+                </Link>
+                <div className={`pt-3 pb-8 lg:pb-0 ${tam.texto}`}>
+                  <h3 className="font-texto text-xl font-medium tracking-normal">
+                    <Link href={`/kits#${k.slug}`} className="inline-flex min-h-11 items-center hover:underline">
+                      Hasta {formatoCOP(k.tope)}: {k.nombre.toLowerCase()}
+                    </Link>
+                  </h3>
+                  <p className="mt-1 text-base text-tinta-suave">{k.productos.map((p) => p.nombre).join(", ")}.</p>
+                  <p className="cifras mt-2 text-base">
+                    <span className="solo-detal">
+                      Suma <strong className="cifra-una font-semibold">{formatoCOP(k.totalDetal)}</strong>
+                      {k.sobra > 0 ? `, te sobran ${formatoCOP(k.sobra)}` : ", justo el tope"}.
+                    </span>
+                    <span className="solo-mayor">
+                      Por mayor <strong className="cifra-una font-semibold">{formatoCOP(k.totalMayor)}</strong>: ahorras{" "}
+                      {formatoCOP(k.ahorroMayor)} dentro de tu pedido surtido.
+                    </span>
+                  </p>
+                </div>
               </div>
-            </div>
-          );
-        })}
+            );
+          })}
+        </div>
       </div>
     </section>
   );

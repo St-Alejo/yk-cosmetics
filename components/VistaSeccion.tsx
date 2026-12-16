@@ -7,6 +7,7 @@ import type { Tarjeta } from "@/lib/tarjeta";
 import { Catalogo, VistaCatalogo } from "./Catalogo";
 import { BarraPedido } from "./bolsa/BarraPedido";
 import { franjasSeccion } from "./FranjaRejilla";
+import { InterruptorModo } from "./InterruptorModo";
 import { Migas } from "./Migas";
 
 interface Props {
@@ -35,6 +36,13 @@ export function VistaSeccion({ categoria, subcategoria, items }: Props) {
       <div className="mt-5 grid gap-x-12 gap-y-4 lg:grid-cols-[minmax(0,1fr)_minmax(0,25rem)] lg:items-end">
         <h1 className="text-[clamp(2.5rem,7.5vw,6rem)] font-semibold">{titulo}</h1>
         {intro && <p className="max-w-md text-lg lg:pb-2">{intro}</p>}
+        {/* En el celular el interruptor de precios baja de la cabecera al contenido (PLAN-R8 §C). */}
+        <div className="flex items-center gap-3 md:hidden">
+          <span aria-hidden className="text-base text-tinta-suave">
+            Precios
+          </span>
+          <InterruptorModo grupo="modo-compra-contenido" />
+        </div>
       </div>
 
       {secciones.length > 1 && (
@@ -57,7 +65,7 @@ export function VistaSeccion({ categoria, subcategoria, items }: Props) {
         </nav>
       )}
 
-      <div className="mt-10">
+      <div className="mt-6 sm:mt-10">
         <Suspense fallback={<VistaCatalogo items={items} franjas={franjas} />}>
           <Catalogo items={items} franjas={franjas} />
         </Suspense>

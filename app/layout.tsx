@@ -10,6 +10,7 @@ import { ScrollSuave } from "@/components/ScrollSuave";
 import { SCRIPT_MODO } from "@/lib/modo-script";
 import { INDEXAR, SITIO } from "@/lib/sitio";
 import "./globals.css";
+import "./celular.css";
 
 // Todo el sitio se genera en el build: catálogo estático, sin datos por petición.
 export const ensureStatic = "navigation";
@@ -48,6 +49,8 @@ export const metadata: Metadata = {
 
 export const viewport: Viewport = {
   themeColor: "#fffbfa",
+  // La barra al pulgar respeta la zona del gesto de inicio del iPhone (env(safe-area-inset-bottom)).
+  viewportFit: "cover",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {

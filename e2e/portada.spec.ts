@@ -29,7 +29,8 @@ test("el primer pantallazo dice qué es, dónde y qué hacer", async ({ page }) 
   // Un solo botón a la vez: el del modo.
   await expect(page.getByRole("link", { name: "Armar mi pedido mayorista" })).toHaveCount(0);
 
-  await page.locator("label.segmento-mayor").click();
+  // En el celular el interruptor va bajo el botón; desde 768 px, en la cabecera.
+  await page.locator("label.segmento-mayor").filter({ visible: true }).click();
   const mayor = page.getByRole("link", { name: "Armar mi pedido mayorista" });
   await dentroDelPrimerPantallazo(page, mayor);
   await expect(page.getByRole("link", { name: "Ver el catálogo" })).toHaveCount(0);

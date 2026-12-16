@@ -89,3 +89,16 @@ export const Mas = (p: SVGProps<SVGSVGElement>) => (
     <path d="M12 6v12M6 12h12" />
   </Icono>
 );
+
+export const Casa = (p: SVGProps<SVGSVGElement>) => (
+  <Icono {...p}>
+    <path d="M4.5 10.5 12 4.5l7.5 6V19.5h-5v-5h-5v5h-5Z" />
+  </Icono>
+);
+
+/** Globo de conversación, para «escríbenos por WhatsApp» (sin el logo de la marca). */
+export const Globo = (p: SVGProps<SVGSVGElement>) => (
+  <Icono {...p}>
+    <path d="M12 4.5c4.4 0 8 3 8 6.8s-3.6 6.8-8 6.8c-1 0-1.9-.1-2.8-.4L5 19.5l1.2-3.6C4.8 14.7 4 13.1 4 11.3 4 7.5 7.6 4.5 12 4.5Z" />
+  </Icono>
+);

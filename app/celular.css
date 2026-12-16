@@ -1,0 +1,184 @@
+/*
+ * Celular primero (PLAN-R8 §C). Por debajo de 768 px la cabecera es una fila fija de 56 px (logo,
+ * lupa y bolsa), las categorías van en una fila pegada debajo que se esconde al bajar y vuelve al
+ * subir, y abajo queda la barra al pulgar (components/BarraMovil.tsx). Todo lo que se mueve lo hace
+ * con transform: nada empuja el contenido (CLS 0).
+ */
+
+:root {
+  --alto-cabecera: 3.5rem;
+  /* Lo que ocupa la barra al pulgar; las barras fijas de cada página se apilan encima. */
+  --alto-barra-movil: calc(3.5rem + env(safe-area-inset-bottom));
+}
+
+@media (width >= 48rem) {
+  :root {
+    --alto-barra-movil: 0px;
+  }
+}
+
+/* Con viewport-fit=cover, el iPhone de lado no tapa los bordes con la muesca. */
+body {
+  padding-inline: env(safe-area-inset-left) env(safe-area-inset-right);
+}
+
+/* Sin JavaScript el buscador queda abierto: la lupa sobra. */
+html:not([data-js]) .boton-buscar {
+  display: none;
+}
+
+@media (width < 48rem) {
+  .cabecera {
+    position: sticky;
+    top: 0;
+    z-index: 50;
+  }
+
+  .nav-categorias {
+    position: sticky;
+    top: var(--alto-cabecera);
+    z-index: 45;
+    background: var(--color-fondo);
+    transition: translate 220ms var(--ease-sello);
+  }
+
+  /* Al bajar se mete detrás de la cabecera; al subir vuelve (components/NavCategorias.tsx). */
+  html[data-bajando] .nav-categorias {
+    translate: 0 -100%;
+  }
+
+  /* El buscador va plegado bajo la fila de la cabecera; la lupa lo abre (lib/buscador-movil.ts).
+     Sin JavaScript queda abierto, como segunda fila. */
+  html[data-js] .buscador-cabecera {
+    display: none;
+    position: absolute;
+    inset-inline: 0;
+    top: 100%;
+    padding: 0.5rem var(--margen) 0.75rem;
+    background: var(--color-fondo);
+  }
+
+  html[data-js][data-buscando] .buscador-cabecera {
+    display: block;
+  }
+
+  html:not([data-js]) .buscador-cabecera {
+    order: 9;
+    width: 100%;
+    padding-bottom: 0.75rem;
+  }
+
+  /* El pie y el final de cada página no quedan tapados por la barra al pulgar, ni por la barra
+     de compra o de pedido que se apila encima cuando la página la tiene. */
+  body {
+    padding-bottom: var(--alto-barra-movil);
+  }
+
+  body:has([data-barra-ficha], [data-barra-pedido], [data-barra-bolsa]) {
+    padding-bottom: calc(var(--alto-barra-movil) + 4.5rem);
+  }
+
+  /* Al saltar a un ancla, lo que se busca no queda bajo la cabecera fija. */
+  html {
+    scroll-padding-top: calc(var(--alto-cabecera) + 3rem);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .nav-categorias {
+    transition: none;
+  }
+}
+
+/* La barra del pedido (R7) va encima de la barra al pulgar. */
+.barra-pedido {
+  bottom: var(--alto-barra-movil);
+}
+
+/* Barra de compra de la ficha (components/bolsa/ComprarFicha.tsx): sube cuando el botón de la
+   página sale de la vista y baja detrás de la barra al pulgar cuando vuelve. */
+.barra-ficha {
+  bottom: var(--alto-barra-movil);
+  translate: 0 calc(100% + var(--alto-barra-movil));
+  transition: translate 240ms var(--ease-sello);
+}
+
+.barra-ficha[data-visible] {
+  translate: 0 0;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .barra-ficha {
+    transition: none;
+  }
+}
+
+/* Hoja de categorías de la barra al pulgar: sube desde abajo y ocupa el ancho. */
+.hoja-movil {
+  margin: auto 0 0;
+  width: 100%;
+  max-width: none;
+  max-height: 88svh;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  background: var(--color-fondo);
+  color: var(--color-tinta);
+  box-shadow: 0 -16px 48px rgb(28 16 20 / 0.2); /* taste-skill-ignore: la hoja es un diálogo que flota */
+}
+
+.hoja-movil::backdrop {
+  background: rgb(28 16 20 / 0.5);
+}
+
+.hoja-movil[open] {
+  animation: hoja-sube 280ms var(--ease-sello) both;
+}
+
+@keyframes hoja-sube {
+  from {
+    translate: 0 100%;
+  }
+}
+
+/* Carruseles de la portada en el celular (zonas, ofertas, kits): se deslizan de lado con imán
+   en cada tarjeta, de borde a borde, y la siguiente asoma. Desde 768 px vuelve la rejilla. */
+@media (width < 48rem) {
+  .carrusel-movil {
+    /* Sin esto, su ancho mínimo (todas las tarjetas en fila) ensancha la columna de rejilla que lo
+       contiene y el celular aleja la página entera para que quepa. */
+    contain: inline-size;
+    display: flex;
+    gap: 0.75rem;
+    overflow-x: auto;
+    overscroll-behavior-x: contain;
+    scroll-snap-type: x mandatory;
+    scroll-padding-inline: var(--margen);
+    margin-inline: calc(-1 * var(--margen));
+    padding-inline: var(--margen);
+    scrollbar-width: none;
+  }
+
+  .carrusel-movil::-webkit-scrollbar {
+    display: none;
+  }
+
+  .carrusel-movil > * {
+    flex: 0 0 var(--ancho-carrusel, 64%);
+    min-width: 0;
+    scroll-snap-align: start;
+  }
+}
+
+/* El panel de filtros del catálogo también sube como hoja en el celular (components/Catalogo.tsx). */
+@media (width < 40rem) {
+  .panel-filtros[open] {
+    animation: hoja-sube 280ms var(--ease-sello) both;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hoja-movil[open],
+  .panel-filtros[open] {
+    animation: none;
+  }
+}

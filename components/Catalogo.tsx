@@ -276,10 +276,10 @@ export function VistaCatalogo({
         <dialog
           ref={panel}
           aria-label="Filtrar productos"
-          className="m-0 ml-auto h-dvh max-h-none w-full max-w-md bg-fondo p-0 text-tinta shadow-[0_0_60px_rgb(28_16_20/0.25)] backdrop:bg-tinta/40" // taste-skill-ignore: panel de filtros en diálogo
+          className="panel-filtros m-0 mt-auto max-h-[88svh] w-full max-w-none bg-fondo p-0 text-tinta shadow-[0_0_60px_rgb(28_16_20/0.25)] backdrop:bg-tinta/40 sm:mt-0 sm:ml-auto sm:h-dvh sm:max-h-none sm:max-w-md" // taste-skill-ignore: panel de filtros en diálogo (hoja que sube en el celular)
           onClick={(e) => e.target === e.currentTarget && panel.current?.close()}
         >
-          <div className="flex h-full flex-col">
+          <div className="flex h-full max-h-[88svh] flex-col sm:max-h-none">
             <div className="flex items-center justify-between px-5 py-4">
               <p className="font-titular text-2xl font-semibold">Filtrar</p>
               <button
@@ -294,7 +294,7 @@ export function VistaCatalogo({
             <div className="flex-1 overflow-y-auto px-5 pb-6">
               <PanelFiltros filtros={filtros} opciones={ops} poner={poner} total={items.length} quieto={quieto} />
             </div>
-            <div className="flex gap-3 bg-fondo-hondo px-5 py-4">
+            <div className="flex gap-3 bg-fondo-hondo px-5 pt-4 pb-[calc(1rem+env(safe-area-inset-bottom))]">
               {activos > 0 && (
                 <button type="button" onClick={limpiar} className="min-h-12 px-4 font-semibold underline">
                   Quitar todo
@@ -303,7 +303,7 @@ export function VistaCatalogo({
               <button
                 type="button"
                 onClick={() => panel.current?.close()}
-                className="cifras min-h-12 flex-1 bg-tinta px-5 font-semibold text-fondo transition-colors hover:bg-beso"
+                className="cifras min-h-12 flex-1 bg-beso px-5 font-semibold text-white transition-colors hover:bg-beso-hondo"
               >
                 Ver {visibles.length} {visibles.length === 1 ? "producto" : "productos"}
               </button>
@@ -435,7 +435,7 @@ function FiltrosActivos({
           <button
             type="button"
             onClick={c.quitar}
-            className="flex min-h-10 items-center gap-2 bg-tinta py-1.5 pr-2.5 pl-3.5 text-sm font-medium text-fondo transition-colors hover:bg-beso"
+            className="flex min-h-11 items-center gap-2 bg-tinta py-1.5 pr-2.5 pl-3.5 text-sm font-medium text-fondo transition-colors hover:bg-beso"
           >
             {c.texto}
             <Cerrar width={16} height={16} />
@@ -445,7 +445,7 @@ function FiltrosActivos({
       ))}
       {chips.length > 1 && (
         <li>
-          <button type="button" onClick={limpiar} className="min-h-10 px-2 text-sm font-medium underline hover:text-beso">
+          <button type="button" onClick={limpiar} className="min-h-11 px-2 text-sm font-medium underline hover:text-beso">
             Quitar todo
           </button>
         </li>

@@ -16,7 +16,10 @@ export const metadata: Metadata = {
 export default function PaginaPedido() {
   return (
     <Pagina>
-      <div className="marco pt-8 sm:pt-12">
+      {/* La bolsa vive en el navegador: el HTML estático dice «Abriendo tu bolsa…» y el contenido
+          llega después. Con una pantalla de alto como mínimo, el pie empieza fuera de la vista y no
+          salta (CLS 0,36 → 0 en el celular con la bolsa vacía), como en /buscar. */}
+      <div className="marco min-h-svh pt-8 sm:pt-12">
         <Migas
           pasos={[
             { nombre: "Inicio", href: "/" },

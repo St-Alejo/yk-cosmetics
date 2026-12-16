@@ -7,8 +7,9 @@ import { FotoProducto } from "./FotoProducto";
 type Foto = NonNullable<Tarjeta["foto"]>;
 
 /**
- * Galería de la ficha: una tira que se desliza con el dedo (con imán en cada foto) y
- * miniaturas que la mueven. Sin flechas ni puntos.
+ * Galería de la ficha: una tira que se desliza con el dedo (con imán en cada foto). En el
+ * celular la acompañan puntos que dicen cuál se ve (PLAN-R8 §C); desde 640 px, miniaturas que
+ * la mueven.
  */
 export function Galeria({ fotos, nombre, codigo }: { fotos: Foto[]; nombre: string; codigo: string }) {
   const tira = useRef<HTMLDivElement>(null);
@@ -63,7 +64,27 @@ export function Galeria({ fotos, nombre, codigo }: { fotos: Foto[]; nombre: stri
         })}
       </div>
       {fotos.length > 1 && (
-        <ul className="mt-3 flex flex-wrap gap-2">
+        // Puntos del celular: cada uno lleva a su foto con un área de 44 px, aunque se dibuje pequeño.
+        <ul className="mt-1 flex justify-center sm:hidden" aria-label="Fotos">
+          {fotos.map((f, i) => (
+            <li key={f.base}>
+              <button
+                type="button"
+                onClick={() => irA(i)}
+                aria-label={`Ver la foto ${i + 1} de ${fotos.length}`}
+                aria-current={i === actual ? "true" : undefined}
+                className="grid size-11 place-items-center"
+              >
+                <span
+                  className={`block h-2 transition-[width,background-color] duration-200 ${i === actual ? "w-6 bg-beso" : "w-2 bg-tinta-suave"}`}
+                />
+              </button>
+            </li>
+          ))}
+        </ul>
+      )}
+      {fotos.length > 1 && (
+        <ul className="mt-3 hidden flex-wrap gap-2 sm:flex">
           {fotos.map((f, i) => (
             <li key={f.base}>
               <button
