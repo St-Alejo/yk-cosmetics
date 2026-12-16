@@ -36,7 +36,7 @@ export function VistaSeccion({ categoria, subcategoria, items }: Props) {
 
       {secciones.length > 1 && (
         <nav aria-label={`Secciones de ${categoria.nombre}`} className="mt-8">
-          <ul className="-mx-[var(--margen)] flex gap-2 overflow-x-auto px-[var(--margen)] pb-1 [scrollbar-width:none] lg:flex-wrap">
+          <ul className="-mx-[var(--margen)] flex gap-2 overflow-x-auto px-[var(--margen)] pb-1 [scrollbar-width:none] md:mx-0 md:flex-wrap md:overflow-visible md:px-0">
             <ChipSeccion href={rutaSeccion(categoria.slug)} activa={!subcategoria} n={categoria.productos}>
               Todo
             </ChipSeccion>
