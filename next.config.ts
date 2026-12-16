@@ -10,7 +10,7 @@ const nextConfig: NextConfig = {
   // Propuesta simulada (decisión 8): además de la etiqueta robots, cabecera noindex.
   // Se quita con YK_INDEXAR=1 cuando la dueña apruebe (lib/sitio.ts).
   async headers() {
-    if (process.env.YK_INDEXAR === "1") return [];
+    if (process.env.YK_INDEXAR?.trim() === "1") return [];
     return [{ source: "/:ruta*", headers: [{ key: "X-Robots-Tag", value: "noindex, nofollow" }] }];
   },
   turbopack: {
