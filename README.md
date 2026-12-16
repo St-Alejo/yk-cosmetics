@@ -1,0 +1,73 @@
+# YK Cosmetics — tienda de maquillaje al detal y por mayor
+
+> Propuesta navegable de tienda online para YK Cosmetics, una distribuidora de maquillaje de Pasto que vende a la clienta final y a la emprendedora que surte su negocio. El catálogo, los precios y el pedido son una simulación: el único canal real es WhatsApp. Publicada con `noindex` hasta que la dueña la apruebe.
+
+**Demo:** https://yk-cosmetics.vercel.app
+
+![Captura](./docs/captura-desktop.png)
+
+## Tipo y objetivo
+- **Tipo:** e-commerce con pedido por WhatsApp
+- **Rubro:** maquillaje, cuidado facial, brochas y accesorios (653 referencias del catálogo vigente)
+- **Idioma:** ES
+- **Objetivo del sitio:** vender a dos públicos sin separarlos. Quien compra para sí ve el precio al detal; quien compra para vender cambia a «Compro para vender», ve el precio por mayor en todo el sitio y arma un pedido surtido desde $150.000 ($120.000 desde la segunda compra). La bolsa se convierte en un mensaje de WhatsApp con las referencias, las cantidades y el total.
+
+## Dirección de arte
+- **Estilo:** «catálogo de especímenes». Cada referencia es un espécimen: el producto solo, sobre una baldosa plana de color, con su código (S001, P034…) a la vista, porque es el código con el que las clientas ya piden por WhatsApp.
+- **Paleta** (medida del logo y del catálogo):
+
+  | Color | Hex | Uso |
+  |---|---|---|
+  | fondo | `#FFFBFA` | página |
+  | tinta | `#1C1014` | todo el texto |
+  | beso | `#D81445` | botón principal, oferta, barra del mínimo |
+  | beso hondo | `#B00F37` | estados y texto de oferta |
+  | rosa, lila, menta, cielo, crema | `#F6D7E0` `#E7D9F6` `#E4F7E3` `#DAE8F5` `#F5EAE4` | baldosas de producto en rotación fija |
+  | etiqueta | `#D9989A` | sello de referencia |
+- **Tipografías:** Fraunces (títulos) / Figtree (texto e interfaz, con cifras tabulares)
+- **Decisiones clave:**
+  - El beso de glitter del logo es el gesto de la marca: «sella» el botón al agregar a la bolsa y da forma al botón de cita.
+  - 38 fotos de estudio de los productos protagonistas generadas a partir de las fotos del catálogo; el resto usa los recortes del catálogo sobre su baldosa.
+  - Sin degradados, sin sombras en reposo y sin líneas finas: el color separa las superficies.
+
+## Stack
+- Next.js 16 (App Router, Cache Components) · React 19 · TypeScript · Tailwind CSS 4
+- Catálogo en JSON extraído del PDF del cliente con Python (`scripts/`)
+- Playwright · axe-core · Lighthouse · Vercel
+
+## Funcionalidades
+- **Catálogo** por categoría y subcategoría con filtros por marca, rango de precio y productos con tonos, más el orden, todo en la URL; al volver de una ficha se conservan los filtros y la posición.
+- **Ficha de producto** con galería, referencia que se copia, tonos, cantidad y precios al detal y por mayor.
+- **Buscador** por nombre, marca o referencia, tolerante a tildes.
+- **Modo detal / por mayor** en un botón de la barra: cambia todos los precios sin recargar.
+- **Bolsa** guardada en el navegador, con la barra que se llena hasta el mínimo del pedido surtido y el mensaje de WhatsApp listo para enviar.
+- **Pedido rápido por referencia** para quien ya conoce el catálogo: escribe una lista como `P034 x 6` o `12 C001` y la pasa a la bolsa.
+- **Kits por presupuesto** y surtidos para vender, con la suma real del catálogo.
+- **Ofertas** con el precio de antes tachado y la promoción por cantidad.
+- **Páginas de servicio:** cómo comprar por mayor (con preguntas frecuentes), envíos y medios de pago, la tienda en Pasto con su esquema de llegada y contacto.
+- **SEO:** datos estructurados (Store, Product con dos ofertas, BreadcrumbList, FAQPage), sitemap de 712 URLs, robots e imagen para redes. `noindex` mientras sea propuesta.
+- **Movimiento:** entradas al bajar por sección y por baldosa, el beso que sella y la barra que se llena; con «reducir movimiento» todo queda quieto y a la vista.
+
+## Calidad
+- Playwright a 390, 768 y 1440 px (139 pruebas), con axe WCAG 2.2 AA sin hallazgos serios en 13 rutas.
+- Lighthouse móvil: rendimiento 99–100, accesibilidad, buenas prácticas y SEO 100 en la portada, una categoría, una ficha y la página de mayoristas.
+- `npm test`: 55 pruebas unitarias de precios, búsqueda, filtros, kits y el mensaje del pedido.
+
+## Correr en local
+```bash
+npm install
+npm run dev
+```
+
+Pruebas: `npm test` y, después de `npm run build`, `npm run test:e2e`.
+
+Variables (todas opcionales):
+- `NEXT_PUBLIC_SITE_URL`: dirección pública para el sitemap y los datos estructurados. En Vercel, si falta, se usa el dominio de producción del proyecto.
+- `YK_INDEXAR=1`: quita el `noindex` cuando la dueña apruebe la propuesta.
+
+Los archivos del cliente (`research/fuentes/`) no se versionan: el PDF del catálogo trae datos personales.
+
+## Capturas
+| Móvil | Escritorio |
+|---|---|
+| ![móvil](./docs/captura-movil.png) | ![escritorio](./docs/captura-desktop.png) |
