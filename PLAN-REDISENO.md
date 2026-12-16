@@ -1,0 +1,174 @@
+# YK Cosmetics · Plan de rediseño (fase final «Planeación y rediseño»)
+
+Fecha: 16-dic-2026. Parte de la tienda publicada en https://yk-cosmetics.vercel.app (fases 1 a 7 del
+`PLAN.md` cerradas). Este plan no cambia el catálogo, los precios, la bolsa ni el pedido por WhatsApp: cambia
+cómo se mueve y se siente la tienda, y le suma dos piezas 3D de marca.
+
+## 0. Resumen
+
+La tienda ya vende bien en papel: catálogo completo, dos públicos, pedido por WhatsApp y Lighthouse móvil de
+99–100. Le falta lo que hace memorables a las mejores tiendas de cosmética: un objeto que se pueda mirar desde
+todos los lados, títulos que llegan como impresos, transiciones que conectan la baldosa con su ficha, y
+respuestas pequeñas bajo el dedo.
+
+La idea sale del logo, no de la categoría:
+
+> En YK, **el beso de glitter del logo** se vuelve **el movimiento de la tienda**: un labial YK en 3D que deja
+> el beso al bajar, el sello que cierra cada producto que entra a la bolsa y la marca que acompaña de una
+> página a otra.
+
+Prueba del competidor: Aruma, Cromantic o Dumashe no tienen un beso de glitter por logo; la frase no les sirve.
+
+## 1. Punto de partida (medido el 16-dic en la URL pública)
+
+| Medida | Hoy |
+|---|---|
+| Lighthouse móvil | rendimiento 99–100, accesibilidad 100, buenas prácticas 100 (SEO 69 solo por el `noindex` a propósito) |
+| JS transferido por ruta | 168 KB (11 archivos) |
+| Imágenes de la portada | 1,4 MB en 34 archivos |
+| Pruebas | 55 unitarias, 139 de Playwright a 390/768/1440, axe WCAG 2.2 AA sin hallazgos serios |
+| Inspector de diseño | 0 FAIL en 12 páginas |
+| Movimiento actual | CSS: entradas con máscara al bajar, beso que sella, cifra que late, barra que se llena, tachado, marquesina |
+
+Lo que falta frente a las tiendas de referencia (Rare Beauty, Fenty, Rhode y Glossier, ya en `research/referentes.md`):
+ningún objeto en 3D, ningún momento de scroll que se recuerde, los títulos llegan como bloques, el paso de
+la lista a la ficha es un corte seco y el cambio detal/mayor no se nota en los precios.
+
+## 2. Límites que no se negocian
+
+**Rendimiento** (se mide en cada fase, en local con `YK_INDEXAR=1` y al final en la URL pública):
+
+| Medida | Mínimo pedido | Objetivo del plan |
+|---|---|---|
+| Lighthouse móvil, rendimiento | ≥ 80 | ≥ 90 |
+| Lighthouse móvil, accesibilidad, buenas prácticas, SEO* | ≥ 90 | 100 |
+| Lighthouse escritorio, rendimiento | ≥ 90 | ≥ 95 |
+| LCP móvil / CLS / TBT | — | ≤ 2,5 s / ≤ 0,05 / ≤ 200 ms |
+| JS en la primera carga | — | ≤ 185 KB (hoy 168): solo un cargador pequeño |
+| JS diferido de movimiento (GSAP, ScrollTrigger, SplitText, Flip, Lenis) | — | ≤ 70 KB, después de hidratar y en reposo |
+| JS de 3D (three + React Three Fiber) | — | ≤ 260 KB, solo en escritorio y tableta, solo cuando la escena se acerca |
+| Modelo GLB | — | ≤ 400 KB con meshopt; texturas WebP de 512 px o menos |
+| Secuencia de fotogramas | — | ≤ 2,5 MB en escritorio, carga progresiva a 1,5 pantallas; nada en móvil |
+
+\* El SEO de la URL pública seguirá en 69 por el `noindex` hasta que la dueña apruebe; se mide con `YK_INDEXAR=1`.
+
+Reglas que protegen esos números (Cénit, en este mismo portafolio, perdió puntos de LCP por una secuencia en el
+primer pantallazo):
+
+- Ninguna escena 3D ni secuencia es la pieza LCP. El primer pantallazo sigue siendo HTML: titular, frase,
+  botón y fotos reales.
+- Nada carga three.js en un celular (menos de 768 px), sin WebGL2, con «reducir movimiento» o con ahorro de datos:
+  ahí se ve el póster renderizado de la misma escena.
+- GSAP y Lenis se importan con `import()` después de hidratar; el titular de la portada llega con CSS, no con
+  GSAP, para no depender del script.
+
+**Accesibilidad y uso:**
+
+- `prefers-reduced-motion: reduce` muestra la composición terminada: el mismo contenido, quieto, nada escondido.
+- Sin JavaScript todo se ve (lo escondido solo existe bajo `html.js`).
+- Sin secuestro del scroll: las escenas fijadas avanzan con la barra, terminan y dicen en qué paso van
+  («2 de 4»). Lenis solo en escritorio con rueda; nunca en táctil.
+- Sin cursor propio, sin preloader, sin texto que se descifra, sin rebotes.
+- axe sin hallazgos serios; foco visible; las escenas tienen título y alternativa de texto.
+- La restauración del scroll al volver atrás sigue exacta (lección de la fase 6: nada de `transform` en lo que
+  espera; las escenas fijadas se prueban con «ir a la ficha y volver»).
+
+## 3. Herramientas
+
+- **GSAP 3.15** con ScrollTrigger, SplitText y Flip (gratuitos con todos sus plugins desde 2025), **Lenis 1.3**
+  para el scroll con peso en escritorio.
+- **`<ViewTransition>` de React 19.3**, que Next 16 activa en la navegación con `<Link>` sin configuración
+  (`node_modules/next/dist/docs/app/guides/view-transitions.md`). La vuelta con el botón del navegador no anima:
+  se acepta.
+- **three.js + React Three Fiber 9** para la pieza en tiempo real, con `RoomEnvironment` (luz de estudio sin
+  descargar un HDR) y modelo GLB comprimido con meshopt.
+- **Blender 5.2 local** (Cycles en la RTX 4070) para modelar por código (`scripts/blender/*.py`), renderizar
+  los pósters y la secuencia. **Codex imagegen** solo si hace falta una textura 2D. Nada de Higgsfield.
+
+## 4. Movimiento por página
+
+| Página | Qué se mueve | Alternativa sin movimiento |
+|---|---|---|
+| Global | Transición entre páginas: la cabecera queda quieta y el contenido cruza en 240 ms; la foto de la baldosa se transforma en la foto de la ficha (mismo `name` por referencia). Botones con etiqueta que rueda al pasar el puntero; enlaces con subrayado que se dibuja. | Corte normal entre páginas |
+| Portada | Titular por líneas desde una máscara al cargar (≤ 1,2 s, solo CSS). Arco de productos con deriva lenta en escritorio. **Escena «El beso»** (3D, sección 5.1). **Escena «El pedido se llena»** en la franja mayorista (sección 6). Títulos de sección por líneas al bajar. El beso del pie crece con el scroll. | Composición terminada de cada escena |
+| Categoría y subcategoría | Baldosas por filas (ya está). Al filtrar, las baldosas que quedan se reacomodan con Flip y las que entran aparecen. Al pasar el puntero, la segunda foto del producto si existe. | Cambio directo |
+| Ficha | Morph desde la baldosa. Galería con cambio de foto en fundido y arrastre en táctil. Al agregar: la miniatura vuela a la bolsa, el beso sella el botón (ya está) y la cifra late (ya está). | Sello y cifra sin vuelo |
+| Interruptor detal / mayor | Los precios visibles ruedan de una cifra a la otra (máscara + recorrido de 0,4 s); el resto cambia sin animar. | Cambio directo |
+| Kits | **Escena «La cosmetiquera»** (3D en secuencia, sección 5.2) en la cabecera; las cifras del presupuesto ruedan una vez. | Póster abierto con los productos |
+| Ofertas | Tachado del precio de antes (ya está); la foto de la promoción respira (ya está). | Tachado puesto |
+| Mayoristas y servicio | Títulos por líneas; los pasos llegan en orden; preguntas frecuentes que abren con altura animada. | Abiertas o cerradas sin animar |
+| Bolsa y pedido rápido | Filas que entran y salen con Flip; la barra del mínimo se llena (ya está); el total rueda. Pantallas de trabajo: movimiento corto (≤ 250 ms). | Cambio directo |
+
+## 5. Piezas 3D
+
+Son objetos de la marca YK, no productos del catálogo: nunca se presentan como algo que se vende ni con un
+precio. El catálogo no trae colores de tono (solo letras de variante), así que no se inventan tonos.
+
+### 5.1 «El labial YK» — tiempo real, escena firma de la portada
+
+- **Modelo:** estuche lacado ciruela `#1C1014` con el beso del logo en relieve y bala frambuesa `#D81445`,
+  modelado por código en Blender, exportado a GLB (meshopt, ≤ 400 KB).
+- **Escena** (después del primer pantallazo, fijada unas 3 pantallas en escritorio): al bajar, el labial gira,
+  se destapa, sube la bala y «besa» la pantalla; el beso de glitter del logo (el SVG real) se estampa con una
+  máscara y se convierte en la marca. Tres frases pasan en el texto del cuerpo: «653 referencias», «al detal y
+  por mayor», «tu pedido por WhatsApp», y un botón «Ver labios».
+- **Carga:** el lienzo se crea solo cuando la sección está a 1,5 pantallas y se libera al salir de la página
+  (Next guarda la página anterior oculta: se verifica que no queden contextos WebGL vivos).
+- **Móvil, «reducir movimiento», sin WebGL o con ahorro de datos:** tres pósters renderizados en Cycles
+  (destapado, bala arriba, beso) que cambian con cada frase, o solo el último si no hay movimiento.
+
+### 5.2 «La cosmetiquera de los kits» — secuencia renderizada, cabecera de /kits
+
+- Un neceser YK se abre al bajar (48 fotogramas WebP de Cycles en escritorio) y de él suben, en capas de HTML,
+  los recortes reales de los productos del primer kit, cada uno con su referencia.
+- **Móvil y «reducir movimiento»:** póster del neceser abierto con los recortes quietos.
+
+## 6. Escenas de scroll (máximo dos, más el pie)
+
+1. **«El beso»** (sección 5.1).
+2. **«El pedido se llena»** (franja mayorista de la portada, fijada 3 pantallas en escritorio): los cuatro pasos
+   del pedido por mayor pasan uno a uno mientras la barra se llena de $0 a $150.000 y las baldosas de cuatro
+   productos reales caen en la bolsa; en el último paso aparece «Armar mi pedido». En el celular los pasos van
+   apilados, cada uno con su tramo de barra.
+
+Entre las dos queda una sección quieta (zonas y «lo que más se llevan»), para que cada una se note.
+
+## 7. Fases de implementación
+
+Cada fase cierra con build, `npm test`, Playwright a 390/768/1440 en verde, axe sin hallazgos serios, inspector
+con 0 FAIL, Lighthouse móvil dentro de los límites de la sección 2, capturas a 390/768/1440 revisadas,
+chequeo de privacidad, commit en español sin atribución y push (Vercel despliega solo).
+
+| Fase | Qué entra | Listo cuando |
+|---|---|---|
+| R1 · Cimientos | `lib/movimiento` con carga diferida de GSAP y Lenis; tokens de movimiento; titular por líneas con CSS; títulos por líneas al bajar; Lenis en escritorio; pruebas de «sin JS», «reducir movimiento» y vuelta atrás | Primera carga ≤ 185 KB de JS; Lighthouse móvil ≥ 95 |
+| R2 · Transiciones y microinteracciones | `<ViewTransition>` (morph baldosa → ficha y fundido entre páginas), vuelo a la bolsa, precios que ruedan al cambiar de modo, Flip en filtros y bolsa, etiquetas de botón, preguntas que abren | Pruebas e2e del morph, del vuelo y del cambio de modo; INP < 200 ms |
+| R3 · Labial YK | Modelo y pósters en Blender, GLB, componente `Escena3D` con detector de capacidad, escena «El beso» en la portada | El lienzo no carga en móvil ni en Lighthouse móvil; escritorio ≥ 90; sin contextos WebGL huérfanos |
+| R4 · Portada viva | Escena «El pedido se llena», deriva del arco, beso del pie con el scroll, cifras que ruedan en kits | Las dos escenas probadas a 0/50/100 % en escritorio, celular y movimiento reducido |
+| R5 · Cosmetiquera | Secuencia de Cycles y capa de recortes en /kits | Secuencia ≤ 2,5 MB, nada en móvil; /kits ≥ 90 en móvil |
+| R6 · Cierre | Análisis de paquetes, ajuste fino, inspector y axe en todas las páginas, Lighthouse local y en la URL pública, README y nota | Todos los límites de la sección 2 en la URL pública |
+
+## 8. Riesgos
+
+| Riesgo | Cómo se controla |
+|---|---|
+| three.js empuja el LCP o el TBT | Solo se importa cerca de la escena y nunca en móvil; Lighthouse móvil no lo llega a cargar |
+| Equipos modestos (la mayoría de clientas compra desde el celular) | En el celular no hay WebGL: pósters y CSS |
+| Lenis choca con las escenas fijadas o con la vuelta atrás | Lenis alimenta `ScrollTrigger.update`; se apaga en táctil; prueba de «ir a la ficha y volver» en cada fase |
+| Next guarda la página anterior oculta (`<Activity>`) | Las escenas se matan y el lienzo se libera al ocultarse; prueba que cuenta contextos WebGL |
+| Safari anima distinto las View Transitions | Sin soporte la navegación funciona igual; se revisa en WebKit de Playwright |
+| Render lento en Windows | Subir la prioridad del proceso de Blender (lección de Cénit: EcoQoS) |
+
+## 9. Lo que no se hace
+
+Preloader, cursor propio, scroll secuestrado, texto que se descifra, rebote, 3D en el celular, tonos inventados,
+reseñas o cifras de ventas inventadas, degradados o sombras en reposo. El `noindex` sigue hasta que la dueña
+apruebe.
+
+## 10. Decisiones para el orquestador (con recomendación)
+
+1. **Dos piezas 3D** (labial en tiempo real + cosmetiquera en secuencia). Recomiendo las dos; si hay que
+   recortar, la cosmetiquera (R5) es la que se puede quitar sin romper la idea.
+2. **Lenis en escritorio.** Recomiendo sí, con lerp 0,12, apagado en táctil y con movimiento reducido.
+3. **Móvil de la escena «El beso».** Recomiendo los tres pósters que cambian con cada frase, en lugar de un
+   solo póster quieto.
