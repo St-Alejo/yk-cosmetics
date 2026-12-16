@@ -6,7 +6,7 @@ import { useRouter, useSearchParams } from "next/navigation";
 import { buscar } from "@/lib/buscar";
 import { enlaceWhatsApp } from "@/lib/contacto";
 import { rutaProducto } from "@/lib/tarjeta";
-import { useIndice } from "./Buscador";
+import { useIndice } from "@/lib/indice-cliente";
 import { Rejilla } from "./TarjetaProducto";
 
 const SUGERENCIAS = [

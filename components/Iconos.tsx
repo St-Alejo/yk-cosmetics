@@ -58,3 +58,22 @@ export const Copiar = (p: SVGProps<SVGSVGElement>) => (
     <path d="M15.5 8.5V4.5h-11v11h4" />
   </Icono>
 );
+
+export const Bolsa = (p: SVGProps<SVGSVGElement>) => (
+  <Icono {...p}>
+    <path d="M5 8.5h14l-1.2 11.5H6.2L5 8.5Z" />
+    <path d="M9 8.5V7a3 3 0 0 1 6 0v1.5" />
+  </Icono>
+);
+
+export const Menos = (p: SVGProps<SVGSVGElement>) => (
+  <Icono {...p}>
+    <path d="M6 12h12" />
+  </Icono>
+);
+
+export const Mas = (p: SVGProps<SVGSVGElement>) => (
+  <Icono {...p}>
+    <path d="M12 6v12M6 12h12" />
+  </Icono>
+);

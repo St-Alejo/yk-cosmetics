@@ -1,5 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import { Figtree, Fraunces } from "next/font/google";
+import { AvisoPromo } from "@/components/AvisoPromo";
 import { Cabecera } from "@/components/Cabecera";
 import { Pie } from "@/components/Pie";
 import { SCRIPT_MODO } from "@/lib/modo-script";
@@ -58,6 +59,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         <script dangerouslySetInnerHTML={{ __html: SCRIPT_MODO }} />
       </head>
       <body className="flex min-h-dvh flex-col">
+        <AvisoPromo />
         <Cabecera />
         <main id="contenido" className="flex-1">
           {children}

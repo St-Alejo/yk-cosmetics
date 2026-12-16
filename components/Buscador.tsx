@@ -1,45 +1,13 @@
 "use client";
 
-import { useEffect, useId, useMemo, useState } from "react";
+import { useId, useMemo, useState } from "react";
 import { usePathname, useRouter, useSearchParams } from "next/navigation";
-import { buscar, formatoRef, prepararIndice, type DatosIndice, type Indice, type Seccion } from "@/lib/buscar";
+import { buscar, formatoRef, type Seccion } from "@/lib/buscar";
+import { useIndice } from "@/lib/indice-cliente";
 import { baldosa, rutaProducto, type Tarjeta } from "@/lib/tarjeta";
 import { formatoCOP } from "@/lib/precios";
 import { FotoProducto } from "./FotoProducto";
 import { Cerrar, Lupa } from "./Iconos";
-
-/* El índice (≈30 KB comprimido) se pide la primera vez que alguien usa el buscador. */
-let promesa: Promise<Indice> | null = null;
-
-function cargarIndice(): Promise<Indice> {
-  promesa ??= fetch("/indice-busqueda.json")
-    .then((r) => {
-      if (!r.ok) throw new Error(`Índice: ${r.status}`);
-      return r.json() as Promise<DatosIndice>;
-    })
-    .then(prepararIndice);
-  promesa.catch(() => {
-    promesa = null;
-  });
-  return promesa;
-}
-
-export function useIndice(pedir: boolean) {
-  const [indice, setIndice] = useState<Indice | null>(null);
-  const [fallo, setFallo] = useState(false);
-  useEffect(() => {
-    if (!pedir || indice) return;
-    let vivo = true;
-    cargarIndice().then(
-      (ix) => vivo && setIndice(ix),
-      () => vivo && setFallo(true),
-    );
-    return () => {
-      vivo = false;
-    };
-  }, [pedir, indice]);
-  return { indice, fallo };
-}
 
 const MARCADOR = "Busca labial, rímel o una referencia (P034)";
 

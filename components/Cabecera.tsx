@@ -3,6 +3,7 @@ import { Suspense } from "react";
 import { categorias } from "@/lib/catalogo";
 import { enlaceWhatsApp } from "@/lib/contacto";
 import { Buscador, BuscadorEstatico } from "./Buscador";
+import { BotonBolsa } from "./bolsa/BotonBolsa";
 import { InterruptorModo } from "./InterruptorModo";
 import { NavCategorias } from "./NavCategorias";
 
@@ -26,8 +27,9 @@ export function Cabecera() {
             <Buscador />
           </Suspense>
         </div>
-        <div className="ml-auto flex items-center gap-5">
+        <div className="ml-auto flex items-center gap-3 sm:gap-5">
           <InterruptorModo />
+          <BotonBolsa />
           <a
             href={enlaceWhatsApp()}
             className="hidden min-h-11 items-center font-semibold underline-offset-4 hover:text-beso hover:underline xl:flex"

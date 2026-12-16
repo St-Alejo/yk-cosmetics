@@ -8,7 +8,7 @@ import { CopiarRef } from "@/components/CopiarRef";
 import { FilaProductos } from "@/components/FilaProductos";
 import { Galeria } from "@/components/Galeria";
 import { Migas } from "@/components/Migas";
-import { PedirPorWhatsApp } from "@/components/PedirPorWhatsApp";
+import { ComprarFicha } from "@/components/bolsa/ComprarFicha";
 import { PrecioFicha } from "@/components/Precio";
 
 export function generateStaticParams() {
@@ -89,7 +89,7 @@ export default async function Ficha({ params }: PageProps<"/producto/[slug]">) {
             </div>
             {p.promo && <p className="mt-5 bg-rosa px-4 py-3 text-base font-semibold">{p.promo.texto}</p>}
 
-            <PedirPorWhatsApp codigo={p.ref} nombre={p.nombre} variantes={p.variantes} />
+            <ComprarFicha codigo={p.ref} nombre={p.nombre} variantes={p.variantes} />
 
             {p.incluye && p.incluye.length > 0 && (
               <section className="mt-12" aria-labelledby="incluye">

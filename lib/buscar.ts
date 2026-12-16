@@ -10,11 +10,14 @@
  *
  * Código puro, cubierto por tests/buscar.test.ts.
  */
+import type { PromoCantidad } from "./pedido.ts";
 import type { Tarjeta } from "./tarjeta.ts";
 
 export interface ProductoBuscable extends Tarjeta {
   variantes?: string[];
   descripcion?: string;
+  /** Promoción por cantidad («10 por $17.000»), para que la bolsa la aplique. */
+  promo?: PromoCantidad;
 }
 
 export interface Seccion {
