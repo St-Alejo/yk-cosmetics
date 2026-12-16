@@ -80,7 +80,7 @@ export default async function Ficha({ params }: PageProps<"/producto/[slug]">) {
       <DatosEstructurados datos={esquema} />
       <div className="marco pt-6 sm:pt-8">
         <Migas pasos={pasos} />
-        <div className="mt-6 grid gap-x-8 gap-y-10 md:grid-cols-[minmax(0,5fr)_minmax(0,7fr)] lg:grid-cols-[min(52%,68svh)_minmax(0,1fr)] lg:gap-x-16 xl:gap-x-20">
+        <div className="mt-6 grid gap-x-8 gap-y-10 md:grid-cols-[minmax(0,5fr)_minmax(0,7fr)] lg:grid-cols-[min(56%,78svh)_minmax(0,1fr)] lg:gap-x-16 xl:gap-x-20">
           <Galeria fotos={fotos} nombre={p.nombre} codigo={p.ref} />
 
           <div className="md:pt-2">

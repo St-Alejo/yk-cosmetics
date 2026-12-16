@@ -47,8 +47,9 @@ export function Galeria({ fotos, nombre, codigo }: { fotos: Foto[]; nombre: stri
               <FotoProducto
                 foto={f}
                 alt={fotos.length > 1 ? `${nombre}, foto ${i + 1} de ${fotos.length}` : nombre}
-                sizes="(min-width: 1024px) 45vw, 100vw"
+                sizes="(min-width: 1024px) 50vw, 100vw"
                 prioridad={i === 0}
+                marcoFino
               />
             </div>
           );
