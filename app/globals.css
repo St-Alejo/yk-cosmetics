@@ -815,6 +815,21 @@ html[data-modo="mayor"] .segmento-mayor {
   animation: cifra-rueda 600ms var(--ease-expo) both;
 }
 
+/* Enlaces de texto: al pasar el puntero el subrayado se separa y engrosa (solo CSS). Va fuera de
+   las capas para ganarle a `underline-offset-4`. */
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  a.underline {
+    transition:
+      color 200ms ease,
+      text-underline-offset 240ms var(--ease-expo),
+      text-decoration-thickness 240ms var(--ease-expo);
+  }
+  a.underline:hover {
+    text-underline-offset: 0.42em;
+    text-decoration-thickness: 0.14em;
+  }
+}
+
 /*
  * Cabecera de /kits: «La cosmetiquera» (components/kits/EscenaCosmetiquera.tsx). Por defecto, la foto
  * de la cosmetiquera abierta con los productos arriba. La escena la decide el CSS antes de pintar
