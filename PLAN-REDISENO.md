@@ -188,6 +188,7 @@ apruebe.
 | R2 · Transiciones y microinteracciones | Hecha (16-dic) | JS de primera carga 126–130 KB br por ruta (R1: 129 en `/`); las transiciones son de React y del navegador, 0 KB de librerías nuevas. Lighthouse local móvil 99–100 y escritorio 100 en las mismas cuatro páginas; CLS 0. Respuesta al clic (Event Timing, CPU 4× más lenta): cambio de modo 56–128 ms, filtro 56–96 ms, abrir ficha 16–64 ms, agregar 40–64 ms; todo < 200 ms. Playwright 165 + 6 omitidas, 13 de ellas nuevas en `e2e/transiciones.spec.ts`; inspector 0 FAIL en 7 páginas, y `/labios` y `/pedido` 0 FAIL como pantallas (`--app`). |
 | R3 · Labial YK | Hecha (16-dic) | Secuencia de Cycles en lugar de tiempo real (ver «Cambio en R3» en 5.1). 72 fotogramas WebP 1600×900 = 0,46 MB (límite 2,5 MB) y tres pósters de 4–7 KB; en el celular y en Lighthouse móvil no se pide ni un fotograma. JS de primera carga en `/`: 131 KB br (R2: 129–130). Lighthouse local de `/`: móvil 100/100/100/100 (LCP 1,5 s, TBT 40 ms) y escritorio 100 ×4 (LCP 0,4 s); `/mayoristas`, `/labios` y ficha 99–100; CLS 0. Recorrer la escena con la CPU 4× más lenta: 0 tareas largas, cuadros p50 8 ms y p95 37 ms. Playwright 171 + 15 omitidas, 6 nuevas en `e2e/escena.spec.ts`; inspector 0 FAIL a 390/768/1440. |
 | R4 · Portada viva | Hecha (16-dic) | «El pedido se llena» en HTML (0 KB de imágenes nuevas), deriva del arco y beso del pie solo con CSS (líneas de tiempo de scroll), totales de los kits que ruedan una vez. JS de primera carga en `/`: 132 KB br (R3: 131); `/kits` 126. Lighthouse local, mediana de 3 corridas: móvil 99–100 y escritorio 100 en `/`, `/mayoristas`, `/labios`, ficha y `/kits` (los cuatro puntajes 99–100); `/` móvil LCP 1,5 s y TBT 63 ms; CLS 0 en todas. Playwright 183 + 24 omitidas, 12 nuevas (`e2e/pedido.spec.ts` a 0/50/100 %, celular, «reducir movimiento», sin JS y teclado; `e2e/cifras.spec.ts`); `npm test` 56. Inspector de la portada 0 FAIL y 4 WARN (R3: 5). |
+| R5 · Cosmetiquera | Hecha (16-dic) | Estuche YK de Cycles que se abre con el scroll en la cabecera de `/kits` y tres recortes del kit «Brillo y mirada» que suben de adentro. Secuencia 0,56 MB (límite 2,5); en celular, tableta, «reducir movimiento», sin JS y con ahorro de datos no se pide nada de ella (foto abierta de 7 KB). Lighthouse local de `/kits`, mediana de 3: móvil 100/100/100/100 (LCP 1,1 s, TBT 35 ms) y escritorio 100/100/100/100 (LCP 0,6 s), CLS 0. JS de primera carga en `/kits`: 129 KB br (R4: 126). Playwright 189 + 33 omitidas (6 nuevas en `e2e/cosmetiquera.spec.ts`); `npm test` 56. Inspector de `/kits` 0 FAIL y 2 WARN (R4: 4). |
 
 Notas de R1:
 
@@ -276,3 +277,31 @@ Notas de R4:
   ven al cargar no se mueven.
 - Los cuatro avisos de `/kits` (letra de 15 px, sin video, hueco en la primera pantalla, fila que se
   desliza en el celular) son los mismos en la URL pública antes de R4; quedan para R6.
+
+Notas de R5:
+
+- Pieza: un estuche rígido de maquillaje (cosmetiquera), no un neceser de tela: la tela blanda en Cycles
+  pedía simulación y se veía de juguete. Laca ciruela con capa de barniz, filo y herrajes en oro rosa
+  cepillado, terciopelo frambuesa con grano por dentro y el beso del logo en oro rosa al frente. Se
+  modela y se anima por código (`scripts/blender/cosmetiquera.py`, que reutiliza la luz, el HDRI de
+  estudio y los materiales de `labial.py`): 48 fotogramas de 1000 × 1100 a 160 muestras con OptiX,
+  AgX, sombra de contacto sobre película transparente; 513 s en la RTX 4070 con el póster.
+- Primera prueba: el espejo de la tapa reflejaba el estudio (focos y paredes grises) y la tapa cerrada
+  mostraba las tiras del HDRI como bandas. Fuera el espejo (la tapa es terciopelo por dentro, fondo para
+  los productos) y la laca con el barniz algo más mate.
+- `scripts/fotogramas.py cosmetiquera E7D9F6` compone sobre el lila del campo: 0,56 MB los 48 (límite
+  2,5 MB), `poster.webp` (el primer fotograma) y `abierta-480/800.webp` para la versión quieta. El
+  fondo queda a 1 unidad del lila de la página, sin borde visible.
+- La boca del último fotograma (`assets/render/cosmetiquera/boca.json`, copiada a `lib/cosmetiquera.ts`)
+  da el recorte: los productos suben dentro de una capa del tamaño del fotograma pintado (`encaje()` del
+  lienzo) recortada por debajo del borde de adelante, así salen del terciopelo y no pasan por delante.
+- El CSS decide la escena antes de pintar: pantalla ancha y apaisada, con movimiento, con JS
+  (`data-js`) y sin ahorro de datos (`data-ahorro`, del script del `<head>`). Todo lo demás ve la foto
+  abierta con los productos arriba; el lienzo y su primer fotograma ni se piden (`display: none` + lazy).
+- Recorrido de 2 pantallas: se abre entre el 0 y el 60 %; los tres recortes suben escalonados desde el
+  50 % y la línea del kit («Brillo y mirada», hasta $10.000, P010 · L002 · P089) aparece con ellos.
+- La capa de los recortes se ubica sobre el fotograma pintado cuando llega el primero; mientras tanto
+  queda oculta (`visibility: hidden`). Visible, ese ajuste contaba como CLS 0,011 en escritorio.
+- `/kits` quedó con el texto de los kits del catálogo y las cabeceras de tabla a 16 px (el inspector
+  medía 15 px de cuerpo). Quedan `no-footage` (no hay un video honesto de la tienda; las dos secuencias
+  hacen de imagen en movimiento) y `side-scroll` de la fila de categorías en el celular, para R6.

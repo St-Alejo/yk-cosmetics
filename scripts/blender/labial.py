@@ -434,4 +434,6 @@ def main():
         os.makedirs(carpeta, exist_ok=True)
         posters(carpeta, opcion("--muestras", 256))
 
-main()
+# Con `blender -P` el script corre como __main__; importado (cosmetiquera.py) solo presta piezas.
+if __name__ == "__main__":
+    main()

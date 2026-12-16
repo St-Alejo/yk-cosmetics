@@ -11,6 +11,7 @@ import { MINIMO_PRIMERA_COMPRA, formatoCOP } from "@/lib/precios";
 import { aTarjeta, rutaProducto } from "@/lib/tarjeta";
 import { TitularLineas } from "@/components/TitularLineas";
 import { Pagina } from "@/components/Pagina";
+import { EscenaCosmetiquera } from "@/components/kits/EscenaCosmetiquera";
 
 export const metadata: Metadata = {
   title: "Kits y surtidos de maquillaje",
@@ -30,10 +31,18 @@ export default function PaginaKits() {
   const delCatalogo = productos
     .filter((p) => p.esKit && !p.oferta)
     .sort((a, b) => (orden.get(a.categoria) ?? 0) - (orden.get(b.categoria) ?? 0) || a.ref.localeCompare(b.ref));
+  // De la cosmetiquera de la cabecera suben los productos del primer kit.
+  const primero = kits[0];
+  const kitEscena = {
+    nombre: primero.nombre,
+    tope: formatoCOP(primero.tope),
+    href: `#${primero.slug}`,
+    productos: primero.productos.map((p, i) => ({ ref: p.ref, nombre: p.nombre, foto: primero.tarjetas[i]?.foto?.base ?? null })),
+  };
 
   return (
     <Pagina>
-      <div className="marco pt-8 sm:pt-12">
+      <EscenaCosmetiquera kit={kitEscena}>
         <Migas
           pasos={[
             { nombre: "Inicio", href: "/" },
@@ -58,7 +67,9 @@ export default function PaginaKits() {
             </a>
           ))}
         </nav>
+      </EscenaCosmetiquera>
 
+      <div className="marco">
         <section data-entra id="por-presupuesto" aria-labelledby="titulo-por-presupuesto" className="mt-20 scroll-mt-6">
           <h2 data-lineas id="titulo-por-presupuesto" className="text-[clamp(1.875rem,3.5vw,2.75rem)] font-semibold">
             Por presupuesto
@@ -85,7 +96,7 @@ export default function PaginaKits() {
                     </h3>
                     <p className="mt-3 max-w-[52ch]">{k.idea}</p>
                     <table className="cifras mt-6 w-full text-left text-base">
-                      <thead className="text-[0.9375rem] text-tinta-suave">
+                      <thead className="text-base text-tinta-suave">
                         <tr>
                           <th scope="col" className="py-2 pr-4 font-normal">
                             Producto
@@ -173,7 +184,7 @@ export default function PaginaKits() {
                     </h3>
                     <p className="mt-3 max-w-[52ch]">{s.idea}</p>
                     <table className="cifras mt-6 w-full text-left text-base">
-                      <thead className="text-[0.9375rem] text-tinta-suave">
+                      <thead className="text-base text-tinta-suave">
                         <tr>
                           <th scope="col" className="py-2 pr-4 font-normal">
                             Producto
@@ -249,7 +260,7 @@ export default function PaginaKits() {
               <li key={p.ref}>
                 <TarjetaProducto t={aTarjeta(p)} titulo="h3" />
                 {p.incluye && (
-                  <p className="mt-2 text-[0.9375rem] text-tinta-suave">
+                  <p className="mt-2 text-base text-tinta-suave">
                     Incluye: {p.incluye.join(", ").replace(/^./, (c) => c.toLowerCase())}.
                   </p>
                 )}
