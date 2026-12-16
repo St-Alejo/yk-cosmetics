@@ -11,6 +11,9 @@ import type { Tarjeta } from "./tarjeta.ts";
 
 export type Orden = "catalogo" | "menor-precio" | "mayor-precio" | "mas-ganancia";
 
+/** Cómo se ve la sección: baldosas o filas (FilaLista). No es un filtro: no cuenta ni se quita. */
+export type Vista = "rejilla" | "lista";
+
 /** «Más ganancia» solo se ofrece a quien compra por mayor (para revender). */
 export const ORDENES: { id: Orden; nombre: string; soloMayor?: boolean }[] = [
   { id: "catalogo", nombre: "Orden del catálogo" },
@@ -38,6 +41,7 @@ export interface Filtros {
   /** Solo lo que ya está en la bolsa (para revisar o cambiar cantidades sin salir de la sección). */
   bolsa: boolean;
   orden: Orden;
+  vista: Vista;
 }
 
 export const SIN_FILTROS: Filtros = {
@@ -48,6 +52,7 @@ export const SIN_FILTROS: Filtros = {
   oferta: false,
   bolsa: false,
   orden: "catalogo",
+  vista: "rejilla",
 };
 
 /** «Karité» → «karite»; «Kevin & Coco» → «kevin-coco». */
@@ -77,6 +82,7 @@ export function leerFiltros(p: LectorParametros): Filtros {
     oferta: p.get("oferta") === "1",
     bolsa: p.get("bolsa") === "1",
     orden: ORDENES.some((o) => o.id === orden) ? (orden as Orden) : "catalogo",
+    vista: p.get("vista") === "lista" ? "lista" : "rejilla",
   };
 }
 
@@ -90,6 +96,7 @@ export function escribirFiltros(f: Filtros): string {
   if (f.oferta) p.set("oferta", "1");
   if (f.bolsa) p.set("bolsa", "1");
   if (f.orden !== "catalogo") p.set("orden", f.orden);
+  if (f.vista === "lista") p.set("vista", "lista");
   return p.toString();
 }
 

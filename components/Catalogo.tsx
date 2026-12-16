@@ -1,6 +1,16 @@
 "use client";
 
-import { addTransitionType, startTransition, useEffect, useId, useMemo, useRef, useState, type ReactNode } from "react";
+import {
+  addTransitionType,
+  startTransition,
+  useEffect,
+  useId,
+  useMemo,
+  useRef,
+  useState,
+  useSyncExternalStore,
+  type ReactNode,
+} from "react";
 import { usePathname, useRouter, useSearchParams } from "next/navigation";
 import {
   ORDENES,
@@ -13,13 +23,57 @@ import {
   type Filtros,
   type OpcionesFiltro,
   type Orden,
+  type Vista,
 } from "@/lib/filtros";
 import { useBolsa } from "@/lib/bolsa";
 import { useModo, type Modo } from "@/lib/modo";
 import { enlaceWhatsApp } from "@/lib/contacto";
 import type { Tarjeta } from "@/lib/tarjeta";
+import { Lista } from "./FilaLista";
 import { Rejilla, type Franja } from "./TarjetaProducto";
-import { Abajo, Ajustes, Cerrar, Chulo } from "./Iconos";
+import { Abajo, Ajustes, Cerrar, Chulo, Cuadricula, Filas } from "./Iconos";
+
+/** Baldosas por tanda: llena filas enteras con 2, 3 y 4 columnas. */
+export const TANDA = 24;
+
+/*
+ * Cuántas baldosas se ven, por sección y filtros. Vive fuera de React (y en sessionStorage) para
+ * que al volver de una ficha la sección ya tenga su alto completo en el primer cuadro y el
+ * navegador pueda devolver la página a donde estaba.
+ */
+const tandas = new Map<string, number>();
+const avisos = new Set<() => void>();
+const suscribir = (aviso: () => void) => {
+  avisos.add(aviso);
+  return () => {
+    avisos.delete(aviso);
+  };
+};
+function leerTanda(clave: string): number {
+  let n = tandas.get(clave);
+  if (n === undefined) {
+    try {
+      n = Number(sessionStorage.getItem(`yk-tanda:${clave}`)) || TANDA;
+    } catch {
+      n = TANDA;
+    }
+    tandas.set(clave, n);
+  }
+  return n;
+}
+function useTanda(clave: string): [number, (n: number) => void] {
+  const n = useSyncExternalStore(suscribir, () => leerTanda(clave), () => TANDA);
+  const poner = (m: number) => {
+    tandas.set(clave, m);
+    try {
+      sessionStorage.setItem(`yk-tanda:${clave}`, String(m));
+    } catch {
+      // Sin sessionStorage la tanda dura lo que la pestaña.
+    }
+    avisos.forEach((a) => a());
+  };
+  return [n, poner];
+}
 
 /**
  * Catálogo de una sección con filtros en la URL. Lee `?marca=…&precio=…` (por eso va
@@ -55,7 +109,11 @@ export function Catalogo({ items, franjas }: { items: Tarjeta[]; franjas?: Franj
     setMarcado(nuevo);
     // En escritorio la rejilla está a la vista mientras se filtra. Con el panel en diálogo
     // (celular) queda detrás, y con «reducir movimiento» no se anima: cambio directo.
-    const conVista = !document.querySelector("dialog[open]") && !matchMedia("(prefers-reduced-motion: reduce)").matches;
+    // Pasar de cuadrícula a lista cambia todo de forma: sin reacomodo.
+    const conVista =
+      f.vista === filtrosRejilla.vista &&
+      !document.querySelector("dialog[open]") &&
+      !matchMedia("(prefers-reduced-motion: reduce)").matches;
     if (conVista) {
       startTransition(() => {
         addTransitionType("filtro");
@@ -68,6 +126,21 @@ export function Catalogo({ items, franjas }: { items: Tarjeta[]; franjas?: Franj
     router.replace(qs ? `${ruta}?${qs}` : ruta, { scroll: false });
   };
 
+  // Cada combinación de filtros empieza en 24; la que se deja al abrir una ficha se recuerda.
+  const [mostrar, ponerMostrar] = useTanda(`${ruta}?${escribirFiltros({ ...filtrosRejilla, vista: "rejilla" })}`);
+  // Tras «Ver 24 más», el foco pasa a la primera baldosa nueva (sin mover la página).
+  const enfocarDesde = useRef<number | null>(null);
+  useEffect(() => {
+    const i = enfocarDesde.current;
+    if (i === null) return;
+    enfocarDesde.current = null;
+    document.querySelector<HTMLElement>(`main li[data-i="${i}"] a`)?.focus({ preventScroll: true });
+  }, [mostrar]);
+  const verMas = () => {
+    enfocarDesde.current = mostrar;
+    ponerMostrar(mostrar + TANDA);
+  };
+
   return (
     <VistaCatalogo
       items={items}
@@ -77,6 +150,8 @@ export function Catalogo({ items, franjas }: { items: Tarjeta[]; franjas?: Franj
       opciones={opciones}
       modo={modo}
       cambiar={cambiar}
+      mostrar={mostrar}
+      verMas={verMas}
     />
   );
 }
@@ -90,6 +165,9 @@ interface PropsVista {
   opciones?: OpcionesFiltro;
   modo?: Modo;
   cambiar?: (f: Filtros) => void;
+  /** Baldosas a la vista (carga por tandas) y cómo pedir la siguiente. */
+  mostrar?: number;
+  verMas?: () => void;
 }
 
 export function VistaCatalogo({
@@ -100,12 +178,14 @@ export function VistaCatalogo({
   opciones,
   modo = "detal",
   cambiar,
+  mostrar = TANDA,
+  verMas,
 }: PropsVista) {
   const ops = opciones ?? opcionesFiltro(items, SIN_FILTROS, "detal");
   const panel = useRef<HTMLDialogElement>(null);
   const activos = cuantosActivos(filtros);
   const poner = (cambio: Partial<Filtros>) => cambiar?.({ ...filtros, ...cambio });
-  const limpiar = () => cambiar?.({ ...SIN_FILTROS, orden: filtros.orden });
+  const limpiar = () => cambiar?.({ ...SIN_FILTROS, orden: filtros.orden, vista: filtros.vista });
   const hayFiltros = ops.rangos.some((r) => r.n > 0) || ops.marcas.length > 1;
   // Sin `cambiar` es la vista estática (antes de hidratar): los controles esperan quietos.
   const quieto = !cambiar;
@@ -154,13 +234,19 @@ export function VistaCatalogo({
           </button>
         )}
         <SelectorOrden orden={filtros.orden} modo={modo} poner={(orden) => poner({ orden })} quieto={quieto} />
+        <SelectorVista vista={filtros.vista} poner={(vista) => poner({ vista })} quieto={quieto} />
       </div>
 
       <div>
         {activos > 0 && <FiltrosActivos filtros={filtros} opciones={ops} poner={poner} limpiar={limpiar} />}
 
-        {visibles.length > 0 ? (
-          <Rejilla items={visibles} franjas={activos === 0 ? franjas : undefined} />
+        {visibles.length > 0 && filtros.vista === "lista" ? (
+          <Lista items={visibles} />
+        ) : visibles.length > 0 ? (
+          <>
+            <Rejilla items={visibles} franjas={activos === 0 ? franjas : undefined} mostrar={mostrar} />
+            <VerMas vistos={Math.min(mostrar, visibles.length)} total={visibles.length} verMas={verMas} />
+          </>
         ) : (
           <div className="bg-fondo-hondo px-6 py-12 sm:px-10">
             <p className="font-titular text-3xl font-semibold">Nada con esos filtros.</p>
@@ -244,7 +330,8 @@ function SelectorOrden({
   const ordenes = ORDENES.filter((o) => !o.soloMayor || modo === "mayor" || o.id === orden);
   return (
     <label className="flex items-center gap-2 text-base">
-      <span className="text-tinta-suave">Ordenar</span>
+      {/* En el celular el menú ya dice «Orden del catálogo»: la palabra queda para el lector. */}
+      <span className="text-tinta-suave max-sm:sr-only">Ordenar</span>
       <span className="relative">
         <select
           value={orden}
@@ -261,6 +348,58 @@ function SelectorOrden({
         <Abajo className="pointer-events-none absolute top-1/2 right-3 -translate-y-1/2" />
       </span>
     </label>
+  );
+}
+
+/** «Cuadrícula» o «Lista» (?vista=lista); en el celular solo los íconos, con su nombre para el lector. */
+function SelectorVista({ vista, poner, quieto }: { vista: Vista; poner: (v: Vista) => void; quieto: boolean }) {
+  const opciones = [
+    { id: "rejilla", nombre: "Cuadrícula", Icono: Cuadricula },
+    { id: "lista", nombre: "Lista", Icono: Filas },
+  ] as const;
+  return (
+    <div role="group" aria-label="Ver como" className="flex">
+      {opciones.map(({ id, nombre, Icono }) => (
+        <button
+          key={id}
+          type="button"
+          aria-pressed={vista === id}
+          disabled={quieto}
+          onClick={() => vista !== id && poner(id)}
+          className={`flex min-h-11 min-w-11 items-center justify-center gap-2 px-3 text-base font-medium transition-colors ${vista === id ? "bg-tinta text-fondo" : "bg-fondo-hondo hover:bg-rosa"}`}
+        >
+          <Icono />
+          <span className="sr-only xl:not-sr-only">{nombre}</span>
+        </button>
+      ))}
+    </div>
+  );
+}
+
+/**
+ * Pie de la rejilla mientras quedan baldosas por ver: cuántas van, una barra de avance y el
+ * botón por la tanda siguiente. Sin JavaScript no aparece (se ven todas).
+ */
+function VerMas({ vistos, total, verMas }: { vistos: number; total: number; verMas?: () => void }) {
+  const faltan = total - vistos;
+  if (faltan <= 0) return null;
+  return (
+    <div className="ver-mas mx-auto mt-14 flex max-w-sm flex-col items-center gap-4 text-center">
+      <p className="cifras text-base">
+        Viendo {vistos} de {total} productos
+      </p>
+      <div aria-hidden className="h-1.5 w-full bg-fondo-hondo">
+        <div className="h-full bg-tinta" style={{ width: `${(vistos / total) * 100}%` }} />
+      </div>
+      <button
+        type="button"
+        disabled={!verMas}
+        onClick={verMas}
+        className="cifras min-h-12 bg-tinta px-6 text-base font-semibold text-fondo transition-colors hover:bg-beso active:translate-y-px"
+      >
+        {faltan > TANDA ? `Ver ${TANDA} más (${faltan} restantes)` : `Ver ${faltan === 1 ? "el último" : `los ${faltan} restantes`}`}
+      </button>
+    </div>
   );
 }
 

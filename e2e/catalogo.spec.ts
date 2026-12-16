@@ -162,6 +162,57 @@ test("«Compro para vender» muestra el precio por mayor y se recuerda", async (
   await expect(page.getByText(/ganas \$[\d.]+ por unidad/)).toBeVisible();
 });
 
+test("la vista «Lista» trae filas con miniatura, referencia, precio y cantidad", async ({ page }) => {
+  await page.goto("/ojos/cejas");
+  const total = Number(await page.locator("[data-cuenta] strong").textContent());
+  await page.getByRole("group", { name: "Ver como" }).getByRole("button", { name: "Lista", exact: true }).click();
+  await expect(page).toHaveURL(/vista=lista/);
+  const filas = page.locator("main [data-lista] > li");
+  await expect(filas).toHaveCount(total);
+
+  const fila = filas.filter({ hasText: "Fijador Cejas Ushas Aqua" });
+  expect(Math.round((await fila.locator("[data-foto]").boundingBox())!.width)).toBe(64);
+  await expect(fila.getByRole("button", { name: "Copiar la referencia P001" })).toBeVisible();
+  await expect(fila).toContainText("Por mayor $");
+  await fila.getByRole("button", { name: "Agregar Fijador Cejas Ushas Aqua a la bolsa" }).click();
+  await expect(fila.getByRole("spinbutton", { name: "Cantidad de Fijador Cejas Ushas Aqua" })).toHaveValue("1");
+
+  // Al por mayor dice lo que se gana, y la vista se queda al recargar.
+  await page.evaluate(() => localStorage.setItem("yk-modo", "mayor"));
+  await page.reload();
+  await expect(page.getByRole("button", { name: "Lista", exact: true })).toHaveAttribute("aria-pressed", "true");
+  await expect(filas.filter({ hasText: "Fijador Cejas Ushas Aqua" })).toContainText("Ganas $3.600 c/u");
+});
+
+test("la rejilla se ve de a 24, trae 24 más y al volver de una ficha sigue igual", async ({ page, request }) => {
+  // Los enlaces a las 166 fichas van en el HTML aunque se vean de a 24.
+  const html = await (await request.get("/cuidado-facial")).text();
+  expect(new Set(html.match(/href="\/producto\/[^"]+"/g)).size).toBeGreaterThanOrEqual(166);
+
+  await page.goto("/cuidado-facial");
+  const baldosas = page.locator("main ul[data-entra=baldosas] > li[data-i]");
+  await expect(baldosas.filter({ visible: true })).toHaveCount(24);
+  await expect(page.getByText("Viendo 24 de 166 productos")).toBeVisible();
+  await page.getByRole("button", { name: "Ver 24 más (142 restantes)" }).click();
+  await expect(baldosas.filter({ visible: true })).toHaveCount(48);
+  await expect(page.locator('main li[data-i="24"] a').first()).toBeFocused();
+  await expect(page.getByText("Viendo 48 de 166 productos")).toBeVisible();
+
+  const elegida = page.locator('main li[data-i="40"] a').first();
+  await elegida.scrollIntoViewIfNeeded();
+  await page.waitForTimeout(300);
+  const antes = await page.evaluate(() => window.scrollY);
+  const nombre = (await elegida.locator("h2").textContent())!.trim();
+  await elegida.click();
+  await expect(page.getByRole("heading", { level: 1 })).toHaveText(nombre);
+
+  await page.goBack();
+  await expect(baldosas.filter({ visible: true })).toHaveCount(48);
+  await expect.poll(() => page.evaluate(() => window.scrollY)).toBeGreaterThan(antes - 150);
+  expect(await page.evaluate(() => window.scrollY)).toBeLessThan(antes + 150);
+  await expect(elegida).toBeInViewport();
+});
+
 test("una sección que no existe da 404", async ({ page }) => {
   const r = await page.goto("/no-existe");
   expect(r?.status()).toBe(404);
@@ -201,11 +252,13 @@ test("la rejilla es pareja y cada 12 productos trae una franja que llena la fila
 });
 
 test("la tarjeta dice marca, etiquetas y, al por mayor, cuánto se gana", async ({ page, context }) => {
-  await page.goto("/ojos");
+  // Con el filtro de kits, para que quede en la primera tanda.
+  await page.goto("/ojos?kit=1");
   const tarjeta = page.locator("[data-tarjeta]", { has: page.getByRole("heading", { name: "Kit Warda 3 en 1" }) });
   await expect(tarjeta.getByText("Kit", { exact: true })).toBeVisible();
   await expect(tarjeta.getByText("Por mayor $7.800")).toBeVisible();
 
+  await page.goto("/ojos");
   const ushas = page.locator("[data-tarjeta]").first();
   await expect(ushas.getByText("Ushas", { exact: true })).toBeVisible();
   await expect(ushas.getByRole("link")).toHaveAccessibleName(/^Ushas Fijador Cejas Ushas Aqua/);
@@ -221,7 +274,7 @@ test("la tarjeta dice marca, etiquetas y, al por mayor, cuánto se gana", async 
   await expect(page.locator("[data-tarjeta]").first().getByText("Ganas $3.600 c/u")).toBeVisible();
 
   // Una oferta lleva su porcentaje.
-  await page.goto("/labios");
+  await page.goto("/labios?oferta=1");
   await expect(page.getByText("Oferta −31 %").first()).toBeVisible();
 });
 

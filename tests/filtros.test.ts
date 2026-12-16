@@ -52,6 +52,14 @@ test("leer y escribir la URL es estable y descarta valores inventados", () => {
   assert.equal(cuantosActivos(f), 4);
 });
 
+test("la vista «Lista» va en la URL pero no cuenta como filtro", () => {
+  const f = leerFiltros(new URLSearchParams("marca=karite&vista=lista"));
+  assert.equal(f.vista, "lista");
+  assert.equal(escribirFiltros(f), "marca=karite&vista=lista");
+  assert.equal(cuantosActivos(f), 1);
+  assert.equal(leerFiltros(new URLSearchParams("vista=mosaico")).vista, "rejilla");
+});
+
 test("filtra por marca, precio, tonos, kit y oferta", () => {
   assert.deepEqual(filtrar({ marcas: ["bioaqua"] }), ["P001", "P003"]);
   assert.deepEqual(filtrar({ marcas: ["bioaqua", "karite"] }), ["P001", "P002", "P003"]);

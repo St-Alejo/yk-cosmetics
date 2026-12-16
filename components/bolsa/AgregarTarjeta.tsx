@@ -11,6 +11,8 @@ import { Cantidad } from "./Cantidad";
 interface Props {
   t: Pick<Tarjeta, "ref" | "nombre" | "variantes">;
   className?: string;
+  /** Fondo del «+» y del «− n +»: claro sobre la foto, hondo en las filas de la lista. */
+  fondo?: "bg-fondo" | "bg-fondo-hondo";
 }
 
 /** La foto de la tarjeta a la que pertenece el botón, para el vuelo a la bolsa. */
@@ -24,7 +26,7 @@ const fotoDe = (el: HTMLElement) => el.closest<HTMLElement>("[data-tarjeta]")?.q
  * Va fuera del enlace de la tarjeta (hermano, encima de la foto), para no anidar controles.
  * Sin JavaScript no se muestra (globals.css): la ficha sigue siendo el camino.
  */
-export function AgregarTarjeta({ t, className = "" }: Props) {
+export function AgregarTarjeta({ t, className = "", fondo = "bg-fondo" }: Props) {
   const bolsa = useBolsa();
   const tonos = t.variantes ?? [];
   const lineas = bolsa?.lineas.filter((l) => l.ref === t.ref) ?? [];
@@ -49,7 +51,7 @@ export function AgregarTarjeta({ t, className = "" }: Props) {
           type="button"
           data-agregar
           onClick={() => setEligiendo(true)}
-          className={`grid size-11 place-items-center transition-colors ${enBolsa > 0 ? "cifras bg-tinta text-base font-semibold text-fondo hover:bg-beso" : "bg-fondo text-tinta hover:bg-beso hover:text-white"}`}
+          className={`grid size-11 place-items-center transition-colors ${enBolsa > 0 ? "cifras bg-tinta text-base font-semibold text-fondo hover:bg-beso" : `${fondo} text-tinta hover:bg-beso hover:text-white`}`}
           aria-label={enBolsa > 0 ? `${enBolsa} en la bolsa. Cambiar tonos de ${t.nombre}` : `Elegir tono de ${t.nombre}`}
           aria-haspopup="dialog"
         >
@@ -72,7 +74,7 @@ export function AgregarTarjeta({ t, className = "" }: Props) {
         <Cantidad
           compacto
           minimo={0}
-          fondo="bg-fondo"
+          fondo={fondo}
           valor={enBolsa}
           de={t.nombre}
           alCambiar={(n) => {
@@ -85,7 +87,7 @@ export function AgregarTarjeta({ t, className = "" }: Props) {
           type="button"
           data-agregar
           onClick={agregar}
-          className="grid size-11 place-items-center bg-fondo text-tinta transition-colors hover:bg-beso hover:text-white"
+          className={`grid size-11 place-items-center ${fondo} text-tinta transition-colors hover:bg-beso hover:text-white`}
           aria-label={`Agregar ${t.nombre} a la bolsa`}
         >
           <Mas />

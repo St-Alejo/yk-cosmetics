@@ -122,8 +122,22 @@ export interface Franja {
  * puede ir una franja editorial a todo el ancho (components/FranjaRejilla.tsx); 12 llena filas
  * enteras con 2, 3 y 4 columnas. Con 5 la franja va cada 15, así nunca queda un hueco: las dos
  * copias están en el HTML y el CSS muestra la que corresponde al ancho.
+ *
+ * Con `mostrar`, las baldosas de ahí en adelante (y sus franjas) llevan `data-tanda`: siguen en
+ * el HTML con su enlace, pero con JavaScript no se ven hasta pedir la tanda siguiente
+ * (components/Catalogo.tsx, globals.css). Sin JavaScript se ven todas.
  */
-export function Rejilla({ items, titulo = "h2", franjas = [] }: { items: Tarjeta[]; titulo?: "h2" | "h3"; franjas?: Franja[] }) {
+export function Rejilla({
+  items,
+  titulo = "h2",
+  franjas = [],
+  mostrar = Number.POSITIVE_INFINITY,
+}: {
+  items: Tarjeta[];
+  titulo?: "h2" | "h3";
+  franjas?: Franja[];
+  mostrar?: number;
+}) {
   const hijos: ReactNode[] = [];
   items.forEach((t, i) => {
     hijos.push(
@@ -136,7 +150,7 @@ export function Rejilla({ items, titulo = "h2", franjas = [] }: { items: Tarjeta
         exit={{ filtro: "sale", default: "none" }}
         default="none"
       >
-        <li className="flex flex-col">
+        <li className="flex flex-col" data-i={i} data-tanda={i >= mostrar ? "" : undefined}>
           <TarjetaProducto t={t} prioridad={i < 3} titulo={titulo} />
         </li>
       </ViewTransition>,
@@ -156,7 +170,9 @@ export function Rejilla({ items, titulo = "h2", franjas = [] }: { items: Tarjeta
           exit={{ filtro: "sale", default: "none" }}
           default="none"
         >
-          <li className={`${clase} py-3`}>{franja.nodo}</li>
+          <li className={`${clase} py-3`} data-tanda={n >= mostrar ? "" : undefined}>
+            {franja.nodo}
+          </li>
         </ViewTransition>,
       );
     }

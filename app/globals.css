@@ -961,6 +961,16 @@ html:not([data-js]) .agregar-tarjeta {
   display: none;
 }
 
+/*
+ * Carga por tandas (components/Catalogo.tsx): con JavaScript se ven las primeras 24 baldosas y
+ * el botón trae las siguientes. Las demás siguen en el HTML, con sus enlaces; sin JavaScript se
+ * ven todas y el botón no aparece.
+ */
+html[data-js] [data-tanda],
+html:not([data-js]) .ver-mas {
+  display: none;
+}
+
 /* Con la barra del pedido abajo (BarraPedido), el final de la página no queda tapado. */
 body:has([data-barra-pedido]) {
   padding-bottom: 5rem;

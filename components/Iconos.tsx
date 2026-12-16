@@ -72,6 +72,18 @@ export const Menos = (p: SVGProps<SVGSVGElement>) => (
   </Icono>
 );
 
+export const Cuadricula = (p: SVGProps<SVGSVGElement>) => (
+  <Icono {...p}>
+    <path d="M5 5h5.5v5.5H5zM13.5 5H19v5.5h-5.5zM5 13.5h5.5V19H5zM13.5 13.5H19V19h-5.5z" />
+  </Icono>
+);
+
+export const Filas = (p: SVGProps<SVGSVGElement>) => (
+  <Icono {...p}>
+    <path d="M5 5h4v4H5zM5 15h4v4H5zM12 7h7M12 17h7" />
+  </Icono>
+);
+
 export const Mas = (p: SVGProps<SVGSVGElement>) => (
   <Icono {...p}>
     <path d="M12 6v12M6 12h12" />

@@ -33,6 +33,7 @@ const RUTAS = [
   "/",
   "/labios",
   "/ojos/pestaninas",
+  "/ojos/cejas?vista=lista",
   "/producto/pestanina-sky-high-p034",
   "/kits",
   "/ofertas",
