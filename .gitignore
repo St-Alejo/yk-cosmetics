@@ -1,0 +1,7 @@
+research/fuentes/
+# fotos extraidas del PDF: se regeneran con scripts/extraer_catalogo.py; se versionan ya tratadas en la fase 1
+public/productos/
+node_modules/
+.next/
+.env*
+.taste-skill/
