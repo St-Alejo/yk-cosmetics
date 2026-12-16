@@ -1,5 +1,8 @@
 import type { Metadata, Viewport } from "next";
 import { Figtree, Fraunces } from "next/font/google";
+import { Cabecera } from "@/components/Cabecera";
+import { Pie } from "@/components/Pie";
+import { SCRIPT_MODO } from "@/lib/modo-script";
 import "./globals.css";
 
 // Todo el sitio se genera en el build: catálogo estático, sin datos por petición.
@@ -44,8 +47,23 @@ export const viewport: Viewport = {
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
-    <html lang="es-CO" className={`${fraunces.variable} ${figtree.variable} antialiased`}>
-      <body className="min-h-dvh">{children}</body>
+    // data-modo lo cambia el script antes de pintar (lib/modo.ts): de ahí suppressHydrationWarning.
+    <html
+      lang="es-CO"
+      data-modo="detal"
+      suppressHydrationWarning
+      className={`${fraunces.variable} ${figtree.variable} antialiased`}
+    >
+      <head>
+        <script dangerouslySetInnerHTML={{ __html: SCRIPT_MODO }} />
+      </head>
+      <body className="flex min-h-dvh flex-col">
+        <Cabecera />
+        <main id="contenido" className="flex-1">
+          {children}
+        </main>
+        <Pie />
+      </body>
     </html>
   );
 }

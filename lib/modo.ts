@@ -6,14 +6,10 @@
  * los precios (que cambian por CSS, ver .solo-detal / .solo-mayor) no parpadean.
  */
 import { useSyncExternalStore } from "react";
+import { CLAVE_MODO, type Modo } from "./modo-script";
 
-export type Modo = "detal" | "mayor";
-
-export const CLAVE_MODO = "yk-modo";
+export type { Modo };
 const EVENTO = "yk:modo";
-
-/** Script en línea para el <head>: corre antes del primer pintado. */
-export const SCRIPT_MODO = `try{document.documentElement.dataset.modo=localStorage.getItem("${CLAVE_MODO}")==="mayor"?"mayor":"detal"}catch(e){}`;
 
 function leer(): Modo {
   return document.documentElement.dataset.modo === "mayor" ? "mayor" : "detal";

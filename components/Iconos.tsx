@@ -1,0 +1,60 @@
+/* Íconos propios: trazo de 2 px, puntas redondas, 24 × 24. Siempre decorativos (aria-hidden). */
+import type { SVGProps } from "react";
+
+function Icono(props: SVGProps<SVGSVGElement>) {
+  return (
+    <svg
+      viewBox="0 0 24 24"
+      width={20}
+      height={20}
+      fill="none"
+      stroke="currentColor"
+      strokeWidth={2}
+      strokeLinecap="round"
+      strokeLinejoin="round"
+      aria-hidden
+      focusable={false}
+      {...props}
+    />
+  );
+}
+
+export const Lupa = (p: SVGProps<SVGSVGElement>) => (
+  <Icono {...p}>
+    <circle cx="11" cy="11" r="6.5" />
+    <path d="m16 16 4.5 4.5" />
+  </Icono>
+);
+
+export const Cerrar = (p: SVGProps<SVGSVGElement>) => (
+  <Icono {...p}>
+    <path d="M6 6l12 12M18 6 6 18" />
+  </Icono>
+);
+
+export const Chulo = (p: SVGProps<SVGSVGElement>) => (
+  <Icono {...p}>
+    <path d="m5 12.5 4.5 4.5L19 7.5" />
+  </Icono>
+);
+
+export const Abajo = (p: SVGProps<SVGSVGElement>) => (
+  <Icono {...p}>
+    <path d="m6 9 6 6 6-6" />
+  </Icono>
+);
+
+export const Ajustes = (p: SVGProps<SVGSVGElement>) => (
+  <Icono {...p}>
+    <path d="M4 7h10M18 7h2M4 17h4M12 17h8" />
+    <circle cx="16" cy="7" r="2" />
+    <circle cx="10" cy="17" r="2" />
+  </Icono>
+);
+
+export const Copiar = (p: SVGProps<SVGSVGElement>) => (
+  <Icono {...p}>
+    <rect x="8.5" y="8.5" width="11" height="11" />
+    <path d="M15.5 8.5V4.5h-11v11h4" />
+  </Icono>
+);

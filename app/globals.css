@@ -9,6 +9,8 @@
   --color-fondo: #fffbfa;
   --color-tinta: #1c1014;
   --color-tinta-suave: #5c4a51;
+  /* Un paso más hondo que el fondo: campos, controles y paneles (sin bordes). */
+  --color-fondo-hondo: #f5ecea;
   --color-beso: #d81445;
   --color-beso-hondo: #b00f37;
   --color-beso-claro: #ef8faa;
@@ -20,7 +22,7 @@
   --color-etiqueta: #d9989a;
 
   --radius-baldosa: 0;
-  --ease-sello: cubic-bezier(0.2, 0.9, 0.25, 1.2);
+  --ease-sello: cubic-bezier(0.22, 1, 0.36, 1);
 }
 
 @theme inline {
@@ -32,6 +34,8 @@
   html {
     -webkit-text-size-adjust: 100%;
     text-size-adjust: 100%;
+    scrollbar-color: var(--color-etiqueta) var(--color-fondo);
+    accent-color: var(--color-beso);
   }
 
   body {
@@ -57,6 +61,21 @@
     outline-offset: 3px;
   }
 
+  input,
+  textarea {
+    caret-color: var(--color-beso);
+  }
+
+  a {
+    text-underline-offset: 0.22em;
+    text-decoration-thickness: 0.09em;
+  }
+
+  ::placeholder {
+    color: var(--color-tinta-suave);
+    opacity: 1;
+  }
+
   ::selection {
     background: var(--color-rosa);
     color: var(--color-tinta);
@@ -67,6 +86,52 @@
   /* Precios y referencias alineados en columna. */
   .cifras {
     font-variant-numeric: tabular-nums lining-nums;
+  }
+
+  /* Fila que se arrastra de lado (la firma de movimiento de la dirección). */
+  .fila {
+    display: grid;
+    grid-auto-flow: column;
+    overflow-x: auto;
+    overscroll-behavior-x: contain;
+    scroll-snap-type: x mandatory;
+    position: relative; /* contiene los .sr-only de las tarjetas */
+    /* Arranca alineada con la caja de la página y se sale por la derecha. */
+    --borde-fila: max(var(--margen), calc((100vw - 90rem) / 2 + var(--margen)));
+    scroll-padding-inline: var(--borde-fila);
+    padding-inline: var(--borde-fila);
+    scrollbar-width: thin;
+  }
+
+  .fila > * {
+    scroll-snap-align: start;
+  }
+}
+
+/*
+ * Precio según el modo de compra (lib/modo.ts). Fuera de las capas para ganarle a las
+ * utilidades de display: el modo que no aplica desaparece también para los lectores.
+ */
+html[data-modo="mayor"] .solo-detal,
+html:not([data-modo="mayor"]) .solo-mayor {
+  display: none;
+}
+
+/* Segmento activo del interruptor de modo (components/InterruptorModo.tsx). */
+html:not([data-modo="mayor"]) .segmento-detal,
+html[data-modo="mayor"] .segmento-mayor {
+  background: var(--color-tinta);
+  color: var(--color-fondo);
+}
+
+/* Márgenes de página: los mismos en toda la tienda. */
+:root {
+  --margen: 1.25rem;
+}
+
+@media (min-width: 640px) {
+  :root {
+    --margen: 2rem;
   }
 }
 
@@ -79,4 +144,12 @@
     transition-duration: 0.01ms !important;
     scroll-behavior: auto !important;
   }
+}
+
+/* Caja de la página: ancho máximo y los dos márgenes iguales. */
+@utility marco {
+  margin-inline: auto;
+  width: 100%;
+  max-width: 90rem;
+  padding-inline: var(--margen);
 }

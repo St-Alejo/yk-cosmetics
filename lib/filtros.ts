@@ -5,7 +5,7 @@
  *
  * Código puro, cubierto por tests/filtros.test.ts.
  */
-import type { Modo } from "./modo.ts";
+import type { Modo } from "./modo-script.ts";
 import type { Tarjeta } from "./tarjeta.ts";
 
 export type Orden = "catalogo" | "menor-precio" | "mayor-precio";
