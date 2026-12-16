@@ -27,3 +27,8 @@ research/revision/
 /playwright-report/
 /blob-report/
 research/estudio/
+
+# 3D: HDRI de Poly Haven (CC0, studio_small_09, se baja de polyhaven.com) y render crudo de Blender
+/assets/hdri/
+/assets/render/
+__pycache__/

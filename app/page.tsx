@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { DatosEstructurados } from "@/components/DatosEstructurados";
 import { FilaProductos } from "@/components/FilaProductos";
 import { ArcoPortada } from "@/components/portada/ArcoPortada";
+import { EscenaBeso } from "@/components/portada/EscenaBeso";
 import { FranjaMayorista } from "@/components/portada/FranjaMayorista";
 import { KitsPresupuesto } from "@/components/portada/KitsPresupuesto";
 import { MarcasPortada } from "@/components/portada/MarcasPortada";
@@ -30,7 +31,7 @@ export const metadata: Metadata = {
   alternates: { canonical: "/" },
 };
 
-/* Portada (PLAN §3.1): de arriba abajo, qué es y qué hacer, las zonas, los elegidos, los kits
+/* Portada (PLAN §3.1): de arriba abajo, qué es y qué hacer, la escena «El beso» (PLAN-REDISENO §5.1), las zonas, los elegidos, los kits
    por presupuesto, la compra por mayor, las ofertas, las marcas y dónde queda la tienda. */
 export default function Inicio() {
   const vistas = zonas().map((z) => ({
@@ -46,6 +47,7 @@ export default function Inicio() {
     <Pagina>
       <DatosEstructurados datos={esquemaTienda(rangoDetal())} />
       <ArcoPortada items={tarjetas(REFS_ARCO)} inicial={Math.floor(REFS_ARCO.length / 2)} />
+      <EscenaBeso referencias={productos.length} minimo={formatoCOP(MINIMO_PRIMERA_COMPRA)} />
       <ZonasPortada zonas={vistas} />
       <FilaProductos titulo="Elegidos de cada zona" items={tarjetas(REFS_ELEGIDOS)} />
       <KitsPresupuesto kits={kitsPresupuesto()} />

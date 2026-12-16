@@ -104,7 +104,14 @@ primer pantallazo):
 Son objetos de la marca YK, no productos del catálogo: nunca se presentan como algo que se vende ni con un
 precio. El catálogo no trae colores de tono (solo letras de variante), así que no se inventan tonos.
 
-### 5.1 «El labial YK» — tiempo real, escena firma de la portada
+### 5.1 «El labial YK» — escena firma de la portada
+
+> **Cambio en R3:** el labial va como secuencia de Cycles en un `<canvas>` 2D, no en tiempo real. Con
+> la misma luz y los mismos materiales, three.js no llegaba a verse como una foto (laca, oro cepillado,
+> sombra de contacto): la comparación está en `research/3d/comparacion-labial.jpg`. El texto de abajo es
+> el plan original; lo que cambia: no hay GLB en la página ni WebGL (el GLB queda en `scripts/blender`
+> para usos futuros), la escena son 72 fotogramas WebP y los pósters son los mismos renders.
+
 
 - **Modelo:** estuche lacado ciruela `#1C1014` con el beso del logo en relieve y bala frambuesa `#D81445`,
   modelado por código en Blender, exportado a GLB (meshopt, ≤ 400 KB).
@@ -179,6 +186,7 @@ apruebe.
 |---|---|---|
 | R1 · Cimientos | Hecha (16-dic) | JS de primera carga sin cambio (celular `/`: 129 KB br, antes 128); llegan en reposo SplitText 3 KB y Lenis 6 KB (este solo en escritorio). Lighthouse local móvil 99–100 y escritorio 100 en `/`, `/mayoristas`, `/labios` y ficha; CLS 0. Playwright 152 + 4 omitidas (las de escritorio en tableta y celular); inspector 0 FAIL en 7 páginas. |
 | R2 · Transiciones y microinteracciones | Hecha (16-dic) | JS de primera carga 126–130 KB br por ruta (R1: 129 en `/`); las transiciones son de React y del navegador, 0 KB de librerías nuevas. Lighthouse local móvil 99–100 y escritorio 100 en las mismas cuatro páginas; CLS 0. Respuesta al clic (Event Timing, CPU 4× más lenta): cambio de modo 56–128 ms, filtro 56–96 ms, abrir ficha 16–64 ms, agregar 40–64 ms; todo < 200 ms. Playwright 165 + 6 omitidas, 13 de ellas nuevas en `e2e/transiciones.spec.ts`; inspector 0 FAIL en 7 páginas, y `/labios` y `/pedido` 0 FAIL como pantallas (`--app`). |
+| R3 · Labial YK | Hecha (16-dic) | Secuencia de Cycles en lugar de tiempo real (ver «Cambio en R3» en 5.1). 72 fotogramas WebP 1600×900 = 0,46 MB (límite 2,5 MB) y tres pósters de 4–7 KB; en el celular y en Lighthouse móvil no se pide ni un fotograma. JS de primera carga en `/`: 131 KB br (R2: 129–130). Lighthouse local de `/`: móvil 100/100/100/100 (LCP 1,5 s, TBT 40 ms) y escritorio 100 ×4 (LCP 0,4 s); `/mayoristas`, `/labios` y ficha 99–100; CLS 0. Recorrer la escena con la CPU 4× más lenta: 0 tareas largas, cuadros p50 8 ms y p95 37 ms. Playwright 171 + 15 omitidas, 6 nuevas en `e2e/escena.spec.ts`; inspector 0 FAIL a 390/768/1440. |
 
 Notas de R1:
 
@@ -213,3 +221,28 @@ Notas de R2:
 - La ficha sigue con el FAIL `focal-point` del inspector (ninguna foto ocupa un tercio de la
   primera pantalla), igual que en la URL pública antes de R2. Ensanchar la galería no lo resuelve;
   queda para R6.
+
+Notas de R3:
+
+- Por qué Cycles: con el mismo modelo, la misma luz de estudio (HDRI de Poly Haven) y materiales PBR
+  con laca, oro cepillado anisotrópico y sombra de contacto horneada, three.js seguía viéndose como un
+  render de juego; la secuencia de Cycles se ve como una foto. Comparación lado a lado en
+  `research/3d/comparacion-labial.jpg`. No hay WebGL en la página, así que tampoco contextos huérfanos.
+- `scripts/blender/labial.py` modela el labial por código (estuche lacado ciruela, anillo y funda de oro
+  rosa, bala frambuesa con bisel de 52°, el beso del logo en lámina sobre la tapa) y saca la foto de
+  comparación, el GLB, la hoja de prueba, la secuencia y los pósters. 72 fotogramas a 160 muestras con
+  OptiX: 15 min en la RTX 4070 (prioridad «AboveNormal», como en Cénit); los pósters, 26 s.
+- Luz: el HDRI solo entra en reflejos y cámara; lo difuso es un ambiente parejo y solo la luz principal
+  da sombra, así el suelo (atrapasombras) muestra solo la de contacto. `scripts/fotogramas.py` compone
+  sobre el rosa de la sección, borra motas sueltas del alfa y apaga la sombra hacia los bordes para que
+  ninguna foto dibuje su rectángulo.
+- La escena corre en pantallas de 1024 px o más y apaisadas (5:4 o más), con movimiento y sin ahorro de
+  datos. El lienzo ocupa la columna derecha: el texto nunca queda sobre la imagen. Los fotogramas se piden
+  después del evento `load`, en reposo y con la sección a 1,5 pantallas; mientras llegan, el primero hace
+  de fondo. Al salir de la portada, la limpieza del efecto suelta las imágenes.
+- El beso final es el `yk-logo.svg` en HTML, puesto donde cae la cara en bisel en el último fotograma
+  (medida en el render: 62 % y 45 % del cuadro), y se estampa antes de que el labial se desvanezca debajo.
+- La pista mide 300svh (dos pantallas fijas). El inspector avisa `long-pin` (el título se ve en tres
+  pantallas seguidas): se defiende porque en cada pantalla cambian el fotograma y la frase activa.
+  Los otros cuatro avisos de la portada (tamaños de letra, sin video, el arco que se desliza, bordes
+  izquierdos) ya estaban en la URL pública antes de R3.
