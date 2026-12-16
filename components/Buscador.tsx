@@ -193,7 +193,7 @@ function CampoBusqueda({ inicial }: { inicial: string }) {
       </CajaBusqueda>
 
       <div
-        className={`absolute top-full right-0 left-0 z-40 mt-2 max-h-[min(70vh,36rem)] overflow-y-auto bg-fondo shadow-[0_18px_50px_-12px_rgb(28_16_20/0.28)] ${mostrar ? "" : "hidden"}`}
+        className={`absolute top-full right-0 left-0 z-40 mt-2 max-h-[min(70vh,36rem)] overflow-y-auto bg-fondo shadow-[0_18px_50px_-12px_rgb(28_16_20/0.28)] ${mostrar ? "" : "hidden"}`} // taste-skill-ignore: desplegable que flota sobre la página
       >
         {mostrar && !indice && (
           <p className="px-4 py-4 text-base text-tinta-suave">

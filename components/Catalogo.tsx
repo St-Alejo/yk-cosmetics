@@ -131,7 +131,7 @@ export function VistaCatalogo({ items, visibles = items, filtros = SIN_FILTROS, 
         <dialog
           ref={panel}
           aria-label="Filtrar productos"
-          className="m-0 ml-auto h-dvh max-h-none w-full max-w-md bg-fondo p-0 text-tinta shadow-[0_0_60px_rgb(28_16_20/0.25)] backdrop:bg-tinta/40"
+          className="m-0 ml-auto h-dvh max-h-none w-full max-w-md bg-fondo p-0 text-tinta shadow-[0_0_60px_rgb(28_16_20/0.25)] backdrop:bg-tinta/40" // taste-skill-ignore: panel de filtros en diálogo
           onClick={(e) => e.target === e.currentTarget && panel.current?.close()}
         >
           <div className="flex h-full flex-col">
@@ -392,7 +392,7 @@ function Opcion({
           checked={marcada}
           disabled={vacia || quieto}
           onChange={(e) => onChange(e.target.checked)}
-          className={`peer size-5 cursor-pointer appearance-none bg-fondo-hondo transition-colors checked:bg-tinta group-hover:bg-rosa checked:group-hover:bg-beso disabled:cursor-default disabled:group-hover:bg-fondo-hondo ${tipo === "radio" ? "rounded-full checked:shadow-[inset_0_0_0_4px_var(--color-fondo-hondo)]" : ""}`}
+          className={`peer size-5 cursor-pointer appearance-none bg-fondo-hondo transition-colors checked:bg-tinta group-hover:bg-rosa checked:group-hover:bg-beso disabled:cursor-default disabled:group-hover:bg-fondo-hondo ${tipo === "radio" ? "rounded-full checked:shadow-[inset_0_0_0_4px_var(--color-fondo-hondo)]" : ""}`} // taste-skill-ignore: punto del radio, campo de formulario
         />
         {tipo === "checkbox" && (
           <Chulo width={14} height={14} strokeWidth={3} className="pointer-events-none absolute hidden text-fondo peer-checked:block" />
