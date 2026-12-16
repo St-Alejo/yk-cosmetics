@@ -125,7 +125,7 @@ test("pegar 10 referencias arma la bolsa y marca la que no existe", async ({ pag
   const r = resumen(page);
   await expect(r.getByText("Ya tienes precio por mayor")).toBeVisible();
   await expect(r.locator("dd").first()).toHaveText(cop(TOTAL_LISTA));
-  await expect(page.getByRole("link", { name: "Bolsa, 63 unidades" })).toBeVisible();
+  await expect(page.getByRole("link", { name: "Bolsa 63 unidades" })).toBeVisible();
 });
 
 test("el mensaje de WhatsApp dice lo mismo que la bolsa", async ({ page }) => {
@@ -178,7 +178,7 @@ test("la ficha agrega con tono y cantidad, y la cabecera cuenta", async ({ page 
   await page.getByRole("button", { name: /^Una más de / }).click();
   await page.getByRole("button", { name: "Agregar a la bolsa" }).click();
   await expect(page.getByText("Listo: 3 en tu bolsa")).toBeVisible();
-  await expect(page.getByRole("link", { name: "Bolsa, 3 unidades" })).toBeVisible();
+  await expect(page.getByRole("link", { name: "Bolsa 3 unidades" })).toBeVisible();
 
   await page.getByRole("link", { name: /Ver la bolsa/ }).click();
   await expect(page).toHaveURL(/\/pedido$/);

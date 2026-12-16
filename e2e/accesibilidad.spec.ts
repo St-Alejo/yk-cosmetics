@@ -1,0 +1,63 @@
+import path from "node:path";
+import { expect, test, type Page } from "@playwright/test";
+
+/*
+ * Criterio de la fase 6 (PLAN §8): axe sin fallos graves. Corre en los tres tamaños del
+ * proyecto (escritorio, tableta y celular) sobre una página de cada tipo, con WCAG 2.2 AA.
+ * La bolsa se prueba vacía y llena, porque llena muestra controles que vacía no tiene.
+ */
+const AXE = path.join(process.cwd(), "node_modules", "axe-core", "axe.min.js");
+
+interface Violacion {
+  id: string;
+  impact: string | null;
+  help: string;
+  nodes: { target: string[] }[];
+}
+
+async function graves(page: Page): Promise<string[]> {
+  await page.addScriptTag({ path: AXE });
+  const violaciones = await page.evaluate(async () => {
+    // @ts-expect-error axe llega por la etiqueta de script
+    const r = await window.axe.run(document, {
+      runOnly: { type: "tag", values: ["wcag2a", "wcag2aa", "wcag21a", "wcag21aa", "wcag22aa"] },
+    });
+    return r.violations as Violacion[];
+  });
+  return violaciones
+    .filter((v) => v.impact === "serious" || v.impact === "critical")
+    .map((v) => `${v.id} (${v.impact}): ${v.help} → ${v.nodes.map((n) => n.target.join(" ")).slice(0, 3).join(" | ")}`);
+}
+
+const RUTAS = [
+  "/",
+  "/labios",
+  "/ojos/pestaninas",
+  "/producto/pestanina-sky-high-p034",
+  "/kits",
+  "/ofertas",
+  "/buscar?q=brillo",
+  "/mayoristas",
+  "/mayoristas/pedido-rapido",
+  "/envios-y-pagos",
+  "/tienda-pasto",
+  "/contacto",
+  "/pedido",
+];
+
+for (const ruta of RUTAS) {
+  test(`axe sin fallos graves en ${ruta}`, async ({ page }) => {
+    await page.goto(ruta);
+    await page.waitForLoadState("networkidle");
+    expect(await graves(page)).toEqual([]);
+  });
+}
+
+test("axe sin fallos graves en la bolsa llena y en modo por mayor", async ({ page }) => {
+  await page.goto("/producto/pestanina-sky-high-p034");
+  await page.getByRole("button", { name: "Agregar a la bolsa" }).click();
+  await page.getByText(/^(Compro p|P)ara vender$/).filter({ visible: true }).click();
+  await page.goto("/pedido");
+  await expect(page.getByRole("progressbar")).toBeVisible();
+  expect(await graves(page)).toEqual([]);
+});
