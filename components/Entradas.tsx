@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect } from "react";
+import { cargarPartidor, cuandoLibre, type Partido, type Partidor } from "@/lib/movimiento";
 
 /**
  * Entradas al hacer scroll. Tres maneras, según lo que marque `data-entra`:
@@ -21,10 +22,16 @@ import { useEffect } from "react";
  * enlace se sueltan las pendientes, y al volver atrás o adelante todo aparece de una vez, sin
  * repetir la entrada de lo que ya se vio. Las páginas que llegan por navegación del cliente se
  * registran con un MutationObserver.
+ *
+ * Los títulos con `data-lineas` (hijos directos de un contenedor) entran línea por línea: cuando
+ * su contenedor empieza a esperar se parten en líneas con máscara (lib/movimiento.ts) y al
+ * terminar la entrada vuelven a su texto de siempre. Si el partidor aún no llegó, el título
+ * entra como un bloque más. El titular de la página (`.titular-lineas`) sube con CSS al cargar;
+ * aquí solo se marca como visto, para que no repita la entrada al volver atrás.
  */
 const ESPERA = "espera";
 const ACTIVA = "activa";
-const DURACION = 1400;
+const DURACION = 1700;
 /** La pieza entra cuando su borde de arriba pasa este punto de la pantalla. */
 const LLEGADA = 0.92;
 /** Franja de espera: hasta 1,2 pantallas por debajo del borde inferior. */
@@ -36,15 +43,39 @@ export function Entradas() {
 
     const vistos = new WeakSet<Element>();
     const pendientes = new Set<HTMLElement>();
+    const partidos = new Map<HTMLElement, Partido>();
+    let partir: Partidor | null = null;
     let volviendo = -Infinity;
     let cuadro = 0;
+
+    function partirTitulos(contenedor: HTMLElement) {
+      if (!partir) return;
+      for (const titulo of contenedor.querySelectorAll<HTMLElement>(":scope > [data-lineas]:not(.yk-partido)")) {
+        try {
+          partidos.set(titulo, partir(titulo));
+        } catch {
+          // sin líneas: el título entra como bloque
+        }
+      }
+    }
+    function unir(titulos: Iterable<HTMLElement>) {
+      for (const titulo of titulos) {
+        partidos.get(titulo)?.revert();
+        partidos.delete(titulo);
+        titulo.classList.remove("yk-partido");
+      }
+    }
+    function soltar(el: HTMLElement) {
+      delete el.dataset.yk;
+      unir(el.querySelectorAll<HTMLElement>(":scope > .yk-partido"));
+    }
 
     function entrar(el: HTMLElement, orden: number) {
       el.style.setProperty("--orden", String(orden));
       el.dataset.yk = ACTIVA;
       const hijos = el.dataset.entra === "baldosas" ? 0 : Math.min(el.children.length, 10);
       window.setTimeout(() => {
-        if (el.dataset.yk === ACTIVA) delete el.dataset.yk;
+        if (el.dataset.yk === ACTIVA) soltar(el);
       }, DURACION + hijos * 90 + orden * 70);
     }
 
@@ -71,8 +102,11 @@ export function Entradas() {
           sueltan.push(el); // quedó lejos: se ve mientras tanto
         }
       }
-      for (const el of sueltan) delete el.dataset.yk;
-      for (const el of esperan) el.dataset.yk = ESPERA;
+      for (const el of sueltan) soltar(el);
+      for (const el of esperan) {
+        el.dataset.yk = ESPERA;
+        partirTitulos(el);
+      }
       llegan.forEach((el, i) => entrar(el, i));
     }
     function programar() {
@@ -99,9 +133,24 @@ export function Entradas() {
       }
     }
 
+    function aquietarTitulares() {
+      for (const h of document.querySelectorAll<HTMLElement>(".titular-lineas")) h.dataset.visto = "";
+    }
     function soltarTodo() {
       pendientes.clear();
       for (const el of document.querySelectorAll<HTMLElement>("[data-yk]")) delete el.dataset.yk;
+      unir(document.querySelectorAll<HTMLElement>(".yk-partido"));
+      aquietarTitulares();
+    }
+    function marcarSiTermino(titular: HTMLElement) {
+      if (!titular.getAnimations({ subtree: true }).some((a) => a.playState === "running")) {
+        titular.dataset.visto = "";
+      }
+    }
+    function alTerminar(e: AnimationEvent) {
+      if (e.animationName !== "linea-sube") return;
+      const titular = (e.target as Element).closest<HTMLElement>(".titular-lineas");
+      if (titular) marcarSiTermino(titular);
     }
     function alVolver() {
       volviendo = performance.now();
@@ -127,6 +176,22 @@ export function Entradas() {
 
     registrar(document);
     revisar();
+    // Si el titular terminó de subir antes de que este script llegara, ya cuenta como visto.
+    for (const titular of document.querySelectorAll<HTMLElement>(".titular-lineas")) marcarSiTermino(titular);
+
+    let vivo = true;
+    const cancelarCarga = cuandoLibre(() => {
+      cargarPartidor().then(
+        (p) => {
+          if (!vivo) return;
+          partir = p;
+          for (const el of document.querySelectorAll<HTMLElement>('[data-yk="espera"]')) partirTitulos(el);
+        },
+        () => {
+          // sin red o sin el archivo: los títulos siguen entrando como bloque
+        },
+      );
+    });
 
     const mo = new MutationObserver((cambios) => {
       for (const c of cambios) {
@@ -143,8 +208,12 @@ export function Entradas() {
     window.addEventListener("resize", alCambiarTamano);
     window.addEventListener("popstate", alVolver);
     document.addEventListener("click", alSalir, true);
+    document.addEventListener("animationend", alTerminar);
 
     return () => {
+      vivo = false;
+      cancelarCarga();
+      document.removeEventListener("animationend", alTerminar);
       cancelAnimationFrame(cuadro);
       mo.disconnect();
       window.removeEventListener("scroll", programar);

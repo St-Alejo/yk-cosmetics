@@ -14,8 +14,8 @@ export function FilaProductos({ titulo, items, enlace }: Props) {
   const id = `fila-${slug(titulo)}`;
   return (
     <section data-entra className="mt-24" aria-labelledby={id}>
-      <div className="marco flex flex-wrap items-baseline justify-between gap-x-6 gap-y-2">
-        <h2 id={id} className="text-[clamp(1.875rem,3.5vw,2.75rem)] font-semibold">
+      <div data-entra className="marco flex flex-wrap items-baseline justify-between gap-x-6 gap-y-2">
+        <h2 data-lineas id={id} className="text-[clamp(1.875rem,3.5vw,2.75rem)] font-semibold">
           {titulo}
         </h2>
         {enlace && (

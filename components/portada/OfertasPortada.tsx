@@ -44,8 +44,8 @@ export function DetalleOferta({ t, promo }: { t: Tarjeta; promo?: PromoCantidad 
 export function OfertasPortada({ ofertas }: { ofertas: Oferta[] }) {
   return (
     <section data-entra aria-labelledby="titulo-ofertas" className="marco mt-28 sm:mt-40">
-      <div className="flex items-baseline justify-between gap-6">
-        <h2 id="titulo-ofertas" className="text-[clamp(2rem,8.5vw,3.125rem)] font-semibold lg:text-[clamp(2rem,3.4vw,3.125rem)]">
+      <div data-entra className="flex items-baseline justify-between gap-6">
+        <h2 data-lineas id="titulo-ofertas" className="text-[clamp(2rem,8.5vw,3.125rem)] font-semibold lg:text-[clamp(2rem,3.4vw,3.125rem)]">
           Ofertas del catálogo
         </h2>
         <Link href="/ofertas" className="cifras shrink-0 text-base font-semibold underline hover:text-beso">

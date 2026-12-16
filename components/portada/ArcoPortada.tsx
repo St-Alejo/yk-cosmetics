@@ -5,6 +5,7 @@ import { useEffect, useLayoutEffect, useRef, useState, type KeyboardEvent, type 
 import { formatoCOP } from "@/lib/precios";
 import { baldosa, rutaProducto, srcFoto, srcSetFoto, type Tarjeta } from "@/lib/tarjeta";
 import { AccionPortada } from "./AccionPortada";
+import { TitularLineas } from "@/components/TitularLineas";
 
 interface Props {
   items: Tarjeta[];
@@ -134,9 +135,9 @@ export function ArcoPortada({ items, inicial }: Props) {
         <div className="max-w-[36rem] lg:max-w-[52rem]">
           <h1
             id="titulo-portada"
-            className="text-[clamp(1.875rem,8vw,2.75rem)] font-semibold lg:text-[clamp(3rem,4.8vw,5rem)] lg:leading-[1.02]"
+            className="titular-lineas text-[clamp(1.875rem,8vw,2.75rem)] font-semibold lg:text-[clamp(3rem,4.8vw,5rem)] lg:leading-[1.02]"
           >
-            Maquillaje en Pasto, al detal y por mayor
+            <TitularLineas partes={["Maquillaje en Pasto,", "al detal y por mayor"]} />
           </h1>
           <p className="mt-4 max-w-[38ch] text-[1.0625rem] sm:mt-5">
             653 referencias de maquillaje, cuidado facial, brochas y accesorios. Lleva una sola pieza o surte tu

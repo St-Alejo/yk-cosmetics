@@ -9,6 +9,7 @@ import { enlaceWhatsApp } from "@/lib/contacto";
 import { kitsPresupuesto, surtidos } from "@/lib/portada";
 import { MINIMO_PRIMERA_COMPRA, formatoCOP } from "@/lib/precios";
 import { aTarjeta, rutaProducto } from "@/lib/tarjeta";
+import { TitularLineas } from "@/components/TitularLineas";
 
 export const metadata: Metadata = {
   title: "Kits y surtidos de maquillaje",
@@ -37,7 +38,9 @@ export default function PaginaKits() {
           { nombre: "Kits y surtidos", href: "/kits" },
         ]}
       />
-      <h1 className="mt-6 text-[clamp(2.25rem,6vw,4.5rem)] font-semibold">Kits y surtidos</h1>
+      <h1 className="titular-lineas mt-6 text-[clamp(2.25rem,6vw,4.5rem)] font-semibold">
+        <TitularLineas partes={["Kits", "y surtidos"]} />
+      </h1>
       <p className="mt-5 max-w-[60ch] text-lg">
         Kits armados por presupuesto, surtidos listos para vender y los kits que ya trae el catálogo. Todo se suma con
         los precios del catálogo y se pide por WhatsApp con sus referencias.
@@ -55,7 +58,7 @@ export default function PaginaKits() {
       </nav>
 
       <section data-entra id="por-presupuesto" aria-labelledby="titulo-por-presupuesto" className="mt-20 scroll-mt-6">
-        <h2 id="titulo-por-presupuesto" className="text-[clamp(1.875rem,3.5vw,2.75rem)] font-semibold">
+        <h2 data-lineas id="titulo-por-presupuesto" className="text-[clamp(1.875rem,3.5vw,2.75rem)] font-semibold">
           Por presupuesto
         </h2>
         <p className="mt-3 max-w-[60ch]">
@@ -138,7 +141,7 @@ export default function PaginaKits() {
       </section>
 
       <section data-entra id="para-vender" aria-labelledby="titulo-para-vender" className="mt-28 scroll-mt-6">
-        <h2 id="titulo-para-vender" className="text-[clamp(1.875rem,3.5vw,2.75rem)] font-semibold">
+        <h2 data-lineas id="titulo-para-vender" className="text-[clamp(1.875rem,3.5vw,2.75rem)] font-semibold">
           Surtidos para vender
         </h2>
         <p className="mt-3 max-w-[60ch]">
@@ -225,8 +228,8 @@ export default function PaginaKits() {
       </section>
 
       <section data-entra id="del-catalogo" aria-labelledby="titulo-del-catalogo" className="mt-28 scroll-mt-6">
-        <div className="flex flex-wrap items-baseline justify-between gap-x-6">
-          <h2 id="titulo-del-catalogo" className="text-[clamp(1.875rem,3.5vw,2.75rem)] font-semibold">
+        <div data-entra className="flex flex-wrap items-baseline justify-between gap-x-6">
+          <h2 data-lineas id="titulo-del-catalogo" className="text-[clamp(1.875rem,3.5vw,2.75rem)] font-semibold">
             Kits del catálogo
           </h2>
           <p className="cifras text-base text-tinta-suave">{delCatalogo.length} kits y sets</p>

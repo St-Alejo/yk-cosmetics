@@ -172,3 +172,18 @@ apruebe.
 2. **Lenis en escritorio.** Recomiendo sí, con lerp 0,12, apagado en táctil y con movimiento reducido.
 3. **Móvil de la escena «El beso».** Recomiendo los tres pósters que cambian con cada frase, en lugar de un
    solo póster quieto.
+
+## 11. Avance
+
+| Fase | Estado | Medido |
+|---|---|---|
+| R1 · Cimientos | Hecha (16-dic) | JS de primera carga sin cambio (celular `/`: 129 KB br, antes 128); llegan en reposo SplitText 3 KB y Lenis 6 KB (este solo en escritorio). Lighthouse local móvil 99–100 y escritorio 100 en `/`, `/mayoristas`, `/labios` y ficha; CLS 0. Playwright 152 + 4 omitidas (las de escritorio en tableta y celular); inspector 0 FAIL en 7 páginas. |
+
+Notas de R1:
+
+- Los títulos se parten en líneas solo mientras esperan y entran; al terminar vuelven a su texto, así
+  React y los lectores de pantalla siguen viendo el título de siempre.
+- Las líneas que esperan van también con opacidad 0: desplazadas bajo su máscara, el inspector las
+  leía como texto tapado por el párrafo de abajo.
+- Los titulares van por frases en cajas en línea; cada frase tiene que caber en una línea a 390 px
+  (por eso «Maquillaje al por / mayor en Pasto», el mismo corte que daba `text-wrap: balance`).

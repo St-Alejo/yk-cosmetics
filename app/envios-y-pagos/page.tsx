@@ -7,6 +7,7 @@ import { ENTREGAS } from "@/lib/envio";
 import { tarjetas } from "@/lib/portada";
 import { DOMICILIO_PASTO, formatoCOP } from "@/lib/precios";
 import { AVISO_DATOS_DE_PAGO, MEDIOS_DE_PAGO } from "@/lib/servicio";
+import { TitularLineas } from "@/components/TitularLineas";
 
 export const metadata: Metadata = {
   title: "Envíos y pagos",
@@ -43,7 +44,9 @@ export default function PaginaEnviosYPagos() {
       />
       <div className="mt-6 grid gap-x-12 gap-y-8 lg:grid-cols-12">
         <div className="lg:col-span-7">
-          <h1 className="text-[clamp(2.5rem,6.4vw,5.5rem)] leading-[0.98] font-semibold">Envíos y pagos</h1>
+          <h1 className="titular-lineas text-[clamp(2.5rem,6.4vw,5.5rem)] leading-[0.98] font-semibold">
+            <TitularLineas partes={["Envíos", "y pagos"]} />
+          </h1>
           <p className="mt-8 max-w-[48ch] text-xl leading-relaxed">
             Pides por WhatsApp, te confirmamos con la foto de tu pedido y pagas antes del despacho, o al recibir si estás
             en Pasto.
@@ -73,7 +76,7 @@ export default function PaginaEnviosYPagos() {
       </div>
 
       <section data-entra aria-labelledby="entregas" className="mt-24 sm:mt-32">
-        <h2 id="entregas" className="text-[clamp(1.875rem,4vw,3.25rem)] font-semibold">
+        <h2 data-lineas id="entregas" className="text-[clamp(1.875rem,4vw,3.25rem)] font-semibold">
           Cuatro formas de recibirlo
         </h2>
         <ul data-entra="baldosas" className="mt-10 grid gap-2 sm:grid-cols-2 lg:grid-cols-4">
@@ -94,8 +97,8 @@ export default function PaginaEnviosYPagos() {
       </section>
 
       <section data-entra aria-labelledby="pagos" className="mt-28 grid gap-x-12 gap-y-8 sm:mt-40 lg:grid-cols-12">
-        <div className="lg:col-span-5">
-          <h2 id="pagos" className="text-[clamp(1.875rem,4vw,3.25rem)] font-semibold">
+        <div data-entra className="lg:col-span-5">
+          <h2 data-lineas id="pagos" className="text-[clamp(1.875rem,4vw,3.25rem)] font-semibold">
             Cómo pagas
           </h2>
           <p className="mt-5 max-w-[44ch] text-lg">{AVISO_DATOS_DE_PAGO}</p>
@@ -111,7 +114,7 @@ export default function PaginaEnviosYPagos() {
       </section>
 
       <section data-entra aria-labelledby="recorrido" className="mt-28 sm:mt-40">
-        <h2 id="recorrido" className="text-[clamp(1.875rem,4vw,3.25rem)] font-semibold">
+        <h2 data-lineas id="recorrido" className="text-[clamp(1.875rem,4vw,3.25rem)] font-semibold">
           Del pedido a tu puerta
         </h2>
         <ol data-entra="filas" className="mt-10 grid gap-x-6 gap-y-8 sm:grid-cols-2 lg:grid-cols-5">

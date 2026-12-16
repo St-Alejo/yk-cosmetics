@@ -39,7 +39,7 @@ export function VisitanosPortada({ fotos }: { fotos: Tarjeta[] }) {
         <Tira fotos={fotos} copia />
       </div>
       <div data-entra className="marco">
-        <h2 id="titulo-visitanos" className="mt-14 text-[clamp(2rem,9vw,3.75rem)] font-semibold sm:mt-18 lg:text-[clamp(2.25rem,4vw,3.75rem)]">
+        <h2 data-lineas id="titulo-visitanos" className="mt-14 text-[clamp(2rem,9vw,3.75rem)] font-semibold sm:mt-18 lg:text-[clamp(2.25rem,4vw,3.75rem)]">
           Visítanos en Pasto
         </h2>
         <div className="mt-10 grid gap-2 sm:grid-cols-3">

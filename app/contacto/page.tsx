@@ -4,6 +4,7 @@ import { Migas } from "@/components/Migas";
 import { Especimen } from "@/components/servicio/Especimen";
 import { BODEGA, FACEBOOK, INSTAGRAM, LOCAL, TELEFONO, TIKTOK, WHATSAPP, enlaceWhatsApp } from "@/lib/contacto";
 import { tarjetas } from "@/lib/portada";
+import { TitularLineas } from "@/components/TitularLineas";
 
 export const metadata: Metadata = {
   title: "Contacto",
@@ -28,7 +29,9 @@ export default function PaginaContacto() {
           { nombre: "Contacto", href: "/contacto" },
         ]}
       />
-      <h1 className="mt-6 text-[clamp(2.5rem,6.4vw,5.5rem)] leading-[0.98] font-semibold">Contacto</h1>
+      <h1 className="titular-lineas mt-6 text-[clamp(2.5rem,6.4vw,5.5rem)] leading-[0.98] font-semibold">
+        <TitularLineas partes={["Contacto"]} />
+      </h1>
       <p className="mt-8 max-w-[50ch] text-xl leading-relaxed">
         La forma más rápida es WhatsApp: por ahí se piden, se confirman y se pagan los pedidos, por mayor y al detal.
       </p>
@@ -82,8 +85,8 @@ export default function PaginaContacto() {
       </div>
 
       <section data-entra aria-labelledby="antes" className="mt-28 grid gap-x-12 gap-y-10 sm:mt-40 lg:grid-cols-12">
-        <div className="lg:col-span-5">
-          <h2 id="antes" className="text-[clamp(1.875rem,4vw,3.25rem)] font-semibold">
+        <div data-entra className="lg:col-span-5">
+          <h2 data-lineas id="antes" className="text-[clamp(1.875rem,4vw,3.25rem)] font-semibold">
             Para que te respondan rápido
           </h2>
           <ul data-entra="filas" className="mt-8 grid gap-6 text-lg">

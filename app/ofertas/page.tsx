@@ -7,6 +7,7 @@ import { enlaceWhatsApp } from "@/lib/contacto";
 import { REF_PROMO, ofertas } from "@/lib/portada";
 import { formatoCOP, precioDetalDesdeMayor } from "@/lib/precios";
 import { rutaProducto, srcFoto, srcSetFoto } from "@/lib/tarjeta";
+import { TitularLineas } from "@/components/TitularLineas";
 
 export const metadata: Metadata = {
   title: "Ofertas del catálogo",
@@ -28,7 +29,9 @@ export default function PaginaOfertas() {
           { nombre: "Ofertas", href: "/ofertas" },
         ]}
       />
-      <h1 className="mt-6 text-[clamp(2.25rem,6vw,4.5rem)] font-semibold">Ofertas del catálogo</h1>
+      <h1 className="titular-lineas mt-6 text-[clamp(2.25rem,6vw,4.5rem)] font-semibold">
+        <TitularLineas partes={["Ofertas", "del catálogo"]} />
+      </h1>
       <p className="mt-5 max-w-[60ch] text-lg">
         Las rebajas que trae el catálogo vigente de YK, con el precio de antes a la vista. Se confirman por WhatsApp
         según existencias.

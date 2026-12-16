@@ -22,8 +22,11 @@
   --color-etiqueta: #d9989a;
 
   --radius-baldosa: 0;
+  /* Curvas de movimiento (PLAN-REDISENO, sección 2). Sin rebotes ni elásticos. */
   --ease-sello: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-salida: cubic-bezier(0.22, 1, 0.36, 1);
   --ease-expo: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-cruce: cubic-bezier(0.76, 0, 0.24, 1);
 }
 
 @theme inline {
@@ -246,15 +249,15 @@ html[data-modo="mayor"] .segmento-mayor {
  * Las piezas se descubren con una máscara (clip-path) y no con recorrido: con un `transform`
  * en marcha, Chrome guardaba mal la posición y al volver atrás dejaba la página 400 px arriba.
  */
-[data-entra]:not([data-entra="baldosas"])[data-yk="espera"] > :not([data-entra]),
+[data-entra]:not([data-entra="baldosas"])[data-yk="espera"] > :not([data-entra], .yk-partido),
 [data-entra="baldosas"] > [data-yk="espera"] {
   opacity: 0;
 }
-[data-entra]:not([data-entra="baldosas"])[data-yk="activa"] > :not([data-entra]) {
+[data-entra]:not([data-entra="baldosas"])[data-yk="activa"] > :not([data-entra], .yk-partido) {
   animation: entra-sube 900ms var(--ease-expo) both;
   animation-delay: calc(min(var(--i, 0), 6) * 90ms);
 }
-[data-entra="filas"]:not([data-entra="baldosas"])[data-yk="activa"] > :not([data-entra]) {
+[data-entra="filas"]:not([data-entra="baldosas"])[data-yk="activa"] > :not([data-entra], .yk-partido) {
   animation-name: entra-fila;
   animation-delay: calc(min(var(--i, 0), 10) * 55ms);
 }
@@ -262,6 +265,56 @@ html[data-modo="mayor"] .segmento-mayor {
   animation: entra-baldosa 1000ms var(--ease-expo) both;
   animation-delay: calc(min(var(--orden, 0), 8) * 70ms);
 }
+/*
+ * Títulos por líneas: cada línea sube desde su máscara, una tras otra. Las máscaras tienen
+ * aire arriba y abajo para que tildes y colas de letra no se corten.
+ */
+.yk-partido .yk-linea,
+.yk-partido .yk-linea-mask {
+  display: block;
+}
+.yk-partido .yk-linea-mask {
+  padding-block: 0.14em;
+  margin-block: -0.14em;
+}
+[data-entra]:not([data-entra="baldosas"])[data-yk="espera"] > .yk-partido .yk-linea {
+  translate: 0 125%;
+  opacity: 0;
+}
+[data-entra]:not([data-entra="baldosas"])[data-yk="activa"] > .yk-partido .yk-linea {
+  animation: linea-sube 1000ms var(--ease-expo) both;
+  animation-delay: calc(min(var(--i, 0), 6) * 90ms + min(var(--l, 0), 4) * 100ms);
+}
+@keyframes linea-sube {
+  from {
+    translate: 0 125%;
+    opacity: 0;
+  }
+  35% {
+    opacity: 1;
+  }
+}
+
+/*
+ * El titular de la página (components/TitularLineas.tsx) sube por frases al cargar, solo con
+ * CSS; termina antes de 1,3 s. Ya visto, no se repite al volver atrás.
+ */
+.titular-lineas .linea {
+  display: inline-block;
+  overflow: clip;
+  vertical-align: top;
+  padding: 0.12em 0.06em;
+  margin: -0.12em -0.06em;
+}
+.titular-lineas .linea > span {
+  display: inline-block;
+  animation: linea-sube 1000ms var(--ease-expo) both;
+  animation-delay: calc(80ms + var(--l, 0) * 120ms);
+}
+.titular-lineas[data-visto] .linea > span {
+  animation: none;
+}
+
 /* El bloque se destapa de arriba abajo, como una línea que se escribe. */
 @keyframes entra-sube {
   from {
@@ -329,10 +382,28 @@ html[data-modo="mayor"] .segmento-mayor {
 
 @media print {
   [data-yk],
-  [data-yk] > * {
+  [data-yk] > *,
+  .yk-linea,
+  .titular-lineas .linea > span {
     opacity: 1 !important;
+    translate: none !important;
     animation: none !important;
   }
+}
+
+/* Scroll con peso (components/ScrollSuave.tsx): reglas de Lenis 1.3. */
+html.lenis,
+html.lenis body {
+  height: auto;
+}
+.lenis:not(.lenis-autoToggle).lenis-stopped {
+  overflow: clip;
+}
+.lenis [data-lenis-prevent] {
+  overscroll-behavior: contain;
+}
+.lenis.lenis-smooth iframe {
+  pointer-events: none;
 }
 
 /* El beso que sella: aparece en el botón al agregar a la bolsa y se queda como marca. */

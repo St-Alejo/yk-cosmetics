@@ -57,8 +57,9 @@ export function ZonasPortada({ zonas }: { zonas: ZonaVista[] }) {
           </p>
         </div>
 
-        <div className="lg:order-1 lg:col-span-5 lg:pb-6">
+        <div data-entra className="lg:order-1 lg:col-span-5 lg:pb-6">
           <h2
+            data-lineas
             id="titulo-zonas"
             className="font-titular text-[clamp(1.75rem,7vw,2.75rem)] leading-[1.15] font-semibold text-tinta-suave lg:text-[clamp(1.75rem,2.9vw,2.75rem)]"
           >

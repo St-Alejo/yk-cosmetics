@@ -16,6 +16,7 @@ import {
 import { esquemaTienda } from "@/lib/esquema";
 import { zonas } from "@/lib/portada";
 import { baldosa } from "@/lib/tarjeta";
+import { TitularLineas } from "@/components/TitularLineas";
 
 export const metadata: Metadata = {
   title: "Tienda de maquillaje en Pasto, Barrio Obrero",
@@ -59,8 +60,8 @@ export default function PaginaTienda() {
             { nombre: "Tienda en Pasto", href: "/tienda-pasto" },
           ]}
         />
-        <h1 className="mt-6 text-[clamp(2.125rem,5.6vw,5rem)] leading-[0.98] font-semibold">
-          Tienda de maquillaje en Pasto
+        <h1 className="titular-lineas mt-6 text-[clamp(2.125rem,5.6vw,5rem)] leading-[0.98] font-semibold">
+          <TitularLineas partes={["Tienda de maquillaje", "en Pasto"]} />
         </h1>
         <div className="mt-10 grid gap-x-12 gap-y-10 lg:grid-cols-12">
           <div className="lg:col-span-5">
@@ -114,8 +115,9 @@ export default function PaginaTienda() {
       </div>
 
       <section data-entra aria-labelledby="visita" className="marco mt-28 sm:mt-40">
-        <div className="bg-crema p-6 sm:p-10">
+        <div data-entra className="bg-crema p-6 sm:p-10">
           <h2
+            data-lineas
             id="visita"
             className="text-[clamp(1.875rem,4vw,3.25rem)] font-semibold"
           >
@@ -170,6 +172,7 @@ export default function PaginaTienda() {
 
       <section data-entra aria-labelledby="encuentras" className="marco mt-28 sm:mt-40">
         <h2
+          data-lineas
           id="encuentras"
           className="text-[clamp(1.875rem,4vw,3.25rem)] font-semibold"
         >

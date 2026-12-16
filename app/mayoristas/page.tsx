@@ -11,6 +11,7 @@ import { tarjetas } from "@/lib/portada";
 import { MARGEN_DETAL_POR_CIEN, MINIMO_PRIMERA_COMPRA, MINIMO_RECOMPRA, formatoCOP } from "@/lib/precios";
 import { PASOS_MAYOR, PREGUNTAS_MAYOR } from "@/lib/servicio";
 import { rutaProducto } from "@/lib/tarjeta";
+import { TitularLineas } from "@/components/TitularLineas";
 
 export const metadata: Metadata = {
   title: "Maquillaje al por mayor en Pasto",
@@ -41,8 +42,8 @@ export default function PaginaMayoristas() {
         />
         <div className="mt-6 grid items-center gap-x-12 gap-y-10 lg:grid-cols-12">
           <div className="lg:col-span-6">
-            <h1 className="text-[clamp(2.5rem,6.4vw,5.5rem)] leading-[0.98] font-semibold">
-              Maquillaje al por mayor en Pasto
+            <h1 className="titular-lineas text-[clamp(2.5rem,6.4vw,5.5rem)] leading-[0.98] font-semibold">
+              <TitularLineas partes={["Maquillaje al por", "mayor en Pasto"]} />
             </h1>
             <p className="mt-8 max-w-[46ch] text-xl leading-relaxed">
               Surte tu negocio con las {productos.length} referencias de YK: precio por mayor desde{" "}
@@ -73,7 +74,7 @@ export default function PaginaMayoristas() {
       </div>
 
       <section data-entra aria-labelledby="minimos" className="marco mt-28 sm:mt-40">
-        <h2 id="minimos" className="text-[clamp(1.875rem,4vw,3.25rem)] font-semibold">
+        <h2 data-lineas id="minimos" className="text-[clamp(1.875rem,4vw,3.25rem)] font-semibold">
           Los mínimos, sin letra pequeña
         </h2>
         <div className="mt-10 grid gap-2 md:grid-cols-3">
@@ -107,8 +108,8 @@ export default function PaginaMayoristas() {
       </section>
 
       <section data-entra aria-labelledby="pasos" className="marco mt-28 grid gap-x-12 gap-y-10 sm:mt-40 lg:grid-cols-12">
-        <div className="lg:col-span-6">
-          <h2 id="pasos" className="text-[clamp(1.875rem,4vw,3.25rem)] font-semibold">
+        <div data-entra className="lg:col-span-6">
+          <h2 data-lineas id="pasos" className="text-[clamp(1.875rem,4vw,3.25rem)] font-semibold">
             Así haces tu pedido
           </h2>
           <ol data-entra="filas" className="mt-8 grid gap-6">
@@ -126,7 +127,7 @@ export default function PaginaMayoristas() {
       </section>
 
       <section data-entra aria-labelledby="ganancia" className="marco mt-28 sm:mt-40">
-        <h2 id="ganancia" className="text-[clamp(1.875rem,4vw,3.25rem)] font-semibold">
+        <h2 data-lineas id="ganancia" className="text-[clamp(1.875rem,4vw,3.25rem)] font-semibold">
           Cuánto ganas con una docena
         </h2>
         <p className="mt-4 max-w-[60ch] text-lg">
@@ -171,7 +172,7 @@ export default function PaginaMayoristas() {
       </section>
 
       <section data-entra aria-labelledby="preguntas" className="marco mt-28 sm:mt-40">
-        <h2 id="preguntas" className="text-[clamp(1.875rem,4vw,3.25rem)] font-semibold">
+        <h2 data-lineas id="preguntas" className="text-[clamp(1.875rem,4vw,3.25rem)] font-semibold">
           Preguntas de mayoristas
         </h2>
         <dl data-entra="filas" className="mt-10 grid gap-x-12 gap-y-10 md:grid-cols-2">
@@ -184,10 +185,10 @@ export default function PaginaMayoristas() {
         </dl>
       </section>
 
-      <section data-entra aria-labelledby="cierre" className="mt-28 bg-beso py-16 text-fondo sm:mt-40 sm:py-24">
-        <div className="marco grid items-end gap-8 lg:grid-cols-12">
-          <div className="lg:col-span-7">
-            <h2 id="cierre" className="text-[clamp(2rem,5vw,4rem)] font-semibold">
+      <section aria-labelledby="cierre" className="mt-28 bg-beso py-16 text-fondo sm:mt-40 sm:py-24">
+        <div data-entra className="marco grid items-end gap-8 lg:grid-cols-12">
+          <div data-entra className="lg:col-span-7">
+            <h2 data-lineas id="cierre" className="text-[clamp(2rem,5vw,4rem)] font-semibold">
               ¿Ya tienes tu lista?
             </h2>
             <p className="mt-5 max-w-[48ch] text-xl">
