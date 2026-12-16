@@ -101,3 +101,18 @@ test("bolsa vacía", () => {
   assert.equal(r.progreso, 0);
   assert.equal(r.falta, 150_000);
 });
+
+test("una promoción puede bajar el mínimo por mayor", () => {
+  const r = resumirPedido([{ ref: "P034", cantidad: 3 }], catalogo, { minimo: 30_000 });
+  assert.equal(r.minimo, 30_000);
+  assert.equal(r.alcanzaMayor, true);
+  assert.equal(r.total, 30_000);
+});
+
+test("la promo de Instagram viene apagada y solo manda cuando se enciende", async () => {
+  const { PROMO_INSTAGRAM, minimoVigente } = await import("../lib/promo.ts");
+  assert.equal(PROMO_INSTAGRAM.activa, false);
+  assert.equal(minimoVigente(false), 150_000);
+  assert.equal(minimoVigente(true), 120_000);
+  assert.equal(minimoVigente(false, { ...PROMO_INSTAGRAM, activa: true }), 30_000);
+});

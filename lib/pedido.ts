@@ -91,7 +91,7 @@ export function normalizarBolsa(lineas: LineaBolsa[]): LineaBolsa[] {
 export function resumirPedido(
   bolsa: LineaBolsa[],
   productos: ReadonlyMap<string, ProductoParaPedido>,
-  opciones: { recompra?: boolean } = {},
+  opciones: { recompra?: boolean; minimo?: number } = {},
 ): ResumenPedido {
   const lineas: LineaResumen[] = [];
   const desconocidas: string[] = [];
@@ -114,7 +114,8 @@ export function resumirPedido(
   }
   const subtotalMayor = lineas.reduce((t, l) => t + l.subtotalMayor, 0);
   const subtotalDetal = lineas.reduce((t, l) => t + l.subtotalDetal, 0);
-  const minimo = minimoMayorista(Boolean(opciones.recompra));
+  // Una promoción puede bajar el mínimo (lib/promo.ts); si no, rige el de primera compra o recompra.
+  const minimo = opciones.minimo ?? minimoMayorista(Boolean(opciones.recompra));
   const alcanzaMayor = subtotalMayor >= minimo;
   const total = alcanzaMayor ? subtotalMayor : subtotalDetal;
   return {
