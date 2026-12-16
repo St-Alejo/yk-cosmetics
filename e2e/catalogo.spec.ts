@@ -18,7 +18,8 @@ test("buscar «rímel» trae las pestañinas", async ({ page }) => {
   await expect(page).toHaveURL(/\/buscar\?q=r%C3%ADmel/);
   await expect(page.getByRole("heading", { level: 1 })).toHaveText("«rímel»");
   await expect(page.getByText(/^22 productos/)).toBeVisible();
-  const nombres = await page.locator("main ul li h2").allTextContents();
+  // Next 16 deja la página anterior montada y oculta (<Activity>): solo cuentan las visibles.
+  const nombres = await page.locator("main ul li h2").filter({ visible: true }).allTextContents();
   expect(nombres.length).toBe(22);
   await expect(page.getByRole("link", { name: /Pestañinas · Ojos/ })).toHaveAttribute("href", "/ojos/pestaninas");
 });
