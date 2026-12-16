@@ -33,7 +33,7 @@ export function FranjaMayorista({ foto, surtido }: Props) {
       <div data-entra className="marco mt-1.5 grid grid-cols-2 gap-1.5 lg:mt-2 lg:grid-cols-12 lg:gap-2">
         <Link
           href={`/producto/${foto.slug}`}
-          className="relative col-span-2 block aspect-[4/3] overflow-hidden bg-cielo lg:col-[1/6] lg:row-[1/3] lg:aspect-auto"
+          className="relative col-span-2 block aspect-[4/3] overflow-hidden bg-rosa-claro lg:col-[1/6] lg:row-[1/3] lg:aspect-auto"
         >
           {foto.foto && (
             // eslint-disable-next-line @next/next/no-img-element -- fotos pregeneradas en 400 y 800 px
@@ -52,7 +52,7 @@ export function FranjaMayorista({ foto, surtido }: Props) {
         <p className="col-span-2 bg-rosa p-6 text-[clamp(1.375rem,1.7vw,1.5rem)] leading-snug font-medium lg:col-[6/9] lg:row-[2]">
           Los precios por mayor se ven en todo el sitio, sin registrarte.
         </p>
-        <div className="col-span-2 flex flex-col justify-between bg-menta p-6 lg:col-[6/13] lg:row-[1] lg:min-h-[20rem]">
+        <div className="col-span-2 flex flex-col justify-between bg-hueso p-6 lg:col-[6/13] lg:row-[1] lg:min-h-[20rem]">
           <p className="cifras font-titular text-[clamp(2.75rem,13vw,4rem)] lg:text-[clamp(3rem,5.5vw,6rem)] leading-none font-semibold tracking-[-0.03em]">
             {formatoCOP(MINIMO_PRIMERA_COMPRA)}
           </p>

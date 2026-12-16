@@ -23,7 +23,7 @@ export function MapaTienda({ consulta, enlace, titulo }: Props) {
   const [abierto, setAbierto] = useState(false);
   const src = `https://maps.google.com/maps?q=${encodeURIComponent(consulta)}&z=17&output=embed`;
   return (
-    <div className="flex flex-col bg-cielo lg:h-full lg:min-h-[34rem]">
+    <div className="flex flex-col bg-rosa-claro lg:h-full lg:min-h-[34rem]">
       <div className="relative aspect-[4/3] overflow-hidden sm:aspect-[16/9] lg:aspect-auto lg:flex-1">
         {abierto ? (
           <iframe

@@ -62,7 +62,7 @@ export default function PaginaContacto() {
             </div>
           </section>
           {redes.map((r) => (
-            <section key={r.nombre} aria-label={r.nombre} className="bg-lila p-6 sm:p-8 lg:col-span-5">
+            <section key={r.nombre} aria-label={r.nombre} className="bg-rosa-claro p-6 sm:p-8 lg:col-span-5">
               <h2 className="font-texto text-2xl font-semibold tracking-normal">{r.nombre}</h2>
               {r.usuario && <p className="mt-2 text-xl font-semibold">{r.usuario}</p>}
               <p className="mt-3 text-lg">{r.texto}</p>
@@ -71,7 +71,7 @@ export default function PaginaContacto() {
               </a>
             </section>
           ))}
-          <section data-entra aria-labelledby="visitanos" className="bg-menta p-6 sm:p-8 lg:col-span-5">
+          <section data-entra aria-labelledby="visitanos" className="bg-hueso p-6 sm:p-8 lg:col-span-5">
             <h2 id="visitanos" className="font-texto text-2xl font-semibold tracking-normal">
               Local y bodega
             </h2>

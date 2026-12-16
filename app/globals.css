@@ -1,9 +1,10 @@
 @import "tailwindcss";
 
 /*
- * Tokens de YK Cosmetics (PLAN, sección 4).
- * Colores medidos del logo y del fondo del catálogo. Sin degradados ni sombras en reposo:
- * el «tornasol» de la marca se logra rotando baldosas planas.
+ * Tokens de YK Cosmetics (R8-B, research/colorimetria.md).
+ * Los dos colores del logo y una sola familia rosa, en 60-30-10: fondo y hueso claros, tinta
+ * ciruela para textos y campos oscuros, frambuesa solo para lo que se toca. Sin degradados ni
+ * sombras en reposo: la variedad la ponen las baldosas planas, que rotan dentro de la familia.
  */
 @theme {
   --color-fondo: #fffbfa;
@@ -11,14 +12,15 @@
   --color-tinta-suave: #5c4a51;
   /* Un paso más hondo que el fondo: campos, controles y paneles (sin bordes). */
   --color-fondo-hondo: #f5ecea;
+  /* Baldosas y campos de sección: rosa claro, rosa y hueso. */
+  --color-hueso: #f7efed;
+  --color-rosa-claro: #fbe6ec;
+  --color-rosa: #f6d7e0;
+  /* Frambuesa del beso: botón principal, oferta, sello. Hondo al presionar y para texto sobre rosa. */
   --color-beso: #d81445;
   --color-beso-hondo: #b00f37;
+  /* Rosa vivo: detalles sobre tinta (8,1:1), nunca texto sobre claro. */
   --color-beso-claro: #ef8faa;
-  --color-rosa: #f6d7e0;
-  --color-lila: #e7d9f6;
-  --color-menta: #e4f7e3;
-  --color-cielo: #dae8f5;
-  --color-crema: #f5eae4;
   --color-etiqueta: #d9989a;
 
   --radius-baldosa: 0;

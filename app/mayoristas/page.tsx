@@ -88,13 +88,13 @@ export default function PaginaMayoristas() {
               en tu primera compra, sumando todo el pedido a precio por mayor.
             </p>
           </div>
-          <div className="bg-lila p-6 sm:p-8">
+          <div className="bg-rosa-claro p-6 sm:p-8">
             <p className="cifras font-titular text-[clamp(3rem,6vw,5rem)] leading-none font-semibold">
               {formatoCOP(MINIMO_RECOMPRA)}
             </p>
             <p className="mt-6 max-w-[19.23em] text-lg">cuando ya nos has comprado antes. Lo marcas en la bolsa.</p>
           </div>
-          <div className="bg-menta p-6 sm:p-8">
+          <div className="bg-hueso p-6 sm:p-8">
             <p className="cifras font-titular text-[clamp(3rem,6vw,5rem)] leading-none font-semibold">
               +{MARGEN_DETAL_POR_CIEN - 100} %
             </p>
@@ -123,7 +123,7 @@ export default function PaginaMayoristas() {
             ))}
           </ol>
         </div>
-        <div className="bg-crema p-6 sm:p-8 lg:col-span-6 lg:self-start">
+        <div className="bg-rosa p-6 sm:p-8 lg:col-span-6 lg:self-start">
           <BarraDemo />
         </div>
       </section>

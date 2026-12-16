@@ -14,16 +14,18 @@
 
 ## Dirección de arte
 - **Estilo:** «catálogo de especímenes». Cada referencia es un espécimen: el producto solo, sobre una baldosa plana de color, con su código (S001, P034…) a la vista, porque es el código con el que las clientas ya piden por WhatsApp.
-- **Paleta** (medida del logo y del catálogo):
+- **Paleta** (los dos colores del logo y una sola familia rosa, en 60-30-10; investigación y contrastes en
+  `research/colorimetria.md`):
 
   | Color | Hex | Uso |
   |---|---|---|
-  | fondo | `#FFFBFA` | página |
-  | tinta | `#1C1014` | todo el texto |
-  | beso | `#D81445` | botón principal, oferta, barra del mínimo |
-  | beso hondo | `#B00F37` | estados y texto de oferta |
-  | rosa, lila, menta, cielo, crema | `#F6D7E0` `#E7D9F6` `#E4F7E3` `#DAE8F5` `#F5EAE4` | baldosas de producto en rotación fija |
-  | etiqueta | `#D9989A` | sello de referencia |
+  | fondo / hueso | `#FFFBFA` `#F7EFED` | página, campos y baldosas de fotos con fondo propio |
+  | tinta | `#1C1014` | todo el texto, botones secundarios, franjas oscuras |
+  | beso (frambuesa) | `#D81445` | botón principal, oferta, barra del mínimo |
+  | beso hondo | `#B00F37` | presionado y texto frambuesa pequeño |
+  | rosa claro, rosa | `#FBE6EC` `#F6D7E0` | baldosas de producto en rotación fija (con hueso) y campos de sección |
+  | beso claro | `#EF8FAA` | detalles sobre tinta |
+  | etiqueta | `#D9989A` | barra de desplazamiento |
 - **Tipografías:** Fraunces (títulos) / Figtree (texto e interfaz, con cifras tabulares)
 - **Decisiones clave:**
   - El beso de glitter del logo es el gesto de la marca: «sella» el botón al agregar a la bolsa y da forma al botón de cita.

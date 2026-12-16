@@ -67,21 +67,23 @@ export function rutaProducto(slug: string): string {
 }
 
 /**
- * Baldosas tornasol (PLAN §4): cada producto vive siempre sobre el mismo color, que sale
- * de su referencia. Como el catálogo va en orden de referencia, la rejilla rota sola.
+ * Baldosas de la familia rosa del logo (R8-B, research/colorimetria.md): cada producto vive
+ * siempre sobre el mismo tono, que sale de su referencia. Como el catálogo va en orden de
+ * referencia, la rejilla rota sola entre rosa claro, rosa y hueso.
  */
-export const BALDOSAS = ["bg-rosa", "bg-lila", "bg-menta", "bg-cielo", "bg-crema"] as const;
+export const BALDOSAS = ["bg-rosa-claro", "bg-rosa", "bg-hueso"] as const;
 
 /**
- * Fondo de la baldosa según la foto: el color de la serie para las recortadas (nivel 1); crema
+ * Fondo de la baldosa según la foto: el tono de la serie para las recortadas (nivel 1); hueso
  * para las de nivel 2, que la cubren entera con su propio fondo y solo dejan ver el color
  * mientras cargan.
  */
 export function fondoBaldosa(ref: string, foto: { nivel: 1 | 2 } | null | undefined): string {
-  return foto?.nivel === 2 ? "bg-crema" : baldosa(ref);
+  return foto?.nivel === 2 ? "bg-hueso" : baldosa(ref);
 }
 
-const DESFASE_SERIE: Record<string, number> = { S: 1, P: 3, L: 0, R: 4, C: 2, B: 1, A: 4, N: 0, T: 0 };
+/** Desfase por serie, para que dos categorías vecinas no empiecen en el mismo tono. */
+const DESFASE_SERIE: Record<string, number> = { S: 1, P: 2, L: 0, R: 1, C: 2, B: 1, A: 0, N: 0, T: 0 };
 
 export function baldosa(ref: string): (typeof BALDOSAS)[number] {
   const numero = Number.parseInt(ref.slice(1), 10) || 0;

@@ -175,7 +175,7 @@ export function EscenaCosmetiquera({ children, kit }: Props) {
   );
 
   return (
-    <div ref={raiz} className="cosme bg-lila" data-viva={viva ? "" : undefined}>
+    <div ref={raiz} className="cosme bg-rosa-claro" data-viva={viva ? "" : undefined}>
       <div ref={pista} className="cosme-pista">
         <div className="cosme-escenario">
           <div className="marco cosme-rejilla">

@@ -31,7 +31,7 @@ const CON_ESCENA = "(min-width: 1024px) and (min-aspect-ratio: 5/4)";
 const CORTES = [0, 0.49, 0.69];
 
 const BOTON =
-  "inline-flex min-h-13 items-center justify-center bg-tinta px-7 text-[1.0625rem] font-semibold text-fondo transition-[background-color,transform] duration-200 hover:bg-beso-hondo active:scale-[0.98]";
+  "inline-flex min-h-13 items-center justify-center bg-beso px-7 text-[1.0625rem] font-semibold text-white transition-[background-color,transform] duration-200 hover:bg-beso-hondo active:scale-[0.98]";
 
 type Props = { referencias: number; minimo: string };
 

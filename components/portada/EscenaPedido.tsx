@@ -45,7 +45,7 @@ const LUGARES = [
 ];
 
 const BOTON =
-  "inline-flex min-h-13 items-center justify-center bg-tinta px-7 text-[1.0625rem] font-semibold text-fondo transition-[background-color,transform] duration-200 hover:bg-beso-hondo active:scale-[0.98]";
+  "inline-flex min-h-13 items-center justify-center bg-beso px-7 text-[1.0625rem] font-semibold text-white transition-[background-color,transform] duration-200 hover:bg-beso-hondo active:scale-[0.98]";
 
 export function EscenaPedido({ pasos, lineas, minimo, surtido }: Props) {
   const pista = useRef<HTMLDivElement>(null);
@@ -111,7 +111,7 @@ export function EscenaPedido({ pasos, lineas, minimo, surtido }: Props) {
 
   return (
     <div
-      className="pedido bg-crema"
+      className="pedido bg-hueso"
       data-viva={viva ? "" : undefined}
       data-final={final ? "" : undefined}
     >

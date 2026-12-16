@@ -17,7 +17,7 @@ export const metadata: Metadata = {
   alternates: { canonical: "/envios-y-pagos" },
 };
 
-const FONDOS = ["bg-rosa", "bg-lila", "bg-menta", "bg-cielo"];
+const FONDOS = ["bg-rosa", "bg-hueso", "bg-rosa-claro", "bg-fondo-hondo"];
 
 /** Del pedido a la puerta, en el orden en que pasa. */
 const RECORRIDO = [

@@ -21,7 +21,7 @@ export const metadata: Metadata = {
   alternates: { canonical: "/kits" },
 };
 
-const BALDOSAS_KIT = ["bg-menta", "bg-lila", "bg-rosa"];
+const BALDOSAS_KIT = ["bg-hueso", "bg-rosa-claro", "bg-rosa"];
 const BOTON =
   "inline-flex min-h-13 items-center justify-center bg-fondo-hondo px-6 font-semibold transition-colors hover:bg-rosa";
 
@@ -176,7 +176,7 @@ export default function PaginaKits() {
               ].join("\n");
               return (
                 <article id={s.slug} key={s.slug} aria-labelledby={`titulo-${s.slug}`} className="grid scroll-mt-6 gap-8 lg:grid-cols-12">
-                  <div className={`relative aspect-[4/3] overflow-hidden lg:col-span-5 ${["bg-cielo", "bg-crema"][i % 2]}`}>
+                  <div className={`relative aspect-[4/3] overflow-hidden lg:col-span-5 ${["bg-rosa-claro", "bg-hueso"][i % 2]}`}>
                     <FotosKit tarjetas={s.tarjetas} tam="h-[70%]" />
                   </div>
                   <div className="lg:col-span-7">

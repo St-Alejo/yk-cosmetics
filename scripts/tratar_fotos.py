@@ -29,9 +29,10 @@ HOJAS = RAIZ / "research/revision/hojas"
 SALIDA = RAIZ / "public/productos"
 ANCHO, ALTO = 800, 1000
 CAJA = (0.80, 0.76)  # el objeto ocupa como mucho este ancho x alto del lienzo
+# Solo para las hojas de revisión: la familia rosa del logo (R8-B, app/globals.css).
 BALDOSAS = {
-    "sombras": "#F6D7E0", "ojos": "#E7D9F6", "labios": "#F6D7E0", "rostro": "#F5EAE4",
-    "cuidado-facial": "#E4F7E3", "brochas": "#DAE8F5", "accesorios": "#E7D9F6", "ninas": "#F6D7E0",
+    "sombras": "#F6D7E0", "ojos": "#FBE6EC", "labios": "#F6D7E0", "rostro": "#F7EFED",
+    "cuidado-facial": "#F7EFED", "brochas": "#FBE6EC", "accesorios": "#FBE6EC", "ninas": "#F6D7E0",
 }
 
 
@@ -210,7 +211,7 @@ def hojas(productos, fotos):
                 hoja.paste(cruda, (x + (tw - cruda.width) // 2, y + (th - cruda.height) // 2))
                 info = fotos[nombre]
                 trat = Image.open(SALIDA / f"{nombre}-400.webp").convert("RGBA").resize((tw, th), Image.LANCZOS)
-                fondo = Image.new("RGBA", (tw, th), BALDOSAS.get(p["categoria"], "#F5EAE4"))
+                fondo = Image.new("RGBA", (tw, th), BALDOSAS.get(p["categoria"], "#F7EFED"))
                 fondo.alpha_composite(trat)
                 hoja.paste(fondo.convert("RGB"), (x + tw + 6, y))
                 color = "#1C1014" if info["nivel"] == 1 else "#B00F37"

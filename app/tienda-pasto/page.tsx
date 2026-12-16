@@ -46,7 +46,7 @@ const LUGARES = [
     mapa: MAPA_BODEGA,
     mensaje: "Hola YK, quiero recoger mi pedido en la bodega. ¿Me dan cita?",
     accion: "Pedir cita en la bodega",
-    fondo: "bg-lila",
+    fondo: "bg-rosa-claro",
   },
 ];
 
@@ -117,7 +117,7 @@ export default function PaginaTienda() {
       </div>
 
       <section data-entra aria-labelledby="visita" className="marco mt-28 sm:mt-40">
-        <div data-entra className="bg-crema p-6 sm:p-10">
+        <div data-entra className="bg-hueso p-6 sm:p-10">
           <h2
             data-lineas
             id="visita"

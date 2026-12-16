@@ -7,8 +7,8 @@ export type KitConFotos = KitPresupuestoResuelto & { tarjetas: Tarjeta[] };
 
 /* Tres baldosas que crecen con el presupuesto (dirección: «tiles that grow»). */
 const TAMANOS = [
-  { baldosa: "bg-menta", alto: "h-[34vw] lg:h-[30svh]", lugar: "lg:col-[1/4] lg:row-[2]", texto: "lg:col-[1/4] lg:row-[3]" },
-  { baldosa: "bg-lila", alto: "h-[46vw] lg:h-[44svh]", lugar: "lg:col-[4/8] lg:row-[2]", texto: "lg:col-[4/8] lg:row-[3]" },
+  { baldosa: "bg-hueso", alto: "h-[34vw] lg:h-[30svh]", lugar: "lg:col-[1/4] lg:row-[2]", texto: "lg:col-[1/4] lg:row-[3]" },
+  { baldosa: "bg-rosa-claro", alto: "h-[46vw] lg:h-[44svh]", lugar: "lg:col-[4/8] lg:row-[2]", texto: "lg:col-[4/8] lg:row-[3]" },
   { baldosa: "bg-rosa", alto: "h-[62vw] lg:h-[60svh]", lugar: "lg:col-[8/13] lg:row-[1/3]", texto: "lg:col-[8/13] lg:row-[3]" },
 ];
 

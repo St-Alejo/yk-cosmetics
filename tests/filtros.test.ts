@@ -132,8 +132,8 @@ test("cada opción cuenta cuántos quedarían con los demás filtros", () => {
   assert.equal(o.tonos, 0);
 });
 
-test("la baldosa sale de la referencia y es una de las cinco", () => {
+test("la baldosa sale de la referencia y es uno de los tres tonos de la familia rosa", () => {
   assert.equal(baldosa("P034"), baldosa("P034"));
   assert.notEqual(baldosa("P034"), baldosa("P035"));
-  assert.match(baldosa("S001"), /^bg-(rosa|lila|menta|cielo|crema)$/);
+  assert.match(baldosa("S001"), /^bg-(rosa-claro|rosa|hueso)$/);
 });

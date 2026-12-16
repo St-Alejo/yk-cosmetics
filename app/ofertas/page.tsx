@@ -59,7 +59,7 @@ export default function PaginaOfertas() {
         </ul>
 
         {promo?.promo && (
-          <section data-entra aria-labelledby="titulo-promo" className="mt-24 grid gap-8 bg-menta lg:grid-cols-12">
+          <section data-entra aria-labelledby="titulo-promo" className="mt-24 grid gap-8 bg-rosa-claro lg:grid-cols-12">
             <Link href={rutaProducto(promo.t.slug)} className="relative block aspect-[4/3] overflow-hidden lg:col-span-6 lg:aspect-auto lg:min-h-[28rem]">
               {promo.t.foto && (
                 // eslint-disable-next-line @next/next/no-img-element -- fotos pregeneradas en 400 y 800 px
@@ -91,7 +91,7 @@ export default function PaginaOfertas() {
               <div className="mt-8 flex flex-wrap gap-3">
                 <a
                   href={enlaceWhatsApp(`Hola, quiero la promoción de ${promo.t.nombre} (${promo.t.ref}): ${promo.promo.texto}.`)}
-                  className="inline-flex min-h-12 items-center bg-tinta px-6 font-semibold text-fondo transition-colors hover:bg-beso-hondo"
+                  className="inline-flex min-h-12 items-center bg-beso px-6 font-semibold text-white transition-colors hover:bg-beso-hondo"
                 >
                   Pedir por WhatsApp
                 </a>

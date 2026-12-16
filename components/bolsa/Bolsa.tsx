@@ -324,9 +324,9 @@ function BolsaVacia() {
       href: "/mayoristas/pedido-rapido",
       titulo: "Pedido rápido",
       texto: "Pega tu lista de referencias y cantidades.",
-      fondo: "bg-lila",
+      fondo: "bg-rosa-claro",
     },
-    { href: "/kits", titulo: "Kits y surtidos", texto: "Armados por presupuesto o para vender.", fondo: "bg-menta" },
+    { href: "/kits", titulo: "Kits y surtidos", texto: "Armados por presupuesto o para vender.", fondo: "bg-hueso" },
   ];
   return (
     <div className="mt-8">

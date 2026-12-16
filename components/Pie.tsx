@@ -91,7 +91,7 @@ export function Pie() {
         </p>
         <a
           href={enlaceWhatsApp("Hola, quiero hacer un pedido.")}
-          className="inline-flex min-h-11 items-center bg-tinta px-5 text-base font-semibold text-fondo transition-colors hover:bg-beso-hondo"
+          className="inline-flex min-h-11 items-center bg-beso px-5 text-base font-semibold text-white transition-colors hover:bg-beso-hondo"
         >
           Pedir por WhatsApp
         </a>
