@@ -31,7 +31,8 @@
   - Sin degradados, sin sombras en reposo y sin líneas finas: el color separa las superficies.
 
 ## Stack
-- Next.js 16 (App Router, Cache Components) · React 19 · TypeScript · Tailwind CSS 4
+- Next.js 16 (App Router, Cache Components, View Transitions) · React 19 · TypeScript · Tailwind CSS 4
+- GSAP y Lenis cargados después de la primera pintura; las escenas 3D son secuencias de Blender (Cycles) renderizadas por código (`scripts/blender/`) y pintadas en un lienzo 2D
 - Catálogo en JSON extraído del PDF del cliente con Python (`scripts/`)
 - Playwright · axe-core · Lighthouse · Vercel
 
@@ -46,12 +47,18 @@
 - **Ofertas** con el precio de antes tachado y la promoción por cantidad.
 - **Páginas de servicio:** cómo comprar por mayor (con preguntas frecuentes), envíos y medios de pago, la tienda en Pasto con su esquema de llegada y contacto.
 - **SEO:** datos estructurados (Store, Product con dos ofertas, BreadcrumbList, FAQPage), sitemap de 712 URLs, robots e imagen para redes. `noindex` mientras sea propuesta.
-- **Movimiento:** entradas al bajar por sección y por baldosa, el beso que sella y la barra que se llena; con «reducir movimiento» todo queda quieto y a la vista.
+- **Movimiento:** titulares por frases y títulos por líneas, cruce entre páginas con la foto de la baldosa que se vuelve la de la ficha, la miniatura que vuela a la bolsa, precios que ruedan al cambiar de detal a mayor, el beso que sella y la barra que se llena. Scroll suave (Lenis) solo en escritorio. Con «reducir movimiento» todo queda quieto y a la vista.
+- **Tres escenas de scroll en escritorio**, cada una con su versión quieta para celular, tableta, «reducir movimiento» y sin JS:
+  - **«El beso»** (portada): un labial YK de Cycles gira, se destapa y deja la marca del beso (72 fotogramas en un lienzo, 0,65 MB).
+  - **«El pedido se llena»** (portada): cuatro productos reales caen en una bolsa YK hecha en HTML y el total pasa el mínimo de $150.000.
+  - **«La cosmetiquera»** (`/kits`): un estuche YK de Cycles se abre y de adentro suben los productos del primer kit (48 fotogramas, 0,56 MB).
 
 ## Calidad
-- Playwright a 390, 768 y 1440 px (139 pruebas), con axe WCAG 2.2 AA sin hallazgos serios en 13 rutas.
-- Lighthouse móvil: rendimiento 99–100, accesibilidad, buenas prácticas y SEO 100 en la portada, una categoría, una ficha y la página de mayoristas.
-- `npm test`: 55 pruebas unitarias de precios, búsqueda, filtros, kits y el mensaje del pedido.
+- Playwright a 390, 768 y 1440 px: 189 pruebas (más 33 de escritorio que se omiten en tableta y celular), con axe WCAG 2.2 AA sin hallazgos serios en 13 rutas, y las tres escenas de scroll probadas al recorrerlas, con «reducir movimiento» y en celular y tableta, donde no se descarga ninguna secuencia.
+- Lighthouse, mediana de 3 corridas en la URL pública (portada, mayoristas, una categoría, una ficha y kits): rendimiento móvil 98–99 y escritorio 100, accesibilidad y buenas prácticas 100, CLS 0. El SEO da 69 solo por el `noindex`; en local, con `YK_INDEXAR=1`, da 100.
+- JS de la primera carga: 127–132 KB comprimidos por ruta. El movimiento llega después, en reposo, y Lenis solo en escritorio.
+- `npm test`: 56 pruebas unitarias de precios, búsqueda, filtros, kits y el mensaje del pedido.
+- Inspector de diseño: 0 FAIL en 13 páginas a 390, 768 y 1440 px. La tabla antes/después del rediseño está en `PLAN-REDISENO.md` (sección 12) y la hoja de capturas en `docs/rediseno/`.
 
 ## Correr en local
 ```bash

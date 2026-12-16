@@ -189,6 +189,7 @@ apruebe.
 | R3 · Labial YK | Hecha (16-dic) | Secuencia de Cycles en lugar de tiempo real (ver «Cambio en R3» en 5.1). 72 fotogramas WebP 1600×900 = 0,46 MB (límite 2,5 MB) y tres pósters de 4–7 KB; en el celular y en Lighthouse móvil no se pide ni un fotograma. JS de primera carga en `/`: 131 KB br (R2: 129–130). Lighthouse local de `/`: móvil 100/100/100/100 (LCP 1,5 s, TBT 40 ms) y escritorio 100 ×4 (LCP 0,4 s); `/mayoristas`, `/labios` y ficha 99–100; CLS 0. Recorrer la escena con la CPU 4× más lenta: 0 tareas largas, cuadros p50 8 ms y p95 37 ms. Playwright 171 + 15 omitidas, 6 nuevas en `e2e/escena.spec.ts`; inspector 0 FAIL a 390/768/1440. |
 | R4 · Portada viva | Hecha (16-dic) | «El pedido se llena» en HTML (0 KB de imágenes nuevas), deriva del arco y beso del pie solo con CSS (líneas de tiempo de scroll), totales de los kits que ruedan una vez. JS de primera carga en `/`: 132 KB br (R3: 131); `/kits` 126. Lighthouse local, mediana de 3 corridas: móvil 99–100 y escritorio 100 en `/`, `/mayoristas`, `/labios`, ficha y `/kits` (los cuatro puntajes 99–100); `/` móvil LCP 1,5 s y TBT 63 ms; CLS 0 en todas. Playwright 183 + 24 omitidas, 12 nuevas (`e2e/pedido.spec.ts` a 0/50/100 %, celular, «reducir movimiento», sin JS y teclado; `e2e/cifras.spec.ts`); `npm test` 56. Inspector de la portada 0 FAIL y 4 WARN (R3: 5). |
 | R5 · Cosmetiquera | Hecha (16-dic) | Estuche YK de Cycles que se abre con el scroll en la cabecera de `/kits` y tres recortes del kit «Brillo y mirada» que suben de adentro. Secuencia 0,56 MB (límite 2,5); en celular, tableta, «reducir movimiento», sin JS y con ahorro de datos no se pide nada de ella (foto abierta de 7 KB). Lighthouse local de `/kits`, mediana de 3: móvil 100/100/100/100 (LCP 1,1 s, TBT 35 ms) y escritorio 100/100/100/100 (LCP 0,6 s), CLS 0. JS de primera carga en `/kits`: 129 KB br (R4: 126). Playwright 189 + 33 omitidas (6 nuevas en `e2e/cosmetiquera.spec.ts`); `npm test` 56. Inspector de `/kits` 0 FAIL y 2 WARN (R4: 4). |
+| R6 · Cierre | Hecha (16-dic) | Ficha sin el FAIL `focal-point` (la foto ocupa 0,37 de la primera pantalla), subrayado que se separa al pasar el puntero (solo CSS) y medidas de texto en `em` para que los párrafos no cambien de líneas cuando llega la fuente. Lighthouse, mediana de 3 corridas, en local y en la URL pública (sección 12): móvil 98–100 y escritorio 100 en las cinco páginas, accesibilidad y buenas prácticas 100, CLS 0 en las 60 corridas finales. JS de primera carga 127–132 KB br por ruta (antes 125–129; límite 185); en reposo, 15–27 KB en celular y 20–32 KB en escritorio (límite 70). Playwright 189 + 33 omitidas, con axe en 13 rutas; `npm test` 56; inspector 0 FAIL en 13 páginas a 390/768/1440; hoja de capturas en `docs/rediseno/`. |
 
 Notas de R1:
 
@@ -305,3 +306,102 @@ Notas de R5:
 - `/kits` quedó con el texto de los kits del catálogo y las cabeceras de tabla a 16 px (el inspector
   medía 15 px de cuerpo). Quedan `no-footage` (no hay un video honesto de la tienda; las dos secuencias
   hacen de imagen en movimiento) y `side-scroll` de la fila de categorías en el celular, para R6.
+
+Notas de R6:
+
+- Línea base justa: el commit anterior a R1 (`0fc36af`) compilado en un worktree aparte y medido en la
+  misma máquina, con el mismo script (3 corridas por página y modo, se toma la mediana) que la versión
+  final. La tabla de la sección 12 sale de ahí; la medición del 16-dic de la sección 1 era de una sola
+  corrida y solo en móvil.
+- Ficha: el FAIL `focal-point` venía de que el `<img>` de la galería no llegaba al tercio de la primera
+  pantalla (0,27–0,29). La columna de la foto pasó de `min(52%, 68svh)` a `min(56%, 78svh)` y la foto real
+  (nivel 2) lleva en la galería un marco de 3,5 % en lugar de 7 %: en una baldosa de 702 px son ~25 px,
+  el mismo grosor que el marco de 7 % en las baldosas de la rejilla. Medido: 0,37 con foto de estudio y
+  0,33 con foto del catálogo a 1440 × 900; 0,35 y 0,31 a 1280 × 800.
+- Lo aplazado del cuadro de la sección 4:
+  - Subrayado: sí, solo CSS (0 KB). Al pasar el puntero se separa y engrosa; una línea que se dibuje de
+    izquierda a derecha pedía un degradado (fuera de la casa) o un pseudoelemento que rompe los enlaces
+    de dos líneas.
+  - Segunda foto al pasar el puntero: no. 232 de 653 productos la tienen, pero o se duplican los bytes
+    de imagen de cada categoría (un `<img>` oculto igual se descarga) o cada baldosa necesita JS de
+    cliente; además la baldosa pasaría a la ficha con una foto distinta de la que se transforma.
+  - Fundido entre fotos de la galería: no. La galería es un carrusel con arrastre y imán nativos; el
+    fundido pelearía con el gesto.
+- Inspector en 13 páginas a 390/768/1440: 0 FAIL. Nueve como página y cuatro como pantalla de trabajo
+  (`--app`: categoría con filtros, búsqueda, bolsa y pedido rápido), igual que en R2. Frente a R2 no
+  aparece ningún aviso nuevo salvo `long-pin` en la portada (el título de «El beso» se queda mientras
+  corre la escena, a propósito); se fueron el FAIL de la ficha, `ragged-edges` de la portada y
+  `body-size` y `hero-void` de `/kits`. Quedan, defendidos: `no-footage` (no hay un video honesto de la
+  tienda; las secuencias son la imagen en movimiento), `side-scroll` (la fila de categorías se desliza
+  en el celular a propósito; partirla en dos sumaría una fila a la cabecera de todas las páginas),
+  `size-count`, `card-rows` y `grey-body` de páginas de servicio que ya estaban antes del rediseño.
+- Desplazamientos al llegar la fuente: una de seis corridas de escritorio de la portada dio CLS 0,05 en
+  el arco. El párrafo de la cabecera medía `38ch`, y el `ch` se calcula con la fuente que esté pintada:
+  362 px con la de respaldo y 414 px con Figtree, así que pasaba de 4 a 3 líneas al llegar Figtree y el
+  arco subía 27 px. Con la medida en `26rem` son las mismas líneas con las dos fuentes; con la fuente
+  retrasada 500 ms el arco ya no se mueve. La URL pública mostró lo mismo en `/mayoristas` (0,012 en una
+  de tres corridas), así que las 38 medidas en `ch` del sitio pasaron a `em` con el mismo ancho (1ch de
+  Figtree = 0,641em; verificado píxel a píxel en las 12 páginas). Lo que queda si la fuente llega tarde
+  es de la fuente misma, no de la medida: el titular de `/mayoristas` a 1440 ocupa 3 líneas con la de
+  respaldo y 2 con Fraunces, y en el celular algunos párrafos a lo ancho ganan una línea. Se descartó
+  `display: "optional"` (lo que Next recomienda contra esos saltos): si la fuente no llega en 100 ms, en
+  una navegación de una sola página la de respaldo se quedaría toda la visita, y la tipografía es parte
+  de la propuesta.
+
+## 12. Antes y después
+
+Antes: `0fc36af`, el último commit previo a R1, compilado en un worktree aparte. Después: `3a74350`, el cierre de R6.
+Las dos versiones se midieron en la misma máquina y con el mismo script: Lighthouse 13.8 por línea de comandos, 3 corridas
+por página y modo, y la corrida del medio por rendimiento. LCP y TBT son la mediana y el CLS es el peor de las tres. En
+local se compila con `YK_INDEXAR=1`, así que el SEO da 100; la URL pública mantiene el `noindex` a propósito y por eso
+marca 69.
+
+**Móvil** (rendimiento · accesibilidad · buenas prácticas · SEO; mediana de 3 corridas)
+
+| Página | Antes (0fc36af, local) | Después (3a74350, local) | Después (3a74350, URL pública) |
+|---|---|---|---|
+| Portada `/` | 100 · 100 · 100 · 100<br>LCP 1,51 s · TBT 26 ms · CLS 0,000 | 100 · 100 · 100 · 100<br>LCP 1,51 s · TBT 24 ms · CLS 0,000 | 99 · 100 · 100 · 69<br>LCP 1,96 s · TBT 90 ms · CLS 0,000 |
+| `/mayoristas` | 100 · 100 · 100 · 100<br>LCP 0,76 s · TBT 30 ms · CLS 0,000 | 100 · 100 · 100 · 100<br>LCP 0,91 s · TBT 28 ms · CLS 0,000 | 99 · 100 · 100 · 69<br>LCP 0,99 s · TBT 107 ms · CLS 0,000 |
+| `/labios` | 100 · 100 · 100 · 100<br>LCP 1,81 s · TBT 34 ms · CLS 0,000 | 99 · 100 · 100 · 100<br>LCP 1,81 s · TBT 73 ms · CLS 0,000 | 99 · 100 · 100 · 69<br>LCP 1,66 s · TBT 100 ms · CLS 0,000 |
+| Ficha `/producto/…-p034` | 99 · 100 · 100 · 100<br>LCP 1,96 s · TBT 38 ms · CLS 0,000 | 99 · 100 · 100 · 100<br>LCP 1,96 s · TBT 81 ms · CLS 0,000 | 99 · 100 · 100 · 69<br>LCP 1,75 s · TBT 95 ms · CLS 0,000 |
+| `/kits` | 100 · 100 · 100 · 100<br>LCP 0,91 s · TBT 38 ms · CLS 0,000 | 99 · 100 · 100 · 100<br>LCP 1,13 s · TBT 103 ms · CLS 0,000 | 98 · 100 · 100 · 69<br>LCP 1,54 s · TBT 132 ms · CLS 0,000 |
+
+**Escritorio** (rendimiento · accesibilidad · buenas prácticas · SEO; mediana de 3 corridas)
+
+| Página | Antes (0fc36af, local) | Después (3a74350, local) | Después (3a74350, URL pública) |
+|---|---|---|---|
+| Portada `/` | 100 · 100 · 100 · 100<br>LCP 0,37 s · TBT 0 ms · CLS 0,000 | 100 · 100 · 100 · 100<br>LCP 0,36 s · TBT 0 ms · CLS 0,000 | 100 · 100 · 100 · 69<br>LCP 0,44 s · TBT 0 ms · CLS 0,000 |
+| `/mayoristas` | 100 · 100 · 100 · 100<br>LCP 0,21 s · TBT 0 ms · CLS 0,000 | 100 · 100 · 100 · 100<br>LCP 0,41 s · TBT 0 ms · CLS 0,000 | 100 · 100 · 100 · 69<br>LCP 0,42 s · TBT 0 ms · CLS 0,000 |
+| `/labios` | 100 · 100 · 100 · 100<br>LCP 0,41 s · TBT 0 ms · CLS 0,000 | 100 · 100 · 100 · 100<br>LCP 0,41 s · TBT 0 ms · CLS 0,000 | 100 · 100 · 100 · 69<br>LCP 0,44 s · TBT 0 ms · CLS 0,000 |
+| Ficha `/producto/…-p034` | 100 · 100 · 100 · 100<br>LCP 0,45 s · TBT 0 ms · CLS 0,000 | 100 · 100 · 100 · 100<br>LCP 0,45 s · TBT 0 ms · CLS 0,000 | 100 · 100 · 100 · 69<br>LCP 0,46 s · TBT 0 ms · CLS 0,000 |
+| `/kits` | 100 · 100 · 100 · 100<br>LCP 0,25 s · TBT 0 ms · CLS 0,000 | 100 · 100 · 100 · 100<br>LCP 0,60 s · TBT 0 ms · CLS 0,000 | 100 · 100 · 100 · 69<br>LCP 0,53 s · TBT 0 ms · CLS 0,000 |
+
+Lectura:
+
+- Ninguna página bajó de 98 en móvil ni de 100 en escritorio, y accesibilidad y buenas prácticas siguen en 100.
+- El TBT móvil viene de las mismas tareas largas que antes: estilos y maquetado de la primera pintura, e hidratación
+  de React y Next. Ninguna sale de GSAP, de Lenis ni de las escenas. El valor salta mucho entre corridas: en la ficha
+  dio 28, 38 y 105 ms antes, y 84, 81 y 26 ms después. La mediana queda en 24–103 ms en local y 90–132 ms en la URL
+  pública, bajo el objetivo de 200 ms.
+- En `/kits` el LCP dejó de ser el párrafo y pasó a ser la foto del estuche: 1,13 s en móvil y 0,60 s en escritorio,
+  donde la pieza es el póster de la secuencia. Ese póster va con `loading="lazy"` para que ni el celular ni la tableta
+  lo pidan, aunque en escritorio esté a la vista. En `/mayoristas`, en escritorio, el LCP pasó del titular a una foto
+  del surtido (0,41 s). Ninguna escena ni secuencia es la pieza LCP en móvil, que era la regla de la sección 2.
+- CLS 0 en las 30 corridas locales y un máximo de 0,00007 en las 30 públicas. Antes de cambiar las medidas a `em`
+  había 0,05 en una de seis corridas de la portada y 0,012 en una de tres de `/mayoristas` (ver «Notas de R6»).
+
+JS por ruta, en KB comprimidos con brotli. «Primera carga» es todo lo que llega hasta el evento `load` y es igual en
+celular y escritorio. «En reposo» es lo que llega después: SplitText (3 KB), Lenis (6 KB, solo en escritorio) y el
+código de las rutas que Next precarga por los enlaces a la vista (bolsa, kits, pedido). Esa precarga ya existía antes y
+explica los 10–17 KB de la columna «antes».
+
+| Ruta | Primera carga antes → después | En reposo, escritorio | En reposo, celular |
+|---|---|---|---|
+| Portada `/` | 128 → 132 KB | 11 → 20 KB | 11 → 15 KB |
+| `/mayoristas` | 125 → 127 KB | 17 → 32 KB | 17 → 27 KB |
+| `/labios` | 129 → 130 KB | 10 → 22 KB | 10 → 17 KB |
+| Ficha `/producto/…-p034` | 127 → 129 KB | 12 → 24 KB | 12 → 18 KB |
+| `/kits` | 125 → 129 KB | 14 → 24 KB | 12 → 18 KB |
+
+Hoja de capturas del primer pantallazo de 12 páginas a 1440, 768 y 390 px: `docs/rediseno/hoja-1440.jpg`,
+`docs/rediseno/hoja-768.jpg` y `docs/rediseno/hoja-390.jpg`.
