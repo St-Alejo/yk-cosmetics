@@ -51,3 +51,34 @@ Hoja: [tanda-02.jpg](tanda-02.jpg).
 
 Conteo total en `data/fotos-plan.json`: 70 aprobadas, 33 directas, 3 descartadas y 547 pendientes de
 653. La prioridad 1 (99 referencias) queda completa. Desde la tanda 3 sigue la prioridad 2.
+
+## Tanda 3 · prioridad 2 (paletas y ojos)
+
+Hoja: [tanda-03.jpg](tanda-03.jpg).
+
+Las 25 eran de nivel 2 (mano, mesa o exhibidor detrás), así que ninguna pasó como directa. En las
+paletas se comprobaron las sombras fila por fila y los nombres impresos con zoom contra la real.
+
+- **23 aprobadas:** S034, S036, S037, S038, S039, S041, S045, S048, S049, S050, S053, S054, S055, S059,
+  S060, P013, P025, P027, P039, P041, P042, P043 y P045. Seis necesitaron el único reintento:
+  - S048: cambió los nombres de las sombras (BASE, CANVAS…) y pasó la placa de la caja MocAllure a la
+    tapa. Ahora dice BARE, CRAVE… SPANKED y la tapa queda sin placa.
+  - S053: escribió «YOLIN&COCO». Ahora dice «KEUIN&COCO®», como la real.
+  - S055: escribió «YASMINE» y «DAFFOOIL», y añadió un lazo y un zapato. Ahora dice JASMINE y DAFFODIL,
+    sin adornos.
+  - P013: añadió el contenido neto, que en la real tapa el dedo. Ahora el pie del blíster queda liso.
+  - P041: completó «LONG LASTING» e «IMP. PARIS». En la real solo se leen EYEPENCIL y LONG, así que queda
+    eso.
+  - P043: el delineador decía «1 CURL HIGH PRECISION». Ahora dice «3D CURL» y «NO:E-214», como la real.
+- **2 descartadas:**
+  - S058: las 35 sombras quedaron bien, pero el texto de la tapa salió mal las dos veces («PALTGGE»,
+    «COLORR B&S»).
+  - P023: el reintento corrigió «IMAN OF NOBLE®», pero dejó una línea de letra pequeña que en la real no
+    se lee.
+- **0 directas.**
+
+ChatGPT comparte entre pestañas el borrador sin enviar de la página de chat nuevo. Antes de pegar cada
+prompt se borra el cuadro de texto, para que no se mezclen dos referencias.
+
+Conteo total en `data/fotos-plan.json`: 93 aprobadas, 33 directas, 5 descartadas y 522 pendientes de
+653, que salen en 21 tandas.

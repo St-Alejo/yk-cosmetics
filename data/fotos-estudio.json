@@ -263,6 +263,22 @@
   "estado": "aprobada",
   "nota": "ChatGPT, un reintento para corregir la marca (CHANLANYA) y WATERPROOF; recortada con birefnet porque la edición llegó con el damero pintado. Dos tubos en el mismo orden."
  },
+ "P013": {
+  "estado": "aprobada",
+  "nota": "ChatGPT con reintento: los dos blísteres M&K «EYES sensational eyeliner» (rosa y negro, 01 VERY BLACK, WATERPROOF 3566); el reintento quitó la línea de contenido neto, que en la real está tapada por el dedo."
+ },
+ "P023": {
+  "estado": "descartada",
+  "nota": "ChatGPT escribió «MAN OF NOBLE» y una línea de letra pequeña que en la real no se lee; el reintento corrigió «IMAN OF NOBLE®» pero dejó esa línea inventada; se queda la foto real."
+ },
+ "P025": {
+  "estado": "aprobada",
+  "nota": "ChatGPT: los dos frascos karité® «Super Black eyeliner» (uno cerrado y otro abierto) y la tapa con su pincel de pie; sin la mano ni la mesa."
+ },
+ "P027": {
+  "estado": "aprobada",
+  "nota": "ChatGPT: frasco rosa karité® «EYEliner SUPER BLACK» con el gato y la tapa con su pincel de pie al lado; sin el reflejo ni la bandeja."
+ },
  "P035": {
   "estado": "aprobada",
   "nota": "Empaque, textos principales y número de piezas iguales al original."
@@ -270,6 +286,26 @@
  "P037": {
   "estado": "aprobada",
   "nota": "ChatGPT: el lápiz y el de tapa azul con tajalápiz, con la franja turquesa; ya no sale cortado."
+ },
+ "P039": {
+  "estado": "aprobada",
+  "nota": "ChatGPT: los dos lápices OTTO de MEW de pie con su punta biselada y su cepillo; «WATERPROOF», «OTTO 久», «EYELINER» y «Precision liquid eye liner» como en los lápices iguales de la caja; sin la mano ni el exhibidor."
+ },
+ "P041": {
+  "estado": "aprobada",
+  "nota": "ChatGPT con reintento: lápiz negro «EYEPENCIL LONG» con su tapa sacapuntas de punta dorada; el reintento quitó «LASTING» e «IMP. PARIS», que en la real tapa el dedo."
+ },
+ "P042": {
+  "estado": "aprobada",
+  "nota": "ChatGPT: los tres lápices en el mismo orden (plateado, bronce con «PENCI» y dorado con la tapa sacapuntas), enteros y en diagonal; sin la mesa."
+ },
+ "P043": {
+  "estado": "aprobada",
+  "nota": "ChatGPT con reintento: máscara «MASCARA 3D CURLING» y delineador «EYELINER 3D CURL NO:E-214» de oro rosa, de pie; el primero decía «1 CURL HIGH PRECISION» en el delineador."
+ },
+ "P045": {
+  "estado": "aprobada",
+  "nota": "ChatGPT: las tres máscaras karité® «LONG extreme» de pie, con la ventana del cepillo, «mascara» en vertical y el sol de la marca; sin la mano."
  },
  "P078": {
   "estado": "aprobada",
@@ -403,9 +439,73 @@
   "estado": "aprobada",
   "nota": "ChatGPT: pote transparente con tapa negra y pigmento blanco; «LOOSE EYESHADOW» y «Kiss Bèauty®» igual que en la real; sin la mano."
  },
+ "S034": {
+  "estado": "aprobada",
+  "nota": "ChatGPT: la paleta KEVIN&COCO con espejo ovalado y sus 10 sombras en los mismos colores y orden; sin la mano ni las cajas de atrás. Es la caja de lujo: la foto muestra la paleta de sombras, como la real; los demás artículos van en «incluye»."
+ },
+ "S036": {
+  "estado": "aprobada",
+  "nota": "ChatGPT: estuche con 4 labiales, 2 rubores en relieve, 3 iluminadores, el verde y las 20 sombras redondas en los mismos colores y orden, con su aplicador; sin la mano."
+ },
+ "S037": {
+  "estado": "aprobada",
+  "nota": "ChatGPT: paleta «Makeup Beauty» con espejo, la ilustración de la chica, «LOVE UNICORN» y su brocha; las sombras revisadas fila por fila en el mismo orden."
+ },
+ "S038": {
+  "estado": "aprobada",
+  "nota": "ChatGPT: paleta de 20 sombras con tapa transparente «HUDANOJI®» y su logo holográfico; mismo orden de colores; sin la mano ni la segunda paleta de atrás."
+ },
+ "S039": {
+  "estado": "aprobada",
+  "nota": "ChatGPT: libro abierto de dos bandejas (30 sombras y 3 rectángulos por lado) con la portada de la sirena de pie detrás, como en la real; «ICOOLCC» en el lomo; sin las manos."
+ },
+ "S041": {
+  "estado": "aprobada",
+  "nota": "ChatGPT: paleta Engol de animal print con espejo y 12 sombras en el mismo orden, brocha doble con «Engol»; sin la caja ni los cristales."
+ },
  "S042": {
   "estado": "aprobada",
   "nota": "Empaque, textos principales y número de piezas iguales al original."
+ },
+ "S045": {
+  "estado": "aprobada",
+  "nota": "ChatGPT: paleta de pintura facial IGOODCO con espejo de corazón, la ilustración y «FACE PAINTING BEAUTY MAKEUP PALETTE»; 15 colores en el mismo orden y su brocha; sin la mesa."
+ },
+ "S048": {
+  "estado": "aprobada",
+  "nota": "ChatGPT con reintento: la primera puso BASE, CANVAS y STAMPED y pegó la etiqueta MocAllure de la caja dentro de la tapa; el reintento deja los 18 nombres como en la real (BARE, CRAVE… SPANKED, TEDDY) y la tapa con espejo ovalado y «LOOK GUIDE 18 COLOR EYESHADOW PALETTE»."
+ },
+ "S049": {
+  "estado": "aprobada",
+  "nota": "ChatGPT: estuche con espejo, 4 rubores con corazón, iluminador, 3 labiales y la bandeja de 21 sombras (7 filas de 3) en el mismo orden, con su aplicador; sin la mano."
+ },
+ "S050": {
+  "estado": "aprobada",
+  "nota": "ChatGPT: paleta lila con espejo y 18 sombras (6 filas de 3) en el mismo orden, «18 COLOR EYESHADOW PALETTE» en el lomo; sin la mano ni la caja ilustrada."
+ },
+ "S053": {
+  "estado": "aprobada",
+  "nota": "ChatGPT con reintento: la primera escribió «YOLIN&COCO»; el reintento pone «KEUIN&COCO®» con la misma letra estilizada de la real. 9 sombras en el mismo orden, tapa amarilla con la estrella rosa; sin la mano ni la caja ilustrada."
+ },
+ "S054": {
+  "estado": "aprobada",
+  "nota": "ChatGPT: paleta KEVIN&COCO® naranja con espejo redondo, las bayas y 9 sombras en el mismo orden; sin la mano ni la caja ilustrada."
+ },
+ "S055": {
+  "estado": "aprobada",
+  "nota": "ChatGPT con reintento: la primera escribió «YASMINE» y «DAFFOOIL» y dibujó un moño y un zapato en la parte de la tapa que la real no muestra; el reintento deja JASMINE y DAFFODIL y quita esos dibujos. 9 sombras con GERBERA, CAMELIA, ANTICONE, LAVENDER, DAFFODIL y JASMINE en su sitio."
+ },
+ "S058": {
+  "estado": "descartada",
+  "nota": "ChatGPT dejó bien las 35 sombras, pero escribió mal el texto de la tapa («…PALTGGE» y en el reintento «COLORR B&S…»); se queda la foto real."
+ },
+ "S059": {
+  "estado": "aprobada",
+  "nota": "ChatGPT: paleta IMAN OF NOBLE® con espejo y 18 sombras con sus nombres (BARE… TEDDY) en el mismo orden; sin la lámina del ojo ni la mesa."
+ },
+ "S060": {
+  "estado": "aprobada",
+  "nota": "ChatGPT: paleta KEUIN&COCO® de animal print con la ventana de espejo ondulada, «18 COLOR EYESHADOW PALETTE» y las 18 sombras en el mismo orden; sin la caja ilustrada ni las perlas."
  },
  "T001": {
   "estado": "aprobada",
