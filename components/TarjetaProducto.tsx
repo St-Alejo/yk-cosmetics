@@ -18,6 +18,13 @@ interface Props {
    * ficha que se deja no vuele hacia una baldosa de abajo.
    */
   morph?: boolean;
+  /**
+   * Baldosa de una tanda que aún no se pidió (Rejilla, `mostrar`): está oculta con JavaScript
+   * y solo sirve para que el enlace siga en el HTML. Va sin los controles que necesitan
+   * JavaScript (el «+», la referencia que se copia, la segunda foto) y con un `<a>` simple, así
+   * la página no hidrata cien botones que nadie ve. Al pedir su tanda se vuelve una tarjeta entera.
+   */
+  dormida?: boolean;
 }
 
 /** 2 columnas en el celular, 3 desde 768 px, 4 desde 1280 y 5 desde 1536 (Rejilla). */
@@ -30,10 +37,10 @@ const SIZES = "(min-width: 1536px) 18vw, (min-width: 1280px) 23vw, (min-width: 7
  * El precio baja hasta el pie de la tarjeta (crece dentro de un `li` en columna), así los
  * precios de una fila quedan parejos.
  */
-export function TarjetaProducto({ t, prioridad = false, sizes = SIZES, titulo: Titulo = "h2", morph = true }: Props) {
+export function TarjetaProducto({ t, prioridad = false, sizes = SIZES, titulo: Titulo = "h2", morph = true, dormida = false }: Props) {
   const foto = (
     <div data-foto className={`relative aspect-[4/5] overflow-hidden ${fondoBaldosa(t.ref, t.foto)}`}>
-      {t.foto2 && (
+      {t.foto2 && !dormida && (
         // Sin src: SegundaFoto la pide al primer paso del ratón (ver ese archivo).
         // eslint-disable-next-line @next/next/no-img-element -- fotos pregeneradas en 400 y 800 px
         <img
@@ -54,7 +61,7 @@ export function TarjetaProducto({ t, prioridad = false, sizes = SIZES, titulo: T
         sizes={sizes}
         prioridad={prioridad}
         className={
-          t.foto2
+          t.foto2 && !dormida
             ? "foto-uno transition-opacity duration-300 motion-reduce:transition-none"
             : "transition-transform duration-500 ease-[cubic-bezier(0.16,1,0.3,1)] group-hover:scale-[1.04] motion-reduce:transition-none"
         }
@@ -71,6 +78,19 @@ export function TarjetaProducto({ t, prioridad = false, sizes = SIZES, titulo: T
     </div>
   );
   const clase = "group relative flex flex-col outline-offset-4";
+  if (dormida) {
+    return (
+      <div data-tarjeta className="relative flex grow flex-col">
+        <a href={rutaProducto(t.slug)} className={clase}>
+          {foto}
+          {texto}
+        </a>
+        <div className="mt-auto">
+          <PrecioTarjeta t={t} dormida />
+        </div>
+      </div>
+    );
+  }
   // La foto de la baldosa tocada se transforma en la primera foto de la ficha (Galeria).
   const enlace = morph ? (
     <EnlaceBaldosa href={rutaProducto(t.slug)} nombre={nombreFoto(t.ref)} foto={foto} className={clase}>
@@ -151,7 +171,7 @@ export function Rejilla({
         default="none"
       >
         <li className="flex flex-col" data-i={i} data-tanda={i >= mostrar ? "" : undefined}>
-          <TarjetaProducto t={t} prioridad={i < 3} titulo={titulo} />
+          <TarjetaProducto t={t} prioridad={i < 3} titulo={titulo} dormida={i >= mostrar} />
         </li>
       </ViewTransition>,
     );

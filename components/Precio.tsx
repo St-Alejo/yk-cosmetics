@@ -12,7 +12,7 @@ import { CopiarRef } from "./CopiarRef";
  * más debajo: al detal, el precio por mayor; al por mayor, lo que se gana por unidad. Va fuera
  * del enlace de la tarjeta, porque la pastilla de la referencia es un botón.
  */
-export function PrecioTarjeta({ t }: { t: Tarjeta }) {
+export function PrecioTarjeta({ t, dormida = false }: { t: Tarjeta; dormida?: boolean }) {
   const oferta = !!t.antes;
   return (
     <div className="mt-1">
@@ -28,7 +28,12 @@ export function PrecioTarjeta({ t }: { t: Tarjeta }) {
             </s>
           )}
         </p>
-        <CopiarRef codigo={t.ref} pastilla />
+        {/* En una baldosa dormida (TarjetaProducto) la referencia va como texto: sin botón que hidratar. */}
+        {dormida ? (
+          <span className="cifras flex h-7 shrink-0 items-center bg-fondo-hondo px-2 text-sm text-tinta-suave">{t.ref}</span>
+        ) : (
+          <CopiarRef codigo={t.ref} pastilla />
+        )}
       </div>
       <p className="cifras text-sm text-tinta-suave">
         <span className="solo-detal">Por mayor {formatoCOP(t.mayor)}</span>
