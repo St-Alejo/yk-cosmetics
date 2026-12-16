@@ -26,7 +26,7 @@ export default function PaginaPedido() {
         <h1 className="mt-6 text-[clamp(2.25rem,6vw,4.5rem)] font-semibold">Tu bolsa</h1>
         <Bolsa />
         <noscript>
-          <p className="mt-8 max-w-prose text-lg">
+          <p className="mt-8 max-w-[41.66em] text-lg">
             La bolsa necesita JavaScript para guardar tu pedido en este navegador. También puedes{" "}
             <a href={enlaceWhatsApp("Hola YK, quiero hacer este pedido:")} className="font-semibold underline">
               escribirnos tu lista por WhatsApp

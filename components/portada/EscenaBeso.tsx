@@ -196,7 +196,7 @@ export function EscenaBeso({ referencias, minimo }: Props) {
                   />
                   <div>
                     <h3 className="text-[1.625rem] leading-tight font-semibold lg:text-[2rem]">{p.titulo}</h3>
-                    <p className="beso-frase mt-2 max-w-[34ch] text-[1.0625rem]">{p.texto}</p>
+                    <p className="beso-frase mt-2 max-w-[21.79em] text-[1.0625rem]">{p.texto}</p>
                   </div>
                 </li>
               ))}

@@ -85,7 +85,7 @@ export function Pie() {
       </div>
 
       <div className="marco mt-14 flex flex-wrap items-center justify-between gap-4 pb-10 text-sm">
-        <p className="max-w-[60ch]">
+        <p className="max-w-[38.46em]">
           © 2026 YK Cosmetics. Propuesta navegable: los pedidos se confirman por WhatsApp y los
           precios al detal son estimados.
         </p>

@@ -50,7 +50,7 @@ export function ZonasPortada({ zonas }: { zonas: ZonaVista[] }) {
               ) : null,
             )}
           </Link>
-          <p className="cifras mt-4 text-[1.0625rem] lg:absolute lg:right-0 lg:bottom-6 lg:mt-0 lg:max-w-[16ch] lg:text-right">
+          <p className="cifras mt-4 text-[1.0625rem] lg:absolute lg:right-0 lg:bottom-6 lg:mt-0 lg:max-w-[10.26em] lg:text-right">
             {z.productos} productos en {z.secciones} secciones, desde{" "}
             <span className="solo-detal">{formatoCOP(z.desde.detal)}</span>
             <span className="solo-mayor">{formatoCOP(z.desde.mayor)}</span>. En la foto: {z.pieza}.

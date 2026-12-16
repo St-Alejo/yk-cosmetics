@@ -121,7 +121,7 @@ export function VistaCatalogo({ items, visibles = items, filtros = SIN_FILTROS, 
         ) : (
           <div className="bg-fondo-hondo px-6 py-12 sm:px-10">
             <p className="font-titular text-3xl font-semibold">Nada con esos filtros.</p>
-            <p className="mt-3 max-w-prose text-base">
+            <p className="mt-3 max-w-[41.66em] text-base">
               Quita alguno para ver más productos, o escríbenos por WhatsApp con lo que buscas.
             </p>
             <div className="mt-6 flex flex-wrap gap-3">

@@ -52,7 +52,7 @@ export default function PaginaKits() {
         <h1 className="titular-lineas mt-6 text-[clamp(2.25rem,6vw,4.5rem)] font-semibold">
           <TitularLineas partes={["Kits", "y surtidos"]} />
         </h1>
-        <p className="mt-5 max-w-[60ch] text-lg">
+        <p className="mt-5 max-w-[38.46em] text-lg">
           Kits armados por presupuesto, surtidos listos para vender y los kits que ya trae el catálogo. Todo se suma con
           los precios del catálogo y se pide por WhatsApp con sus referencias.
         </p>
@@ -74,7 +74,7 @@ export default function PaginaKits() {
           <h2 data-lineas id="titulo-por-presupuesto" className="text-[clamp(1.875rem,3.5vw,2.75rem)] font-semibold">
             Por presupuesto
           </h2>
-          <p className="mt-3 max-w-[60ch]">
+          <p className="mt-3 max-w-[38.46em]">
             El precio del kit es la suma de lo que trae, al detal. Si lo pides dentro de un pedido surtido por mayor, se
             cobra al precio por mayor.
           </p>
@@ -94,7 +94,7 @@ export default function PaginaKits() {
                     <h3 id={`titulo-${k.slug}`} className="text-[clamp(1.5rem,2.6vw,2.25rem)] font-semibold">
                       Hasta {formatoCOP(k.tope)}: {k.nombre.toLowerCase()}
                     </h3>
-                    <p className="mt-3 max-w-[52ch]">{k.idea}</p>
+                    <p className="mt-3 max-w-[33.33em]">{k.idea}</p>
                     <table className="cifras mt-6 w-full text-left text-base">
                       <thead className="text-base text-tinta-suave">
                         <tr>
@@ -161,7 +161,7 @@ export default function PaginaKits() {
           <h2 data-lineas id="titulo-para-vender" className="text-[clamp(1.875rem,3.5vw,2.75rem)] font-semibold">
             Surtidos para vender
           </h2>
-          <p className="mt-3 max-w-[60ch]">
+          <p className="mt-3 max-w-[38.46em]">
             Pedidos por mayor que ya pasan el mínimo de la primera compra ({formatoCOP(MINIMO_PRIMERA_COMPRA)}). Puedes
             cambiar cantidades o referencias: lo que cuenta es el total surtido.
           </p>
@@ -182,7 +182,7 @@ export default function PaginaKits() {
                     <h3 id={`titulo-${s.slug}`} className="text-[clamp(1.5rem,2.6vw,2.25rem)] font-semibold">
                       {s.nombre}
                     </h3>
-                    <p className="mt-3 max-w-[52ch]">{s.idea}</p>
+                    <p className="mt-3 max-w-[33.33em]">{s.idea}</p>
                     <table className="cifras mt-6 w-full text-left text-base">
                       <thead className="text-base text-tinta-suave">
                         <tr>

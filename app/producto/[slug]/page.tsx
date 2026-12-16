@@ -119,7 +119,7 @@ export default async function Ficha({ params }: PageProps<"/producto/[slug]">) {
                 <h2 id="detalle" className="text-2xl font-semibold">
                   Detalles
                 </h2>
-                <p className="mt-3 max-w-prose text-base">{p.descripcion}</p>
+                <p className="mt-3 max-w-[41.66em] text-base">{p.descripcion}</p>
               </section>
             )}
 

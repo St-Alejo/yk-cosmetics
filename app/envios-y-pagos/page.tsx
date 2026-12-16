@@ -50,7 +50,7 @@ export default function PaginaEnviosYPagos() {
             <h1 className="titular-lineas text-[clamp(2.5rem,6.4vw,5.5rem)] leading-[0.98] font-semibold">
               <TitularLineas partes={["Envíos", "y pagos"]} />
             </h1>
-            <p className="mt-8 max-w-[48ch] text-xl leading-relaxed">
+            <p className="mt-8 max-w-[30.77em] text-xl leading-relaxed">
               Pides por WhatsApp, te confirmamos con la foto de tu pedido y pagas antes del despacho, o al recibir si estás
               en Pasto.
             </p>
@@ -93,7 +93,7 @@ export default function PaginaEnviosYPagos() {
               </li>
             ))}
           </ul>
-          <p className="mt-6 max-w-[64ch] text-lg">
+          <p className="mt-6 max-w-[41.02em] text-lg">
             Fuera de Pasto despachamos con Envía o Interrapidísimo. El valor depende de la ciudad y del peso del paquete; te
             lo decimos antes de que pagues.
           </p>
@@ -104,13 +104,13 @@ export default function PaginaEnviosYPagos() {
             <h2 data-lineas id="pagos" className="text-[clamp(1.875rem,4vw,3.25rem)] font-semibold">
               Cómo pagas
             </h2>
-            <p className="mt-5 max-w-[44ch] text-lg">{AVISO_DATOS_DE_PAGO}</p>
+            <p className="mt-5 max-w-[28.2em] text-lg">{AVISO_DATOS_DE_PAGO}</p>
           </div>
           <dl data-entra="filas" className="grid gap-10 lg:col-span-7">
             {MEDIOS_DE_PAGO.map((m) => (
               <div key={m.nombre}>
                 <dt className="font-titular text-[clamp(1.75rem,3vw,2.5rem)] leading-tight font-semibold">{m.nombre}</dt>
-                <dd className="mt-2 max-w-[48ch] text-lg">{m.texto}</dd>
+                <dd className="mt-2 max-w-[30.77em] text-lg">{m.texto}</dd>
               </div>
             ))}
           </dl>

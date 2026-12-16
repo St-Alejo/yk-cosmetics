@@ -41,7 +41,7 @@ export function KitsPresupuesto({ kits }: { kits: KitConFotos[] }) {
           <h2 data-lineas id="titulo-presupuesto" className="text-[clamp(1.875rem,4vw,3.25rem)] font-semibold">
             Elige por presupuesto
           </h2>
-          <p className="mt-4 max-w-[46ch]">
+          <p className="mt-4 max-w-[29.49em]">
             Tres kits armados con productos del catálogo. El precio es la suma de lo que trae, sin descuentos
             inventados, y cabe en el presupuesto.
           </p>

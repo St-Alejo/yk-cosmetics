@@ -104,7 +104,7 @@ export function PedidoRapido() {
             {fallo ? "No pudimos cargar el catálogo. Revisa tu conexión." : "Cargando el catálogo…"}
           </p>
         ) : !texto.trim() ? (
-          <p className="mt-4 max-w-prose text-base text-tinta-suave">
+          <p className="mt-4 max-w-[41.66em] text-base text-tinta-suave">
             Aquí aparece cada referencia con su nombre y precio en cuanto la escribas.
           </p>
         ) : (

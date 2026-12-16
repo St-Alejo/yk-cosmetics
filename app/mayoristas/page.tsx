@@ -47,7 +47,7 @@ export default function PaginaMayoristas() {
             <h1 className="titular-lineas text-[clamp(2.5rem,6.4vw,5.5rem)] leading-[0.98] font-semibold">
               <TitularLineas partes={["Maquillaje al por", "mayor en Pasto"]} />
             </h1>
-            <p className="mt-8 max-w-[46ch] text-xl leading-relaxed">
+            <p className="mt-8 max-w-[29.49em] text-xl leading-relaxed">
               Surte tu negocio con las {productos.length} referencias de YK: precio por mayor desde{" "}
               {formatoCOP(MINIMO_PRIMERA_COMPRA)} surtidos, pedido por WhatsApp y envíos a toda Colombia.
             </p>
@@ -84,7 +84,7 @@ export default function PaginaMayoristas() {
             <p className="cifras font-titular text-[clamp(3rem,6vw,5rem)] leading-none font-semibold">
               {formatoCOP(MINIMO_PRIMERA_COMPRA)}
             </p>
-            <p className="mt-6 max-w-[30ch] text-lg">
+            <p className="mt-6 max-w-[19.23em] text-lg">
               en tu primera compra, sumando todo el pedido a precio por mayor.
             </p>
           </div>
@@ -92,18 +92,18 @@ export default function PaginaMayoristas() {
             <p className="cifras font-titular text-[clamp(3rem,6vw,5rem)] leading-none font-semibold">
               {formatoCOP(MINIMO_RECOMPRA)}
             </p>
-            <p className="mt-6 max-w-[30ch] text-lg">cuando ya nos has comprado antes. Lo marcas en la bolsa.</p>
+            <p className="mt-6 max-w-[19.23em] text-lg">cuando ya nos has comprado antes. Lo marcas en la bolsa.</p>
           </div>
           <div className="bg-menta p-6 sm:p-8">
             <p className="cifras font-titular text-[clamp(3rem,6vw,5rem)] leading-none font-semibold">
               +{MARGEN_DETAL_POR_CIEN - 100} %
             </p>
-            <p className="mt-6 max-w-[30ch] text-lg">
+            <p className="mt-6 max-w-[19.23em] text-lg">
               es el precio de venta que sugerimos sobre el precio por mayor. El tuyo lo pones tú.
             </p>
           </div>
         </div>
-        <p className="mt-6 max-w-[64ch] text-lg">
+        <p className="mt-6 max-w-[41.02em] text-lg">
           Por debajo del mínimo la bolsa cobra al detal y te dice cuánto falta. Las referencias se mezclan como quieras:
           cuenta el total surtido, no cada producto.
         </p>
@@ -118,7 +118,7 @@ export default function PaginaMayoristas() {
             {PASOS_MAYOR.map((p) => (
               <li key={p.titulo} className="border-l-4 border-beso pl-5">
                 <h3 className="font-texto text-xl font-semibold tracking-normal">{p.titulo}</h3>
-                <p className="mt-2 max-w-[52ch] text-lg">{p.texto}</p>
+                <p className="mt-2 max-w-[33.33em] text-lg">{p.texto}</p>
               </li>
             ))}
           </ol>
@@ -132,7 +132,7 @@ export default function PaginaMayoristas() {
         <h2 data-lineas id="ganancia" className="text-[clamp(1.875rem,4vw,3.25rem)] font-semibold">
           Cuánto ganas con una docena
         </h2>
-        <p className="mt-4 max-w-[60ch] text-lg">
+        <p className="mt-4 max-w-[38.46em] text-lg">
           Referencias que las emprendedoras piden por docena, con el precio por mayor del catálogo y el precio de venta
           sugerido.
         </p>
@@ -181,7 +181,7 @@ export default function PaginaMayoristas() {
           {PREGUNTAS_MAYOR.map((q) => (
             <div key={q.pregunta}>
               <dt className="font-texto text-xl font-semibold tracking-normal">{q.pregunta}</dt>
-              <dd className="mt-2 max-w-[56ch] text-lg">{q.respuesta}</dd>
+              <dd className="mt-2 max-w-[35.9em] text-lg">{q.respuesta}</dd>
             </div>
           ))}
         </dl>
@@ -193,7 +193,7 @@ export default function PaginaMayoristas() {
             <h2 data-lineas id="cierre" className="text-[clamp(2rem,5vw,4rem)] font-semibold">
               ¿Ya tienes tu lista?
             </h2>
-            <p className="mt-5 max-w-[48ch] text-xl">
+            <p className="mt-5 max-w-[30.77em] text-xl">
               Pégala tal como la mandarías por WhatsApp: el sitio la convierte en bolsa y te dice si ya llegaste al
               mínimo.
             </p>

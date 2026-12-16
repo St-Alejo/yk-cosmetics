@@ -39,7 +39,7 @@ export function Bolsa() {
   if (!hayLineas) return <BolsaVacia />;
   if (!indice) {
     return fallo ? (
-      <p className="mt-8 max-w-prose text-lg">
+      <p className="mt-8 max-w-[41.66em] text-lg">
         No pudimos cargar los precios del catálogo. Revisa tu conexión y vuelve a abrir la página, o{" "}
         <a href={enlaceWhatsApp()} className="font-semibold underline underline-offset-4 hover:text-beso">
           escríbenos tu pedido por WhatsApp

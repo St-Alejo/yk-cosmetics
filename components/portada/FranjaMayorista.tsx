@@ -56,7 +56,7 @@ export function FranjaMayorista({ foto, surtido }: Props) {
           <p className="cifras font-titular text-[clamp(2.75rem,13vw,4rem)] lg:text-[clamp(3rem,5.5vw,6rem)] leading-none font-semibold tracking-[-0.03em]">
             {formatoCOP(MINIMO_PRIMERA_COMPRA)}
           </p>
-          <p className="mt-4 max-w-[34ch] text-base">
+          <p className="mt-4 max-w-[21.79em] text-base">
             Primera compra surtida para precio por mayor. Desde la segunda, {formatoCOP(MINIMO_RECOMPRA)}.{" "}
             <Link href="/mayoristas" className="font-semibold underline underline-offset-4 hover:text-beso-hondo">
               Cómo comprar por mayor

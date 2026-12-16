@@ -76,7 +76,7 @@ export function OfertasPortada({ ofertas }: { ofertas: Oferta[] }) {
                   <span className="solo-mayor">{formatoCOP(t.mayor)}</span>
                 </span>
               </span>
-              {descripcion && <span className="mt-1 line-clamp-3 max-w-[38ch] text-[0.9375rem] text-tinta-suave">{descripcion}</span>}
+              {descripcion && <span className="mt-1 line-clamp-3 max-w-[24.36em] text-[0.9375rem] text-tinta-suave">{descripcion}</span>}
               <span className="cifras mt-1 text-[0.9375rem] font-semibold text-beso-hondo">
                 <DetalleOferta t={t} promo={promo} />
               </span>

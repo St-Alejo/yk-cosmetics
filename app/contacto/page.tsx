@@ -34,7 +34,7 @@ export default function PaginaContacto() {
         <h1 className="titular-lineas mt-6 text-[clamp(2.5rem,6.4vw,5.5rem)] leading-[0.98] font-semibold">
           <TitularLineas partes={["Contacto"]} />
         </h1>
-        <p className="mt-8 max-w-[50ch] text-xl leading-relaxed">
+        <p className="mt-8 max-w-[32.05em] text-xl leading-relaxed">
           La forma más rápida es WhatsApp: por ahí se piden, se confirman y se pagan los pedidos, por mayor y al detal.
         </p>
 

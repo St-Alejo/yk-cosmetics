@@ -67,7 +67,7 @@ export default function PaginaTienda() {
         </h1>
         <div className="mt-10 grid gap-x-12 gap-y-10 lg:grid-cols-12">
           <div className="lg:col-span-5">
-            <p className="max-w-[46ch] text-xl leading-relaxed">
+            <p className="max-w-[29.49em] text-xl leading-relaxed">
               Estamos en el Barrio Obrero: el local en la esquina de la Carrera
               23 y la bodega en la misma cuadra. Escríbenos antes de venir y te
               confirmamos la cita.
@@ -87,7 +87,7 @@ export default function PaginaTienda() {
                     {l.nombre}
                   </h2>
                   <p className="mt-2 text-xl font-semibold">{l.direccion}</p>
-                  <p className="mt-3 max-w-[40ch] text-lg">{l.texto}</p>
+                  <p className="mt-3 max-w-[25.64em] text-lg">{l.texto}</p>
                   <p className="mt-4 flex flex-wrap gap-x-6 gap-y-1 text-base">
                     <a
                       href={l.mapa}

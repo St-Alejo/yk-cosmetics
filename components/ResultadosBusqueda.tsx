@@ -101,7 +101,7 @@ export function ResultadosBusqueda() {
       {r && !exacta && r.productos.length === 0 && (
         <div className="mt-8 bg-fondo-hondo px-6 py-10 sm:px-10">
           <p className="font-titular text-3xl font-semibold">No encontramos «{q}».</p>
-          <p className="mt-3 max-w-prose text-base">
+          <p className="mt-3 max-w-[41.66em] text-base">
             Revisa cómo se escribe, prueba con una palabra más corta o con la referencia del catálogo. Si no está, pregúntanos:
           </p>
           <a

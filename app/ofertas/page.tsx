@@ -35,7 +35,7 @@ export default function PaginaOfertas() {
         <h1 className="titular-lineas mt-6 text-[clamp(2.25rem,6vw,4.5rem)] font-semibold">
           <TitularLineas partes={["Ofertas", "del catálogo"]} />
         </h1>
-        <p className="mt-5 max-w-[60ch] text-lg">
+        <p className="mt-5 max-w-[38.46em] text-lg">
           Las rebajas que trae el catálogo vigente de YK, con el precio de antes a la vista. Se confirman por WhatsApp
           según existencias.
         </p>
@@ -83,7 +83,7 @@ export default function PaginaOfertas() {
               <p className="cifras mt-5 text-lg font-semibold text-beso-hondo">
                 <DetalleOferta t={promo.t} promo={promo.promo} />
               </p>
-              <p className="mt-4 max-w-[48ch]">
+              <p className="mt-4 max-w-[30.77em]">
                 {promo.descripcion} La promoción se cobra por bloque completo de {promo.promo.unidades}: si llevas {promo.promo.unidades * 2 + 5}, son 2
                 bloques y 5 sueltas.
               </p>

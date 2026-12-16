@@ -21,7 +21,7 @@ export default function PaginaPedidoRapido() {
           ]}
         />
         <h1 className="mt-6 text-[clamp(2.25rem,6vw,4.5rem)] font-semibold">Pedido rápido por referencia</h1>
-        <p className="mt-5 max-w-[60ch] text-lg">
+        <p className="mt-5 max-w-[38.46em] text-lg">
           Escribe cada referencia con su cantidad, o pega la lista que mandarías por WhatsApp. Lo que no esté en el
           catálogo se marca y el resto pasa a tu bolsa. Precio por mayor desde {formatoCOP(MINIMO_PRIMERA_COMPRA)}{" "}
           surtidos ({formatoCOP(MINIMO_RECOMPRA)} si ya has comprado antes).

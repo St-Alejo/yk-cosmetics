@@ -181,7 +181,7 @@ export function EscenaCosmetiquera({ children, kit }: Props) {
           <div className="marco cosme-rejilla">
             <div className="cosme-texto">
               {children}
-              <p className="cosme-pie mt-8 max-w-[52ch] text-base">{pie}</p>
+              <p className="cosme-pie mt-8 max-w-[33.33em] text-base">{pie}</p>
             </div>
             <figure className="cosme-quieta">
               {/* eslint-disable-next-line @next/next/no-img-element -- render de Cycles pregenerado */}
