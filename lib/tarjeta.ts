@@ -21,6 +21,8 @@ export interface Tarjeta {
   kit: boolean;
   /** Cantidad de tonos o variantes («#1 #2…», colores). */
   tonos: number;
+  /** Los tonos mismos, para elegir uno al agregar desde la rejilla (solo si hay). */
+  variantes?: string[];
   foto: { base: string; nivel: 1 | 2 } | null;
 }
 
@@ -38,6 +40,7 @@ export function aTarjeta(p: Producto): Tarjeta {
     ...(p.oferta ? { antes: { mayor: p.oferta.mayorAntes, detal: p.oferta.detalAntes } } : {}),
     kit: p.esKit,
     tonos: p.variantes?.length ?? 0,
+    ...(p.variantes?.length ? { variantes: p.variantes } : {}),
     foto: foto?.base ? { base: foto.base, nivel: foto.nivel ?? 2 } : null,
   };
 }

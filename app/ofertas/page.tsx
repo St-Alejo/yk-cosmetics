@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { Migas } from "@/components/Migas";
+import { BarraPedido } from "@/components/bolsa/BarraPedido";
 import { DetalleOferta } from "@/components/portada/OfertasPortada";
 import { TarjetaProducto } from "@/components/TarjetaProducto";
 import { enlaceWhatsApp } from "@/lib/contacto";
@@ -105,6 +106,7 @@ export default function PaginaOfertas() {
           </section>
         )}
       </div>
+      <BarraPedido />
     </Pagina>
   );
 }

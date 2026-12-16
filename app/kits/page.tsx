@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { AgregarVarios } from "@/components/bolsa/AgregarVarios";
+import { BarraPedido } from "@/components/bolsa/BarraPedido";
 import { Migas } from "@/components/Migas";
 import { FotosKit } from "@/components/portada/KitsPresupuesto";
 import { TarjetaProducto } from "@/components/TarjetaProducto";
@@ -269,6 +270,7 @@ export default function PaginaKits() {
           </ul>
         </section>
       </div>
+      <BarraPedido />
     </Pagina>
   );
 }

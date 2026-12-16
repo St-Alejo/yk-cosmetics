@@ -930,6 +930,19 @@ html[data-modo="mayor"] .segmento-mayor {
   }
 }
 
+/*
+ * Agregar desde la rejilla (components/bolsa/AgregarTarjeta.tsx): sin JavaScript no hay bolsa,
+ * así que el «+» no se muestra y la ficha sigue siendo el camino.
+ */
+html:not([data-js]) .agregar-tarjeta {
+  display: none;
+}
+
+/* Con la barra del pedido abajo (BarraPedido), el final de la página no queda tapado. */
+body:has([data-barra-pedido]) {
+  padding-bottom: 5rem;
+}
+
 /* Copia de la foto que vuela a la bolsa (lib/vuelo.ts). */
 .vuelo {
   position: fixed;

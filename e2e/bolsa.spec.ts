@@ -207,3 +207,45 @@ test("la bolsa vacía ofrece por dónde empezar", async ({ page }) => {
     "/mayoristas/pedido-rapido",
   );
 });
+
+test("la rejilla agrega sin abrir la ficha, con tono, y la barra cuenta hacia el mínimo", async ({ page }) => {
+  await page.goto("/ojos/cejas");
+  await page.evaluate(() => localStorage.setItem("yk-modo", "mayor"));
+  await page.reload();
+  const barra = page.getByRole("region", { name: "Tu pedido" });
+
+  // Sin tonos: el «+» suma una unidad y se vuelve «− 1 +».
+  await page.getByRole("button", { name: "Agregar Fijador Cejas Ushas Aqua a la bolsa" }).click();
+  await expect(page.getByRole("spinbutton", { name: "Cantidad de Fijador Cejas Ushas Aqua" })).toHaveValue("1");
+  await page.getByRole("button", { name: "Una más de Fijador Cejas Ushas Aqua" }).click();
+  for (const nombre of ["Voluminizador de Cejas", "Sombra Cejas Osito", "Fijador Tratamiento Cejas"]) {
+    await page.getByRole("button", { name: `Agregar ${nombre} a la bolsa` }).click();
+  }
+
+  // Con tonos: abre el selector y cada tono es su línea.
+  await page.getByRole("button", { name: /^Elegir tono de Lápiz 2 en 1/ }).click();
+  const tonos = page.getByRole("dialog", { name: "Elige el tono" });
+  await tonos.getByRole("button", { name: /Lápiz negro$/ }).click();
+  await expect(tonos.getByRole("spinbutton", { name: /Lápiz negro$/ })).toHaveValue("1");
+  await tonos.getByRole("button", { name: "Listo" }).click();
+  await expect(tonos).toBeHidden();
+  await expect(page.getByRole("button", { name: /^1 en la bolsa\. Cambiar tonos de Lápiz 2 en 1/ })).toBeVisible();
+
+  // 2 × 6.900 + 3.700 + 4.200 + 5.100 + 3.900 = 30.700 por mayor: faltan 119.300.
+  await expect(barra).toContainText("6 unidades · $30.700");
+  await expect(barra).toContainText("Faltan $119.300 para el mínimo");
+  await expect(barra.getByRole("progressbar")).toHaveAttribute("aria-valuenow", "30700");
+  await expect(page.getByRole("link", { name: "Bolsa 6 unidades" })).toBeVisible();
+
+  // Bajar a cero quita la línea y vuelve el «+».
+  await page.getByRole("button", { name: "Agregar Fijador Tratamiento Cejas a la bolsa" }).waitFor({ state: "detached" });
+  await page.getByRole("button", { name: "Una menos de Fijador Tratamiento Cejas" }).click();
+  await expect(page.getByRole("button", { name: "Agregar Fijador Tratamiento Cejas a la bolsa" })).toBeFocused();
+  await page.getByRole("button", { name: "Agregar Marcador 4 Pelos Café a la bolsa" }).click();
+
+  await barra.getByRole("link", { name: "Ver pedido" }).click();
+  await expect(page).toHaveURL(/\/pedido$/);
+  const lineas = lineasBolsa(page);
+  await expect(lineas).toHaveCount(5);
+  await expect(page.getByText("Ref. P036 · Lápiz negro")).toBeVisible();
+});

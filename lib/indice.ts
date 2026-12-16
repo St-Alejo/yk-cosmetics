@@ -42,7 +42,6 @@ export function construirDatosIndice(productos: Producto[], categorias: Categori
   return {
     productos: productos.map((p) => ({
       ...aTarjeta(p),
-      ...(p.variantes?.length ? { variantes: p.variantes } : {}),
       ...(p.descripcion ? { descripcion: p.descripcion } : {}),
       ...(p.promo ? { promo: p.promo } : {}),
     })),

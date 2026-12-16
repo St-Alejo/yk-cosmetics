@@ -7,6 +7,7 @@ import { buscar } from "@/lib/buscar";
 import { enlaceWhatsApp } from "@/lib/contacto";
 import { rutaProducto } from "@/lib/tarjeta";
 import { useIndice } from "@/lib/indice-cliente";
+import { BarraPedido } from "./bolsa/BarraPedido";
 import { Rejilla } from "./TarjetaProducto";
 
 const SUGERENCIAS = [
@@ -113,6 +114,7 @@ export function ResultadosBusqueda() {
           <Sugerencias sobreColor />
         </div>
       )}
+      <BarraPedido />
     </div>
   );
 }

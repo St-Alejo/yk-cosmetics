@@ -21,20 +21,7 @@ export function BarraMinimo({ resumen: r, recompra, alCambiarRecompra }: Props) 
         <span>Precio por mayor desde {formatoCOP(r.minimo)}</span>
         <span className="cifras font-semibold">{formatoCOP(r.subtotalMayor)}</span>
       </p>
-      <div
-        role="progressbar"
-        aria-label="Camino al precio por mayor"
-        aria-valuemin={0}
-        aria-valuemax={r.minimo}
-        aria-valuenow={Math.min(r.subtotalMayor, r.minimo)}
-        aria-valuetext={`${formatoCOP(r.subtotalMayor)} de ${formatoCOP(r.minimo)}`}
-        className="mt-2 h-4 bg-fondo"
-      >
-        <div
-          className={`h-full w-full origin-left transition-[transform,background-color] duration-500 ease-sello ${r.alcanzaMayor ? "bg-beso" : "bg-tinta"}`}
-          style={{ transform: `scaleX(${r.progreso})` }}
-        />
-      </div>
+      <ProgresoMinimo resumen={r} className="mt-2 h-4 bg-fondo" />
       <p aria-live="polite" className="cifras mt-3 text-base">
         {r.alcanzaMayor ? (
           <>
@@ -64,6 +51,38 @@ export function BarraMinimo({ resumen: r, recompra, alCambiarRecompra }: Props) 
           Ya les he comprado antes (mínimo {formatoCOP(MINIMO_RECOMPRA)})
         </label>
       )}
+    </div>
+  );
+}
+
+/**
+ * La barra misma, hacia el mínimo por mayor: la usan la bolsa y la barra fija de la rejilla
+ * (BarraPedido). El color del avance cambia a beso al llegar.
+ */
+export function ProgresoMinimo({
+  resumen: r,
+  className,
+  avance = "bg-tinta",
+}: {
+  resumen: ResumenPedido;
+  className: string;
+  /** Color del avance antes de llegar al mínimo (sobre fondo oscuro va claro). */
+  avance?: string;
+}) {
+  return (
+    <div
+      role="progressbar"
+      aria-label="Camino al precio por mayor"
+      aria-valuemin={0}
+      aria-valuemax={r.minimo}
+      aria-valuenow={Math.min(r.subtotalMayor, r.minimo)}
+      aria-valuetext={`${formatoCOP(r.subtotalMayor)} de ${formatoCOP(r.minimo)}`}
+      className={className}
+    >
+      <div
+        className={`h-full w-full origin-left transition-[transform,background-color] duration-500 ease-sello ${r.alcanzaMayor ? "bg-beso" : avance}`}
+        style={{ transform: `scaleX(${r.progreso})` }}
+      />
     </div>
   );
 }

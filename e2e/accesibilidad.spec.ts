@@ -61,3 +61,16 @@ test("axe sin fallos graves en la bolsa llena y en modo por mayor", async ({ pag
   await expect(page.getByRole("progressbar")).toBeVisible();
   expect(await graves(page)).toEqual([]);
 });
+
+test("axe sin fallos graves con la barra del pedido y el selector de tono abiertos", async ({ page }) => {
+  await page.goto("/ojos/cejas");
+  await page.evaluate(() => localStorage.setItem("yk-modo", "mayor"));
+  await page.reload();
+  await page.getByRole("button", { name: "Agregar Voluminizador de Cejas a la bolsa" }).click();
+  await expect(page.getByRole("region", { name: "Tu pedido" })).toBeVisible();
+  expect(await graves(page)).toEqual([]);
+
+  await page.getByRole("button", { name: /^Elegir tono de Lápiz 2 en 1/ }).click();
+  await expect(page.getByRole("dialog", { name: "Elige el tono" })).toBeVisible();
+  expect(await graves(page)).toEqual([]);
+});

@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { ViewTransition } from "react";
 import { baldosa, nombreFoto, rutaProducto, type Tarjeta } from "@/lib/tarjeta";
+import { AgregarTarjeta } from "./bolsa/AgregarTarjeta";
 import { EnlaceBaldosa } from "./EnlaceBaldosa";
 import { FotoProducto } from "./FotoProducto";
 import { PrecioTarjeta } from "./Precio";
@@ -37,6 +38,7 @@ export function TarjetaProducto({
 }: Props) {
   const foto = (
     <div
+      data-foto
       className={`relative overflow-hidden ${baldosa(t.ref)} ${grande ? "aspect-square md:aspect-auto md:min-h-0 md:flex-1" : "aspect-[4/5]"}`}
     >
       <FotoProducto
@@ -59,19 +61,30 @@ export function TarjetaProducto({
       <PrecioTarjeta t={t} />
     </div>
   );
-  if (!morph) {
-    return (
-      <Link href={rutaProducto(t.slug)} className={clase}>
-        {foto}
-        {texto}
-      </Link>
-    );
-  }
   // La foto de la baldosa tocada se transforma en la primera foto de la ficha (Galeria).
-  return (
+  const enlace = morph ? (
     <EnlaceBaldosa href={rutaProducto(t.slug)} nombre={nombreFoto(t.ref)} foto={foto} className={clase}>
       {texto}
     </EnlaceBaldosa>
+  ) : (
+    <Link href={rutaProducto(t.slug)} className={clase}>
+      {foto}
+      {texto}
+    </Link>
+  );
+  // El «+» va al lado del enlace, no dentro (un botón dentro de un enlace no se puede usar con
+  // el teclado ni con un lector de pantalla), sobre la esquina de abajo de la foto.
+  return (
+    <div data-tarjeta className="relative h-full">
+      {enlace}
+      {/* En la baldosa doble la foto estira hasta el texto: ahí el «+» va arriba. */}
+      <div className={`pointer-events-none absolute inset-x-0 top-0 ${grande ? "aspect-square md:aspect-auto md:h-16" : "aspect-[4/5]"}`}>
+        <AgregarTarjeta
+          t={t}
+          className={`pointer-events-auto absolute right-2 ${grande ? "bottom-2 md:top-2 md:bottom-auto" : "bottom-2"}`}
+        />
+      </div>
+    </div>
   );
 }
 

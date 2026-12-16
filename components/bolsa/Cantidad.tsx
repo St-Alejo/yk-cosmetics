@@ -12,6 +12,8 @@ interface Props {
   /** 0 permite bajar a cero (en la bolsa, quitar); 1 en la ficha. */
   minimo?: 0 | 1;
   compacto?: boolean;
+  /** Color de fondo: sobre una foto va el del papel, no el gris. */
+  fondo?: string;
 }
 
 /**
@@ -19,7 +21,7 @@ interface Props {
  * escribe, un campo vacío o en cero no cambia nada (borrar para reescribir no quita el producto);
  * solo los botones o «Quitar» bajan a cero.
  */
-export function Cantidad({ valor, alCambiar, de, minimo = 1, compacto = false }: Props) {
+export function Cantidad({ valor, alCambiar, de, minimo = 1, compacto = false, fondo = "bg-fondo-hondo" }: Props) {
   const alto = compacto ? "h-11" : "h-14";
   const [borrador, setBorrador] = useState<string | null>(null);
   const fijar = (n: number) => {
@@ -32,7 +34,7 @@ export function Cantidad({ valor, alCambiar, de, minimo = 1, compacto = false }:
     if (texto.trim() !== "" && Number.isFinite(n) && n >= 1) alCambiar(Math.min(CANTIDAD_MAXIMA, n));
   };
   return (
-    <div className={`flex ${alto} shrink-0 items-stretch bg-fondo-hondo`}>
+    <div className={`flex ${alto} shrink-0 items-stretch ${fondo}`}>
       <button
         type="button"
         onClick={() => fijar(valor - 1)}

@@ -5,6 +5,7 @@ import { rutaSeccion } from "@/lib/indice";
 import { INTRO_CATEGORIA, introSubcategoria } from "@/lib/textos";
 import type { Tarjeta } from "@/lib/tarjeta";
 import { Catalogo, VistaCatalogo } from "./Catalogo";
+import { BarraPedido } from "./bolsa/BarraPedido";
 import { Migas } from "./Migas";
 
 interface Props {
@@ -59,6 +60,7 @@ export function VistaSeccion({ categoria, subcategoria, items }: Props) {
           <Catalogo items={items} />
         </Suspense>
       </div>
+      <BarraPedido />
     </div>
   );
 }
