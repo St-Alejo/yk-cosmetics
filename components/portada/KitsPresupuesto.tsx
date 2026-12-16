@@ -67,11 +67,11 @@ export function KitsPresupuesto({ kits }: { kits: KitConFotos[] }) {
                 <p className="mt-1 text-base text-tinta-suave">{k.productos.map((p) => p.nombre).join(", ")}.</p>
                 <p className="cifras mt-2 text-base">
                   <span className="solo-detal">
-                    Suma <strong className="font-semibold">{formatoCOP(k.totalDetal)}</strong>
+                    Suma <strong className="cifra-una font-semibold">{formatoCOP(k.totalDetal)}</strong>
                     {k.sobra > 0 ? `, te sobran ${formatoCOP(k.sobra)}` : ", justo el tope"}.
                   </span>
                   <span className="solo-mayor">
-                    Por mayor <strong className="font-semibold">{formatoCOP(k.totalMayor)}</strong>: ahorras{" "}
+                    Por mayor <strong className="cifra-una font-semibold">{formatoCOP(k.totalMayor)}</strong>: ahorras{" "}
                     {formatoCOP(k.ahorroMayor)} dentro de tu pedido surtido.
                   </span>
                 </p>

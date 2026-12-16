@@ -4,7 +4,7 @@
  * elegidos. Solo servidor.
  */
 import { categorias, productoPorRef, productosDe, productosEnOferta, type Producto } from "./catalogo";
-import { KITS_PRESUPUESTO, SURTIDOS, resolverKit, resolverSurtido } from "./kits";
+import { KITS_PRESUPUESTO, SURTIDOS, SURTIDO_ESCENA, resolverKit, resolverSurtido } from "./kits";
 import { aTarjeta, type Tarjeta } from "./tarjeta";
 
 /** El del centro (índice 3) es el que se ve primero. */
@@ -79,6 +79,23 @@ export function kitsPresupuesto() {
 
 export function surtidos() {
   return SURTIDOS.map((s) => ({ ...resolverSurtido(s, porRefPedido), tarjetas: tarjetas(s.lineas.map((l) => l.ref)) }));
+}
+
+/** El surtido que llena la bolsa en la escena de la franja mayorista: cuatro productos que pasan el mínimo. */
+export function surtidoEscena() {
+  const s = surtidos().find((x) => x.slug === SURTIDO_ESCENA);
+  if (!s) throw new Error(`No existe el surtido ${SURTIDO_ESCENA}`);
+  return {
+    nombre: s.nombre,
+    slug: s.slug,
+    lineas: s.resumen.lineas.map((l, i) => ({
+      ref: l.ref,
+      nombre: l.nombre,
+      cantidad: l.cantidad,
+      subtotal: l.subtotalMayor,
+      foto: s.tarjetas[i]?.foto?.base ?? null,
+    })),
+  };
 }
 
 /** Las 4 referencias con precio rebajado (T001–T004) y la promo por cantidad de C001. */

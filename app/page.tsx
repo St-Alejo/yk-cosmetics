@@ -15,6 +15,7 @@ import {
   REFS_TIRA,
   REF_FRANJA,
   kitsPresupuesto,
+  surtidoEscena,
   marcasPrincipales,
   ofertas,
   tarjetas,
@@ -51,7 +52,7 @@ export default function Inicio() {
       <ZonasPortada zonas={vistas} />
       <FilaProductos titulo="Elegidos de cada zona" items={tarjetas(REFS_ELEGIDOS)} />
       <KitsPresupuesto kits={kitsPresupuesto()} />
-      <FranjaMayorista foto={tarjetas([REF_FRANJA])[0]} />
+      <FranjaMayorista foto={tarjetas([REF_FRANJA])[0]} surtido={surtidoEscena()} />
       <OfertasPortada ofertas={ofertas()} />
       <MarcasPortada marcas={marcasPrincipales(5)} />
       <VisitanosPortada fotos={tarjetas(REFS_TIRA)} />

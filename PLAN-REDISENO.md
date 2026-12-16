@@ -187,6 +187,7 @@ apruebe.
 | R1 · Cimientos | Hecha (16-dic) | JS de primera carga sin cambio (celular `/`: 129 KB br, antes 128); llegan en reposo SplitText 3 KB y Lenis 6 KB (este solo en escritorio). Lighthouse local móvil 99–100 y escritorio 100 en `/`, `/mayoristas`, `/labios` y ficha; CLS 0. Playwright 152 + 4 omitidas (las de escritorio en tableta y celular); inspector 0 FAIL en 7 páginas. |
 | R2 · Transiciones y microinteracciones | Hecha (16-dic) | JS de primera carga 126–130 KB br por ruta (R1: 129 en `/`); las transiciones son de React y del navegador, 0 KB de librerías nuevas. Lighthouse local móvil 99–100 y escritorio 100 en las mismas cuatro páginas; CLS 0. Respuesta al clic (Event Timing, CPU 4× más lenta): cambio de modo 56–128 ms, filtro 56–96 ms, abrir ficha 16–64 ms, agregar 40–64 ms; todo < 200 ms. Playwright 165 + 6 omitidas, 13 de ellas nuevas en `e2e/transiciones.spec.ts`; inspector 0 FAIL en 7 páginas, y `/labios` y `/pedido` 0 FAIL como pantallas (`--app`). |
 | R3 · Labial YK | Hecha (16-dic) | Secuencia de Cycles en lugar de tiempo real (ver «Cambio en R3» en 5.1). 72 fotogramas WebP 1600×900 = 0,46 MB (límite 2,5 MB) y tres pósters de 4–7 KB; en el celular y en Lighthouse móvil no se pide ni un fotograma. JS de primera carga en `/`: 131 KB br (R2: 129–130). Lighthouse local de `/`: móvil 100/100/100/100 (LCP 1,5 s, TBT 40 ms) y escritorio 100 ×4 (LCP 0,4 s); `/mayoristas`, `/labios` y ficha 99–100; CLS 0. Recorrer la escena con la CPU 4× más lenta: 0 tareas largas, cuadros p50 8 ms y p95 37 ms. Playwright 171 + 15 omitidas, 6 nuevas en `e2e/escena.spec.ts`; inspector 0 FAIL a 390/768/1440. |
+| R4 · Portada viva | Hecha (16-dic) | «El pedido se llena» en HTML (0 KB de imágenes nuevas), deriva del arco y beso del pie solo con CSS (líneas de tiempo de scroll), totales de los kits que ruedan una vez. JS de primera carga en `/`: 132 KB br (R3: 131); `/kits` 126. Lighthouse local, mediana de 3 corridas: móvil 99–100 y escritorio 100 en `/`, `/mayoristas`, `/labios`, ficha y `/kits` (los cuatro puntajes 99–100); `/` móvil LCP 1,5 s y TBT 63 ms; CLS 0 en todas. Playwright 183 + 24 omitidas, 12 nuevas (`e2e/pedido.spec.ts` a 0/50/100 %, celular, «reducir movimiento», sin JS y teclado; `e2e/cifras.spec.ts`); `npm test` 56. Inspector de la portada 0 FAIL y 4 WARN (R3: 5). |
 
 Notas de R1:
 
@@ -246,3 +247,32 @@ Notas de R3:
   pantallas seguidas): se defiende porque en cada pantalla cambian el fotograma y la frase activa.
   Los otros cuatro avisos de la portada (tamaños de letra, sin video, el arco que se desliza, bordes
   izquierdos) ya estaban en la URL pública antes de R3.
+
+Notas de R4:
+
+- «El pedido se llena» es HTML, sin descargas: una bolsa YK dibujada (asa, boca, frente ciruela con el
+  beso rosa recortado del logo) a la que caen los cuatro productos del surtido de cuidado facial
+  (`SURTIDO_ESCENA` en `lib/kits.ts`), con sus fotos de estudio recortadas. Cuentas de la misma función
+  de la bolsa: $34.000 + $36.000 + $36.600 + $45.000 = $151.600, que pasa el mínimo con el cuarto
+  producto. Una prueba unitaria avisa si un cambio de precios rompe ese final.
+- Cortes del recorrido: pasos en 0 / 16 / 64 / 82 %; los productos caen entre el 17 y el 63 %. La barra
+  avanza cuando el producto entra en la bolsa (no mientras cae) y el total rueda al llegar, así barra y
+  cifra dicen lo mismo. «Armar mi pedido» llega con el último paso; con el teclado se ve en cuanto recibe
+  el foco.
+- En el celular, la tableta en vertical, «reducir movimiento» y sin JS se ve la composición terminada.
+  Cambio frente a la sección 6: el celular no reparte la barra por pasos; la bolsa llena con su cuenta
+  dice lo mismo en menos alto.
+- La franja quedó como escena + mosaico de baldosas distintas (foto, cifra del mínimo ancha, «sin
+  registrarte» y la barra para probar lado a lado). Con la columna de tres cajas iguales el inspector
+  avisaba `card-rows`.
+- Deriva del arco: solo CSS, en escritorio y con movimiento. Se mueven las fotos con `translate` (la
+  tira dejaría un hueco a la derecha) sobre una línea de tiempo con nombre de la tira. La sección de la
+  portada pasó de `overflow: hidden` a `overflow: clip`: «hidden» la volvía contenedor de scroll y la
+  línea de tiempo quedaba quieta.
+- Beso del pie: crece de 0,8 a 1 mientras entra (`entry 0%` a `entry 100%`), desde su esquina de arriba.
+  Termina en cuanto se ve entero, así en una página corta nunca queda pequeño; desde abajo dejaba una
+  franja vacía antes del pie (`blank-gap`).
+- Cifras que ruedan: los totales de los kits (portada y `/kits`) ruedan una vez al entrar. Las que ya se
+  ven al cargar no se mueven.
+- Los cuatro avisos de `/kits` (letra de 15 px, sin video, hueco en la primera pantalla, fila que se
+  desliza en el celular) son los mismos en la URL pública antes de R4; quedan para R6.

@@ -51,6 +51,9 @@ export const KITS_PRESUPUESTO: KitPresupuesto[] = [
   },
 ];
 
+/** El surtido que llena la bolsa en la escena de la franja mayorista (components/portada/EscenaPedido.tsx). */
+export const SURTIDO_ESCENA = "surtido-cuidado-facial";
+
 export const SURTIDOS: Surtido[] = [
   {
     slug: "surtido-labios",

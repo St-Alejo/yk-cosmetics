@@ -129,7 +129,7 @@ export function ArcoPortada({ items, inicial }: Props) {
   return (
     <section
       aria-labelledby="titulo-portada"
-      className={`relative overflow-hidden transition-colors duration-300 ease-[var(--ease-sello)] ${baldosa(t.ref)}`}
+      className={`relative overflow-clip transition-colors duration-300 ease-[var(--ease-sello)] ${baldosa(t.ref)}`}
     >
       <div className="marco flex flex-col gap-6 pt-8 sm:pt-10 lg:flex-row lg:items-start lg:justify-between">
         <div className="max-w-[36rem] lg:max-w-[52rem]">

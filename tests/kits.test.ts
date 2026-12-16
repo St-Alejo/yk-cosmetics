@@ -1,7 +1,7 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
-import { KITS_PRESUPUESTO, SURTIDOS, resolverKit, resolverSurtido } from "../lib/kits.ts";
+import { KITS_PRESUPUESTO, SURTIDOS, SURTIDO_ESCENA, resolverKit, resolverSurtido } from "../lib/kits.ts";
 import { MINIMO_PRIMERA_COMPRA, precioDetalDesdeMayor } from "../lib/precios.ts";
 import type { ProductoParaPedido } from "../lib/pedido.ts";
 
@@ -52,4 +52,20 @@ test("el surtido de cuidado facial aplica la promo de mascarillas por bloques", 
 
 test("una referencia que no existe hace fallar el kit en vez de sumar mal", () => {
   assert.throws(() => resolverKit({ slug: "x", nombre: "x", tope: 1, idea: "", refs: ["ZZ99"] }, porRef));
+});
+
+test("el surtido de la escena de la portada llena la bolsa: cuatro productos con foto que pasan el mínimo", () => {
+  const s = SURTIDOS.find((x) => x.slug === SURTIDO_ESCENA);
+  assert.ok(s, `no existe ${SURTIDO_ESCENA}`);
+  // La escena tiene cuatro lugares en la bolsa (components/portada/EscenaPedido.tsx).
+  assert.equal(s.lineas.length, 4);
+  const conFoto = new Set(
+    (catalogo as unknown as { ref: string; fotos: { base?: string }[] }[]).filter((p) => p.fotos.some((f) => f.base)).map((p) => p.ref),
+  );
+  for (const l of s.lineas) assert.ok(conFoto.has(l.ref), `${l.ref} sin foto`);
+  const r = resolverSurtido(s, porRef);
+  assert.ok(r.resumen.subtotalMayor >= MINIMO_PRIMERA_COMPRA, `${r.resumen.subtotalMayor} < ${MINIMO_PRIMERA_COMPRA}`);
+  // Sin el último producto todavía falta: la barra se llena con el cuarto.
+  const sinUltimo = r.resumen.lineas.slice(0, -1).reduce((t, l) => t + l.subtotalMayor, 0);
+  assert.ok(sinUltimo < MINIMO_PRIMERA_COMPRA);
 });

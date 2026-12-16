@@ -117,8 +117,12 @@ export default function PaginaKits() {
                           <th scope="row" className="pt-3 pr-4 pl-2 text-left">
                             Suma
                           </th>
-                          <td className="pt-3 pr-4 text-right">{formatoCOP(k.totalDetal)}</td>
-                          <td className="pt-3 pr-2 text-right">{formatoCOP(k.totalMayor)}</td>
+                          <td className="pt-3 pr-4 text-right">
+                            <span className="cifra-una">{formatoCOP(k.totalDetal)}</span>
+                          </td>
+                          <td className="pt-3 pr-2 text-right">
+                            <span className="cifra-una">{formatoCOP(k.totalMayor)}</span>
+                          </td>
                         </tr>
                       </tfoot>
                     </table>
@@ -208,8 +212,12 @@ export default function PaginaKits() {
                             Total
                           </th>
                           <td className="pt-3 pr-4 text-right">{r.unidades}</td>
-                          <td className="pt-3 pr-4 text-right">{formatoCOP(r.subtotalMayor)}</td>
-                          <td className="pt-3 pr-2 text-right">{formatoCOP(r.subtotalDetal)}</td>
+                          <td className="pt-3 pr-4 text-right">
+                            <span className="cifra-una">{formatoCOP(r.subtotalMayor)}</span>
+                          </td>
+                          <td className="pt-3 pr-2 text-right">
+                            <span className="cifra-una">{formatoCOP(r.subtotalDetal)}</span>
+                          </td>
                         </tr>
                       </tfoot>
                     </table>

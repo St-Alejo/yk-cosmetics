@@ -637,6 +637,184 @@ html[data-modo="mayor"] .segmento-mayor {
   opacity: 1;
 }
 
+/*
+ * Escena «El pedido se llena» (components/portada/EscenaPedido.tsx). Por defecto, la composición
+ * terminada. Con [data-viva], escenario fijo; cada producto cae según --caida (0 arriba, fuera del
+ * cuadro; 1 dentro de la bolsa), que escribe el componente.
+ */
+.pedido-escenario {
+  padding-block: clamp(4.5rem, 9vw, 8rem);
+}
+.pedido-rejilla {
+  display: grid;
+  align-items: center;
+  gap: 3.5rem;
+}
+@media (min-width: 768px) {
+  .pedido-rejilla {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: 2.5rem;
+  }
+}
+.pedido-pasos {
+  margin-top: 2rem;
+  display: grid;
+  max-width: 34ch;
+  gap: 1rem;
+  font-size: clamp(1.125rem, 1.6vw, 1.375rem);
+  line-height: 1.4;
+}
+.pedido-accion {
+  margin-top: 2.5rem;
+  transition:
+    opacity 400ms var(--ease-salida),
+    translate 400ms var(--ease-salida),
+    scale 200ms var(--ease-salida),
+    background-color 200ms var(--ease-salida);
+}
+.pedido-figura {
+  justify-self: center;
+  width: min(100%, 28rem);
+}
+/* La bolsa YK, dibujada: asa, el fondo que se ve por la boca, los productos y el frente con el beso. */
+.pedido-bolsa {
+  position: relative;
+  aspect-ratio: 1 / 1.05;
+}
+.pedido-asa {
+  position: absolute;
+  inset: 0 0 auto;
+  width: 100%;
+  height: 30%;
+  fill: none;
+  stroke: var(--color-tinta);
+  stroke-width: 9px;
+  vector-effect: non-scaling-stroke;
+}
+.pedido-adentro {
+  position: absolute;
+  inset: 24% 3% 0;
+  background: color-mix(in oklab, var(--color-tinta) 70%, black);
+}
+.pedido-producto {
+  position: absolute;
+  bottom: 45%;
+  left: var(--x);
+  width: 38%;
+  height: auto;
+  rotate: calc(var(--giro) * var(--caida, 1));
+  translate: 0 calc((1 - var(--caida, 1)) * -85svh);
+  opacity: min(1, calc(var(--caida, 1) * 5));
+}
+.pedido-frente {
+  position: absolute;
+  inset: 30% 0 0;
+  display: grid;
+  place-items: center;
+  background: var(--color-tinta);
+}
+.pedido-frente > .forma-beso {
+  width: 56%;
+  aspect-ratio: 1990 / 1690;
+}
+.pedido-cuenta {
+  margin-top: 1.5rem;
+}
+.pedido-linea {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  padding-block: 0.2rem;
+}
+.pedido-lleno {
+  transition: background-color 300ms var(--ease-salida);
+}
+
+.pedido[data-viva] .pedido-pista {
+  height: 300svh;
+}
+.pedido[data-viva] .pedido-escenario {
+  position: sticky;
+  top: 0;
+  display: flex;
+  height: 100svh;
+  align-items: center;
+  overflow: clip;
+  padding-block: 0;
+}
+.pedido[data-viva] .pedido-rejilla {
+  width: 100%;
+}
+.pedido[data-viva] .pedido-figura {
+  width: min(100%, 28rem, 50svh);
+}
+.pedido[data-viva] .pedido-pasos > li {
+  color: var(--color-tinta-suave);
+  transition: color 300ms var(--ease-salida);
+}
+.pedido[data-viva] .pedido-pasos > li[data-activo] {
+  color: var(--color-tinta);
+}
+.pedido[data-viva] .pedido-linea {
+  opacity: 0;
+  transition: opacity 250ms var(--ease-salida);
+}
+.pedido[data-viva] .pedido-linea[data-llego] {
+  opacity: 1;
+}
+/* El botón llega con el último paso; con el teclado se ve en cuanto recibe el foco. */
+.pedido[data-viva]:not([data-final]) .pedido-accion:not(:focus-visible) {
+  opacity: 0;
+  translate: 0 0.75rem;
+}
+
+/*
+ * Movimiento ligado al scroll de la página, sin JS (donde el navegador no lo tiene, todo queda
+ * quieto): el arco de la portada deriva al salir y el beso del pie crece al entrar.
+ */
+@media (prefers-reduced-motion: no-preference) {
+  @supports (animation-timeline: view()) {
+    /* Las fotos (no la tira, que dejaría un hueco a la derecha) se corren con `translate`, que
+       no pisa el `transform` del arco; la línea de tiempo es la de la tira en la página. */
+    @media (min-width: 1024px) {
+      .arco {
+        view-timeline: --arco block;
+      }
+      .arco > li {
+        animation:
+          arco-escritorio linear both,
+          arco-deriva linear both;
+        animation-timeline: view(inline), --arco;
+        animation-range: normal, exit 0% exit 100%;
+      }
+    }
+    .pie-beso {
+      /* Crece desde la esquina de arriba: el espacio que deja mientras entra queda en su fila,
+         junto al texto, y no como una franja vacía antes del pie. */
+      transform-origin: 0% 0%;
+      animation: pie-beso linear both;
+      animation-timeline: view(block);
+      animation-range: entry 0% entry 100%;
+    }
+  }
+}
+@keyframes arco-deriva {
+  to {
+    translate: -9vw 0;
+  }
+}
+@keyframes pie-beso {
+  from {
+    scale: 0.8;
+  }
+}
+
+/* Cifra que rueda una sola vez, la primera vez que se ve (components/CifrasQueRuedan.tsx). */
+.cifra-una[data-rueda] {
+  display: inline-block;
+  animation: cifra-rueda 600ms var(--ease-expo) both;
+}
+
 /* Copia de la foto que vuela a la bolsa (lib/vuelo.ts). */
 .vuelo {
   position: fixed;
