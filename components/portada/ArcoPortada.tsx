@@ -139,7 +139,8 @@ export function ArcoPortada({ items, inicial }: Props) {
           >
             <TitularLineas partes={["Maquillaje en Pasto,", "al detal y por mayor"]} />
           </h1>
-          <p className="mt-4 max-w-[38ch] text-[1.0625rem] sm:mt-5">
+          {/* Medida en rem, no en ch: el ch cambia con la fuente y el párrafo perdía una línea al llegar Figtree (CLS). */}
+          <p className="mt-4 max-w-[26rem] text-[1.0625rem] sm:mt-5">
             653 referencias de maquillaje, cuidado facial, brochas y accesorios. Lleva una sola pieza o surte tu
             negocio desde {formatoCOP(150_000)}, y haz tu pedido por WhatsApp.
           </p>
