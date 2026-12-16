@@ -1,0 +1,472 @@
+{
+  "_leeme": "Correcciones a mano sobre data/catalogo-pdf.json. Las aplica scripts/enriquecer.py. Campos: nombre, categoria, subcategoria, marca, descripcion, variantes, incluye, promo, notasFuera (true = las notas del PDF no son de este producto).",
+  "S024": {
+    "incluye": [
+      "Paleta de sombras tonos tierra",
+      "Paleta de sombras tonos fríos",
+      "Paleta de rubor e iluminador"
+    ],
+    "descripcion": "Paleta 4 en 1."
+  },
+  "S025": {
+    "incluye": [
+      "Espejo",
+      "Paleta de sombras",
+      "Paleta de contorno"
+    ],
+    "descripcion": "Sombra 2 en 1."
+  },
+  "S034": {
+    "incluye": [
+      "Paleta de sombras",
+      "Paleta de iluminador",
+      "Labial matte",
+      "Delineador",
+      "2 delineadores glitter"
+    ],
+    "descripcion": "Caja de lujo Kevin & Coco."
+  },
+  "S041": {
+    "variantes": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "descripcion": ""
+  },
+  "S042": {
+    "incluye": [
+      "Paleta de sombras",
+      "2 rubores cremosos",
+      "Iluminadores",
+      "1 tono de contorno en crema",
+      "1 tono de corrector en crema"
+    ],
+    "descripcion": ""
+  },
+  "S054": {
+    "nombre": "Sombra Kevin & Coco Amarilla Grande"
+  },
+  "P020": {
+    "incluye": [
+      "Delineador negro",
+      "Marcador 4 pelos café"
+    ],
+    "descripcion": ""
+  },
+  "P023": {
+    "descripcion": ""
+  },
+  "P035": {
+    "nombre": "Kit Warda 3 en 1",
+    "subcategoria": "pestaninas",
+    "incluye": [
+      "Pestañina",
+      "Delineador punta pincel",
+      "Lápiz negro"
+    ],
+    "descripcion": ""
+  },
+  "P036": {
+    "variantes": [
+      "Lápiz café",
+      "Lápiz negro"
+    ],
+    "descripcion": "Delineador negro y lápiz de cejas en una sola pieza.",
+    "nombre": "Lápiz 2 en 1 Delineador y Lápiz de Cejas"
+  },
+  "P044": {
+    "variantes": [
+      "Cepillo volumen",
+      "Cepillo rizo"
+    ],
+    "descripcion": ""
+  },
+  "P052": {
+    "variantes": [
+      "Negro",
+      "Transparente"
+    ],
+    "descripcion": ""
+  },
+  "P063": {
+    "subcategoria": "sombras-y-pigmentos"
+  },
+  "P078": {
+    "incluye": [
+      "Delineador plumón negro",
+      "Delineador plumón blanco",
+      "Delineador plumón plateado"
+    ],
+    "descripcion": ""
+  },
+  "L016": {
+    "variantes": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12"
+    ],
+    "descripcion": ""
+  },
+  "L030": {
+    "subcategoria": "labiales"
+  },
+  "L071": {
+    "marca": "Kevin & Coco",
+    "descripcion": ""
+  },
+  "R040": {
+    "variantes": [
+      "Verde",
+      "Rosado",
+      "Blanco",
+      "3 tonos tradicionales"
+    ],
+    "descripcion": ""
+  },
+  "R054": {
+    "subcategoria": "rubores"
+  },
+  "R065": {
+    "variantes": [
+      "#1",
+      "#2",
+      "#3"
+    ],
+    "descripcion": "Viene con espejo y aplicador."
+  },
+  "R066": {
+    "descripcion": "Viene con espejo y aplicador."
+  },
+  "R072": {
+    "variantes": [
+      "#1",
+      "#2",
+      "#3",
+      "#4"
+    ],
+    "descripcion": "Sirve como iluminador o como rubor."
+  },
+  "C001": {
+    "nombre": "Mascarillas Surtidas",
+    "variantes": [
+      "#1 Vitamina C",
+      "#2 Ácido Hialurónico",
+      "#3 Ácido Hialurónico",
+      "#4 Arándanos",
+      "#5 Diamante y Colágeno",
+      "#6 Arroz"
+    ],
+    "promo": {
+      "unidades": 10,
+      "precio": 17000,
+      "texto": "Lleva 10 surtidas por $17.000"
+    },
+    "descripcion": ""
+  },
+  "C008": {
+    "descripcion": "Humecta tu piel dejándola suave y radiante. Vienen con motivos, son súper divertidas."
+  },
+  "C009": {
+    "notasFuera": true
+  },
+  "C025": {
+    "variantes": [
+      "#1 Colágeno Bioaqua",
+      "#2 Pepino",
+      "#3 Rosas",
+      "#4 Colágeno 24K",
+      "#5 Arroz Bioaqua"
+    ],
+    "descripcion": ""
+  },
+  "C029": {
+    "nombre": "Suero Nicotinamida Bioaqua"
+  },
+  "C110": {
+    "nombre": "Suero Vitamina C"
+  },
+  "C113": {
+    "variantes": [
+      "Colágeno",
+      "Vitamina C",
+      "Rosas",
+      "Aloe Vera"
+    ],
+    "descripcion": "Con color, tono universal."
+  },
+  "C114": {
+    "descripcion": "Sin color."
+  },
+  "C119": {
+    "descripcion": "Con ácido hialurónico, sin color."
+  },
+  "C141": {
+    "descripcion": ""
+  },
+  "C145": {
+    "descripcion": ""
+  },
+  "B009": {
+    "descripcion": "Precio por 2 brochas dobles."
+  },
+  "B018": {
+    "variantes": [
+      "Rosada",
+      "Negra"
+    ],
+    "descripcion": ""
+  },
+  "B024": {
+    "variantes": [
+      "Blanca",
+      "Negra",
+      "Bronce"
+    ],
+    "descripcion": ""
+  },
+  "B031": {
+    "variantes": [
+      "Negra",
+      "Azul rey",
+      "Rosada"
+    ],
+    "descripcion": ""
+  },
+  "B034": {
+    "incluye": [
+      "5 brochas",
+      "1 rizador",
+      "Borla de terciopelo en forma de corazón"
+    ],
+    "descripcion": ""
+  },
+  "B043": {
+    "subcategoria": "sets-de-brochas"
+  },
+  "A015": {
+    "incluye": [
+      "Rizador",
+      "Protector de pestañas"
+    ],
+    "descripcion": ""
+  },
+  "A021": {
+    "variantes": [
+      "Negro",
+      "Azul",
+      "Rosado"
+    ],
+    "descripcion": ""
+  },
+  "A042": {
+    "descripcion": "Aplicador de polvos sueltos."
+  },
+  "A065": {
+    "variantes": [
+      "Rosa",
+      "Lila",
+      "Azul turquesa",
+      "Blanco"
+    ],
+    "descripcion": "Medidas: 22 × 18 × 8 cm."
+  },
+  "A093": {
+    "variantes": [
+      "A",
+      "B",
+      "C"
+    ],
+    "descripcion": ""
+  },
+  "A097": {
+    "descripcion": "Medidas: 40 × 28 × 13 cm."
+  },
+  "A098": {
+    "descripcion": "Compartimientos ajustables y ranuras para pinceles. Interior impermeable, a prueba de golpes y de derrames. Medidas: 25 × 23 × 9 cm."
+  },
+  "A102": {
+    "descripcion": "Trío de termos motivacionales y personalizables. Incluye stickers y pines decorativos. Color morado.",
+    "incluye": null
+  },
+  "N005": {
+    "descripcion": "Kit en 5 aromas dulces y frescos. Con un delicioso olor a chicle que hace del baño un momento divertido.",
+    "incluye": [
+      "Splash",
+      "Crema con destellos de 140 ml"
+    ]
+  },
+  "N006": {
+    "variantes": [
+      "Matte: flores",
+      "Metalizados: estrellas"
+    ],
+    "descripcion": "Piojitos por 50 unidades."
+  },
+  "N007": {
+    "variantes": [
+      "Azul turquesa",
+      "Fucsia",
+      "Rosado"
+    ],
+    "descripcion": "Medidas: 24 × 31 × 12 cm."
+  },
+  "N008": {
+    "variantes": [
+      "Azul turquesa",
+      "Fucsia",
+      "Rosado"
+    ],
+    "descripcion": "Medidas: 19 × 22 × 9 cm."
+  },
+  "N009": {
+    "variantes": [
+      "Plateado",
+      "Fucsia",
+      "Rosado"
+    ],
+    "descripcion": "Medidas: 19 × 22 × 9 cm."
+  },
+  "T001": {
+    "categoria": "labios",
+    "subcategoria": "labiales"
+  },
+  "T002": {
+    "categoria": "cuidado-facial",
+    "subcategoria": "cuerpo-y-manos"
+  },
+  "T003": {
+    "categoria": "rostro",
+    "subcategoria": "primers"
+  },
+  "T004": {
+    "categoria": "labios",
+    "subcategoria": "tintas",
+    "notasFuera": true
+  },
+  "C012": {
+    "nombre": "Mascarilla Velo Vitamina C y E"
+  },
+  "C037": {
+    "subcategoria": "sueros"
+  },
+  "C088": {
+    "nombre": "Contorno de Ojos Rose Hyaluronic Bioaqua",
+    "subcategoria": "contorno-de-ojos"
+  },
+  "R017": {
+    "subcategoria": "correctores"
+  },
+  "A069": {
+    "subcategoria": "otros"
+  },
+  "P086": {
+    "nombre": "Lápiz de Ojos Negro o Café",
+    "variantes": [
+      "Negro",
+      "Café"
+    ]
+  },
+  "C164": {
+    "nombre": "Kit Antiarrugas Bioaqua x 5 productos"
+  },
+  "C165": {
+    "nombre": "Kit Antiedad Bioaqua x 5 productos"
+  },
+  "C138": {
+    "nombre": "Serum Bioaqua x 3"
+  },
+  "C147": {
+    "incluye": [
+      "Crema hidratante",
+      "Suero",
+      "Contorno de ojos",
+      "Jabón facial",
+      "Mascarilla velo"
+    ],
+    "descripcion": "El extracto de arroz es un ingrediente excelente si deseas igualar el tono de tu piel y atenuar manchitas y cicatrices; al mismo tiempo hidrata y cuida tu piel."
+  },
+  "C148": {
+    "incluye": [
+      "Crema hidratante",
+      "Suero",
+      "Contorno de ojos"
+    ],
+    "descripcion": "Hidrata la piel y unifica el color, limpia a profundidad, reduce poros y mejora la apariencia de la piel. Con propiedades antiarrugas."
+  },
+  "C149": {
+    "incluye": [
+      "Jabón facial",
+      "Gel hidratante",
+      "Crema hidratante",
+      "Contorno de ojeras"
+    ]
+  },
+  "C153": {
+    "incluye": [
+      "Crema",
+      "Jabón facial",
+      "Suero",
+      "Contorno de ojeras",
+      "Bruma",
+      "Mascarilla velo"
+    ],
+    "descripcion": "La vitamina C es indispensable en tu rutina de belleza: prepara la piel para un maquillaje más luminoso, disminuye las líneas de expresión, aumenta la producción de colágeno, ayuda a cicatrizar las marcas del acné, protege del daño solar y unifica el tono."
+  },
+  "C155": {
+    "incluye": [
+      "Suero",
+      "Contorno de ojos",
+      "Crema",
+      "Jabón facial"
+    ],
+    "descripcion": "Con niacinamida de aguacate y vitaminas A y E. Hidrata y repara, mantiene la elasticidad de la piel, ayuda con el enrojecimiento y da luminosidad."
+  },
+  "C161": {
+    "incluye": [
+      "Jabón",
+      "Despigmentante",
+      "Bloqueador",
+      "Hidratante facial"
+    ],
+    "descripcion": "Jabón de limpieza profunda de uso nocturno; despigmentante líquido de aplicación nocturna para manchas en rostro, axilas, entrepierna y codos; bloqueador apto para pieles sensibles, grasas y con acné, e hidratante facial de pH neutro e hipoalergénico."
+  },
+  "C162": {
+    "incluye": [
+      "Jabón",
+      "Suero",
+      "Crema",
+      "Mascarilla velo"
+    ],
+    "descripcion": "Suero, crema, jabón y mascarilla pensados para combatir el acné y prevenir nuevos brotes."
+  },
+  "C163": {
+    "incluye": [
+      "Tónico",
+      "Emulsión",
+      "Suero",
+      "Crema",
+      "Jabón",
+      "Contorno de ojeras"
+    ]
+  },
+  "C026": {
+    "descripcion": "Primer: ayuda a minimizar los poros y prepara la piel para el maquillaje. Suero: hidrata la piel."
+  },
+  "C126": {
+    "descripcion": "Sin alcohol y sin parabenos. Contiene vitamina E, aloe vera, manzanilla y colágeno."
+  },
+  "B038": {
+    "incluye": null
+  }
+}

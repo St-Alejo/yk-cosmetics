@@ -1,0 +1,283 @@
+[
+ {
+  "slug": "sombras",
+  "nombre": "Sombras",
+  "productos": 60,
+  "subcategorias": [
+   {
+    "slug": "paletas",
+    "nombre": "Paletas de sombras",
+    "productos": 30
+   },
+   {
+    "slug": "glitter",
+    "nombre": "Glitter y sombras líquidas",
+    "productos": 2
+   },
+   {
+    "slug": "sombras",
+    "nombre": "Sombras",
+    "productos": 28
+   }
+  ]
+ },
+ {
+  "slug": "ojos",
+  "nombre": "Ojos",
+  "productos": 97,
+  "subcategorias": [
+   {
+    "slug": "cejas",
+    "nombre": "Cejas",
+    "productos": 22
+   },
+   {
+    "slug": "pestanas-postizas",
+    "nombre": "Pestañas postizas",
+    "productos": 12
+   },
+   {
+    "slug": "pestaninas",
+    "nombre": "Pestañinas",
+    "productos": 22
+   },
+   {
+    "slug": "delineadores",
+    "nombre": "Delineadores",
+    "productos": 30
+   },
+   {
+    "slug": "lapices",
+    "nombre": "Lápices de ojos",
+    "productos": 7
+   },
+   {
+    "slug": "sombras-y-pigmentos",
+    "nombre": "Primers y pigmentos",
+    "productos": 4
+   }
+  ]
+ },
+ {
+  "slug": "labios",
+  "nombre": "Labios",
+  "productos": 84,
+  "subcategorias": [
+   {
+    "slug": "tintas",
+    "nombre": "Tintas",
+    "productos": 14
+   },
+   {
+    "slug": "voluminizadores",
+    "nombre": "Voluminizadores",
+    "productos": 4
+   },
+   {
+    "slug": "balsamos",
+    "nombre": "Bálsamos e hidratantes",
+    "productos": 15
+   },
+   {
+    "slug": "brillos",
+    "nombre": "Brillos y gloss",
+    "productos": 20
+   },
+   {
+    "slug": "labiales",
+    "nombre": "Labiales",
+    "productos": 31
+   }
+  ]
+ },
+ {
+  "slug": "rostro",
+  "nombre": "Rostro",
+  "productos": 74,
+  "subcategorias": [
+   {
+    "slug": "contorno",
+    "nombre": "Contorno y bronzer",
+    "productos": 6
+   },
+   {
+    "slug": "iluminadores",
+    "nombre": "Iluminadores",
+    "productos": 13
+   },
+   {
+    "slug": "rubores",
+    "nombre": "Rubores",
+    "productos": 13
+   },
+   {
+    "slug": "correctores",
+    "nombre": "Correctores",
+    "productos": 14
+   },
+   {
+    "slug": "bases",
+    "nombre": "Bases",
+    "productos": 12
+   },
+   {
+    "slug": "primers",
+    "nombre": "Primers",
+    "productos": 6
+   },
+   {
+    "slug": "polvos",
+    "nombre": "Polvos",
+    "productos": 10
+   }
+  ]
+ },
+ {
+  "slug": "cuidado-facial",
+  "nombre": "Cuidado facial",
+  "productos": 166,
+  "subcategorias": [
+   {
+    "slug": "kits-de-cuidado",
+    "nombre": "Kits de cuidado facial",
+    "productos": 20
+   },
+   {
+    "slug": "protector-solar",
+    "nombre": "Protector solar",
+    "productos": 11
+   },
+   {
+    "slug": "contorno-de-ojos",
+    "nombre": "Contorno de ojos",
+    "productos": 11
+   },
+   {
+    "slug": "mascarillas",
+    "nombre": "Mascarillas y parches",
+    "productos": 24
+   },
+   {
+    "slug": "limpieza",
+    "nombre": "Limpieza y desmaquillantes",
+    "productos": 25
+   },
+   {
+    "slug": "exfoliantes",
+    "nombre": "Exfoliantes",
+    "productos": 4
+   },
+   {
+    "slug": "cuerpo-y-manos",
+    "nombre": "Cuerpo y manos",
+    "productos": 10
+   },
+   {
+    "slug": "tonicos-y-brumas",
+    "nombre": "Tónicos, aguas y brumas",
+    "productos": 9
+   },
+   {
+    "slug": "fijadores",
+    "nombre": "Fijadores de maquillaje",
+    "productos": 3
+   },
+   {
+    "slug": "cremas",
+    "nombre": "Cremas",
+    "productos": 20
+   },
+   {
+    "slug": "sueros",
+    "nombre": "Sueros y séricos",
+    "productos": 29
+   }
+  ]
+ },
+ {
+  "slug": "brochas",
+  "nombre": "Brochas",
+  "productos": 44,
+  "subcategorias": [
+   {
+    "slug": "limpieza-y-organizadores",
+    "nombre": "Limpieza y organizadores",
+    "productos": 3
+   },
+   {
+    "slug": "brochas-sueltas",
+    "nombre": "Brochas sueltas",
+    "productos": 8
+   },
+   {
+    "slug": "sets-de-brochas",
+    "nombre": "Sets de brochas",
+    "productos": 33
+   }
+  ]
+ },
+ {
+  "slug": "accesorios",
+  "nombre": "Accesorios",
+  "productos": 116,
+  "subcategorias": [
+   {
+    "slug": "pestanas-y-rizadores",
+    "nombre": "Rizadores",
+    "productos": 8
+   },
+   {
+    "slug": "unas",
+    "nombre": "Uñas",
+    "productos": 8
+   },
+   {
+    "slug": "esponjas-y-borlas",
+    "nombre": "Esponjas y borlas",
+    "productos": 21
+   },
+   {
+    "slug": "cosmetiqueras",
+    "nombre": "Cosmetiqueras y organizadores",
+    "productos": 18
+   },
+   {
+    "slug": "espejos",
+    "nombre": "Espejos",
+    "productos": 7
+   },
+   {
+    "slug": "bisuteria",
+    "nombre": "Bisutería y gemas",
+    "productos": 10
+   },
+   {
+    "slug": "herramientas-faciales",
+    "nombre": "Herramientas faciales",
+    "productos": 19
+   },
+   {
+    "slug": "cabello",
+    "nombre": "Cabello",
+    "productos": 21
+   },
+   {
+    "slug": "otros",
+    "nombre": "Termos y pijamas",
+    "productos": 4
+   }
+  ]
+ },
+ {
+  "slug": "ninas",
+  "nombre": "Niñas",
+  "productos": 12,
+  "subcategorias": [
+   {
+    "slug": "ninas",
+    "nombre": "Niñas",
+    "productos": 12
+   }
+  ]
+ }
+]

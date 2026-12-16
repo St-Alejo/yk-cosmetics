@@ -1,4 +1,4 @@
-"""Extrae el catalogo PDF de YK Cosmetics a data/productos.json y public/productos/*.webp.
+"""Extrae el catalogo PDF de YK Cosmetics a data/catalogo-pdf.json y research/fotos-pdf/*.webp.
 
 Uso: python scripts/extraer_catalogo.py [--sin-fotos]
 No copia datos bancarios ni personales: solo lee las paginas de producto.
@@ -9,7 +9,7 @@ from PIL import Image
 
 RAIZ = Path(__file__).resolve().parent.parent
 PDF = RAIZ / "research/fuentes/catalogo-abril.pdf"
-SALIDA = RAIZ / "public/productos"
+SALIDA = RAIZ / "research/fotos-pdf"  # crudas; las tratadas las escribe scripts/tratar_fotos.py
 CATEGORIAS = {
     "S": ("sombras", "Sombras"), "P": ("ojos", "Ojos"), "L": ("labios", "Labios"),
     "R": ("rostro", "Rostro"), "C": ("cuidado-facial", "Cuidado facial"),
@@ -187,7 +187,7 @@ def main():
                 nom = f"{e['ref'].lower()}-{len(p['fotos']) + 1}.webp"
                 if xref is None:
                     dudas.append(f"{e['ref']} p{n}: foto {nom} recortada de la pagina (revisar encuadre)")
-                    f = {"archivo": f"/productos/{nom}"}
+                    f = {"origen": nom}
                     if fotos:
                         pix = pag.get_pixmap(clip=rect, dpi=130)
                         img = Image.open(io.BytesIO(pix.tobytes("png"))).convert("RGB")
@@ -197,7 +197,7 @@ def main():
                     continue
                 if abs(tr[1]) > 1e-3 or abs(tr[2]) > 1e-3 or tr[0] < 0 or tr[3] < 0:
                     dudas.append(f"{e['ref']} p{n}: foto {nom} con giro/espejo {tuple(round(x, 2) for x in tr)}")
-                f = {"archivo": f"/productos/{nom}"}
+                f = {"origen": nom}
                 if fotos:
                     f["ancho"], f["alto"] = guardar(doc, xref, SALIDA / nom, tr)
                 p["fotos"].append(f)
@@ -215,7 +215,7 @@ def main():
                 dudas.append(f"{letra}: numeros sin usar hasta {ns[-1]:03d}: {faltan}")
     productos.sort(key=lambda p: (list(CATEGORIAS).index(p["ref"][0]), p["ref"], p["pagina"]))
     (RAIZ / "data").mkdir(exist_ok=True)
-    (RAIZ / "data/productos.json").write_text(json.dumps(productos, ensure_ascii=False, indent=1), encoding="utf-8")
+    (RAIZ / "data/catalogo-pdf.json").write_text(json.dumps(productos, ensure_ascii=False, indent=1), encoding="utf-8")
     (RAIZ / "data/extraccion-dudas.txt").write_text("\n".join(dudas), encoding="utf-8")
     por_cat = collections.Counter(p["categoriaNombre"] for p in productos)
     print("total", len(productos), dict(por_cat))
