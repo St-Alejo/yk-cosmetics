@@ -1,0 +1,69 @@
+"use client";
+
+import { useRef, useState } from "react";
+import { baldosa, type Tarjeta } from "@/lib/tarjeta";
+import { FotoProducto } from "./FotoProducto";
+
+type Foto = NonNullable<Tarjeta["foto"]>;
+
+/**
+ * Galería de la ficha: una tira que se desliza con el dedo (con imán en cada foto) y
+ * miniaturas que la mueven. Sin flechas ni puntos.
+ */
+export function Galeria({ fotos, nombre, codigo }: { fotos: Foto[]; nombre: string; codigo: string }) {
+  const tira = useRef<HTMLDivElement>(null);
+  const [actual, setActual] = useState(0);
+  const color = baldosa(codigo);
+
+  const irA = (i: number) => {
+    const el = tira.current;
+    if (!el) return;
+    const quieto = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    el.scrollTo({ left: i * el.clientWidth, behavior: quieto ? "auto" : "smooth" });
+  };
+
+  return (
+    <div>
+      <div
+        ref={tira}
+        onScroll={(e) => {
+          const el = e.currentTarget;
+          const i = Math.round(el.scrollLeft / el.clientWidth);
+          if (i !== actual) setActual(i);
+        }}
+        tabIndex={fotos.length > 1 ? 0 : -1}
+        role="region"
+        aria-label={fotos.length > 1 ? `Fotos de ${nombre}, ${fotos.length} en total` : `Foto de ${nombre}`}
+        className="flex snap-x snap-mandatory overflow-x-auto overscroll-x-contain [scrollbar-width:none]"
+      >
+        {fotos.map((f, i) => (
+          <div key={f.base} className={`relative aspect-[4/5] w-full shrink-0 snap-center ${color}`}>
+            <FotoProducto
+              foto={f}
+              alt={fotos.length > 1 ? `${nombre}, foto ${i + 1} de ${fotos.length}` : nombre}
+              sizes="(min-width: 1024px) 45vw, 100vw"
+              prioridad={i === 0}
+            />
+          </div>
+        ))}
+      </div>
+      {fotos.length > 1 && (
+        <ul className="mt-3 flex flex-wrap gap-2">
+          {fotos.map((f, i) => (
+            <li key={f.base}>
+              <button
+                type="button"
+                onClick={() => irA(i)}
+                aria-label={`Ver la foto ${i + 1}`}
+                aria-current={i === actual ? "true" : undefined}
+                className={`relative block aspect-[4/5] w-16 transition-[outline-color] sm:w-20 ${color} ${i === actual ? "outline-3 outline-offset-2 outline-tinta" : "outline-3 outline-offset-2 outline-transparent hover:outline-etiqueta"}`}
+              >
+                <FotoProducto foto={f} alt="" sizes="80px" />
+              </button>
+            </li>
+          ))}
+        </ul>
+      )}
+    </div>
+  );
+}
