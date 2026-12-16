@@ -1,46 +1,45 @@
-import Link from "next/link";
-import { categorias, productos } from "@/lib/catalogo";
-import { MINIMO_PRIMERA_COMPRA, MINIMO_RECOMPRA, formatoCOP } from "@/lib/precios";
+import { FilaProductos } from "@/components/FilaProductos";
+import { ArcoPortada } from "@/components/portada/ArcoPortada";
+import { FranjaMayorista } from "@/components/portada/FranjaMayorista";
+import { KitsPresupuesto } from "@/components/portada/KitsPresupuesto";
+import { MarcasPortada } from "@/components/portada/MarcasPortada";
+import { OfertasPortada } from "@/components/portada/OfertasPortada";
+import { VisitanosPortada } from "@/components/portada/VisitanosPortada";
+import { ZonasPortada } from "@/components/portada/ZonasPortada";
+import {
+  REFS_ARCO,
+  REFS_ELEGIDOS,
+  REFS_TIRA,
+  REF_FRANJA,
+  kitsPresupuesto,
+  marcasPrincipales,
+  ofertas,
+  tarjetas,
+  zonas,
+} from "@/lib/portada";
 
-// Portada provisional de la fase 1: comprueba tokens, tipografías, logo y datos.
-// La portada definitiva se construye en la fase 3 (PLAN, sección 3.1).
-
-const baldosas = ["bg-rosa", "bg-lila", "bg-menta", "bg-cielo", "bg-crema"];
-
+/* Portada (PLAN §3.1): de arriba abajo, qué es y qué hacer, las zonas, los elegidos, los kits
+   por presupuesto, la compra por mayor, las ofertas, las marcas y dónde queda la tienda. */
 export default function Inicio() {
+  const vistas = zonas().map((z) => ({
+    slug: z.slug,
+    nombre: z.nombre,
+    productos: z.productos,
+    secciones: z.secciones,
+    desde: z.desde,
+    foto: z.t.foto ? { base: z.t.foto.base } : null,
+    pieza: z.t.nombre,
+  }));
   return (
-    <div className="marco">
-
-      <section className="grid gap-10 py-14 lg:grid-cols-[1.2fr_1fr] lg:items-end">
-        <h1 className="text-5xl font-semibold sm:text-7xl">Maquillaje por mayor y al detal en Pasto</h1>
-        <p className="max-w-md text-lg">
-          {productos.length} referencias del catálogo de YK, de las sombras a las brochas. Por mayor desde{" "}
-          <span className="cifras font-semibold">{formatoCOP(MINIMO_PRIMERA_COMPRA)}</span> surtido la primera
-          vez y <span className="cifras font-semibold">{formatoCOP(MINIMO_RECOMPRA)}</span> en recompras.
-        </p>
-      </section>
-
-      <section aria-labelledby="categorias">
-        <h2 id="categorias" className="mb-8 text-3xl font-semibold sm:text-4xl">
-          Lo que hay en la tienda
-        </h2>
-        <ul className="grid grid-cols-2 gap-3 sm:grid-cols-4">
-          {categorias.map((c, i) => (
-            <li key={c.slug}>
-              <Link
-                href={`/${c.slug}`}
-                className={`${baldosas[i % baldosas.length]} flex aspect-[4/5] flex-col justify-between p-5 transition-colors hover:bg-rosa`}
-              >
-                <span className="font-titular text-2xl font-semibold leading-none sm:text-3xl">{c.nombre}</span>
-                <span className="cifras text-base">
-                  {c.productos} referencias · {c.subcategorias.length}{" "}
-                  {c.subcategorias.length === 1 ? "sección" : "secciones"}
-                </span>
-              </Link>
-            </li>
-          ))}
-        </ul>
-      </section>
-    </div>
+    <>
+      <ArcoPortada items={tarjetas(REFS_ARCO)} inicial={Math.floor(REFS_ARCO.length / 2)} />
+      <ZonasPortada zonas={vistas} />
+      <FilaProductos titulo="Elegidos de cada zona" items={tarjetas(REFS_ELEGIDOS)} />
+      <KitsPresupuesto kits={kitsPresupuesto()} />
+      <FranjaMayorista foto={tarjetas([REF_FRANJA])[0]} />
+      <OfertasPortada ofertas={ofertas()} />
+      <MarcasPortada marcas={marcasPrincipales(5)} />
+      <VisitanosPortada fotos={tarjetas(REFS_TIRA)} />
+    </>
   );
 }

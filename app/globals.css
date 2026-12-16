@@ -124,6 +124,120 @@ html[data-modo="mayor"] .segmento-mayor {
   color: var(--color-fondo);
 }
 
+/*
+ * Arco de la portada (components/portada/ArcoPortada.tsx): fila que se arrastra con un producto
+ * al centro. Cada paso hacia afuera es más pequeño, un poco más oscuro y un poco más alto; el
+ * tamaño sale de la posición con una animación ligada al desplazamiento (sin JS). Donde no hay
+ * animation-timeline, el componente hace lo mismo con JS.
+ */
+.arco {
+  --paso: 50vw;
+  --caja: 50vw;
+  display: flex;
+  overflow-x: auto;
+  overflow-y: hidden;
+  overscroll-behavior-x: contain;
+  scroll-snap-type: x mandatory;
+  scrollbar-width: none;
+  padding-inline: calc(50vw - var(--paso) / 2);
+  position: relative;
+}
+.arco::-webkit-scrollbar {
+  display: none;
+}
+.arco > li {
+  flex: 0 0 var(--paso);
+  min-width: 0; /* el paso manda aunque la foto sea más ancha: así se centra exacto */
+  display: flex;
+  justify-content: center;
+  scroll-snap-align: center;
+  transform-origin: 50% 100%;
+}
+.arco > li > a {
+  flex: 0 0 var(--caja);
+  aspect-ratio: 4 / 5;
+  position: relative;
+  -webkit-user-drag: none;
+}
+.arco > li[data-inicial] {
+  scroll-initial-target: nearest;
+}
+.arco[data-arrastrando] {
+  scroll-snap-type: none;
+  cursor: grabbing;
+}
+@media (min-width: 640px) {
+  .arco {
+    --paso: 28vw;
+    --caja: 31vw;
+  }
+}
+@media (min-width: 1024px) {
+  .arco {
+    --paso: 19vw;
+    --caja: min(21vw, 36svh);
+  }
+}
+@supports (animation-timeline: view()) {
+  .arco > li {
+    animation: arco-celular linear both;
+    animation-timeline: view(inline);
+  }
+  @media (min-width: 640px) {
+    .arco > li {
+      animation-name: arco-tableta;
+    }
+  }
+  @media (min-width: 1024px) {
+    .arco > li {
+      animation-name: arco-escritorio;
+    }
+  }
+}
+/* Pasos: 50 % ± (paso / (ancho + paso)). Celular 33 %, tableta 22 %, escritorio 16 %. */
+@keyframes arco-celular {
+  0%, 100% { transform: translateY(-6%) scale(0.44); filter: brightness(0.8); }
+  17%, 83% { transform: translateY(-4%) scale(0.6); filter: brightness(0.9); }
+  50% { transform: none; filter: none; }
+}
+@keyframes arco-tableta {
+  0%, 100% { transform: translateY(-8%) scale(0.36); filter: brightness(0.72); }
+  6%, 94% { transform: translateY(-7%) scale(0.42); filter: brightness(0.76); }
+  28%, 72% { transform: translateY(-3%) scale(0.65); filter: brightness(0.88); }
+  50% { transform: none; filter: none; }
+}
+@keyframes arco-escritorio {
+  0%, 100% { transform: translateY(-9%) scale(0.3); filter: brightness(0.66); }
+  2%, 98% { transform: translateY(-8.5%) scale(0.34); filter: brightness(0.68); }
+  18%, 82% { transform: translateY(-6%) scale(0.49); filter: brightness(0.76); }
+  34%, 66% { transform: translateY(-3%) scale(0.7); filter: brightness(0.88); }
+  50% { transform: none; filter: none; }
+}
+
+/* El beso del logo como forma: un bloque de color recortado con su silueta. */
+.forma-beso {
+  -webkit-mask: url("/marca/yk-beso.svg") center / contain no-repeat;
+  mask: url("/marca/yk-beso.svg") center / contain no-repeat;
+}
+
+/* Tira de fotos que se desliza sola (sección «Visítanos»); la copia va con aria-hidden. */
+.marquesina {
+  display: flex;
+  width: max-content;
+  animation: marquesina 60s linear infinite;
+}
+.marquesina:hover {
+  animation-play-state: paused;
+}
+@keyframes marquesina {
+  to { transform: translateX(-50%); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .marquesina {
+    animation: none;
+  }
+}
+
 /* Márgenes de página: los mismos en toda la tienda. */
 :root {
   --margen: 1.25rem;
