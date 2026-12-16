@@ -7,17 +7,31 @@
    {
     "slug": "paletas",
     "nombre": "Paletas de sombras",
-    "productos": 30
+    "productos": 30,
+    "sinonimos": [
+     "paleta de sombras",
+     "eyeshadow",
+     "sombras"
+    ]
    },
    {
     "slug": "glitter",
     "nombre": "Glitter y sombras líquidas",
-    "productos": 2
+    "productos": 2,
+    "sinonimos": [
+     "escarcha",
+     "brillantina",
+     "sombra liquida"
+    ]
    },
    {
     "slug": "sombras",
     "nombre": "Sombras",
-    "productos": 28
+    "productos": 28,
+    "sinonimos": [
+     "sombra de ojos",
+     "eyeshadow"
+    ]
    }
   ]
  },
@@ -29,32 +43,66 @@
    {
     "slug": "cejas",
     "nombre": "Cejas",
-    "productos": 22
+    "productos": 22,
+    "sinonimos": [
+     "brow",
+     "gel de cejas",
+     "jabon de cejas",
+     "tinte de cejas"
+    ]
    },
    {
     "slug": "pestanas-postizas",
     "nombre": "Pestañas postizas",
-    "productos": 12
+    "productos": 12,
+    "sinonimos": [
+     "pestañas falsas",
+     "pestañas postizas",
+     "lashes",
+     "pegante de pestañas"
+    ]
    },
    {
     "slug": "pestaninas",
     "nombre": "Pestañinas",
-    "productos": 22
+    "productos": 22,
+    "sinonimos": [
+     "rimel",
+     "rímel",
+     "mascara de pestañas",
+     "máscara de pestañas",
+     "mascara"
+    ]
    },
    {
     "slug": "delineadores",
     "nombre": "Delineadores",
-    "productos": 30
+    "productos": 30,
+    "sinonimos": [
+     "eyeliner",
+     "delineador liquido",
+     "delineador de ojos"
+    ]
    },
    {
     "slug": "lapices",
     "nombre": "Lápices de ojos",
-    "productos": 7
+    "productos": 7,
+    "sinonimos": [
+     "lapiz de ojos",
+     "kohl",
+     "delineador en lapiz"
+    ]
    },
    {
     "slug": "sombras-y-pigmentos",
     "nombre": "Primers y pigmentos",
-    "productos": 4
+    "productos": 4,
+    "sinonimos": [
+     "prebase de ojos",
+     "primer de parpados",
+     "pigmento"
+    ]
    }
   ]
  },
@@ -66,27 +114,55 @@
    {
     "slug": "tintas",
     "nombre": "Tintas",
-    "productos": 14
+    "productos": 14,
+    "sinonimos": [
+     "lip tint",
+     "tinta de labios",
+     "tint"
+    ]
    },
    {
     "slug": "voluminizadores",
     "nombre": "Voluminizadores",
-    "productos": 4
+    "productos": 4,
+    "sinonimos": [
+     "lip plumper",
+     "voluminizador de labios",
+     "plumper"
+    ]
    },
    {
     "slug": "balsamos",
     "nombre": "Bálsamos e hidratantes",
-    "productos": 15
+    "productos": 15,
+    "sinonimos": [
+     "balsamo labial",
+     "hidratante de labios",
+     "lip balm",
+     "protector labial"
+    ]
    },
    {
     "slug": "brillos",
     "nombre": "Brillos y gloss",
-    "productos": 20
+    "productos": 20,
+    "sinonimos": [
+     "gloss",
+     "lip gloss",
+     "brillo labial",
+     "lip oil"
+    ]
    },
    {
     "slug": "labiales",
     "nombre": "Labiales",
-    "productos": 31
+    "productos": 31,
+    "sinonimos": [
+     "lipstick",
+     "pintalabios",
+     "labial mate",
+     "labial matte"
+    ]
    }
   ]
  },
@@ -98,37 +174,71 @@
    {
     "slug": "contorno",
     "nombre": "Contorno y bronzer",
-    "productos": 6
+    "productos": 6,
+    "sinonimos": [
+     "bronzer",
+     "contour",
+     "bronceador"
+    ]
    },
    {
     "slug": "iluminadores",
     "nombre": "Iluminadores",
-    "productos": 13
+    "productos": 13,
+    "sinonimos": [
+     "highlighter",
+     "iluminador",
+     "polvo de hadas"
+    ]
    },
    {
     "slug": "rubores",
     "nombre": "Rubores",
-    "productos": 13
+    "productos": 13,
+    "sinonimos": [
+     "blush",
+     "colorete",
+     "rubor"
+    ]
    },
    {
     "slug": "correctores",
     "nombre": "Correctores",
-    "productos": 14
+    "productos": 14,
+    "sinonimos": [
+     "concealer",
+     "corrector de ojeras"
+    ]
    },
    {
     "slug": "bases",
     "nombre": "Bases",
-    "productos": 12
+    "productos": 12,
+    "sinonimos": [
+     "foundation",
+     "base de maquillaje",
+     "bb cream"
+    ]
    },
    {
     "slug": "primers",
     "nombre": "Primers",
-    "productos": 6
+    "productos": 6,
+    "sinonimos": [
+     "prebase",
+     "primer facial"
+    ]
    },
    {
     "slug": "polvos",
     "nombre": "Polvos",
-    "productos": 10
+    "productos": 10,
+    "sinonimos": [
+     "polvo compacto",
+     "polvo suelto",
+     "powder",
+     "polvo traslucido"
+    ]
    }
   ]
  },
@@ -140,57 +250,117 @@
    {
     "slug": "kits-de-cuidado",
     "nombre": "Kits de cuidado facial",
-    "productos": 20
+    "productos": 20,
+    "sinonimos": [
+     "rutina facial",
+     "skincare",
+     "kit facial",
+     "regalo"
+    ]
    },
    {
     "slug": "protector-solar",
     "nombre": "Protector solar",
-    "productos": 11
+    "productos": 11,
+    "sinonimos": [
+     "bloqueador",
+     "bloqueador solar",
+     "sunblock",
+     "fps",
+     "spf"
+    ]
    },
    {
     "slug": "contorno-de-ojos",
     "nombre": "Contorno de ojos",
-    "productos": 11
+    "productos": 11,
+    "sinonimos": [
+     "ojeras",
+     "crema para ojeras",
+     "eye cream"
+    ]
    },
    {
     "slug": "mascarillas",
     "nombre": "Mascarillas y parches",
-    "productos": 24
+    "productos": 24,
+    "sinonimos": [
+     "mascarilla facial",
+     "sheet mask",
+     "parches",
+     "mascara facial"
+    ]
    },
    {
     "slug": "limpieza",
     "nombre": "Limpieza y desmaquillantes",
-    "productos": 25
+    "productos": 25,
+    "sinonimos": [
+     "limpiador facial",
+     "jabon facial",
+     "desmaquillante",
+     "agua micelar"
+    ]
    },
    {
     "slug": "exfoliantes",
     "nombre": "Exfoliantes",
-    "productos": 4
+    "productos": 4,
+    "sinonimos": [
+     "exfoliante facial",
+     "scrub"
+    ]
    },
    {
     "slug": "cuerpo-y-manos",
     "nombre": "Cuerpo y manos",
-    "productos": 10
+    "productos": 10,
+    "sinonimos": [
+     "crema de manos",
+     "crema corporal",
+     "depilatoria"
+    ]
    },
    {
     "slug": "tonicos-y-brumas",
     "nombre": "Tónicos, aguas y brumas",
-    "productos": 9
+    "productos": 9,
+    "sinonimos": [
+     "tonico",
+     "agua de rosas",
+     "bruma facial",
+     "agua termal"
+    ]
    },
    {
     "slug": "fijadores",
     "nombre": "Fijadores de maquillaje",
-    "productos": 3
+    "productos": 3,
+    "sinonimos": [
+     "fijador de maquillaje",
+     "setting spray",
+     "spray fijador"
+    ]
    },
    {
     "slug": "cremas",
     "nombre": "Cremas",
-    "productos": 20
+    "productos": 20,
+    "sinonimos": [
+     "crema facial",
+     "hidratante facial",
+     "moisturizer"
+    ]
    },
    {
     "slug": "sueros",
     "nombre": "Sueros y séricos",
-    "productos": 29
+    "productos": 29,
+    "sinonimos": [
+     "serum",
+     "sérum",
+     "suero facial"
+    ]
    }
   ]
  },
@@ -202,17 +372,31 @@
    {
     "slug": "limpieza-y-organizadores",
     "nombre": "Limpieza y organizadores",
-    "productos": 3
+    "productos": 3,
+    "sinonimos": [
+     "limpia brochas",
+     "porta brochas",
+     "organizador"
+    ]
    },
    {
     "slug": "brochas-sueltas",
     "nombre": "Brochas sueltas",
-    "productos": 8
+    "productos": 8,
+    "sinonimos": [
+     "brocha",
+     "pincel"
+    ]
    },
    {
     "slug": "sets-de-brochas",
     "nombre": "Sets de brochas",
-    "productos": 33
+    "productos": 33,
+    "sinonimos": [
+     "kit de brochas",
+     "set de brochas",
+     "pinceles"
+    ]
    }
   ]
  },
@@ -224,47 +408,96 @@
    {
     "slug": "pestanas-y-rizadores",
     "nombre": "Rizadores",
-    "productos": 8
+    "productos": 8,
+    "sinonimos": [
+     "encrespador",
+     "rizador de pestañas",
+     "curvador"
+    ]
    },
    {
     "slug": "unas",
     "nombre": "Uñas",
-    "productos": 8
+    "productos": 8,
+    "sinonimos": [
+     "esmalte",
+     "manicure",
+     "cortauñas",
+     "uñas"
+    ]
    },
    {
     "slug": "esponjas-y-borlas",
     "nombre": "Esponjas y borlas",
-    "productos": 21
+    "productos": 21,
+    "sinonimos": [
+     "esponja",
+     "beauty blender",
+     "pomo",
+     "borla",
+     "algodon"
+    ]
    },
    {
     "slug": "cosmetiqueras",
     "nombre": "Cosmetiqueras y organizadores",
-    "productos": 18
+    "productos": 18,
+    "sinonimos": [
+     "neceser",
+     "estuche",
+     "bolso de maquillaje",
+     "organizador"
+    ]
    },
    {
     "slug": "espejos",
     "nombre": "Espejos",
-    "productos": 7
+    "productos": 7,
+    "sinonimos": [
+     "espejo de bolsillo"
+    ]
    },
    {
     "slug": "bisuteria",
     "nombre": "Bisutería y gemas",
-    "productos": 10
+    "productos": 10,
+    "sinonimos": [
+     "aretes",
+     "candongas",
+     "gemas",
+     "joyas"
+    ]
    },
    {
     "slug": "herramientas-faciales",
     "nombre": "Herramientas faciales",
-    "productos": 19
+    "productos": 19,
+    "sinonimos": [
+     "extractor",
+     "guasha",
+     "roller",
+     "cepillo facial"
+    ]
    },
    {
     "slug": "cabello",
     "nombre": "Cabello",
-    "productos": 21
+    "productos": 21,
+    "sinonimos": [
+     "balaca",
+     "diadema",
+     "cepillo de pelo",
+     "plancha"
+    ]
    },
    {
     "slug": "otros",
     "nombre": "Termos y pijamas",
-    "productos": 4
+    "productos": 4,
+    "sinonimos": [
+     "termo",
+     "pijama"
+    ]
    }
   ]
  },
@@ -276,7 +509,14 @@
    {
     "slug": "ninas",
     "nombre": "Niñas",
-    "productos": 12
+    "productos": 12,
+    "sinonimos": [
+     "niña",
+     "niñas",
+     "infantil",
+     "maquillaje para niñas",
+     "morral"
+    ]
    }
   ]
  }

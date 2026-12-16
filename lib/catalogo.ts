@@ -44,6 +44,8 @@ export interface Subcategoria {
   slug: string;
   nombre: string;
   productos: number;
+  /** Palabras con que la gente busca esta sección («rímel» → pestañinas). */
+  sinonimos: string[];
 }
 
 export interface Categoria {

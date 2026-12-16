@@ -81,6 +81,54 @@ CATEGORIAS = {
     ]),
     "ninas": ("Niñas", [("ninas", "Niñas", r".")]),
 }
+# Palabras con que la gente busca cada sección (el buscador no distingue tildes ni mayúsculas).
+SINONIMOS = {
+    "paletas": ["paleta de sombras", "eyeshadow", "sombras"],
+    "glitter": ["escarcha", "brillantina", "sombra liquida"],
+    "sombras": ["sombra de ojos", "eyeshadow"],
+    "cejas": ["brow", "gel de cejas", "jabon de cejas", "tinte de cejas"],
+    "pestanas-postizas": ["pestañas falsas", "pestañas postizas", "lashes", "pegante de pestañas"],
+    "pestaninas": ["rimel", "rímel", "mascara de pestañas", "máscara de pestañas", "mascara"],
+    "delineadores": ["eyeliner", "delineador liquido", "delineador de ojos"],
+    "lapices": ["lapiz de ojos", "kohl", "delineador en lapiz"],
+    "sombras-y-pigmentos": ["prebase de ojos", "primer de parpados", "pigmento"],
+    "tintas": ["lip tint", "tinta de labios", "tint"],
+    "voluminizadores": ["lip plumper", "voluminizador de labios", "plumper"],
+    "balsamos": ["balsamo labial", "hidratante de labios", "lip balm", "protector labial"],
+    "brillos": ["gloss", "lip gloss", "brillo labial", "lip oil"],
+    "labiales": ["lipstick", "pintalabios", "labial mate", "labial matte"],
+    "contorno": ["bronzer", "contour", "bronceador"],
+    "iluminadores": ["highlighter", "iluminador", "polvo de hadas"],
+    "rubores": ["blush", "colorete", "rubor"],
+    "correctores": ["concealer", "corrector de ojeras"],
+    "bases": ["foundation", "base de maquillaje", "bb cream"],
+    "primers": ["prebase", "primer facial"],
+    "polvos": ["polvo compacto", "polvo suelto", "powder", "polvo traslucido"],
+    "kits-de-cuidado": ["rutina facial", "skincare", "kit facial", "regalo"],
+    "protector-solar": ["bloqueador", "bloqueador solar", "sunblock", "fps", "spf"],
+    "contorno-de-ojos": ["ojeras", "crema para ojeras", "eye cream"],
+    "mascarillas": ["mascarilla facial", "sheet mask", "parches", "mascara facial"],
+    "limpieza": ["limpiador facial", "jabon facial", "desmaquillante", "agua micelar"],
+    "exfoliantes": ["exfoliante facial", "scrub"],
+    "cuerpo-y-manos": ["crema de manos", "crema corporal", "depilatoria"],
+    "tonicos-y-brumas": ["tonico", "agua de rosas", "bruma facial", "agua termal"],
+    "fijadores": ["fijador de maquillaje", "setting spray", "spray fijador"],
+    "cremas": ["crema facial", "hidratante facial", "moisturizer"],
+    "sueros": ["serum", "sérum", "suero facial"],
+    "limpieza-y-organizadores": ["limpia brochas", "porta brochas", "organizador"],
+    "brochas-sueltas": ["brocha", "pincel"],
+    "sets-de-brochas": ["kit de brochas", "set de brochas", "pinceles"],
+    "pestanas-y-rizadores": ["encrespador", "rizador de pestañas", "curvador"],
+    "unas": ["esmalte", "manicure", "cortauñas", "uñas"],
+    "esponjas-y-borlas": ["esponja", "beauty blender", "pomo", "borla", "algodon"],
+    "cosmetiqueras": ["neceser", "estuche", "bolso de maquillaje", "organizador"],
+    "espejos": ["espejo de bolsillo"],
+    "bisuteria": ["aretes", "candongas", "gemas", "joyas"],
+    "herramientas-faciales": ["extractor", "guasha", "roller", "cepillo facial"],
+    "cabello": ["balaca", "diadema", "cepillo de pelo", "plancha"],
+    "otros": ["termo", "pijama"],
+    "ninas": ["niña", "niñas", "infantil", "maquillaje para niñas", "morral"],
+}
 PREFIJO = {"S": "sombras", "P": "ojos", "L": "labios", "R": "rostro", "C": "cuidado-facial",
            "B": "brochas", "A": "accesorios", "N": "ninas", "T": None}
 
@@ -225,7 +273,10 @@ def main():
             r["incluye"] = incluye
         if aj.get("promo"):
             r["promo"] = aj["promo"]
-        r["fotos"] = [fotos.get(f["origen"].removesuffix(".webp"), {"origen": f["origen"]}) for f in p["fotos"]]
+        r["fotos"] = []
+        for f in p["fotos"]:
+            tratada = fotos.get(f["origen"].removesuffix(".webp"), {})
+            r["fotos"].append({"origen": f["origen"], **{k: tratada[k] for k in ("base", "ancho", "alto", "nivel") if k in tratada}})
         productos.append(r)
 
     slugs = collections.Counter(x["slug"] for x in productos)
@@ -242,10 +293,12 @@ def main():
             vistos.add(s)
             n = sum(1 for x in de_cat if x["subcategoria"] == s)
             if n:
-                lista.append({"slug": s, "nombre": snombre, "productos": n})
+                lista.append({"slug": s, "nombre": snombre, "productos": n, "sinonimos": SINONIMOS.get(s, [])})
         cats.append({"slug": cslug, "nombre": cnombre, "productos": len(de_cat), "subcategorias": lista})
     (RAIZ / "data/categorias.json").write_text(json.dumps(cats, ensure_ascii=False, indent=1), encoding="utf-8")
 
+    faltan = [x["slug"] for c in cats for x in c["subcategorias"] if not x["sinonimos"]]
+    assert not faltan, f"subcategorías sin sinónimos: {faltan}"
     print(len(productos), "productos ·", sum(1 for x in productos if x["marca"]), "con marca ·",
           sum(1 for x in productos if x.get("variantes")), "con variantes ·", sum(1 for x in productos if x["esKit"]), "kits ·",
           sum(1 for x in productos if x.get("oferta")), "ofertas")
