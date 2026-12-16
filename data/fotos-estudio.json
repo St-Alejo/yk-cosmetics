@@ -1,7 +1,35 @@
 {
+ "A001": {
+  "estado": "directa",
+  "nota": "La del catálogo ya está bien (nivel 1, nítida, completa y de frente): no se regenera."
+ },
+ "A002": {
+  "estado": "directa",
+  "nota": "La del catálogo ya está bien (nivel 1, nítida, completa y de frente): no se regenera."
+ },
+ "A003": {
+  "estado": "directa",
+  "nota": "La del catálogo ya está bien (nivel 1, nítida, completa y de frente): no se regenera."
+ },
+ "A004": {
+  "estado": "aprobada",
+  "nota": "ChatGPT: caja amarilla tipo huevera con las 8 esponjas en los mismos colores y puestos, y la tapa verde; sin la mano. Sin texto."
+ },
+ "A005": {
+  "estado": "aprobada",
+  "nota": "ChatGPT con reintento: el primero añadió «ACCESORIOS PROFESIONALES DE MAQUILLAJE» en el borde de abajo, donde la real trae una línea que no se lee; el reintento la quita. «Sweet beauty®», «/ESPONJA», «WOW» y «Beauty Tools» como en la real, con las 6 esponjas en sus colores; sin la mano."
+ },
  "A006": {
   "estado": "aprobada",
   "nota": "Empaque, textos principales y número de piezas iguales al original."
+ },
+ "A007": {
+  "estado": "directa",
+  "nota": "La del catálogo ya está bien (nivel 1, nítida, completa y de frente): no se regenera."
+ },
+ "A008": {
+  "estado": "aprobada",
+  "nota": "ChatGPT: estuche lila con 4 esponjas (lila clara, lila, blanca, morada) y estuche rosado con 4 (rosa, palo de rosa, durazno), en los mismos puestos. Sin texto."
  },
  "A017": {
   "estado": "aprobada",
@@ -19,9 +47,25 @@
   "estado": "aprobada",
   "nota": "Empaque, textos principales y número de piezas iguales al original."
  },
+ "B001": {
+  "estado": "directa",
+  "nota": "La del catálogo ya está bien (nivel 1, nítida, completa y de frente): no se regenera."
+ },
  "B002": {
   "estado": "aprobada",
   "nota": "Contadas: 10 negras y 10 blancas, como el original."
+ },
+ "B003": {
+  "estado": "aprobada",
+  "nota": "ChatGPT: la brocha abanico y la redonda con el mango facetado oro rosa; sin flores, lámina ni tarjeta. Las brochas no llevan texto."
+ },
+ "B004": {
+  "estado": "directa",
+  "nota": "La del catálogo ya está bien (nivel 1, nítida, completa y de frente): no se regenera."
+ },
+ "B005": {
+  "estado": "aprobada",
+  "nota": "ChatGPT: brocha doble de cejas, punta biselada y cepillo, virolas fucsia y mango negro con el sello blanco en el mismo lugar; sin la mano."
  },
  "B006": {
   "estado": "aprobada",
@@ -30,6 +74,10 @@
  "B007": {
   "estado": "aprobada",
   "nota": "Empaque, textos principales y número de piezas iguales al original."
+ },
+ "B008": {
+  "estado": "aprobada",
+  "nota": "ChatGPT: las 7 brochas con punta verde, virola oro rosa y mango con escarcha naranja, morada y verde; sin la mano."
  },
  "C001": {
   "estado": "aprobada",
@@ -147,6 +195,18 @@
   "estado": "aprobada",
   "nota": "Empaque, textos principales y número de piezas iguales al original."
  },
+ "N001": {
+  "estado": "directa",
+  "nota": "La del catálogo ya está bien (nivel 1, nítida, completa y de frente): no se regenera."
+ },
+ "N002": {
+  "estado": "aprobada",
+  "nota": "ChatGPT: bolsa con la tarjeta de gatito «Chen Qiang» y los ganchitos en verde, rosado, aguamarina y morado; sin la mano."
+ },
+ "N003": {
+  "estado": "directa",
+  "nota": "La del catálogo ya está bien (nivel 1, nítida, completa y de frente): no se regenera."
+ },
  "N004": {
   "estado": "aprobada",
   "nota": "Empaque, textos principales y número de piezas iguales al original."
@@ -154,6 +214,18 @@
  "N005": {
   "estado": "aprobada",
   "nota": "Empaque, textos principales y número de piezas iguales al original."
+ },
+ "N006": {
+  "estado": "directa",
+  "nota": "La del catálogo ya está bien (nivel 1, nítida, completa y de frente): no se regenera."
+ },
+ "N007": {
+  "estado": "directa",
+  "nota": "La del catálogo ya está bien (nivel 1, nítida, completa y de frente): no se regenera."
+ },
+ "N008": {
+  "estado": "directa",
+  "nota": "La del catálogo ya está bien (nivel 1, nítida, completa y de frente): no se regenera."
  },
  "P001": {
   "estado": "aprobada",
@@ -295,6 +367,22 @@
   "estado": "aprobada",
   "nota": "ChatGPT: 9 sombras con los mismos colores y orden; ya no sale cortada ni con la mano."
  },
+ "S009": {
+  "estado": "aprobada",
+  "nota": "ChatGPT con reintento: el primero escribió «Paiilis BEAUTY»; el logo real es la flor de Paulis (verificado en paulismakeup.co) y la palabra pequeña de debajo no se lee, así que el reintento deja solo «Paulis». 3 sombras en la tapa y 16 abajo en los mismos colores y orden; sin la planta ni el #2."
+ },
+ "S011": {
+  "estado": "aprobada",
+  "nota": "ChatGPT: paleta libro KEVIN&COCO con espejo ovalado y COLOR; las 18 sombras (3 corazones) en los mismos colores y orden; sin la mano."
+ },
+ "S014": {
+  "estado": "aprobada",
+  "nota": "ChatGPT con reintento: el primero pintó el tigre dentro de la tapa y escribió «WIILDEST», que en la real se ve cortado; el reintento deja la tapa con su espejo entero. Las 9 sombras con sus nombres (MILK, PRIDE, HEART, STONEWALL, CULTURE, #LOVEWINS, SUNLIGHT, LIFE, SEXUALITY) en el mismo orden."
+ },
+ "S018": {
+  "estado": "aprobada",
+  "nota": "ChatGPT con reintento: el primero cambió el espejo de la tapa por la portada y escribió «KALIYABEAUTY®», que en la real no se lee; el reintento deja el espejo en el marco azul con los monstruos abajo. Las 20 sombras con sus nombres (HEY a ROCK) en el mismo orden."
+ },
  "S024": {
   "estado": "aprobada",
   "nota": "Empaque, textos principales y número de piezas iguales al original."
@@ -302,6 +390,18 @@
  "S025": {
   "estado": "aprobada",
   "nota": "Empaque, textos principales y número de piezas iguales al original."
+ },
+ "S028": {
+  "estado": "aprobada",
+  "nota": "ChatGPT con reintento: el primero escribió «MIRANDA EYESHADOW» en la tapa, que en la real sale cortada y no se lee; el reintento deja la tapa transparente lisa. Las 25 sombras en los mismos colores y orden; sin la mano."
+ },
+ "S030": {
+  "estado": "aprobada",
+  "nota": "ChatGPT: paleta de 40 sombras (5 por 8) en los mismos colores y orden, marco dorado y tapa con espejo y borde degradado; sin la mano. Revisada fila por fila."
+ },
+ "S031": {
+  "estado": "aprobada",
+  "nota": "ChatGPT: pote transparente con tapa negra y pigmento blanco; «LOOSE EYESHADOW» y «Kiss Bèauty®» igual que en la real; sin la mano."
  },
  "S042": {
   "estado": "aprobada",

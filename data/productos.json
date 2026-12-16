@@ -268,6 +268,14 @@
   "descripcion": "",
   "fotos": [
    {
+    "origen": "estudio",
+    "base": "/productos/s009-estudio",
+    "ancho": 800,
+    "alto": 1000,
+    "nivel": 1,
+    "estudio": true
+   },
+   {
     "origen": "s009-1.webp",
     "base": "/productos/s009-1",
     "ancho": 800,
@@ -313,6 +321,14 @@
   "esKit": false,
   "descripcion": "",
   "fotos": [
+   {
+    "origen": "estudio",
+    "base": "/productos/s011-estudio",
+    "ancho": 800,
+    "alto": 1000,
+    "nivel": 1,
+    "estudio": true
+   },
    {
     "origen": "s011-1.webp",
     "base": "/productos/s011-1",
@@ -389,6 +405,14 @@
   "esKit": false,
   "descripcion": "",
   "fotos": [
+   {
+    "origen": "estudio",
+    "base": "/productos/s014-estudio",
+    "ancho": 800,
+    "alto": 1000,
+    "nivel": 1,
+    "estudio": true
+   },
    {
     "origen": "s014-1.webp",
     "base": "/productos/s014-1",
@@ -495,6 +519,14 @@
   "esKit": false,
   "descripcion": "",
   "fotos": [
+   {
+    "origen": "estudio",
+    "base": "/productos/s018-estudio",
+    "ancho": 800,
+    "alto": 1000,
+    "nivel": 1,
+    "estudio": true
+   },
    {
     "origen": "s018-1.webp",
     "base": "/productos/s018-1",
@@ -808,6 +840,14 @@
   "descripcion": "",
   "fotos": [
    {
+    "origen": "estudio",
+    "base": "/productos/s028-estudio",
+    "ancho": 800,
+    "alto": 1000,
+    "nivel": 1,
+    "estudio": true
+   },
+   {
     "origen": "s028-1.webp",
     "base": "/productos/s028-1",
     "ancho": 800,
@@ -889,6 +929,14 @@
   "descripcion": "",
   "fotos": [
    {
+    "origen": "estudio",
+    "base": "/productos/s030-estudio",
+    "ancho": 800,
+    "alto": 1000,
+    "nivel": 1,
+    "estudio": true
+   },
+   {
     "origen": "s030-1.webp",
     "base": "/productos/s030-1",
     "ancho": 800,
@@ -911,6 +959,14 @@
   "esKit": false,
   "descripcion": "Larga duración y resistente al agua.",
   "fotos": [
+   {
+    "origen": "estudio",
+    "base": "/productos/s031-estudio",
+    "ancho": 800,
+    "alto": 1000,
+    "nivel": 1,
+    "estudio": true
+   },
    {
     "origen": "s031-1.webp",
     "base": "/productos/s031-1",
@@ -13124,6 +13180,14 @@
   "descripcion": "",
   "fotos": [
    {
+    "origen": "estudio",
+    "base": "/productos/b003-estudio",
+    "ancho": 800,
+    "alto": 1000,
+    "nivel": 1,
+    "estudio": true
+   },
+   {
     "origen": "b003-1.webp",
     "base": "/productos/b003-1",
     "ancho": 800,
@@ -13176,6 +13240,14 @@
   "esKit": false,
   "descripcion": "",
   "fotos": [
+   {
+    "origen": "estudio",
+    "base": "/productos/b005-estudio",
+    "ancho": 800,
+    "alto": 1000,
+    "nivel": 1,
+    "estudio": true
+   },
    {
     "origen": "b005-1.webp",
     "base": "/productos/b005-1",
@@ -13261,6 +13333,14 @@
   "esKit": false,
   "descripcion": "",
   "fotos": [
+   {
+    "origen": "estudio",
+    "base": "/productos/b008-estudio",
+    "ancho": 800,
+    "alto": 1000,
+    "nivel": 1,
+    "estudio": true
+   },
    {
     "origen": "b008-1.webp",
     "base": "/productos/b008-1",
@@ -14299,6 +14379,14 @@
   "descripcion": "",
   "fotos": [
    {
+    "origen": "estudio",
+    "base": "/productos/a004-estudio",
+    "ancho": 800,
+    "alto": 1000,
+    "nivel": 1,
+    "estudio": true
+   },
+   {
     "origen": "a004-1.webp",
     "base": "/productos/a004-1",
     "ancho": 800,
@@ -14321,6 +14409,14 @@
   "esKit": true,
   "descripcion": "",
   "fotos": [
+   {
+    "origen": "estudio",
+    "base": "/productos/a005-estudio",
+    "ancho": 800,
+    "alto": 1000,
+    "nivel": 1,
+    "estudio": true
+   },
    {
     "origen": "a005-1.webp",
     "base": "/productos/a005-1",
@@ -14398,6 +14494,14 @@
   "esKit": false,
   "descripcion": "",
   "fotos": [
+   {
+    "origen": "estudio",
+    "base": "/productos/a008-estudio",
+    "ancho": 800,
+    "alto": 1000,
+    "nivel": 1,
+    "estudio": true
+   },
    {
     "origen": "a008-1.webp",
     "base": "/productos/a008-1",
@@ -17295,6 +17399,14 @@
   "esKit": true,
   "descripcion": "",
   "fotos": [
+   {
+    "origen": "estudio",
+    "base": "/productos/n002-estudio",
+    "ancho": 800,
+    "alto": 1000,
+    "nivel": 1,
+    "estudio": true
+   },
    {
     "origen": "n002-1.webp",
     "base": "/productos/n002-1",
