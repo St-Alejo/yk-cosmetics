@@ -59,7 +59,7 @@ npm install
 npm run dev
 ```
 
-Pruebas: `npm test` y, después de `npm run build`, `npm run test:e2e`.
+Pruebas: `npm test` y, después de `npm run build`, `npm run test:e2e`. Con `YK_BASE_URL=https://yk-cosmetics.vercel.app` la misma suite corre contra el sitio publicado.
 
 Variables (todas opcionales):
 - `NEXT_PUBLIC_SITE_URL`: dirección pública para el sitemap y los datos estructurados. En Vercel, si falta, se usa el dominio de producción del proyecto.
