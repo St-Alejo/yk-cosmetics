@@ -3,10 +3,12 @@ import { categorias } from "@/lib/catalogo";
 import { BODEGA, INSTAGRAM, LOCAL, TELEFONO, enlaceWhatsApp } from "@/lib/contacto";
 
 const COMPRAR = [
+  { href: "/mayoristas", nombre: "Compra por mayor" },
+  { href: "/mayoristas/pedido-rapido", nombre: "Pedido rápido" },
   { href: "/kits", nombre: "Kits y surtidos" },
   { href: "/ofertas", nombre: "Ofertas del catálogo" },
-  { href: "/#por-mayor", nombre: "Compra por mayor" },
-  { href: "/buscar", nombre: "Buscar" },
+  { href: "/envios-y-pagos", nombre: "Envíos y pagos" },
+  { href: "/contacto", nombre: "Contacto" },
 ];
 
 const ENLACE = "inline-flex min-h-10 items-center hover:text-beso-hondo hover:underline";
@@ -64,6 +66,11 @@ export function Pie() {
             Local: {LOCAL}
             <br />
             Bodega: {BODEGA}
+          </p>
+          <p>
+            <Link href="/tienda-pasto" className={ENLACE}>
+              Cómo llegar y pedir cita
+            </Link>
           </p>
           <p className="mt-3">
             <a href={enlaceWhatsApp()} className={`${ENLACE} font-semibold`}>

@@ -202,5 +202,8 @@ test("un surtido de /kits pasa entero a la bolsa", async ({ page }) => {
 test("la bolsa vacía ofrece por dónde empezar", async ({ page }) => {
   await page.goto("/pedido");
   await expect(page.getByText("Tu bolsa está vacía")).toBeVisible();
-  await expect(page.getByRole("link", { name: /Pedido rápido/ })).toHaveAttribute("href", "/mayoristas/pedido-rapido");
+  await expect(page.getByRole("main").getByRole("link", { name: /Pedido rápido/ })).toHaveAttribute(
+    "href",
+    "/mayoristas/pedido-rapido",
+  );
 });

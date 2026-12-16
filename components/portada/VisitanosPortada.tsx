@@ -1,8 +1,8 @@
-import { BODEGA, LOCAL, TELEFONO, enlaceWhatsApp } from "@/lib/contacto";
+import Link from "next/link";
+import { BODEGA, LOCAL, MAPA_BODEGA, MAPA_LOCAL, TELEFONO, enlaceWhatsApp } from "@/lib/contacto";
 import { DOMICILIO_PASTO, formatoCOP } from "@/lib/precios";
 import { baldosa, srcFoto, type Tarjeta } from "@/lib/tarjeta";
 
-const MAPA = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent("YK Cosmetics, Carrera 23 # 8-04, Barrio Obrero, Pasto, Nariño")}`;
 const ANCHOS = ["w-[112px] sm:w-[150px]", "w-[84px] sm:w-[112px]", "w-[168px] sm:w-[225px]"];
 
 function Tira({ fotos, copia = false }: { fotos: Tarjeta[]; copia?: boolean }) {
@@ -44,14 +44,14 @@ export function VisitanosPortada({ fotos }: { fotos: Tarjeta[] }) {
         </h2>
         <div className="mt-10 grid gap-2 sm:grid-cols-3">
           <a
-            href={MAPA}
+            href={MAPA_LOCAL}
             className="flex min-h-15 flex-col justify-center bg-beso-hondo px-6 py-4 transition-colors hover:bg-fondo hover:text-tinta sm:min-h-24"
           >
             <span className="text-sm">Local</span>
             <span className="text-lg font-semibold">{LOCAL.replace(", Pasto", "")}</span>
           </a>
           <a
-            href={MAPA}
+            href={MAPA_BODEGA}
             className="flex min-h-15 flex-col justify-center bg-beso-hondo px-6 py-4 transition-colors hover:bg-fondo hover:text-tinta sm:min-h-24"
           >
             <span className="text-sm">Bodega</span>
@@ -67,9 +67,18 @@ export function VisitanosPortada({ fotos }: { fotos: Tarjeta[] }) {
         <div className="mt-4 grid gap-4 text-base sm:grid-cols-3 sm:gap-2">
           <p>
             Domicilio en Pasto: {formatoCOP(DOMICILIO_PASTO.cercano)} en zona cercana y{" "}
-            {formatoCOP(DOMICILIO_PASTO.periferico)} en la periferia. Al resto del país se cotiza por WhatsApp.
+            {formatoCOP(DOMICILIO_PASTO.periferico)} en la periferia. Al resto del país se cotiza por WhatsApp.{" "}
+            <Link href="/envios-y-pagos" className="font-semibold underline underline-offset-4 hover:text-tinta">
+              Envíos y pagos
+            </Link>
           </p>
-          <p className="sm:col-start-3">
+          <p>
+            Ven con cita a ver los productos o a recoger tu pedido sin pagar domicilio.{" "}
+            <Link href="/tienda-pasto" className="font-semibold underline underline-offset-4 hover:text-tinta">
+              Cómo llegar
+            </Link>
+          </p>
+          <p>
             Pagas por transferencia Bancolombia, Nequi o contra entrega en Pasto. Los datos de pago llegan por WhatsApp al
             confirmar el pedido.
           </p>

@@ -49,7 +49,10 @@ export function FranjaMayorista({ foto }: { foto: Tarjeta }) {
             {formatoCOP(MINIMO_PRIMERA_COMPRA)}
           </p>
           <p className="mt-4 max-w-[34ch] text-base">
-            Primera compra surtida para precio por mayor. Desde la segunda, {formatoCOP(MINIMO_RECOMPRA)}.
+            Primera compra surtida para precio por mayor. Desde la segunda, {formatoCOP(MINIMO_RECOMPRA)}.{" "}
+            <Link href="/mayoristas" className="font-semibold underline underline-offset-4 hover:text-beso-hondo">
+              Cómo comprar por mayor
+            </Link>
           </p>
         </div>
         <ol className="col-span-2 bg-fondo-hondo p-6 text-base lg:col-[1/7] lg:row-[6/9] lg:text-xl">
