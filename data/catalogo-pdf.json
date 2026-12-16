@@ -9,14 +9,14 @@
   "pagina": 5,
   "fotos": [
    {
+    "origen": "s001-1.webp",
     "ancho": 1200,
-    "alto": 914,
-    "origen": "s001-1.webp"
+    "alto": 914
    },
    {
+    "origen": "s001-2.webp",
     "ancho": 1200,
-    "alto": 498,
-    "origen": "s001-2.webp"
+    "alto": 498
    }
   ],
   "notas": []
@@ -31,9 +31,9 @@
   "pagina": 5,
   "fotos": [
    {
+    "origen": "s002-1.webp",
     "ancho": 1156,
-    "alto": 1200,
-    "origen": "s002-1.webp"
+    "alto": 1200
    }
   ],
   "notas": []
@@ -48,9 +48,9 @@
   "pagina": 6,
   "fotos": [
    {
+    "origen": "s003-1.webp",
     "ancho": 957,
-    "alto": 1073,
-    "origen": "s003-1.webp"
+    "alto": 1073
    }
   ],
   "notas": []
@@ -65,9 +65,9 @@
   "pagina": 6,
   "fotos": [
    {
+    "origen": "s004-1.webp",
     "ancho": 1036,
-    "alto": 968,
-    "origen": "s004-1.webp"
+    "alto": 968
    }
   ],
   "notas": []
@@ -82,9 +82,9 @@
   "pagina": 6,
   "fotos": [
    {
+    "origen": "s005-1.webp",
     "ancho": 975,
-    "alto": 1200,
-    "origen": "s005-1.webp"
+    "alto": 1200
    }
   ],
   "notas": []
@@ -99,9 +99,9 @@
   "pagina": 7,
   "fotos": [
    {
+    "origen": "s006-1.webp",
     "ancho": 1180,
-    "alto": 1200,
-    "origen": "s006-1.webp"
+    "alto": 1200
    }
   ],
   "notas": []
@@ -116,19 +116,14 @@
   "pagina": 7,
   "fotos": [
    {
-    "ancho": 468,
-    "alto": 521,
-    "origen": "s007-1.webp"
-   },
-   {
+    "origen": "s007-1.webp",
     "ancho": 348,
-    "alto": 363,
-    "origen": "s007-2.webp"
+    "alto": 363
    },
    {
+    "origen": "s007-2.webp",
     "ancho": 340,
-    "alto": 355,
-    "origen": "s007-3.webp"
+    "alto": 355
    }
   ],
   "notas": []
@@ -143,9 +138,9 @@
   "pagina": 7,
   "fotos": [
    {
+    "origen": "s008-1.webp",
     "ancho": 1152,
-    "alto": 1200,
-    "origen": "s008-1.webp"
+    "alto": 1200
    }
   ],
   "notas": []
@@ -160,14 +155,9 @@
   "pagina": 8,
   "fotos": [
    {
-    "ancho": 544,
-    "alto": 521,
-    "origen": "s009-1.webp"
-   },
-   {
+    "origen": "s009-1.webp",
     "ancho": 325,
-    "alto": 340,
-    "origen": "s009-2.webp"
+    "alto": 340
    }
   ],
   "notas": []
@@ -182,9 +172,9 @@
   "pagina": 8,
   "fotos": [
    {
+    "origen": "s010-1.webp",
     "ancho": 1128,
-    "alto": 906,
-    "origen": "s010-1.webp"
+    "alto": 906
    }
   ],
   "notas": []
@@ -199,9 +189,9 @@
   "pagina": 8,
   "fotos": [
    {
+    "origen": "s011-1.webp",
     "ancho": 1106,
-    "alto": 1200,
-    "origen": "s011-1.webp"
+    "alto": 1200
    }
   ],
   "notas": []
@@ -216,14 +206,14 @@
   "pagina": 9,
   "fotos": [
    {
+    "origen": "s012-1.webp",
     "ancho": 1080,
-    "alto": 1080,
-    "origen": "s012-1.webp"
+    "alto": 1080
    },
    {
+    "origen": "s012-2.webp",
     "ancho": 1196,
-    "alto": 771,
-    "origen": "s012-2.webp"
+    "alto": 771
    }
   ],
   "notas": []
@@ -238,9 +228,9 @@
   "pagina": 9,
   "fotos": [
    {
+    "origen": "s013-1.webp",
     "ancho": 1200,
-    "alto": 934,
-    "origen": "s013-1.webp"
+    "alto": 934
    }
   ],
   "notas": []
@@ -255,9 +245,9 @@
   "pagina": 9,
   "fotos": [
    {
+    "origen": "s014-1.webp",
     "ancho": 958,
-    "alto": 1035,
-    "origen": "s014-1.webp"
+    "alto": 1035
    }
   ],
   "notas": []
@@ -272,9 +262,9 @@
   "pagina": 10,
   "fotos": [
    {
+    "origen": "s015-1.webp",
     "ancho": 1200,
-    "alto": 1131,
-    "origen": "s015-1.webp"
+    "alto": 1131
    }
   ],
   "notas": []
@@ -289,14 +279,14 @@
   "pagina": 10,
   "fotos": [
    {
+    "origen": "s016-1.webp",
     "ancho": 680,
-    "alto": 680,
-    "origen": "s016-1.webp"
+    "alto": 680
    },
    {
+    "origen": "s016-2.webp",
     "ancho": 635,
-    "alto": 658,
-    "origen": "s016-2.webp"
+    "alto": 658
    }
   ],
   "notas": []
@@ -311,14 +301,14 @@
   "pagina": 10,
   "fotos": [
    {
+    "origen": "s017-1.webp",
     "ancho": 1200,
-    "alto": 1032,
-    "origen": "s017-1.webp"
+    "alto": 1032
    },
    {
+    "origen": "s017-2.webp",
     "ancho": 984,
-    "alto": 923,
-    "origen": "s017-2.webp"
+    "alto": 923
    }
   ],
   "notas": []
@@ -333,9 +323,9 @@
   "pagina": 11,
   "fotos": [
    {
+    "origen": "s018-1.webp",
     "ancho": 1196,
-    "alto": 1178,
-    "origen": "s018-1.webp"
+    "alto": 1178
    }
   ],
   "notas": []
@@ -350,9 +340,9 @@
   "pagina": 11,
   "fotos": [
    {
+    "origen": "s019-1.webp",
     "ancho": 529,
-    "alto": 538,
-    "origen": "s019-1.webp"
+    "alto": 538
    }
   ],
   "notas": []
@@ -367,19 +357,14 @@
   "pagina": 11,
   "fotos": [
    {
-    "ancho": 461,
-    "alto": 332,
-    "origen": "s020-1.webp"
-   },
-   {
+    "origen": "s020-1.webp",
     "ancho": 905,
-    "alto": 1200,
-    "origen": "s020-2.webp"
+    "alto": 1200
    },
    {
+    "origen": "s020-2.webp",
     "ancho": 924,
-    "alto": 1200,
-    "origen": "s020-3.webp"
+    "alto": 1200
    }
   ],
   "notas": []
@@ -394,14 +379,14 @@
   "pagina": 12,
   "fotos": [
    {
+    "origen": "s021-1.webp",
     "ancho": 559,
-    "alto": 650,
-    "origen": "s021-1.webp"
+    "alto": 650
    },
    {
+    "origen": "s021-2.webp",
     "ancho": 673,
-    "alto": 703,
-    "origen": "s021-2.webp"
+    "alto": 703
    }
   ],
   "notas": []
@@ -416,9 +401,9 @@
   "pagina": 12,
   "fotos": [
    {
+    "origen": "s022-1.webp",
     "ancho": 600,
-    "alto": 744,
-    "origen": "s022-1.webp"
+    "alto": 744
    }
   ],
   "notas": []
@@ -433,14 +418,14 @@
   "pagina": 12,
   "fotos": [
    {
+    "origen": "s023-1.webp",
     "ancho": 1153,
-    "alto": 1200,
-    "origen": "s023-1.webp"
+    "alto": 1200
    },
    {
+    "origen": "s023-2.webp",
     "ancho": 1200,
-    "alto": 780,
-    "origen": "s023-2.webp"
+    "alto": 780
    }
   ],
   "notas": []
@@ -455,29 +440,29 @@
   "pagina": 13,
   "fotos": [
    {
+    "origen": "s024-1.webp",
     "ancho": 1200,
-    "alto": 972,
-    "origen": "s024-1.webp"
+    "alto": 972
    },
    {
+    "origen": "s024-2.webp",
     "ancho": 1200,
-    "alto": 1073,
-    "origen": "s024-2.webp"
+    "alto": 1073
    },
    {
+    "origen": "s024-3.webp",
     "ancho": 1200,
-    "alto": 1087,
-    "origen": "s024-3.webp"
+    "alto": 1087
    },
    {
+    "origen": "s024-4.webp",
     "ancho": 1200,
-    "alto": 806,
-    "origen": "s024-4.webp"
+    "alto": 806
    },
    {
+    "origen": "s024-5.webp",
     "ancho": 1200,
-    "alto": 922,
-    "origen": "s024-5.webp"
+    "alto": 922
    }
   ],
   "notas": [
@@ -498,9 +483,9 @@
   "pagina": 14,
   "fotos": [
    {
+    "origen": "s025-1.webp",
     "ancho": 953,
-    "alto": 1024,
-    "origen": "s025-1.webp"
+    "alto": 1024
    }
   ],
   "notas": [
@@ -520,14 +505,14 @@
   "pagina": 14,
   "fotos": [
    {
+    "origen": "s026-1.webp",
     "ancho": 1064,
-    "alto": 1200,
-    "origen": "s026-1.webp"
+    "alto": 1200
    },
    {
+    "origen": "s026-2.webp",
     "ancho": 798,
-    "alto": 661,
-    "origen": "s026-2.webp"
+    "alto": 661
    }
   ],
   "notas": []
@@ -542,9 +527,9 @@
   "pagina": 15,
   "fotos": [
    {
+    "origen": "s027-1.webp",
     "ancho": 1200,
-    "alto": 823,
-    "origen": "s027-1.webp"
+    "alto": 823
    }
   ],
   "notas": []
@@ -559,29 +544,29 @@
   "pagina": 15,
   "fotos": [
    {
+    "origen": "s028-1.webp",
     "ancho": 1200,
-    "alto": 1194,
-    "origen": "s028-1.webp"
+    "alto": 1194
    },
    {
+    "origen": "s028-2.webp",
     "ancho": 1197,
-    "alto": 1200,
-    "origen": "s028-2.webp"
+    "alto": 1200
    },
    {
+    "origen": "s028-3.webp",
     "ancho": 887,
-    "alto": 1200,
-    "origen": "s028-3.webp"
+    "alto": 1200
    },
    {
+    "origen": "s028-4.webp",
     "ancho": 1004,
-    "alto": 1200,
-    "origen": "s028-4.webp"
+    "alto": 1200
    },
    {
+    "origen": "s028-5.webp",
     "ancho": 848,
-    "alto": 1200,
-    "origen": "s028-5.webp"
+    "alto": 1200
    }
   ],
   "notas": []
@@ -596,14 +581,14 @@
   "pagina": 16,
   "fotos": [
    {
+    "origen": "s029-1.webp",
     "ancho": 825,
-    "alto": 1080,
-    "origen": "s029-1.webp"
+    "alto": 1080
    },
    {
+    "origen": "s029-2.webp",
     "ancho": 1073,
-    "alto": 1020,
-    "origen": "s029-2.webp"
+    "alto": 1020
    }
   ],
   "notas": []
@@ -618,14 +603,9 @@
   "pagina": 16,
   "fotos": [
    {
-    "ancho": 544,
-    "alto": 521,
-    "origen": "s030-1.webp"
-   },
-   {
+    "origen": "s030-1.webp",
     "ancho": 1047,
-    "alto": 1200,
-    "origen": "s030-2.webp"
+    "alto": 1200
    }
   ],
   "notas": []
@@ -640,24 +620,24 @@
   "pagina": 17,
   "fotos": [
    {
+    "origen": "s031-1.webp",
     "ancho": 567,
-    "alto": 621,
-    "origen": "s031-1.webp"
+    "alto": 621
    },
    {
+    "origen": "s031-2.webp",
     "ancho": 824,
-    "alto": 1092,
-    "origen": "s031-2.webp"
+    "alto": 1092
    },
    {
+    "origen": "s031-3.webp",
     "ancho": 1200,
-    "alto": 902,
-    "origen": "s031-3.webp"
+    "alto": 902
    },
    {
+    "origen": "s031-4.webp",
     "ancho": 1138,
-    "alto": 960,
-    "origen": "s031-4.webp"
+    "alto": 960
    }
   ],
   "notas": [
@@ -674,14 +654,14 @@
   "pagina": 17,
   "fotos": [
    {
+    "origen": "s032-1.webp",
     "ancho": 1072,
-    "alto": 1200,
-    "origen": "s032-1.webp"
+    "alto": 1200
    },
    {
+    "origen": "s032-2.webp",
     "ancho": 1019,
-    "alto": 731,
-    "origen": "s032-2.webp"
+    "alto": 731
    }
   ],
   "notas": [
@@ -701,24 +681,24 @@
   "pagina": 18,
   "fotos": [
    {
+    "origen": "s033-1.webp",
     "ancho": 1200,
-    "alto": 782,
-    "origen": "s033-1.webp"
+    "alto": 782
    },
    {
+    "origen": "s033-2.webp",
     "ancho": 1182,
-    "alto": 1200,
-    "origen": "s033-2.webp"
+    "alto": 1200
    },
    {
+    "origen": "s033-3.webp",
     "ancho": 1200,
-    "alto": 679,
-    "origen": "s033-3.webp"
+    "alto": 679
    },
    {
+    "origen": "s033-4.webp",
     "ancho": 1200,
-    "alto": 672,
-    "origen": "s033-4.webp"
+    "alto": 672
    }
   ],
   "notas": []
@@ -733,29 +713,29 @@
   "pagina": 19,
   "fotos": [
    {
+    "origen": "s034-1.webp",
     "ancho": 810,
-    "alto": 930,
-    "origen": "s034-1.webp"
+    "alto": 930
    },
    {
+    "origen": "s034-2.webp",
     "ancho": 1155,
-    "alto": 968,
-    "origen": "s034-2.webp"
+    "alto": 968
    },
    {
+    "origen": "s034-3.webp",
     "ancho": 608,
-    "alto": 608,
-    "origen": "s034-3.webp"
+    "alto": 608
    },
    {
+    "origen": "s034-4.webp",
     "ancho": 1200,
-    "alto": 1148,
-    "origen": "s034-4.webp"
+    "alto": 1148
    },
    {
+    "origen": "s034-5.webp",
     "ancho": 911,
-    "alto": 787,
-    "origen": "s034-5.webp"
+    "alto": 787
    }
   ],
   "notas": [
@@ -773,19 +753,19 @@
   "pagina": 20,
   "fotos": [
    {
+    "origen": "s035-1.webp",
     "ancho": 1151,
-    "alto": 1200,
-    "origen": "s035-1.webp"
+    "alto": 1200
    },
    {
+    "origen": "s035-2.webp",
     "ancho": 1067,
-    "alto": 1200,
-    "origen": "s035-2.webp"
+    "alto": 1200
    },
    {
+    "origen": "s035-3.webp",
     "ancho": 949,
-    "alto": 1200,
-    "origen": "s035-3.webp"
+    "alto": 1200
    }
   ],
   "notas": []
@@ -800,14 +780,14 @@
   "pagina": 21,
   "fotos": [
    {
+    "origen": "s036-1.webp",
     "ancho": 1108,
-    "alto": 1200,
-    "origen": "s036-1.webp"
+    "alto": 1200
    },
    {
+    "origen": "s036-2.webp",
     "ancho": 1037,
-    "alto": 1200,
-    "origen": "s036-2.webp"
+    "alto": 1200
    }
   ],
   "notas": []
@@ -822,9 +802,9 @@
   "pagina": 21,
   "fotos": [
    {
+    "origen": "s037-1.webp",
     "ancho": 1093,
-    "alto": 1200,
-    "origen": "s037-1.webp"
+    "alto": 1200
    }
   ],
   "notas": []
@@ -839,14 +819,14 @@
   "pagina": 22,
   "fotos": [
    {
+    "origen": "s038-1.webp",
     "ancho": 1148,
-    "alto": 1200,
-    "origen": "s038-1.webp"
+    "alto": 1200
    },
    {
+    "origen": "s038-2.webp",
     "ancho": 1182,
-    "alto": 1200,
-    "origen": "s038-2.webp"
+    "alto": 1200
    }
   ],
   "notas": []
@@ -861,9 +841,9 @@
   "pagina": 22,
   "fotos": [
    {
+    "origen": "s039-1.webp",
     "ancho": 847,
-    "alto": 854,
-    "origen": "s039-1.webp"
+    "alto": 854
    }
   ],
   "notas": []
@@ -878,24 +858,24 @@
   "pagina": 23,
   "fotos": [
    {
+    "origen": "s040-1.webp",
     "ancho": 1199,
-    "alto": 1041,
-    "origen": "s040-1.webp"
+    "alto": 1041
    },
    {
+    "origen": "s040-2.webp",
     "ancho": 1200,
-    "alto": 992,
-    "origen": "s040-2.webp"
+    "alto": 992
    },
    {
+    "origen": "s040-3.webp",
     "ancho": 900,
-    "alto": 1200,
-    "origen": "s040-3.webp"
+    "alto": 1200
    },
    {
+    "origen": "s040-4.webp",
     "ancho": 1047,
-    "alto": 1200,
-    "origen": "s040-4.webp"
+    "alto": 1200
    }
   ],
   "notas": []
@@ -910,24 +890,24 @@
   "pagina": 24,
   "fotos": [
    {
+    "origen": "s041-1.webp",
     "ancho": 1200,
-    "alto": 1177,
-    "origen": "s041-1.webp"
+    "alto": 1177
    },
    {
+    "origen": "s041-2.webp",
     "ancho": 1200,
-    "alto": 1185,
-    "origen": "s041-2.webp"
+    "alto": 1185
    },
    {
+    "origen": "s041-3.webp",
     "ancho": 1159,
-    "alto": 1200,
-    "origen": "s041-3.webp"
+    "alto": 1200
    },
    {
+    "origen": "s041-4.webp",
     "ancho": 960,
-    "alto": 998,
-    "origen": "s041-4.webp"
+    "alto": 998
    }
   ],
   "notas": [
@@ -947,19 +927,19 @@
   "pagina": 25,
   "fotos": [
    {
+    "origen": "s042-1.webp",
     "ancho": 722,
-    "alto": 1200,
-    "origen": "s042-1.webp"
+    "alto": 1200
    },
    {
+    "origen": "s042-2.webp",
     "ancho": 1200,
-    "alto": 799,
-    "origen": "s042-2.webp"
+    "alto": 799
    },
    {
+    "origen": "s042-3.webp",
     "ancho": 1062,
-    "alto": 1200,
-    "origen": "s042-3.webp"
+    "alto": 1200
    }
   ],
   "notas": [
@@ -978,19 +958,19 @@
   "pagina": 26,
   "fotos": [
    {
+    "origen": "s043-1.webp",
     "ancho": 791,
-    "alto": 1200,
-    "origen": "s043-1.webp"
+    "alto": 1200
    },
    {
+    "origen": "s043-2.webp",
     "ancho": 1200,
-    "alto": 1017,
-    "origen": "s043-2.webp"
+    "alto": 1017
    },
    {
+    "origen": "s043-3.webp",
     "ancho": 988,
-    "alto": 1200,
-    "origen": "s043-3.webp"
+    "alto": 1200
    }
   ],
   "notas": []
@@ -1005,9 +985,9 @@
   "pagina": 26,
   "fotos": [
    {
+    "origen": "s044-1.webp",
     "ancho": 882,
-    "alto": 1200,
-    "origen": "s044-1.webp"
+    "alto": 1200
    }
   ],
   "notas": []
@@ -1022,14 +1002,14 @@
   "pagina": 27,
   "fotos": [
    {
+    "origen": "s045-1.webp",
     "ancho": 1105,
-    "alto": 1200,
-    "origen": "s045-1.webp"
+    "alto": 1200
    },
    {
+    "origen": "s045-2.webp",
     "ancho": 1200,
-    "alto": 1077,
-    "origen": "s045-2.webp"
+    "alto": 1077
    }
   ],
   "notas": []
@@ -1044,19 +1024,19 @@
   "pagina": 27,
   "fotos": [
    {
+    "origen": "s046-1.webp",
     "ancho": 1056,
-    "alto": 1200,
-    "origen": "s046-1.webp"
+    "alto": 1200
    },
    {
+    "origen": "s046-2.webp",
     "ancho": 1200,
-    "alto": 1048,
-    "origen": "s046-2.webp"
+    "alto": 1048
    },
    {
+    "origen": "s046-3.webp",
     "ancho": 1200,
-    "alto": 1068,
-    "origen": "s046-3.webp"
+    "alto": 1068
    }
   ],
   "notas": []
@@ -1071,9 +1051,9 @@
   "pagina": 28,
   "fotos": [
    {
+    "origen": "s047-1.webp",
     "ancho": 1008,
-    "alto": 1200,
-    "origen": "s047-1.webp"
+    "alto": 1200
    }
   ],
   "notas": []
@@ -1088,9 +1068,9 @@
   "pagina": 28,
   "fotos": [
    {
+    "origen": "s048-1.webp",
     "ancho": 1077,
-    "alto": 1200,
-    "origen": "s048-1.webp"
+    "alto": 1200
    }
   ],
   "notas": []
@@ -1105,29 +1085,29 @@
   "pagina": 29,
   "fotos": [
    {
+    "origen": "s049-1.webp",
     "ancho": 1194,
-    "alto": 1200,
-    "origen": "s049-1.webp"
+    "alto": 1200
    },
    {
+    "origen": "s049-2.webp",
     "ancho": 1181,
-    "alto": 1200,
-    "origen": "s049-2.webp"
+    "alto": 1200
    },
    {
+    "origen": "s049-3.webp",
     "ancho": 1181,
-    "alto": 1200,
-    "origen": "s049-3.webp"
+    "alto": 1200
    },
    {
+    "origen": "s049-4.webp",
     "ancho": 1200,
-    "alto": 1072,
-    "origen": "s049-4.webp"
+    "alto": 1072
    },
    {
+    "origen": "s049-5.webp",
     "ancho": 1200,
-    "alto": 622,
-    "origen": "s049-5.webp"
+    "alto": 622
    }
   ],
   "notas": []
@@ -1142,9 +1122,9 @@
   "pagina": 30,
   "fotos": [
    {
+    "origen": "s050-1.webp",
     "ancho": 1004,
-    "alto": 1200,
-    "origen": "s050-1.webp"
+    "alto": 1200
    }
   ],
   "notas": []
@@ -1159,19 +1139,19 @@
   "pagina": 30,
   "fotos": [
    {
+    "origen": "s051-1.webp",
     "ancho": 718,
-    "alto": 693,
-    "origen": "s051-1.webp"
+    "alto": 693
    },
    {
+    "origen": "s051-2.webp",
     "ancho": 718,
-    "alto": 595,
-    "origen": "s051-2.webp"
+    "alto": 595
    },
    {
+    "origen": "s051-3.webp",
     "ancho": 1066,
-    "alto": 1104,
-    "origen": "s051-3.webp"
+    "alto": 1104
    }
   ],
   "notas": []
@@ -1186,19 +1166,19 @@
   "pagina": 31,
   "fotos": [
    {
+    "origen": "s052-1.webp",
     "ancho": 1133,
-    "alto": 1162,
-    "origen": "s052-1.webp"
+    "alto": 1162
    },
    {
+    "origen": "s052-2.webp",
     "ancho": 1200,
-    "alto": 1123,
-    "origen": "s052-2.webp"
+    "alto": 1123
    },
    {
+    "origen": "s052-3.webp",
     "ancho": 1200,
-    "alto": 1164,
-    "origen": "s052-3.webp"
+    "alto": 1164
    }
   ],
   "notas": []
@@ -1213,9 +1193,9 @@
   "pagina": 31,
   "fotos": [
    {
+    "origen": "s053-1.webp",
     "ancho": 1123,
-    "alto": 1063,
-    "origen": "s053-1.webp"
+    "alto": 1063
    }
   ],
   "notas": []
@@ -1230,9 +1210,9 @@
   "pagina": 32,
   "fotos": [
    {
+    "origen": "s054-1.webp",
     "ancho": 1185,
-    "alto": 1200,
-    "origen": "s054-1.webp"
+    "alto": 1200
    }
   ],
   "notas": []
@@ -1247,9 +1227,9 @@
   "pagina": 32,
   "fotos": [
    {
+    "origen": "s055-1.webp",
     "ancho": 1140,
-    "alto": 1200,
-    "origen": "s055-1.webp"
+    "alto": 1200
    }
   ],
   "notas": []
@@ -1264,9 +1244,9 @@
   "pagina": 32,
   "fotos": [
    {
+    "origen": "s056-1.webp",
     "ancho": 1146,
-    "alto": 1119,
-    "origen": "s056-1.webp"
+    "alto": 1119
    }
   ],
   "notas": []
@@ -1281,19 +1261,19 @@
   "pagina": 33,
   "fotos": [
    {
+    "origen": "s057-1.webp",
     "ancho": 1064,
-    "alto": 1073,
-    "origen": "s057-1.webp"
+    "alto": 1073
    },
    {
+    "origen": "s057-2.webp",
     "ancho": 1185,
-    "alto": 1200,
-    "origen": "s057-2.webp"
+    "alto": 1200
    },
    {
+    "origen": "s057-3.webp",
     "ancho": 1119,
-    "alto": 1089,
-    "origen": "s057-3.webp"
+    "alto": 1089
    }
   ],
   "notas": []
@@ -1308,9 +1288,9 @@
   "pagina": 33,
   "fotos": [
    {
+    "origen": "s058-1.webp",
     "ancho": 1006,
-    "alto": 1200,
-    "origen": "s058-1.webp"
+    "alto": 1200
    }
   ],
   "notas": []
@@ -1325,9 +1305,9 @@
   "pagina": 34,
   "fotos": [
    {
+    "origen": "s059-1.webp",
     "ancho": 1200,
-    "alto": 1003,
-    "origen": "s059-1.webp"
+    "alto": 1003
    }
   ],
   "notas": []
@@ -1342,9 +1322,9 @@
   "pagina": 34,
   "fotos": [
    {
+    "origen": "s060-1.webp",
     "ancho": 1200,
-    "alto": 1127,
-    "origen": "s060-1.webp"
+    "alto": 1127
    }
   ],
   "notas": []
@@ -1359,14 +1339,14 @@
   "pagina": 36,
   "fotos": [
    {
+    "origen": "p001-1.webp",
     "ancho": 870,
-    "alto": 1028,
-    "origen": "p001-1.webp"
+    "alto": 1028
    },
    {
+    "origen": "p001-2.webp",
     "ancho": 842,
-    "alto": 722,
-    "origen": "p001-2.webp"
+    "alto": 722
    }
   ],
   "notas": [
@@ -1384,14 +1364,9 @@
   "pagina": 36,
   "fotos": [
    {
-    "ancho": 506,
-    "alto": 405,
-    "origen": "p002-1.webp"
-   },
-   {
+    "origen": "p002-1.webp",
     "ancho": 552,
-    "alto": 1200,
-    "origen": "p002-2.webp"
+    "alto": 1200
    }
   ],
   "notas": []
@@ -1406,14 +1381,9 @@
   "pagina": 36,
   "fotos": [
    {
-    "ancho": 506,
-    "alto": 405,
-    "origen": "p003-1.webp"
-   },
-   {
+    "origen": "p003-1.webp",
     "ancho": 957,
-    "alto": 1123,
-    "origen": "p003-2.webp"
+    "alto": 1123
    }
   ],
   "notas": []
@@ -1428,14 +1398,9 @@
   "pagina": 37,
   "fotos": [
    {
-    "ancho": 446,
-    "alto": 400,
-    "origen": "p004-1.webp"
-   },
-   {
+    "origen": "p004-1.webp",
     "ancho": 514,
-    "alto": 522,
-    "origen": "p004-2.webp"
+    "alto": 522
    }
   ],
   "notas": []
@@ -1450,14 +1415,14 @@
   "pagina": 37,
   "fotos": [
    {
+    "origen": "p005-1.webp",
     "ancho": 928,
-    "alto": 1200,
-    "origen": "p005-1.webp"
+    "alto": 1200
    },
    {
+    "origen": "p005-2.webp",
     "ancho": 882,
-    "alto": 713,
-    "origen": "p005-2.webp"
+    "alto": 713
    }
   ],
   "notas": []
@@ -1472,9 +1437,9 @@
   "pagina": 37,
   "fotos": [
    {
+    "origen": "p006-1.webp",
     "ancho": 1185,
-    "alto": 1155,
-    "origen": "p006-1.webp"
+    "alto": 1155
    }
   ],
   "notas": []
@@ -1489,14 +1454,9 @@
   "pagina": 38,
   "fotos": [
    {
-    "ancho": 370,
-    "alto": 377,
-    "origen": "p007-1.webp"
-   },
-   {
+    "origen": "p007-1.webp",
     "ancho": 670,
-    "alto": 1200,
-    "origen": "p007-2.webp"
+    "alto": 1200
    }
   ],
   "notas": []
@@ -1511,14 +1471,9 @@
   "pagina": 38,
   "fotos": [
    {
-    "ancho": 370,
-    "alto": 377,
-    "origen": "p008-1.webp"
-   },
-   {
+    "origen": "p008-1.webp",
     "ancho": 968,
-    "alto": 1200,
-    "origen": "p008-2.webp"
+    "alto": 1200
    }
   ],
   "notas": []
@@ -1533,9 +1488,9 @@
   "pagina": 38,
   "fotos": [
    {
+    "origen": "p009-1.webp",
     "ancho": 1200,
-    "alto": 1194,
-    "origen": "p009-1.webp"
+    "alto": 1194
    }
   ],
   "notas": []
@@ -1550,9 +1505,9 @@
   "pagina": 39,
   "fotos": [
    {
+    "origen": "p010-1.webp",
     "ancho": 1200,
-    "alto": 1063,
-    "origen": "p010-1.webp"
+    "alto": 1063
    }
   ],
   "notas": []
@@ -1567,9 +1522,9 @@
   "pagina": 39,
   "fotos": [
    {
+    "origen": "p011-1.webp",
     "ancho": 865,
-    "alto": 1200,
-    "origen": "p011-1.webp"
+    "alto": 1200
    }
   ],
   "notas": []
@@ -1584,14 +1539,14 @@
   "pagina": 39,
   "fotos": [
    {
+    "origen": "p012-1.webp",
     "ancho": 909,
-    "alto": 1200,
-    "origen": "p012-1.webp"
+    "alto": 1200
    },
    {
+    "origen": "p012-2.webp",
     "ancho": 661,
-    "alto": 987,
-    "origen": "p012-2.webp"
+    "alto": 987
    }
   ],
   "notas": []
@@ -1606,14 +1561,14 @@
   "pagina": 40,
   "fotos": [
    {
+    "origen": "p013-1.webp",
     "ancho": 1200,
-    "alto": 1120,
-    "origen": "p013-1.webp"
+    "alto": 1120
    },
    {
+    "origen": "p013-2.webp",
     "ancho": 258,
-    "alto": 320,
-    "origen": "p013-2.webp"
+    "alto": 320
    }
   ],
   "notas": []
@@ -1628,9 +1583,9 @@
   "pagina": 40,
   "fotos": [
    {
+    "origen": "p014-1.webp",
     "ancho": 915,
-    "alto": 1185,
-    "origen": "p014-1.webp"
+    "alto": 1185
    }
   ],
   "notas": []
@@ -1645,9 +1600,9 @@
   "pagina": 40,
   "fotos": [
    {
+    "origen": "p015-1.webp",
     "ancho": 333,
-    "alto": 416,
-    "origen": "p015-1.webp"
+    "alto": 416
    }
   ],
   "notas": []
@@ -1662,14 +1617,14 @@
   "pagina": 41,
   "fotos": [
    {
+    "origen": "p016-1.webp",
     "ancho": 870,
-    "alto": 900,
-    "origen": "p016-1.webp"
+    "alto": 900
    },
    {
+    "origen": "p016-2.webp",
     "ancho": 623,
-    "alto": 683,
-    "origen": "p016-2.webp"
+    "alto": 683
    }
   ],
   "notas": []
@@ -1684,14 +1639,14 @@
   "pagina": 41,
   "fotos": [
    {
+    "origen": "p017-1.webp",
     "ancho": 943,
-    "alto": 1200,
-    "origen": "p017-1.webp"
+    "alto": 1200
    },
    {
+    "origen": "p017-2.webp",
     "ancho": 368,
-    "alto": 338,
-    "origen": "p017-2.webp"
+    "alto": 338
    }
   ],
   "notas": []
@@ -1706,9 +1661,9 @@
   "pagina": 41,
   "fotos": [
    {
+    "origen": "p018-1.webp",
     "ancho": 971,
-    "alto": 1200,
-    "origen": "p018-1.webp"
+    "alto": 1200
    }
   ],
   "notas": []
@@ -1723,14 +1678,14 @@
   "pagina": 42,
   "fotos": [
    {
+    "origen": "p019-1.webp",
     "ancho": 1091,
-    "alto": 1200,
-    "origen": "p019-1.webp"
+    "alto": 1200
    },
    {
+    "origen": "p019-2.webp",
     "ancho": 390,
-    "alto": 270,
-    "origen": "p019-2.webp"
+    "alto": 270
    }
   ],
   "notas": []
@@ -1745,14 +1700,14 @@
   "pagina": 42,
   "fotos": [
    {
+    "origen": "p020-1.webp",
     "ancho": 637,
-    "alto": 603,
-    "origen": "p020-1.webp"
+    "alto": 603
    },
    {
+    "origen": "p020-2.webp",
     "ancho": 251,
-    "alto": 583,
-    "origen": "p020-2.webp"
+    "alto": 583
    }
   ],
   "notas": [
@@ -1770,19 +1725,19 @@
   "pagina": 42,
   "fotos": [
    {
+    "origen": "p021-1.webp",
     "ancho": 750,
-    "alto": 1035,
-    "origen": "p021-1.webp"
+    "alto": 1035
    },
    {
+    "origen": "p021-2.webp",
     "ancho": 696,
-    "alto": 638,
-    "origen": "p021-2.webp"
+    "alto": 638
    },
    {
+    "origen": "p021-3.webp",
     "ancho": 262,
-    "alto": 475,
-    "origen": "p021-3.webp"
+    "alto": 475
    }
   ],
   "notas": []
@@ -1797,14 +1752,14 @@
   "pagina": 43,
   "fotos": [
    {
+    "origen": "p022-1.webp",
     "ancho": 750,
-    "alto": 1035,
-    "origen": "p022-1.webp"
+    "alto": 1035
    },
    {
+    "origen": "p022-2.webp",
     "ancho": 713,
-    "alto": 503,
-    "origen": "p022-2.webp"
+    "alto": 503
    }
   ],
   "notas": []
@@ -1819,19 +1774,14 @@
   "pagina": 43,
   "fotos": [
    {
+    "origen": "p023-1.webp",
     "ancho": 822,
-    "alto": 844,
-    "origen": "p023-1.webp"
+    "alto": 844
    },
    {
+    "origen": "p023-2.webp",
     "ancho": 318,
-    "alto": 257,
-    "origen": "p023-2.webp"
-   },
-   {
-    "ancho": 266,
-    "alto": 316,
-    "origen": "p023-3.webp"
+    "alto": 257
    }
   ],
   "notas": [
@@ -1848,14 +1798,14 @@
   "pagina": 43,
   "fotos": [
    {
+    "origen": "p024-1.webp",
     "ancho": 675,
-    "alto": 1065,
-    "origen": "p024-1.webp"
+    "alto": 1065
    },
    {
+    "origen": "p024-2.webp",
     "ancho": 488,
-    "alto": 663,
-    "origen": "p024-2.webp"
+    "alto": 663
    }
   ],
   "notas": []
@@ -1870,19 +1820,14 @@
   "pagina": 44,
   "fotos": [
    {
-    "ancho": 483,
-    "alto": 492,
-    "origen": "p025-1.webp"
-   },
-   {
+    "origen": "p025-1.webp",
     "ancho": 935,
-    "alto": 1200,
-    "origen": "p025-2.webp"
+    "alto": 1200
    },
    {
+    "origen": "p025-2.webp",
     "ancho": 472,
-    "alto": 539,
-    "origen": "p025-3.webp"
+    "alto": 539
    }
   ],
   "notas": []
@@ -1897,14 +1842,9 @@
   "pagina": 44,
   "fotos": [
    {
-    "ancho": 483,
-    "alto": 492,
-    "origen": "p026-1.webp"
-   },
-   {
+    "origen": "p026-1.webp",
     "ancho": 703,
-    "alto": 745,
-    "origen": "p026-2.webp"
+    "alto": 745
    }
   ],
   "notas": []
@@ -1919,19 +1859,14 @@
   "pagina": 44,
   "fotos": [
    {
-    "ancho": 483,
-    "alto": 492,
-    "origen": "p027-1.webp"
-   },
-   {
+    "origen": "p027-1.webp",
     "ancho": 953,
-    "alto": 1200,
-    "origen": "p027-2.webp"
+    "alto": 1200
    },
    {
+    "origen": "p027-2.webp",
     "ancho": 529,
-    "alto": 722,
-    "origen": "p027-3.webp"
+    "alto": 722
    }
   ],
   "notas": []
@@ -1946,14 +1881,14 @@
   "pagina": 45,
   "fotos": [
    {
+    "origen": "p028-1.webp",
     "ancho": 1200,
-    "alto": 1037,
-    "origen": "p028-1.webp"
+    "alto": 1037
    },
    {
+    "origen": "p028-2.webp",
     "ancho": 352,
-    "alto": 359,
-    "origen": "p028-2.webp"
+    "alto": 359
    }
   ],
   "notas": []
@@ -1968,9 +1903,9 @@
   "pagina": 45,
   "fotos": [
    {
+    "origen": "p029-1.webp",
     "ancho": 500,
-    "alto": 543,
-    "origen": "p029-1.webp"
+    "alto": 543
    }
   ],
   "notas": []
@@ -1985,9 +1920,9 @@
   "pagina": 45,
   "fotos": [
    {
+    "origen": "p030-1.webp",
     "ancho": 1078,
-    "alto": 850,
-    "origen": "p030-1.webp"
+    "alto": 850
    }
   ],
   "notas": []
@@ -2002,14 +1937,14 @@
   "pagina": 46,
   "fotos": [
    {
+    "origen": "p031-1.webp",
     "ancho": 897,
-    "alto": 1200,
-    "origen": "p031-1.webp"
+    "alto": 1200
    },
    {
+    "origen": "p031-2.webp",
     "ancho": 683,
-    "alto": 533,
-    "origen": "p031-2.webp"
+    "alto": 533
    }
   ],
   "notas": []
@@ -2024,9 +1959,9 @@
   "pagina": 46,
   "fotos": [
    {
+    "origen": "p032-1.webp",
     "ancho": 974,
-    "alto": 1200,
-    "origen": "p032-1.webp"
+    "alto": 1200
    }
   ],
   "notas": []
@@ -2041,9 +1976,9 @@
   "pagina": 46,
   "fotos": [
    {
+    "origen": "p033-1.webp",
     "ancho": 1040,
-    "alto": 1200,
-    "origen": "p033-1.webp"
+    "alto": 1200
    }
   ],
   "notas": []
@@ -2058,9 +1993,9 @@
   "pagina": 47,
   "fotos": [
    {
+    "origen": "p034-1.webp",
     "ancho": 1091,
-    "alto": 1200,
-    "origen": "p034-1.webp"
+    "alto": 1200
    }
   ],
   "notas": []
@@ -2075,9 +2010,9 @@
   "pagina": 47,
   "fotos": [
    {
+    "origen": "p035-1.webp",
     "ancho": 1200,
-    "alto": 1107,
-    "origen": "p035-1.webp"
+    "alto": 1107
    }
   ],
   "notas": [
@@ -2097,9 +2032,9 @@
   "pagina": 47,
   "fotos": [
    {
+    "origen": "p036-1.webp",
     "ancho": 1096,
-    "alto": 1200,
-    "origen": "p036-1.webp"
+    "alto": 1200
    }
   ],
   "notas": [
@@ -2117,14 +2052,9 @@
   "pagina": 48,
   "fotos": [
    {
-    "ancho": 514,
-    "alto": 506,
-    "origen": "p037-1.webp"
-   },
-   {
+    "origen": "p037-1.webp",
     "ancho": 559,
-    "alto": 567,
-    "origen": "p037-2.webp"
+    "alto": 567
    }
   ],
   "notas": []
@@ -2139,14 +2069,9 @@
   "pagina": 48,
   "fotos": [
    {
-    "ancho": 514,
-    "alto": 506,
-    "origen": "p038-1.webp"
-   },
-   {
+    "origen": "p038-1.webp",
     "ancho": 1200,
-    "alto": 1064,
-    "origen": "p038-2.webp"
+    "alto": 1064
    }
   ],
   "notas": []
@@ -2161,14 +2086,9 @@
   "pagina": 48,
   "fotos": [
    {
-    "ancho": 514,
-    "alto": 506,
-    "origen": "p039-1.webp"
-   },
-   {
+    "origen": "p039-1.webp",
     "ancho": 1099,
-    "alto": 1200,
-    "origen": "p039-2.webp"
+    "alto": 1200
    }
   ],
   "notas": []
@@ -2183,14 +2103,9 @@
   "pagina": 49,
   "fotos": [
    {
-    "ancho": 514,
-    "alto": 506,
-    "origen": "p040-1.webp"
-   },
-   {
+    "origen": "p040-1.webp",
     "ancho": 957,
-    "alto": 1020,
-    "origen": "p040-2.webp"
+    "alto": 1020
    }
   ],
   "notas": []
@@ -2205,14 +2120,9 @@
   "pagina": 49,
   "fotos": [
    {
-    "ancho": 514,
-    "alto": 506,
-    "origen": "p041-1.webp"
-   },
-   {
+    "origen": "p041-1.webp",
     "ancho": 1091,
-    "alto": 1200,
-    "origen": "p041-2.webp"
+    "alto": 1200
    }
   ],
   "notas": []
@@ -2227,14 +2137,9 @@
   "pagina": 49,
   "fotos": [
    {
-    "ancho": 514,
-    "alto": 506,
-    "origen": "p042-1.webp"
-   },
-   {
+    "origen": "p042-1.webp",
     "ancho": 1012,
-    "alto": 1200,
-    "origen": "p042-2.webp"
+    "alto": 1200
    }
   ],
   "notas": []
@@ -2249,14 +2154,14 @@
   "pagina": 50,
   "fotos": [
    {
+    "origen": "p043-1.webp",
     "ancho": 835,
-    "alto": 1200,
-    "origen": "p043-1.webp"
+    "alto": 1200
    },
    {
+    "origen": "p043-2.webp",
     "ancho": 900,
-    "alto": 759,
-    "origen": "p043-2.webp"
+    "alto": 759
    }
   ],
   "notas": []
@@ -2271,14 +2176,14 @@
   "pagina": 50,
   "fotos": [
    {
+    "origen": "p044-1.webp",
     "ancho": 452,
-    "alto": 747,
-    "origen": "p044-1.webp"
+    "alto": 747
    },
    {
+    "origen": "p044-2.webp",
     "ancho": 397,
-    "alto": 688,
-    "origen": "p044-2.webp"
+    "alto": 688
    }
   ],
   "notas": [
@@ -2295,9 +2200,9 @@
   "pagina": 50,
   "fotos": [
    {
+    "origen": "p045-1.webp",
     "ancho": 780,
-    "alto": 1118,
-    "origen": "p045-1.webp"
+    "alto": 1118
    }
   ],
   "notas": []
@@ -2312,14 +2217,14 @@
   "pagina": 51,
   "fotos": [
    {
+    "origen": "p046-1.webp",
     "ancho": 1175,
-    "alto": 1200,
-    "origen": "p046-1.webp"
+    "alto": 1200
    },
    {
+    "origen": "p046-2.webp",
     "ancho": 984,
-    "alto": 683,
-    "origen": "p046-2.webp"
+    "alto": 683
    }
   ],
   "notas": []
@@ -2334,9 +2239,9 @@
   "pagina": 51,
   "fotos": [
    {
+    "origen": "p047-1.webp",
     "ancho": 1192,
-    "alto": 1200,
-    "origen": "p047-1.webp"
+    "alto": 1200
    }
   ],
   "notas": []
@@ -2351,9 +2256,9 @@
   "pagina": 51,
   "fotos": [
    {
+    "origen": "p048-1.webp",
     "ancho": 473,
-    "alto": 354,
-    "origen": "p048-1.webp"
+    "alto": 354
    }
   ],
   "notas": [
@@ -2373,14 +2278,14 @@
   "pagina": 52,
   "fotos": [
    {
+    "origen": "p049-1.webp",
     "ancho": 960,
-    "alto": 1200,
-    "origen": "p049-1.webp"
+    "alto": 1200
    },
    {
+    "origen": "p049-2.webp",
     "ancho": 664,
-    "alto": 270,
-    "origen": "p049-2.webp"
+    "alto": 270
    }
   ],
   "notas": []
@@ -2395,9 +2300,9 @@
   "pagina": 52,
   "fotos": [
    {
+    "origen": "p050-1.webp",
     "ancho": 921,
-    "alto": 1200,
-    "origen": "p050-1.webp"
+    "alto": 1200
    }
   ],
   "notas": []
@@ -2412,9 +2317,9 @@
   "pagina": 52,
   "fotos": [
    {
+    "origen": "p051-1.webp",
     "ancho": 1200,
-    "alto": 1049,
-    "origen": "p051-1.webp"
+    "alto": 1049
    }
   ],
   "notas": []
@@ -2429,14 +2334,14 @@
   "pagina": 53,
   "fotos": [
    {
+    "origen": "p052-1.webp",
     "ancho": 968,
-    "alto": 1073,
-    "origen": "p052-1.webp"
+    "alto": 1073
    },
    {
+    "origen": "p052-2.webp",
     "ancho": 372,
-    "alto": 465,
-    "origen": "p052-2.webp"
+    "alto": 465
    }
   ],
   "notas": [
@@ -2453,9 +2358,9 @@
   "pagina": 53,
   "fotos": [
    {
+    "origen": "p053-1.webp",
     "ancho": 1200,
-    "alto": 998,
-    "origen": "p053-1.webp"
+    "alto": 998
    }
   ],
   "notas": []
@@ -2470,9 +2375,9 @@
   "pagina": 53,
   "fotos": [
    {
+    "origen": "p054-1.webp",
     "ancho": 1200,
-    "alto": 791,
-    "origen": "p054-1.webp"
+    "alto": 791
    }
   ],
   "notas": []
@@ -2487,9 +2392,9 @@
   "pagina": 54,
   "fotos": [
    {
+    "origen": "p055-1.webp",
     "ancho": 900,
-    "alto": 1200,
-    "origen": "p055-1.webp"
+    "alto": 1200
    }
   ],
   "notas": []
@@ -2504,9 +2409,9 @@
   "pagina": 54,
   "fotos": [
    {
+    "origen": "p056-1.webp",
     "ancho": 866,
-    "alto": 1200,
-    "origen": "p056-1.webp"
+    "alto": 1200
    }
   ],
   "notas": []
@@ -2521,14 +2426,14 @@
   "pagina": 54,
   "fotos": [
    {
+    "origen": "p057-1.webp",
     "ancho": 1200,
-    "alto": 1119,
-    "origen": "p057-1.webp"
+    "alto": 1119
    },
    {
+    "origen": "p057-2.webp",
     "ancho": 964,
-    "alto": 797,
-    "origen": "p057-2.webp"
+    "alto": 797
    }
   ],
   "notas": []
@@ -2543,14 +2448,14 @@
   "pagina": 55,
   "fotos": [
    {
+    "origen": "p058-1.webp",
     "ancho": 1102,
-    "alto": 1200,
-    "origen": "p058-1.webp"
+    "alto": 1200
    },
    {
+    "origen": "p058-2.webp",
     "ancho": 1200,
-    "alto": 710,
-    "origen": "p058-2.webp"
+    "alto": 710
    }
   ],
   "notas": []
@@ -2565,9 +2470,9 @@
   "pagina": 55,
   "fotos": [
    {
+    "origen": "p059-1.webp",
     "ancho": 1200,
-    "alto": 813,
-    "origen": "p059-1.webp"
+    "alto": 813
    }
   ],
   "notas": []
@@ -2582,9 +2487,9 @@
   "pagina": 55,
   "fotos": [
    {
+    "origen": "p060-1.webp",
     "ancho": 900,
-    "alto": 1200,
-    "origen": "p060-1.webp"
+    "alto": 1200
    }
   ],
   "notas": []
@@ -2599,9 +2504,9 @@
   "pagina": 56,
   "fotos": [
    {
+    "origen": "p061-1.webp",
     "ancho": 748,
-    "alto": 990,
-    "origen": "p061-1.webp"
+    "alto": 990
    }
   ],
   "notas": []
@@ -2616,9 +2521,9 @@
   "pagina": 56,
   "fotos": [
    {
+    "origen": "p062-1.webp",
     "ancho": 524,
-    "alto": 529,
-    "origen": "p062-1.webp"
+    "alto": 529
    }
   ],
   "notas": []
@@ -2633,9 +2538,9 @@
   "pagina": 56,
   "fotos": [
    {
+    "origen": "p063-1.webp",
     "ancho": 1200,
-    "alto": 820,
-    "origen": "p063-1.webp"
+    "alto": 820
    }
   ],
   "notas": []
@@ -2650,9 +2555,9 @@
   "pagina": 57,
   "fotos": [
    {
+    "origen": "p064-1.webp",
     "ancho": 1200,
-    "alto": 999,
-    "origen": "p064-1.webp"
+    "alto": 999
    }
   ],
   "notas": []
@@ -2667,14 +2572,14 @@
   "pagina": 57,
   "fotos": [
    {
+    "origen": "p065-1.webp",
     "ancho": 1148,
-    "alto": 1200,
-    "origen": "p065-1.webp"
+    "alto": 1200
    },
    {
+    "origen": "p065-2.webp",
     "ancho": 1170,
-    "alto": 1200,
-    "origen": "p065-2.webp"
+    "alto": 1200
    }
   ],
   "notas": []
@@ -2689,14 +2594,14 @@
   "pagina": 58,
   "fotos": [
    {
+    "origen": "p066-1.webp",
     "ancho": 900,
-    "alto": 1200,
-    "origen": "p066-1.webp"
+    "alto": 1200
    },
    {
+    "origen": "p066-2.webp",
     "ancho": 423,
-    "alto": 620,
-    "origen": "p066-2.webp"
+    "alto": 620
    }
   ],
   "notas": []
@@ -2711,9 +2616,9 @@
   "pagina": 58,
   "fotos": [
    {
+    "origen": "p067-1.webp",
     "ancho": 900,
-    "alto": 1200,
-    "origen": "p067-1.webp"
+    "alto": 1200
    }
   ],
   "notas": []
@@ -2728,14 +2633,14 @@
   "pagina": 59,
   "fotos": [
    {
+    "origen": "p068-1.webp",
     "ancho": 900,
-    "alto": 799,
-    "origen": "p068-1.webp"
+    "alto": 799
    },
    {
+    "origen": "p068-2.webp",
     "ancho": 944,
-    "alto": 886,
-    "origen": "p068-2.webp"
+    "alto": 886
    }
   ],
   "notas": []
@@ -2750,14 +2655,14 @@
   "pagina": 59,
   "fotos": [
    {
+    "origen": "p069-1.webp",
     "ancho": 1149,
-    "alto": 1200,
-    "origen": "p069-1.webp"
+    "alto": 1200
    },
    {
+    "origen": "p069-2.webp",
     "ancho": 900,
-    "alto": 1200,
-    "origen": "p069-2.webp"
+    "alto": 1200
    }
   ],
   "notas": [
@@ -2774,14 +2679,14 @@
   "pagina": 60,
   "fotos": [
    {
+    "origen": "p070-1.webp",
     "ancho": 1200,
-    "alto": 1120,
-    "origen": "p070-1.webp"
+    "alto": 1120
    },
    {
+    "origen": "p070-2.webp",
     "ancho": 1200,
-    "alto": 871,
-    "origen": "p070-2.webp"
+    "alto": 871
    }
   ],
   "notas": []
@@ -2796,14 +2701,14 @@
   "pagina": 60,
   "fotos": [
    {
+    "origen": "p071-1.webp",
     "ancho": 817,
-    "alto": 1200,
-    "origen": "p071-1.webp"
+    "alto": 1200
    },
    {
+    "origen": "p071-2.webp",
     "ancho": 900,
-    "alto": 1200,
-    "origen": "p071-2.webp"
+    "alto": 1200
    }
   ],
   "notas": [
@@ -2820,14 +2725,14 @@
   "pagina": 61,
   "fotos": [
    {
+    "origen": "p072-1.webp",
     "ancho": 1200,
-    "alto": 1137,
-    "origen": "p072-1.webp"
+    "alto": 1137
    },
    {
+    "origen": "p072-2.webp",
     "ancho": 1200,
-    "alto": 1176,
-    "origen": "p072-2.webp"
+    "alto": 1176
    }
   ],
   "notas": []
@@ -2842,14 +2747,14 @@
   "pagina": 61,
   "fotos": [
    {
+    "origen": "p073-1.webp",
     "ancho": 498,
-    "alto": 568,
-    "origen": "p073-1.webp"
+    "alto": 568
    },
    {
+    "origen": "p073-2.webp",
     "ancho": 1122,
-    "alto": 1200,
-    "origen": "p073-2.webp"
+    "alto": 1200
    }
   ],
   "notas": []
@@ -2864,29 +2769,29 @@
   "pagina": 62,
   "fotos": [
    {
+    "origen": "p074-1.webp",
     "ancho": 975,
-    "alto": 1035,
-    "origen": "p074-1.webp"
+    "alto": 1035
    },
    {
+    "origen": "p074-2.webp",
     "ancho": 776,
-    "alto": 1200,
-    "origen": "p074-2.webp"
+    "alto": 1200
    },
    {
+    "origen": "p074-3.webp",
     "ancho": 696,
-    "alto": 1200,
-    "origen": "p074-3.webp"
+    "alto": 1200
    },
    {
+    "origen": "p074-4.webp",
     "ancho": 800,
-    "alto": 1200,
-    "origen": "p074-4.webp"
+    "alto": 1200
    },
    {
+    "origen": "p074-5.webp",
     "ancho": 448,
-    "alto": 715,
-    "origen": "p074-5.webp"
+    "alto": 715
    }
   ],
   "notas": [
@@ -2908,9 +2813,9 @@
   "pagina": 63,
   "fotos": [
    {
+    "origen": "p075-1.webp",
     "ancho": 900,
-    "alto": 1200,
-    "origen": "p075-1.webp"
+    "alto": 1200
    }
   ],
   "notas": []
@@ -2925,14 +2830,14 @@
   "pagina": 63,
   "fotos": [
    {
+    "origen": "p076-1.webp",
     "ancho": 885,
-    "alto": 1035,
-    "origen": "p076-1.webp"
+    "alto": 1035
    },
    {
+    "origen": "p076-2.webp",
     "ancho": 722,
-    "alto": 525,
-    "origen": "p076-2.webp"
+    "alto": 525
    }
   ],
   "notas": []
@@ -2947,9 +2852,9 @@
   "pagina": 64,
   "fotos": [
    {
+    "origen": "p077-1.webp",
     "ancho": 915,
-    "alto": 885,
-    "origen": "p077-1.webp"
+    "alto": 885
    }
   ],
   "notas": [
@@ -2966,14 +2871,14 @@
   "pagina": 64,
   "fotos": [
    {
+    "origen": "p078-1.webp",
     "ancho": 1200,
-    "alto": 1200,
-    "origen": "p078-1.webp"
+    "alto": 1200
    },
    {
+    "origen": "p078-2.webp",
     "ancho": 900,
-    "alto": 1200,
-    "origen": "p078-2.webp"
+    "alto": 1200
    }
   ],
   "notas": [
@@ -2991,9 +2896,9 @@
   "pagina": 65,
   "fotos": [
    {
+    "origen": "p079-1.webp",
     "ancho": 1200,
-    "alto": 1145,
-    "origen": "p079-1.webp"
+    "alto": 1145
    }
   ],
   "notas": []
@@ -3008,9 +2913,9 @@
   "pagina": 65,
   "fotos": [
    {
+    "origen": "p080-1.webp",
     "ancho": 1200,
-    "alto": 1125,
-    "origen": "p080-1.webp"
+    "alto": 1125
    }
   ],
   "notas": []
@@ -3025,9 +2930,9 @@
   "pagina": 65,
   "fotos": [
    {
+    "origen": "p081-1.webp",
     "ancho": 1200,
-    "alto": 866,
-    "origen": "p081-1.webp"
+    "alto": 866
    }
   ],
   "notas": []
@@ -3042,9 +2947,9 @@
   "pagina": 66,
   "fotos": [
    {
+    "origen": "p082-1.webp",
     "ancho": 1200,
-    "alto": 1013,
-    "origen": "p082-1.webp"
+    "alto": 1013
    }
   ],
   "notas": []
@@ -3059,9 +2964,9 @@
   "pagina": 66,
   "fotos": [
    {
+    "origen": "p083-1.webp",
     "ancho": 1006,
-    "alto": 1200,
-    "origen": "p083-1.webp"
+    "alto": 1200
    }
   ],
   "notas": []
@@ -3076,9 +2981,9 @@
   "pagina": 67,
   "fotos": [
    {
+    "origen": "p084-1.webp",
     "ancho": 1200,
-    "alto": 1094,
-    "origen": "p084-1.webp"
+    "alto": 1094
    }
   ],
   "notas": []
@@ -3093,14 +2998,14 @@
   "pagina": 67,
   "fotos": [
    {
+    "origen": "p085-1.webp",
     "ancho": 879,
-    "alto": 1200,
-    "origen": "p085-1.webp"
+    "alto": 1200
    },
    {
+    "origen": "p085-2.webp",
     "ancho": 741,
-    "alto": 749,
-    "origen": "p085-2.webp"
+    "alto": 749
    }
   ],
   "notas": []
@@ -3115,9 +3020,9 @@
   "pagina": 68,
   "fotos": [
    {
+    "origen": "p086-1.webp",
     "ancho": 1200,
-    "alto": 1129,
-    "origen": "p086-1.webp"
+    "alto": 1129
    }
   ],
   "notas": []
@@ -3132,14 +3037,14 @@
   "pagina": 68,
   "fotos": [
    {
+    "origen": "p087-1.webp",
     "ancho": 1200,
-    "alto": 877,
-    "origen": "p087-1.webp"
+    "alto": 877
    },
    {
+    "origen": "p087-2.webp",
     "ancho": 908,
-    "alto": 647,
-    "origen": "p087-2.webp"
+    "alto": 647
    }
   ],
   "notas": []
@@ -3154,14 +3059,14 @@
   "pagina": 68,
   "fotos": [
    {
+    "origen": "p088-1.webp",
     "ancho": 1200,
-    "alto": 983,
-    "origen": "p088-1.webp"
+    "alto": 983
    },
    {
+    "origen": "p088-2.webp",
     "ancho": 942,
-    "alto": 724,
-    "origen": "p088-2.webp"
+    "alto": 724
    }
   ],
   "notas": []
@@ -3176,9 +3081,9 @@
   "pagina": 69,
   "fotos": [
    {
+    "origen": "p089-1.webp",
     "ancho": 900,
-    "alto": 1200,
-    "origen": "p089-1.webp"
+    "alto": 1200
    }
   ],
   "notas": []
@@ -3193,14 +3098,9 @@
   "pagina": 69,
   "fotos": [
    {
-    "ancho": 446,
-    "alto": 529,
-    "origen": "p090-1.webp"
-   },
-   {
+    "origen": "p090-1.webp",
     "ancho": 957,
-    "alto": 1065,
-    "origen": "p090-2.webp"
+    "alto": 1065
    }
   ],
   "notas": []
@@ -3215,9 +3115,9 @@
   "pagina": 69,
   "fotos": [
    {
+    "origen": "p091-1.webp",
     "ancho": 1200,
-    "alto": 951,
-    "origen": "p091-1.webp"
+    "alto": 951
    }
   ],
   "notas": []
@@ -3232,14 +3132,14 @@
   "pagina": 70,
   "fotos": [
    {
+    "origen": "p092-1.webp",
     "ancho": 1200,
-    "alto": 1080,
-    "origen": "p092-1.webp"
+    "alto": 1080
    },
    {
+    "origen": "p092-2.webp",
     "ancho": 372,
-    "alto": 570,
-    "origen": "p092-2.webp"
+    "alto": 570
    }
   ],
   "notas": []
@@ -3254,9 +3154,9 @@
   "pagina": 70,
   "fotos": [
    {
+    "origen": "p093-1.webp",
     "ancho": 927,
-    "alto": 1200,
-    "origen": "p093-1.webp"
+    "alto": 1200
    }
   ],
   "notas": []
@@ -3271,9 +3171,9 @@
   "pagina": 70,
   "fotos": [
    {
+    "origen": "p094-1.webp",
     "ancho": 1200,
-    "alto": 1078,
-    "origen": "p094-1.webp"
+    "alto": 1078
    }
   ],
   "notas": []
@@ -3288,9 +3188,9 @@
   "pagina": 71,
   "fotos": [
    {
+    "origen": "p095-1.webp",
     "ancho": 1200,
-    "alto": 1190,
-    "origen": "p095-1.webp"
+    "alto": 1190
    }
   ],
   "notas": []
@@ -3305,9 +3205,9 @@
   "pagina": 71,
   "fotos": [
    {
+    "origen": "p096-1.webp",
     "ancho": 385,
-    "alto": 576,
-    "origen": "p096-1.webp"
+    "alto": 576
    }
   ],
   "notas": []
@@ -3322,9 +3222,9 @@
   "pagina": 71,
   "fotos": [
    {
+    "origen": "p097-1.webp",
     "ancho": 998,
-    "alto": 1200,
-    "origen": "p097-1.webp"
+    "alto": 1200
    }
   ],
   "notas": []
@@ -3339,9 +3239,9 @@
   "pagina": 73,
   "fotos": [
    {
+    "origen": "l001-1.webp",
     "ancho": 943,
-    "alto": 1200,
-    "origen": "l001-1.webp"
+    "alto": 1200
    }
   ],
   "notas": []
@@ -3356,9 +3256,9 @@
   "pagina": 73,
   "fotos": [
    {
+    "origen": "l002-1.webp",
     "ancho": 1192,
-    "alto": 1200,
-    "origen": "l002-1.webp"
+    "alto": 1200
    }
   ],
   "notas": []
@@ -3373,9 +3273,9 @@
   "pagina": 73,
   "fotos": [
    {
+    "origen": "l003-1.webp",
     "ancho": 1200,
-    "alto": 806,
-    "origen": "l003-1.webp"
+    "alto": 806
    }
   ],
   "notas": []
@@ -3390,9 +3290,9 @@
   "pagina": 74,
   "fotos": [
    {
+    "origen": "l004-1.webp",
     "ancho": 1148,
-    "alto": 1200,
-    "origen": "l004-1.webp"
+    "alto": 1200
    }
   ],
   "notas": []
@@ -3407,9 +3307,9 @@
   "pagina": 74,
   "fotos": [
    {
+    "origen": "l005-1.webp",
     "ancho": 1080,
-    "alto": 825,
-    "origen": "l005-1.webp"
+    "alto": 825
    }
   ],
   "notas": []
@@ -3424,9 +3324,9 @@
   "pagina": 74,
   "fotos": [
    {
+    "origen": "l006-1.webp",
     "ancho": 957,
-    "alto": 1013,
-    "origen": "l006-1.webp"
+    "alto": 1013
    }
   ],
   "notas": []
@@ -3441,9 +3341,9 @@
   "pagina": 75,
   "fotos": [
    {
+    "origen": "l007-1.webp",
     "ancho": 453,
-    "alto": 514,
-    "origen": "l007-1.webp"
+    "alto": 514
    }
   ],
   "notas": []
@@ -3458,14 +3358,9 @@
   "pagina": 75,
   "fotos": [
    {
-    "ancho": 453,
-    "alto": 514,
-    "origen": "l008-1.webp"
-   },
-   {
+    "origen": "l008-1.webp",
     "ancho": 1200,
-    "alto": 1165,
-    "origen": "l008-2.webp"
+    "alto": 1165
    }
   ],
   "notas": [
@@ -3483,9 +3378,9 @@
   "pagina": 75,
   "fotos": [
    {
+    "origen": "l009-1.webp",
     "ancho": 1200,
-    "alto": 688,
-    "origen": "l009-1.webp"
+    "alto": 688
    }
   ],
   "notas": []
@@ -3500,9 +3395,9 @@
   "pagina": 76,
   "fotos": [
    {
+    "origen": "l010-1.webp",
     "ancho": 1200,
-    "alto": 868,
-    "origen": "l010-1.webp"
+    "alto": 868
    }
   ],
   "notas": []
@@ -3517,14 +3412,9 @@
   "pagina": 76,
   "fotos": [
    {
-    "ancho": 498,
-    "alto": 529,
-    "origen": "l011-1.webp"
-   },
-   {
+    "origen": "l011-1.webp",
     "ancho": 1200,
-    "alto": 975,
-    "origen": "l011-2.webp"
+    "alto": 975
    }
   ],
   "notas": []
@@ -3539,9 +3429,9 @@
   "pagina": 76,
   "fotos": [
    {
+    "origen": "l012-1.webp",
     "ancho": 1200,
-    "alto": 758,
-    "origen": "l012-1.webp"
+    "alto": 758
    }
   ],
   "notas": []
@@ -3556,9 +3446,9 @@
   "pagina": 77,
   "fotos": [
    {
+    "origen": "l013-1.webp",
     "ancho": 219,
-    "alto": 318,
-    "origen": "l013-1.webp"
+    "alto": 318
    }
   ],
   "notas": []
@@ -3573,9 +3463,9 @@
   "pagina": 77,
   "fotos": [
    {
+    "origen": "l014-1.webp",
     "ancho": 506,
-    "alto": 529,
-    "origen": "l014-1.webp"
+    "alto": 529
    }
   ],
   "notas": []
@@ -3590,9 +3480,9 @@
   "pagina": 77,
   "fotos": [
    {
+    "origen": "l015-1.webp",
     "ancho": 537,
-    "alto": 552,
-    "origen": "l015-1.webp"
+    "alto": 552
    }
   ],
   "notas": []
@@ -3607,74 +3497,64 @@
   "pagina": 78,
   "fotos": [
    {
-    "ancho": 483,
-    "alto": 521,
-    "origen": "l016-1.webp"
-   },
-   {
+    "origen": "l016-1.webp",
     "ancho": 575,
-    "alto": 567,
-    "origen": "l016-2.webp"
+    "alto": 567
    },
    {
+    "origen": "l016-2.webp",
     "ancho": 900,
-    "alto": 1140,
-    "origen": "l016-3.webp"
+    "alto": 1140
    },
    {
+    "origen": "l016-3.webp",
     "ancho": 394,
-    "alto": 484,
-    "origen": "l016-4.webp"
+    "alto": 484
    },
    {
+    "origen": "l016-4.webp",
     "ancho": 1026,
-    "alto": 997,
-    "origen": "l016-5.webp"
+    "alto": 997
    },
    {
+    "origen": "l016-5.webp",
     "ancho": 898,
-    "alto": 1013,
-    "origen": "l016-6.webp"
+    "alto": 1013
    },
    {
-    "ancho": 529,
-    "alto": 483,
-    "origen": "l016-7.webp"
-   },
-   {
+    "origen": "l016-6.webp",
     "ancho": 743,
-    "alto": 930,
-    "origen": "l016-8.webp"
+    "alto": 930
    },
    {
+    "origen": "l016-7.webp",
     "ancho": 1200,
-    "alto": 897,
-    "origen": "l016-9.webp"
+    "alto": 897
    },
    {
+    "origen": "l016-8.webp",
     "ancho": 957,
-    "alto": 825,
-    "origen": "l016-10.webp"
+    "alto": 825
    },
    {
+    "origen": "l016-9.webp",
     "ancho": 855,
-    "alto": 953,
-    "origen": "l016-11.webp"
+    "alto": 953
    },
    {
+    "origen": "l016-10.webp",
     "ancho": 827,
-    "alto": 945,
-    "origen": "l016-12.webp"
+    "alto": 945
    },
    {
+    "origen": "l016-11.webp",
     "ancho": 884,
-    "alto": 1200,
-    "origen": "l016-13.webp"
+    "alto": 1200
    },
    {
+    "origen": "l016-12.webp",
     "ancho": 848,
-    "alto": 1088,
-    "origen": "l016-14.webp"
+    "alto": 1088
    }
   ],
   "notas": [
@@ -3704,9 +3584,9 @@
   "pagina": 79,
   "fotos": [
    {
+    "origen": "l017-1.webp",
     "ancho": 886,
-    "alto": 1200,
-    "origen": "l017-1.webp"
+    "alto": 1200
    }
   ],
   "notas": []
@@ -3721,9 +3601,9 @@
   "pagina": 79,
   "fotos": [
    {
+    "origen": "l018-1.webp",
     "ancho": 1070,
-    "alto": 1200,
-    "origen": "l018-1.webp"
+    "alto": 1200
    }
   ],
   "notas": []
@@ -3738,14 +3618,14 @@
   "pagina": 79,
   "fotos": [
    {
+    "origen": "l019-1.webp",
     "ancho": 1200,
-    "alto": 952,
-    "origen": "l019-1.webp"
+    "alto": 952
    },
    {
+    "origen": "l019-2.webp",
     "ancho": 464,
-    "alto": 418,
-    "origen": "l019-2.webp"
+    "alto": 418
    }
   ],
   "notas": []
@@ -3760,9 +3640,9 @@
   "pagina": 80,
   "fotos": [
    {
+    "origen": "l020-1.webp",
     "ancho": 1196,
-    "alto": 975,
-    "origen": "l020-1.webp"
+    "alto": 975
    }
   ],
   "notas": []
@@ -3777,9 +3657,9 @@
   "pagina": 80,
   "fotos": [
    {
+    "origen": "l021-1.webp",
     "ancho": 1200,
-    "alto": 1050,
-    "origen": "l021-1.webp"
+    "alto": 1050
    }
   ],
   "notas": [
@@ -3799,14 +3679,9 @@
   "pagina": 80,
   "fotos": [
    {
-    "ancho": 514,
-    "alto": 498,
-    "origen": "l022-1.webp"
-   },
-   {
+    "origen": "l022-1.webp",
     "ancho": 1165,
-    "alto": 705,
-    "origen": "l022-2.webp"
+    "alto": 705
    }
   ],
   "notas": []
@@ -3821,9 +3696,9 @@
   "pagina": 81,
   "fotos": [
    {
+    "origen": "l023-1.webp",
     "ancho": 1200,
-    "alto": 998,
-    "origen": "l023-1.webp"
+    "alto": 998
    }
   ],
   "notas": []
@@ -3838,14 +3713,14 @@
   "pagina": 81,
   "fotos": [
    {
+    "origen": "l024-1.webp",
     "ancho": 1197,
-    "alto": 1200,
-    "origen": "l024-1.webp"
+    "alto": 1200
    },
    {
+    "origen": "l024-2.webp",
     "ancho": 548,
-    "alto": 915,
-    "origen": "l024-2.webp"
+    "alto": 915
    }
   ],
   "notas": []
@@ -3860,9 +3735,9 @@
   "pagina": 81,
   "fotos": [
    {
+    "origen": "l025-1.webp",
     "ancho": 957,
-    "alto": 878,
-    "origen": "l025-1.webp"
+    "alto": 878
    }
   ],
   "notas": []
@@ -3877,19 +3752,14 @@
   "pagina": 82,
   "fotos": [
    {
-    "ancho": 332,
-    "alto": 377,
-    "origen": "l026-1.webp"
-   },
-   {
+    "origen": "l026-1.webp",
     "ancho": 909,
-    "alto": 1200,
-    "origen": "l026-2.webp"
+    "alto": 1200
    },
    {
+    "origen": "l026-2.webp",
     "ancho": 1095,
-    "alto": 762,
-    "origen": "l026-3.webp"
+    "alto": 762
    }
   ],
   "notas": []
@@ -3904,19 +3774,14 @@
   "pagina": 82,
   "fotos": [
    {
-    "ancho": 332,
-    "alto": 377,
-    "origen": "l027-1.webp"
-   },
-   {
+    "origen": "l027-1.webp",
     "ancho": 1200,
-    "alto": 1018,
-    "origen": "l027-2.webp"
+    "alto": 1018
    },
    {
+    "origen": "l027-2.webp",
     "ancho": 544,
-    "alto": 867,
-    "origen": "l027-3.webp"
+    "alto": 867
    }
   ],
   "notas": [
@@ -3933,14 +3798,9 @@
   "pagina": 82,
   "fotos": [
    {
-    "ancho": 332,
-    "alto": 377,
-    "origen": "l028-1.webp"
-   },
-   {
+    "origen": "l028-1.webp",
     "ancho": 1200,
-    "alto": 942,
-    "origen": "l028-2.webp"
+    "alto": 942
    }
   ],
   "notas": []
@@ -3955,9 +3815,9 @@
   "pagina": 83,
   "fotos": [
    {
+    "origen": "l029-1.webp",
     "ancho": 957,
-    "alto": 1120,
-    "origen": "l029-1.webp"
+    "alto": 1120
    }
   ],
   "notas": []
@@ -3972,9 +3832,9 @@
   "pagina": 83,
   "fotos": [
    {
+    "origen": "l030-1.webp",
     "ancho": 1196,
-    "alto": 945,
-    "origen": "l030-1.webp"
+    "alto": 945
    }
   ],
   "notas": []
@@ -3989,9 +3849,9 @@
   "pagina": 83,
   "fotos": [
    {
+    "origen": "l031-1.webp",
     "ancho": 1200,
-    "alto": 897,
-    "origen": "l031-1.webp"
+    "alto": 897
    }
   ],
   "notas": []
@@ -4006,9 +3866,9 @@
   "pagina": 84,
   "fotos": [
    {
+    "origen": "l032-1.webp",
     "ancho": 1196,
-    "alto": 1050,
-    "origen": "l032-1.webp"
+    "alto": 1050
    }
   ],
   "notas": []
@@ -4023,9 +3883,9 @@
   "pagina": 84,
   "fotos": [
    {
+    "origen": "l033-1.webp",
     "ancho": 1192,
-    "alto": 1200,
-    "origen": "l033-1.webp"
+    "alto": 1200
    }
   ],
   "notas": []
@@ -4040,9 +3900,9 @@
   "pagina": 84,
   "fotos": [
    {
+    "origen": "l034-1.webp",
     "ancho": 1200,
-    "alto": 945,
-    "origen": "l034-1.webp"
+    "alto": 945
    }
   ],
   "notas": []
@@ -4057,9 +3917,9 @@
   "pagina": 85,
   "fotos": [
    {
+    "origen": "l035-1.webp",
     "ancho": 605,
-    "alto": 473,
-    "origen": "l035-1.webp"
+    "alto": 473
    }
   ],
   "notas": []
@@ -4074,9 +3934,9 @@
   "pagina": 85,
   "fotos": [
    {
+    "origen": "l036-1.webp",
     "ancho": 1107,
-    "alto": 1200,
-    "origen": "l036-1.webp"
+    "alto": 1200
    }
   ],
   "notas": []
@@ -4091,14 +3951,14 @@
   "pagina": 85,
   "fotos": [
    {
+    "origen": "l037-1.webp",
     "ancho": 1200,
-    "alto": 946,
-    "origen": "l037-1.webp"
+    "alto": 946
    },
    {
+    "origen": "l037-2.webp",
     "ancho": 998,
-    "alto": 640,
-    "origen": "l037-2.webp"
+    "alto": 640
    }
   ],
   "notas": [
@@ -4116,14 +3976,14 @@
   "pagina": 86,
   "fotos": [
    {
+    "origen": "l038-1.webp",
     "ancho": 1200,
-    "alto": 895,
-    "origen": "l038-1.webp"
+    "alto": 895
    },
    {
+    "origen": "l038-2.webp",
     "ancho": 720,
-    "alto": 638,
-    "origen": "l038-2.webp"
+    "alto": 638
    }
   ],
   "notas": []
@@ -4138,14 +3998,9 @@
   "pagina": 86,
   "fotos": [
    {
-    "ancho": 483,
-    "alto": 521,
-    "origen": "l039-1.webp"
-   },
-   {
+    "origen": "l039-1.webp",
     "ancho": 960,
-    "alto": 780,
-    "origen": "l039-2.webp"
+    "alto": 780
    }
   ],
   "notas": [
@@ -4162,19 +4017,14 @@
   "pagina": 86,
   "fotos": [
    {
-    "ancho": 483,
-    "alto": 521,
-    "origen": "l040-1.webp"
-   },
-   {
+    "origen": "l040-1.webp",
     "ancho": 1043,
-    "alto": 1200,
-    "origen": "l040-2.webp"
+    "alto": 1200
    },
    {
+    "origen": "l040-2.webp",
     "ancho": 291,
-    "alto": 459,
-    "origen": "l040-3.webp"
+    "alto": 459
    }
   ],
   "notas": []
@@ -4189,14 +4039,14 @@
   "pagina": 87,
   "fotos": [
    {
+    "origen": "l041-1.webp",
     "ancho": 1038,
-    "alto": 1058,
-    "origen": "l041-1.webp"
+    "alto": 1058
    },
    {
+    "origen": "l041-2.webp",
     "ancho": 844,
-    "alto": 1010,
-    "origen": "l041-2.webp"
+    "alto": 1010
    }
   ],
   "notas": []
@@ -4211,9 +4061,9 @@
   "pagina": 87,
   "fotos": [
    {
+    "origen": "l042-1.webp",
     "ancho": 529,
-    "alto": 552,
-    "origen": "l042-1.webp"
+    "alto": 552
    }
   ],
   "notas": []
@@ -4228,14 +4078,14 @@
   "pagina": 87,
   "fotos": [
    {
+    "origen": "l043-1.webp",
     "ancho": 552,
-    "alto": 544,
-    "origen": "l043-1.webp"
+    "alto": 544
    },
    {
+    "origen": "l043-2.webp",
     "ancho": 957,
-    "alto": 1013,
-    "origen": "l043-2.webp"
+    "alto": 1013
    }
   ],
   "notas": []
@@ -4250,9 +4100,9 @@
   "pagina": 88,
   "fotos": [
    {
+    "origen": "l044-1.webp",
     "ancho": 1119,
-    "alto": 1200,
-    "origen": "l044-1.webp"
+    "alto": 1200
    }
   ],
   "notas": []
@@ -4267,9 +4117,9 @@
   "pagina": 88,
   "fotos": [
    {
+    "origen": "l045-1.webp",
     "ancho": 1200,
-    "alto": 1043,
-    "origen": "l045-1.webp"
+    "alto": 1043
    }
   ],
   "notas": []
@@ -4284,19 +4134,19 @@
   "pagina": 88,
   "fotos": [
    {
+    "origen": "l046-1.webp",
     "ancho": 1196,
-    "alto": 1080,
-    "origen": "l046-1.webp"
+    "alto": 1080
    },
    {
+    "origen": "l046-2.webp",
     "ancho": 835,
-    "alto": 859,
-    "origen": "l046-2.webp"
+    "alto": 859
    },
    {
+    "origen": "l046-3.webp",
     "ancho": 469,
-    "alto": 386,
-    "origen": "l046-3.webp"
+    "alto": 386
    }
   ],
   "notas": []
@@ -4311,14 +4161,14 @@
   "pagina": 89,
   "fotos": [
    {
+    "origen": "l047-1.webp",
     "ancho": 900,
-    "alto": 900,
-    "origen": "l047-1.webp"
+    "alto": 900
    },
    {
+    "origen": "l047-2.webp",
     "ancho": 585,
-    "alto": 532,
-    "origen": "l047-2.webp"
+    "alto": 532
    }
   ],
   "notas": []
@@ -4333,9 +4183,9 @@
   "pagina": 89,
   "fotos": [
    {
+    "origen": "l048-1.webp",
     "ancho": 431,
-    "alto": 484,
-    "origen": "l048-1.webp"
+    "alto": 484
    }
   ],
   "notas": []
@@ -4350,19 +4200,19 @@
   "pagina": 89,
   "fotos": [
    {
+    "origen": "l049-1.webp",
     "ancho": 853,
-    "alto": 923,
-    "origen": "l049-1.webp"
+    "alto": 923
    },
    {
+    "origen": "l049-2.webp",
     "ancho": 1080,
-    "alto": 1035,
-    "origen": "l049-2.webp"
+    "alto": 1035
    },
    {
+    "origen": "l049-3.webp",
     "ancho": 270,
-    "alto": 255,
-    "origen": "l049-3.webp"
+    "alto": 255
    }
   ],
   "notas": []
@@ -4377,9 +4227,9 @@
   "pagina": 90,
   "fotos": [
    {
+    "origen": "l050-1.webp",
     "ancho": 773,
-    "alto": 833,
-    "origen": "l050-1.webp"
+    "alto": 833
    }
   ],
   "notas": []
@@ -4394,14 +4244,14 @@
   "pagina": 90,
   "fotos": [
    {
+    "origen": "l051-1.webp",
     "ancho": 1091,
-    "alto": 1133,
-    "origen": "l051-1.webp"
+    "alto": 1133
    },
    {
+    "origen": "l051-2.webp",
     "ancho": 799,
-    "alto": 313,
-    "origen": "l051-2.webp"
+    "alto": 313
    }
   ],
   "notas": []
@@ -4416,14 +4266,14 @@
   "pagina": 90,
   "fotos": [
    {
+    "origen": "l052-1.webp",
     "ancho": 947,
-    "alto": 1200,
-    "origen": "l052-1.webp"
+    "alto": 1200
    },
    {
+    "origen": "l052-2.webp",
     "ancho": 907,
-    "alto": 915,
-    "origen": "l052-2.webp"
+    "alto": 915
    }
   ],
   "notas": []
@@ -4438,9 +4288,9 @@
   "pagina": 91,
   "fotos": [
    {
+    "origen": "l053-1.webp",
     "ancho": 870,
-    "alto": 1058,
-    "origen": "l053-1.webp"
+    "alto": 1058
    }
   ],
   "notas": []
@@ -4455,9 +4305,9 @@
   "pagina": 91,
   "fotos": [
    {
+    "origen": "l054-1.webp",
     "ancho": 861,
-    "alto": 1073,
-    "origen": "l054-1.webp"
+    "alto": 1073
    }
   ],
   "notas": []
@@ -4472,14 +4322,14 @@
   "pagina": 91,
   "fotos": [
    {
+    "origen": "l055-1.webp",
     "ancho": 956,
-    "alto": 1200,
-    "origen": "l055-1.webp"
+    "alto": 1200
    },
    {
+    "origen": "l055-2.webp",
     "ancho": 1200,
-    "alto": 914,
-    "origen": "l055-2.webp"
+    "alto": 914
    }
   ],
   "notas": []
@@ -4494,9 +4344,9 @@
   "pagina": 92,
   "fotos": [
    {
+    "origen": "l056-1.webp",
     "ancho": 741,
-    "alto": 544,
-    "origen": "l056-1.webp"
+    "alto": 544
    }
   ],
   "notas": []
@@ -4511,14 +4361,14 @@
   "pagina": 92,
   "fotos": [
    {
+    "origen": "l057-1.webp",
     "ancho": 1200,
-    "alto": 1173,
-    "origen": "l057-1.webp"
+    "alto": 1173
    },
    {
+    "origen": "l057-2.webp",
     "ancho": 227,
-    "alto": 323,
-    "origen": "l057-2.webp"
+    "alto": 323
    }
   ],
   "notas": []
@@ -4533,9 +4383,9 @@
   "pagina": 92,
   "fotos": [
    {
+    "origen": "l058-1.webp",
     "ancho": 1200,
-    "alto": 900,
-    "origen": "l058-1.webp"
+    "alto": 900
    }
   ],
   "notas": []
@@ -4550,9 +4400,9 @@
   "pagina": 93,
   "fotos": [
    {
+    "origen": "l059-1.webp",
     "ancho": 1200,
-    "alto": 663,
-    "origen": "l059-1.webp"
+    "alto": 663
    }
   ],
   "notas": []
@@ -4567,14 +4417,14 @@
   "pagina": 93,
   "fotos": [
    {
+    "origen": "l060-1.webp",
     "ancho": 1200,
-    "alto": 1088,
-    "origen": "l060-1.webp"
+    "alto": 1088
    },
    {
+    "origen": "l060-2.webp",
     "ancho": 771,
-    "alto": 623,
-    "origen": "l060-2.webp"
+    "alto": 623
    }
   ],
   "notas": []
@@ -4589,14 +4439,14 @@
   "pagina": 93,
   "fotos": [
    {
+    "origen": "l061-1.webp",
     "ancho": 989,
-    "alto": 1200,
-    "origen": "l061-1.webp"
+    "alto": 1200
    },
    {
+    "origen": "l061-2.webp",
     "ancho": 764,
-    "alto": 1200,
-    "origen": "l061-2.webp"
+    "alto": 1200
    }
   ],
   "notas": []
@@ -4611,14 +4461,14 @@
   "pagina": 94,
   "fotos": [
    {
+    "origen": "l062-1.webp",
     "ancho": 953,
-    "alto": 810,
-    "origen": "l062-1.webp"
+    "alto": 810
    },
    {
+    "origen": "l062-2.webp",
     "ancho": 225,
-    "alto": 225,
-    "origen": "l062-2.webp"
+    "alto": 225
    }
   ],
   "notas": []
@@ -4633,24 +4483,24 @@
   "pagina": 94,
   "fotos": [
    {
+    "origen": "l063-1.webp",
     "ancho": 1005,
-    "alto": 960,
-    "origen": "l063-1.webp"
+    "alto": 960
    },
    {
+    "origen": "l063-2.webp",
     "ancho": 1192,
-    "alto": 1200,
-    "origen": "l063-2.webp"
+    "alto": 1200
    },
    {
+    "origen": "l063-3.webp",
     "ancho": 957,
-    "alto": 1034,
-    "origen": "l063-3.webp"
+    "alto": 1034
    },
    {
+    "origen": "l063-4.webp",
     "ancho": 395,
-    "alto": 343,
-    "origen": "l063-4.webp"
+    "alto": 343
    }
   ],
   "notas": [
@@ -4667,9 +4517,9 @@
   "pagina": 95,
   "fotos": [
    {
+    "origen": "l064-1.webp",
     "ancho": 1172,
-    "alto": 1200,
-    "origen": "l064-1.webp"
+    "alto": 1200
    }
   ],
   "notas": []
@@ -4684,14 +4534,14 @@
   "pagina": 95,
   "fotos": [
    {
+    "origen": "l065-1.webp",
     "ancho": 1200,
-    "alto": 588,
-    "origen": "l065-1.webp"
+    "alto": 588
    },
    {
+    "origen": "l065-2.webp",
     "ancho": 1200,
-    "alto": 1015,
-    "origen": "l065-2.webp"
+    "alto": 1015
    }
   ],
   "notas": []
@@ -4706,14 +4556,14 @@
   "pagina": 96,
   "fotos": [
    {
+    "origen": "l066-1.webp",
     "ancho": 957,
-    "alto": 840,
-    "origen": "l066-1.webp"
+    "alto": 840
    },
    {
+    "origen": "l066-2.webp",
     "ancho": 576,
-    "alto": 1200,
-    "origen": "l066-2.webp"
+    "alto": 1200
    }
   ],
   "notas": []
@@ -4728,14 +4578,14 @@
   "pagina": 96,
   "fotos": [
    {
+    "origen": "l067-1.webp",
     "ancho": 1200,
-    "alto": 1119,
-    "origen": "l067-1.webp"
+    "alto": 1119
    },
    {
+    "origen": "l067-2.webp",
     "ancho": 832,
-    "alto": 1081,
-    "origen": "l067-2.webp"
+    "alto": 1081
    }
   ],
   "notas": []
@@ -4750,14 +4600,14 @@
   "pagina": 97,
   "fotos": [
    {
+    "origen": "l068-1.webp",
     "ancho": 1200,
-    "alto": 993,
-    "origen": "l068-1.webp"
+    "alto": 993
    },
    {
+    "origen": "l068-2.webp",
     "ancho": 1089,
-    "alto": 791,
-    "origen": "l068-2.webp"
+    "alto": 791
    }
   ],
   "notas": []
@@ -4772,14 +4622,14 @@
   "pagina": 97,
   "fotos": [
    {
+    "origen": "l069-1.webp",
     "ancho": 1200,
-    "alto": 984,
-    "origen": "l069-1.webp"
+    "alto": 984
    },
    {
+    "origen": "l069-2.webp",
     "ancho": 1200,
-    "alto": 822,
-    "origen": "l069-2.webp"
+    "alto": 822
    }
   ],
   "notas": []
@@ -4794,14 +4644,14 @@
   "pagina": 98,
   "fotos": [
    {
+    "origen": "l070-1.webp",
     "ancho": 715,
-    "alto": 800,
-    "origen": "l070-1.webp"
+    "alto": 800
    },
    {
+    "origen": "l070-2.webp",
     "ancho": 731,
-    "alto": 708,
-    "origen": "l070-2.webp"
+    "alto": 708
    }
   ],
   "notas": []
@@ -4816,14 +4666,14 @@
   "pagina": 98,
   "fotos": [
    {
+    "origen": "l071-1.webp",
     "ancho": 1200,
-    "alto": 938,
-    "origen": "l071-1.webp"
+    "alto": 938
    },
    {
+    "origen": "l071-2.webp",
     "ancho": 1200,
-    "alto": 744,
-    "origen": "l071-2.webp"
+    "alto": 744
    }
   ],
   "notas": [
@@ -4840,9 +4690,9 @@
   "pagina": 99,
   "fotos": [
    {
+    "origen": "l072-1.webp",
     "ancho": 1200,
-    "alto": 1102,
-    "origen": "l072-1.webp"
+    "alto": 1102
    }
   ],
   "notas": []
@@ -4857,19 +4707,19 @@
   "pagina": 99,
   "fotos": [
    {
+    "origen": "l073-1.webp",
     "ancho": 1200,
-    "alto": 1115,
-    "origen": "l073-1.webp"
+    "alto": 1115
    },
    {
+    "origen": "l073-2.webp",
     "ancho": 1200,
-    "alto": 521,
-    "origen": "l073-2.webp"
+    "alto": 521
    },
    {
+    "origen": "l073-3.webp",
     "ancho": 1157,
-    "alto": 907,
-    "origen": "l073-3.webp"
+    "alto": 907
    }
   ],
   "notas": []
@@ -4884,14 +4734,14 @@
   "pagina": 100,
   "fotos": [
    {
+    "origen": "l074-1.webp",
     "ancho": 900,
-    "alto": 1200,
-    "origen": "l074-1.webp"
+    "alto": 1200
    },
    {
+    "origen": "l074-2.webp",
     "ancho": 986,
-    "alto": 731,
-    "origen": "l074-2.webp"
+    "alto": 731
    }
   ],
   "notas": []
@@ -4906,14 +4756,14 @@
   "pagina": 100,
   "fotos": [
    {
+    "origen": "l075-1.webp",
     "ancho": 1200,
-    "alto": 983,
-    "origen": "l075-1.webp"
+    "alto": 983
    },
    {
+    "origen": "l075-2.webp",
     "ancho": 1198,
-    "alto": 670,
-    "origen": "l075-2.webp"
+    "alto": 670
    }
   ],
   "notas": []
@@ -4928,9 +4778,9 @@
   "pagina": 100,
   "fotos": [
    {
+    "origen": "l076-1.webp",
     "ancho": 1200,
-    "alto": 923,
-    "origen": "l076-1.webp"
+    "alto": 923
    }
   ],
   "notas": []
@@ -4945,9 +4795,9 @@
   "pagina": 101,
   "fotos": [
    {
+    "origen": "l077-1.webp",
     "ancho": 1172,
-    "alto": 1081,
-    "origen": "l077-1.webp"
+    "alto": 1081
    }
   ],
   "notas": []
@@ -4962,14 +4812,14 @@
   "pagina": 101,
   "fotos": [
    {
+    "origen": "l078-1.webp",
     "ancho": 862,
-    "alto": 1200,
-    "origen": "l078-1.webp"
+    "alto": 1200
    },
    {
+    "origen": "l078-2.webp",
     "ancho": 1200,
-    "alto": 749,
-    "origen": "l078-2.webp"
+    "alto": 749
    }
   ],
   "notas": []
@@ -4984,9 +4834,9 @@
   "pagina": 101,
   "fotos": [
    {
+    "origen": "l079-1.webp",
     "ancho": 1200,
-    "alto": 698,
-    "origen": "l079-1.webp"
+    "alto": 698
    }
   ],
   "notas": []
@@ -5001,9 +4851,9 @@
   "pagina": 102,
   "fotos": [
    {
+    "origen": "l080-1.webp",
     "ancho": 1200,
-    "alto": 857,
-    "origen": "l080-1.webp"
+    "alto": 857
    }
   ],
   "notas": []
@@ -5018,14 +4868,14 @@
   "pagina": 102,
   "fotos": [
    {
+    "origen": "l081-1.webp",
     "ancho": 785,
-    "alto": 1200,
-    "origen": "l081-1.webp"
+    "alto": 1200
    },
    {
+    "origen": "l081-2.webp",
     "ancho": 1200,
-    "alto": 917,
-    "origen": "l081-2.webp"
+    "alto": 917
    }
   ],
   "notas": []
@@ -5040,9 +4890,9 @@
   "pagina": 102,
   "fotos": [
    {
+    "origen": "l082-1.webp",
     "ancho": 1051,
-    "alto": 1200,
-    "origen": "l082-1.webp"
+    "alto": 1200
    }
   ],
   "notas": []
@@ -5057,19 +4907,14 @@
   "pagina": 104,
   "fotos": [
    {
-    "ancho": 536,
-    "alto": 461,
-    "origen": "r001-1.webp"
-   },
-   {
+    "origen": "r001-1.webp",
     "ancho": 696,
-    "alto": 552,
-    "origen": "r001-2.webp"
+    "alto": 552
    },
    {
+    "origen": "r001-2.webp",
     "ancho": 265,
-    "alto": 318,
-    "origen": "r001-3.webp"
+    "alto": 318
    }
   ],
   "notas": []
@@ -5084,14 +4929,14 @@
   "pagina": 104,
   "fotos": [
    {
+    "origen": "r002-1.webp",
     "ancho": 1200,
-    "alto": 845,
-    "origen": "r002-1.webp"
+    "alto": 845
    },
    {
+    "origen": "r002-2.webp",
     "ancho": 798,
-    "alto": 739,
-    "origen": "r002-2.webp"
+    "alto": 739
    }
   ],
   "notas": []
@@ -5106,9 +4951,9 @@
   "pagina": 104,
   "fotos": [
    {
+    "origen": "r003-1.webp",
     "ancho": 1200,
-    "alto": 1155,
-    "origen": "r003-1.webp"
+    "alto": 1155
    }
   ],
   "notas": []
@@ -5123,14 +4968,14 @@
   "pagina": 105,
   "fotos": [
    {
+    "origen": "r004-1.webp",
     "ancho": 901,
-    "alto": 1200,
-    "origen": "r004-1.webp"
+    "alto": 1200
    },
    {
+    "origen": "r004-2.webp",
     "ancho": 1200,
-    "alto": 1134,
-    "origen": "r004-2.webp"
+    "alto": 1134
    }
   ],
   "notas": []
@@ -5145,14 +4990,9 @@
   "pagina": 105,
   "fotos": [
    {
-    "ancho": 529,
-    "alto": 483,
-    "origen": "r005-1.webp"
-   },
-   {
+    "origen": "r005-1.webp",
     "ancho": 1200,
-    "alto": 1092,
-    "origen": "r005-2.webp"
+    "alto": 1092
    }
   ],
   "notas": []
@@ -5167,14 +5007,9 @@
   "pagina": 105,
   "fotos": [
    {
-    "ancho": 529,
-    "alto": 483,
-    "origen": "r006-1.webp"
-   },
-   {
+    "origen": "r006-1.webp",
     "ancho": 1126,
-    "alto": 1200,
-    "origen": "r006-2.webp"
+    "alto": 1200
    }
   ],
   "notas": []
@@ -5189,14 +5024,14 @@
   "pagina": 106,
   "fotos": [
    {
+    "origen": "r007-1.webp",
     "ancho": 998,
-    "alto": 769,
-    "origen": "r007-1.webp"
+    "alto": 769
    },
    {
+    "origen": "r007-2.webp",
     "ancho": 1200,
-    "alto": 922,
-    "origen": "r007-2.webp"
+    "alto": 922
    }
   ],
   "notas": []
@@ -5211,9 +5046,9 @@
   "pagina": 106,
   "fotos": [
    {
+    "origen": "r008-1.webp",
     "ancho": 823,
-    "alto": 1073,
-    "origen": "r008-1.webp"
+    "alto": 1073
    }
   ],
   "notas": []
@@ -5228,14 +5063,14 @@
   "pagina": 106,
   "fotos": [
    {
+    "origen": "r009-1.webp",
     "ancho": 1200,
-    "alto": 900,
-    "origen": "r009-1.webp"
+    "alto": 900
    },
    {
+    "origen": "r009-2.webp",
     "ancho": 902,
-    "alto": 1092,
-    "origen": "r009-2.webp"
+    "alto": 1092
    }
   ],
   "notas": []
@@ -5250,9 +5085,9 @@
   "pagina": 107,
   "fotos": [
    {
+    "origen": "r010-1.webp",
     "ancho": 1063,
-    "alto": 1170,
-    "origen": "r010-1.webp"
+    "alto": 1170
    }
   ],
   "notas": []
@@ -5267,14 +5102,14 @@
   "pagina": 107,
   "fotos": [
    {
+    "origen": "r011-1.webp",
     "ancho": 600,
-    "alto": 563,
-    "origen": "r011-1.webp"
+    "alto": 563
    },
    {
+    "origen": "r011-2.webp",
     "ancho": 945,
-    "alto": 960,
-    "origen": "r011-2.webp"
+    "alto": 960
    }
   ],
   "notas": []
@@ -5289,14 +5124,14 @@
   "pagina": 107,
   "fotos": [
    {
+    "origen": "r012-1.webp",
     "ancho": 990,
-    "alto": 1058,
-    "origen": "r012-1.webp"
+    "alto": 1058
    },
    {
+    "origen": "r012-2.webp",
     "ancho": 1200,
-    "alto": 658,
-    "origen": "r012-2.webp"
+    "alto": 658
    }
   ],
   "notas": []
@@ -5311,9 +5146,9 @@
   "pagina": 108,
   "fotos": [
    {
+    "origen": "r013-1.webp",
     "ancho": 756,
-    "alto": 768,
-    "origen": "r013-1.webp"
+    "alto": 768
    }
   ],
   "notas": []
@@ -5328,14 +5163,14 @@
   "pagina": 108,
   "fotos": [
    {
+    "origen": "r014-1.webp",
     "ancho": 1101,
-    "alto": 1200,
-    "origen": "r014-1.webp"
+    "alto": 1200
    },
    {
+    "origen": "r014-2.webp",
     "ancho": 415,
-    "alto": 507,
-    "origen": "r014-2.webp"
+    "alto": 507
    }
   ],
   "notas": []
@@ -5350,14 +5185,14 @@
   "pagina": 108,
   "fotos": [
    {
+    "origen": "r015-1.webp",
     "ancho": 1200,
-    "alto": 969,
-    "origen": "r015-1.webp"
+    "alto": 969
    },
    {
+    "origen": "r015-2.webp",
     "ancho": 798,
-    "alto": 706,
-    "origen": "r015-2.webp"
+    "alto": 706
    }
   ],
   "notas": []
@@ -5372,9 +5207,9 @@
   "pagina": 109,
   "fotos": [
    {
+    "origen": "r016-1.webp",
     "ancho": 876,
-    "alto": 1195,
-    "origen": "r016-1.webp"
+    "alto": 1195
    }
   ],
   "notas": []
@@ -5389,9 +5224,9 @@
   "pagina": 109,
   "fotos": [
    {
+    "origen": "r017-1.webp",
     "ancho": 993,
-    "alto": 1200,
-    "origen": "r017-1.webp"
+    "alto": 1200
    }
   ],
   "notas": []
@@ -5406,9 +5241,9 @@
   "pagina": 109,
   "fotos": [
    {
+    "origen": "r018-1.webp",
     "ancho": 1050,
-    "alto": 844,
-    "origen": "r018-1.webp"
+    "alto": 844
    }
   ],
   "notas": []
@@ -5423,9 +5258,9 @@
   "pagina": 110,
   "fotos": [
    {
+    "origen": "r019-1.webp",
     "ancho": 1157,
-    "alto": 1172,
-    "origen": "r019-1.webp"
+    "alto": 1172
    }
   ],
   "notas": []
@@ -5440,14 +5275,14 @@
   "pagina": 110,
   "fotos": [
    {
+    "origen": "r020-1.webp",
     "ancho": 900,
-    "alto": 1200,
-    "origen": "r020-1.webp"
+    "alto": 1200
    },
    {
+    "origen": "r020-2.webp",
     "ancho": 948,
-    "alto": 960,
-    "origen": "r020-2.webp"
+    "alto": 960
    }
   ],
   "notas": []
@@ -5462,9 +5297,9 @@
   "pagina": 110,
   "fotos": [
    {
+    "origen": "r021-1.webp",
     "ancho": 1133,
-    "alto": 1065,
-    "origen": "r021-1.webp"
+    "alto": 1065
    }
   ],
   "notas": []
@@ -5479,14 +5314,14 @@
   "pagina": 111,
   "fotos": [
    {
+    "origen": "r022-1.webp",
     "ancho": 1200,
-    "alto": 1177,
-    "origen": "r022-1.webp"
+    "alto": 1177
    },
    {
+    "origen": "r022-2.webp",
     "ancho": 638,
-    "alto": 510,
-    "origen": "r022-2.webp"
+    "alto": 510
    }
   ],
   "notas": []
@@ -5501,9 +5336,9 @@
   "pagina": 111,
   "fotos": [
    {
+    "origen": "r023-1.webp",
     "ancho": 870,
-    "alto": 674,
-    "origen": "r023-1.webp"
+    "alto": 674
    }
   ],
   "notas": []
@@ -5518,14 +5353,14 @@
   "pagina": 111,
   "fotos": [
    {
+    "origen": "r024-1.webp",
     "ancho": 937,
-    "alto": 1200,
-    "origen": "r024-1.webp"
+    "alto": 1200
    },
    {
+    "origen": "r024-2.webp",
     "ancho": 1041,
-    "alto": 918,
-    "origen": "r024-2.webp"
+    "alto": 918
    }
   ],
   "notas": []
@@ -5540,9 +5375,9 @@
   "pagina": 112,
   "fotos": [
    {
+    "origen": "r025-1.webp",
     "ancho": 1200,
-    "alto": 1155,
-    "origen": "r025-1.webp"
+    "alto": 1155
    }
   ],
   "notas": []
@@ -5557,9 +5392,9 @@
   "pagina": 112,
   "fotos": [
    {
+    "origen": "r026-1.webp",
     "ancho": 1200,
-    "alto": 1026,
-    "origen": "r026-1.webp"
+    "alto": 1026
    }
   ],
   "notas": [
@@ -5577,14 +5412,14 @@
   "pagina": 112,
   "fotos": [
    {
+    "origen": "r027-1.webp",
     "ancho": 1200,
-    "alto": 1140,
-    "origen": "r027-1.webp"
+    "alto": 1140
    },
    {
+    "origen": "r027-2.webp",
     "ancho": 814,
-    "alto": 858,
-    "origen": "r027-2.webp"
+    "alto": 858
    }
   ],
   "notas": []
@@ -5599,9 +5434,9 @@
   "pagina": 113,
   "fotos": [
    {
+    "origen": "r028-1.webp",
     "ancho": 1200,
-    "alto": 753,
-    "origen": "r028-1.webp"
+    "alto": 753
    }
   ],
   "notas": []
@@ -5616,9 +5451,9 @@
   "pagina": 113,
   "fotos": [
    {
+    "origen": "r029-1.webp",
     "ancho": 1200,
-    "alto": 900,
-    "origen": "r029-1.webp"
+    "alto": 900
    }
   ],
   "notas": []
@@ -5633,14 +5468,14 @@
   "pagina": 113,
   "fotos": [
    {
+    "origen": "r030-1.webp",
     "ancho": 1129,
-    "alto": 1200,
-    "origen": "r030-1.webp"
+    "alto": 1200
    },
    {
+    "origen": "r030-2.webp",
     "ancho": 780,
-    "alto": 840,
-    "origen": "r030-2.webp"
+    "alto": 840
    }
   ],
   "notas": []
@@ -5655,14 +5490,14 @@
   "pagina": 114,
   "fotos": [
    {
+    "origen": "r031-1.webp",
     "ancho": 1196,
-    "alto": 795,
-    "origen": "r031-1.webp"
+    "alto": 795
    },
    {
+    "origen": "r031-2.webp",
     "ancho": 500,
-    "alto": 375,
-    "origen": "r031-2.webp"
+    "alto": 375
    }
   ],
   "notas": []
@@ -5677,14 +5512,9 @@
   "pagina": 114,
   "fotos": [
    {
-    "ancho": 514,
-    "alto": 476,
-    "origen": "r032-1.webp"
-   },
-   {
+    "origen": "r032-1.webp",
     "ancho": 1200,
-    "alto": 896,
-    "origen": "r032-2.webp"
+    "alto": 896
    }
   ],
   "notas": []
@@ -5699,14 +5529,14 @@
   "pagina": 114,
   "fotos": [
    {
+    "origen": "r033-1.webp",
     "ancho": 1200,
-    "alto": 1187,
-    "origen": "r033-1.webp"
+    "alto": 1187
    },
    {
+    "origen": "r033-2.webp",
     "ancho": 751,
-    "alto": 629,
-    "origen": "r033-2.webp"
+    "alto": 629
    }
   ],
   "notas": []
@@ -5721,9 +5551,9 @@
   "pagina": 115,
   "fotos": [
    {
+    "origen": "r034-1.webp",
     "ancho": 1200,
-    "alto": 915,
-    "origen": "r034-1.webp"
+    "alto": 915
    }
   ],
   "notas": []
@@ -5738,24 +5568,24 @@
   "pagina": 115,
   "fotos": [
    {
+    "origen": "r035-1.webp",
     "ancho": 920,
-    "alto": 1200,
-    "origen": "r035-1.webp"
+    "alto": 1200
    },
    {
+    "origen": "r035-2.webp",
     "ancho": 780,
-    "alto": 1200,
-    "origen": "r035-2.webp"
+    "alto": 1200
    },
    {
+    "origen": "r035-3.webp",
     "ancho": 787,
-    "alto": 1200,
-    "origen": "r035-3.webp"
+    "alto": 1200
    },
    {
+    "origen": "r035-4.webp",
     "ancho": 315,
-    "alto": 318,
-    "origen": "r035-4.webp"
+    "alto": 318
    }
   ],
   "notas": []
@@ -5770,9 +5600,9 @@
   "pagina": 116,
   "fotos": [
    {
+    "origen": "r036-1.webp",
     "ancho": 957,
-    "alto": 1103,
-    "origen": "r036-1.webp"
+    "alto": 1103
    }
   ],
   "notas": [
@@ -5791,14 +5621,14 @@
   "pagina": 116,
   "fotos": [
    {
+    "origen": "r037-1.webp",
     "ancho": 1200,
-    "alto": 1029,
-    "origen": "r037-1.webp"
+    "alto": 1029
    },
    {
+    "origen": "r037-2.webp",
     "ancho": 510,
-    "alto": 756,
-    "origen": "r037-2.webp"
+    "alto": 756
    }
   ],
   "notas": []
@@ -5813,14 +5643,9 @@
   "pagina": 117,
   "fotos": [
    {
-    "ancho": 514,
-    "alto": 438,
-    "origen": "r038-1.webp"
-   },
-   {
+    "origen": "r038-1.webp",
     "ancho": 942,
-    "alto": 1200,
-    "origen": "r038-2.webp"
+    "alto": 1200
    }
   ],
   "notas": []
@@ -5835,9 +5660,9 @@
   "pagina": 117,
   "fotos": [
    {
+    "origen": "r039-1.webp",
     "ancho": 1111,
-    "alto": 1149,
-    "origen": "r039-1.webp"
+    "alto": 1149
    }
   ],
   "notas": []
@@ -5852,9 +5677,9 @@
   "pagina": 117,
   "fotos": [
    {
+    "origen": "r040-1.webp",
     "ancho": 1200,
-    "alto": 1090,
-    "origen": "r040-1.webp"
+    "alto": 1090
    }
   ],
   "notas": [
@@ -5874,9 +5699,9 @@
   "pagina": 118,
   "fotos": [
    {
+    "origen": "r041-1.webp",
     "ancho": 960,
-    "alto": 809,
-    "origen": "r041-1.webp"
+    "alto": 809
    }
   ],
   "notas": []
@@ -5891,9 +5716,9 @@
   "pagina": 118,
   "fotos": [
    {
+    "origen": "r042-1.webp",
     "ancho": 1080,
-    "alto": 982,
-    "origen": "r042-1.webp"
+    "alto": 982
    }
   ],
   "notas": []
@@ -5908,9 +5733,9 @@
   "pagina": 118,
   "fotos": [
    {
+    "origen": "r043-1.webp",
     "ancho": 1175,
-    "alto": 1200,
-    "origen": "r043-1.webp"
+    "alto": 1200
    }
   ],
   "notas": []
@@ -5925,9 +5750,9 @@
   "pagina": 119,
   "fotos": [
    {
+    "origen": "r044-1.webp",
     "ancho": 1109,
-    "alto": 1200,
-    "origen": "r044-1.webp"
+    "alto": 1200
    }
   ],
   "notas": [
@@ -5948,19 +5773,19 @@
   "pagina": 119,
   "fotos": [
    {
+    "origen": "r045-1.webp",
     "ancho": 957,
-    "alto": 1165,
-    "origen": "r045-1.webp"
+    "alto": 1165
    },
    {
+    "origen": "r045-2.webp",
     "ancho": 665,
-    "alto": 640,
-    "origen": "r045-2.webp"
+    "alto": 640
    },
    {
+    "origen": "r045-3.webp",
     "ancho": 480,
-    "alto": 338,
-    "origen": "r045-3.webp"
+    "alto": 338
    }
   ],
   "notas": []
@@ -5975,14 +5800,14 @@
   "pagina": 120,
   "fotos": [
    {
+    "origen": "r046-1.webp",
     "ancho": 891,
-    "alto": 1200,
-    "origen": "r046-1.webp"
+    "alto": 1200
    },
    {
+    "origen": "r046-2.webp",
     "ancho": 892,
-    "alto": 756,
-    "origen": "r046-2.webp"
+    "alto": 756
    }
   ],
   "notas": []
@@ -5997,9 +5822,9 @@
   "pagina": 120,
   "fotos": [
    {
+    "origen": "r047-1.webp",
     "ancho": 988,
-    "alto": 1200,
-    "origen": "r047-1.webp"
+    "alto": 1200
    }
   ],
   "notas": []
@@ -6014,14 +5839,14 @@
   "pagina": 121,
   "fotos": [
    {
+    "origen": "r048-1.webp",
     "ancho": 1046,
-    "alto": 1200,
-    "origen": "r048-1.webp"
+    "alto": 1200
    },
    {
+    "origen": "r048-2.webp",
     "ancho": 720,
-    "alto": 480,
-    "origen": "r048-2.webp"
+    "alto": 480
    }
   ],
   "notas": []
@@ -6036,14 +5861,14 @@
   "pagina": 121,
   "fotos": [
    {
+    "origen": "r049-1.webp",
     "ancho": 941,
-    "alto": 1200,
-    "origen": "r049-1.webp"
+    "alto": 1200
    },
    {
+    "origen": "r049-2.webp",
     "ancho": 750,
-    "alto": 585,
-    "origen": "r049-2.webp"
+    "alto": 585
    }
   ],
   "notas": []
@@ -6058,19 +5883,19 @@
   "pagina": 122,
   "fotos": [
    {
+    "origen": "r050-1.webp",
     "ancho": 897,
-    "alto": 1200,
-    "origen": "r050-1.webp"
+    "alto": 1200
    },
    {
+    "origen": "r050-2.webp",
     "ancho": 524,
-    "alto": 1080,
-    "origen": "r050-2.webp"
+    "alto": 1080
    },
    {
+    "origen": "r050-3.webp",
     "ancho": 1080,
-    "alto": 555,
-    "origen": "r050-3.webp"
+    "alto": 555
    }
   ],
   "notas": []
@@ -6085,19 +5910,14 @@
   "pagina": 123,
   "fotos": [
    {
+    "origen": "r051-1.webp",
     "ancho": 1040,
-    "alto": 1200,
-    "origen": "r051-1.webp"
+    "alto": 1200
    },
    {
+    "origen": "r051-2.webp",
     "ancho": 735,
-    "alto": 727,
-    "origen": "r051-2.webp"
-   },
-   {
-    "ancho": 259,
-    "alto": 329,
-    "origen": "r051-3.webp"
+    "alto": 727
    }
   ],
   "notas": []
@@ -6112,14 +5932,14 @@
   "pagina": 123,
   "fotos": [
    {
+    "origen": "r052-1.webp",
     "ancho": 1200,
-    "alto": 1147,
-    "origen": "r052-1.webp"
+    "alto": 1147
    },
    {
+    "origen": "r052-2.webp",
     "ancho": 816,
-    "alto": 799,
-    "origen": "r052-2.webp"
+    "alto": 799
    }
   ],
   "notas": []
@@ -6134,9 +5954,9 @@
   "pagina": 124,
   "fotos": [
    {
+    "origen": "r053-1.webp",
     "ancho": 1200,
-    "alto": 902,
-    "origen": "r053-1.webp"
+    "alto": 902
    }
   ],
   "notas": []
@@ -6151,9 +5971,9 @@
   "pagina": 124,
   "fotos": [
    {
+    "origen": "r054-1.webp",
     "ancho": 1200,
-    "alto": 1088,
-    "origen": "r054-1.webp"
+    "alto": 1088
    }
   ],
   "notas": []
@@ -6168,14 +5988,14 @@
   "pagina": 124,
   "fotos": [
    {
+    "origen": "r055-1.webp",
     "ancho": 1200,
-    "alto": 735,
-    "origen": "r055-1.webp"
+    "alto": 735
    },
    {
+    "origen": "r055-2.webp",
     "ancho": 748,
-    "alto": 781,
-    "origen": "r055-2.webp"
+    "alto": 781
    }
   ],
   "notas": []
@@ -6190,9 +6010,9 @@
   "pagina": 125,
   "fotos": [
    {
+    "origen": "r056-1.webp",
     "ancho": 1085,
-    "alto": 1200,
-    "origen": "r056-1.webp"
+    "alto": 1200
    }
   ],
   "notas": []
@@ -6207,9 +6027,9 @@
   "pagina": 125,
   "fotos": [
    {
+    "origen": "r057-1.webp",
     "ancho": 1200,
-    "alto": 893,
-    "origen": "r057-1.webp"
+    "alto": 893
    }
   ],
   "notas": []
@@ -6224,9 +6044,9 @@
   "pagina": 125,
   "fotos": [
    {
+    "origen": "r058-1.webp",
     "ancho": 979,
-    "alto": 1200,
-    "origen": "r058-1.webp"
+    "alto": 1200
    }
   ],
   "notas": []
@@ -6241,9 +6061,9 @@
   "pagina": 126,
   "fotos": [
    {
+    "origen": "r059-1.webp",
     "ancho": 960,
-    "alto": 1162,
-    "origen": "r059-1.webp"
+    "alto": 1162
    }
   ],
   "notas": []
@@ -6258,9 +6078,9 @@
   "pagina": 126,
   "fotos": [
    {
+    "origen": "r060-1.webp",
     "ancho": 1200,
-    "alto": 1139,
-    "origen": "r060-1.webp"
+    "alto": 1139
    }
   ],
   "notas": []
@@ -6275,9 +6095,9 @@
   "pagina": 126,
   "fotos": [
    {
+    "origen": "r061-1.webp",
     "ancho": 1148,
-    "alto": 1200,
-    "origen": "r061-1.webp"
+    "alto": 1200
    }
   ],
   "notas": []
@@ -6292,14 +6112,14 @@
   "pagina": 127,
   "fotos": [
    {
+    "origen": "r062-1.webp",
     "ancho": 1030,
-    "alto": 1092,
-    "origen": "r062-1.webp"
+    "alto": 1092
    },
    {
+    "origen": "r062-2.webp",
     "ancho": 675,
-    "alto": 212,
-    "origen": "r062-2.webp"
+    "alto": 212
    }
   ],
   "notas": []
@@ -6314,9 +6134,9 @@
   "pagina": 127,
   "fotos": [
    {
+    "origen": "r063-1.webp",
     "ancho": 1200,
-    "alto": 835,
-    "origen": "r063-1.webp"
+    "alto": 835
    }
   ],
   "notas": []
@@ -6331,9 +6151,9 @@
   "pagina": 127,
   "fotos": [
    {
+    "origen": "r064-1.webp",
     "ancho": 1200,
-    "alto": 900,
-    "origen": "r064-1.webp"
+    "alto": 900
    }
   ],
   "notas": []
@@ -6348,14 +6168,14 @@
   "pagina": 128,
   "fotos": [
    {
+    "origen": "r065-1.webp",
     "ancho": 1066,
-    "alto": 1200,
-    "origen": "r065-1.webp"
+    "alto": 1200
    },
    {
+    "origen": "r065-2.webp",
     "ancho": 1028,
-    "alto": 968,
-    "origen": "r065-2.webp"
+    "alto": 968
    }
   ],
   "notas": [
@@ -6374,19 +6194,19 @@
   "pagina": 128,
   "fotos": [
    {
+    "origen": "r066-1.webp",
     "ancho": 1176,
-    "alto": 1200,
-    "origen": "r066-1.webp"
+    "alto": 1200
    },
    {
+    "origen": "r066-2.webp",
     "ancho": 1200,
-    "alto": 809,
-    "origen": "r066-2.webp"
+    "alto": 809
    },
    {
+    "origen": "r066-3.webp",
     "ancho": 949,
-    "alto": 840,
-    "origen": "r066-3.webp"
+    "alto": 840
    }
   ],
   "notas": [
@@ -6404,9 +6224,9 @@
   "pagina": 129,
   "fotos": [
    {
+    "origen": "r067-1.webp",
     "ancho": 1157,
-    "alto": 1200,
-    "origen": "r067-1.webp"
+    "alto": 1200
    }
   ],
   "notas": []
@@ -6421,19 +6241,19 @@
   "pagina": 129,
   "fotos": [
    {
+    "origen": "r068-1.webp",
     "ancho": 1200,
-    "alto": 880,
-    "origen": "r068-1.webp"
+    "alto": 880
    },
    {
+    "origen": "r068-2.webp",
     "ancho": 1159,
-    "alto": 1200,
-    "origen": "r068-2.webp"
+    "alto": 1200
    },
    {
+    "origen": "r068-3.webp",
     "ancho": 892,
-    "alto": 1096,
-    "origen": "r068-3.webp"
+    "alto": 1096
    }
   ],
   "notas": []
@@ -6448,9 +6268,9 @@
   "pagina": 130,
   "fotos": [
    {
+    "origen": "r069-1.webp",
     "ancho": 1039,
-    "alto": 1200,
-    "origen": "r069-1.webp"
+    "alto": 1200
    }
   ],
   "notas": []
@@ -6465,14 +6285,14 @@
   "pagina": 130,
   "fotos": [
    {
+    "origen": "r070-1.webp",
     "ancho": 265,
-    "alto": 330,
-    "origen": "r070-1.webp"
+    "alto": 330
    },
    {
+    "origen": "r070-2.webp",
     "ancho": 649,
-    "alto": 555,
-    "origen": "r070-2.webp"
+    "alto": 555
    }
   ],
   "notas": []
@@ -6487,14 +6307,14 @@
   "pagina": 131,
   "fotos": [
    {
+    "origen": "r071-1.webp",
     "ancho": 987,
-    "alto": 1200,
-    "origen": "r071-1.webp"
+    "alto": 1200
    },
    {
+    "origen": "r071-2.webp",
     "ancho": 961,
-    "alto": 960,
-    "origen": "r071-2.webp"
+    "alto": 960
    }
   ],
   "notas": []
@@ -6509,24 +6329,14 @@
   "pagina": 131,
   "fotos": [
    {
+    "origen": "r072-1.webp",
     "ancho": 1200,
-    "alto": 848,
-    "origen": "r072-1.webp"
+    "alto": 848
    },
    {
+    "origen": "r072-2.webp",
     "ancho": 1200,
-    "alto": 1011,
-    "origen": "r072-2.webp"
-   },
-   {
-    "ancho": 812,
-    "alto": 105,
-    "origen": "r072-3.webp"
-   },
-   {
-    "ancho": 777,
-    "alto": 106,
-    "origen": "r072-4.webp"
+    "alto": 1011
    }
   ],
   "notas": [
@@ -6545,14 +6355,14 @@
   "pagina": 132,
   "fotos": [
    {
+    "origen": "r073-1.webp",
     "ancho": 1012,
-    "alto": 1200,
-    "origen": "r073-1.webp"
+    "alto": 1200
    },
    {
+    "origen": "r073-2.webp",
     "ancho": 1200,
-    "alto": 1058,
-    "origen": "r073-2.webp"
+    "alto": 1058
    }
   ],
   "notas": []
@@ -6567,39 +6377,34 @@
   "pagina": 134,
   "fotos": [
    {
-    "ancho": 529,
-    "alto": 529,
-    "origen": "c001-1.webp"
-   },
-   {
+    "origen": "c001-1.webp",
     "ancho": 554,
-    "alto": 722,
-    "origen": "c001-2.webp"
+    "alto": 722
    },
    {
+    "origen": "c001-2.webp",
     "ancho": 730,
-    "alto": 735,
-    "origen": "c001-3.webp"
+    "alto": 735
    },
    {
+    "origen": "c001-3.webp",
     "ancho": 419,
-    "alto": 537,
-    "origen": "c001-4.webp"
+    "alto": 537
    },
    {
+    "origen": "c001-4.webp",
     "ancho": 900,
-    "alto": 900,
-    "origen": "c001-5.webp"
+    "alto": 900
    },
    {
+    "origen": "c001-5.webp",
     "ancho": 501,
-    "alto": 661,
-    "origen": "c001-6.webp"
+    "alto": 661
    },
    {
+    "origen": "c001-6.webp",
     "ancho": 491,
-    "alto": 589,
-    "origen": "c001-7.webp"
+    "alto": 589
    }
   ],
   "notas": [
@@ -6623,9 +6428,9 @@
   "pagina": 135,
   "fotos": [
    {
+    "origen": "c002-1.webp",
     "ancho": 1109,
-    "alto": 1200,
-    "origen": "c002-1.webp"
+    "alto": 1200
    }
   ],
   "notas": [
@@ -6643,9 +6448,9 @@
   "pagina": 135,
   "fotos": [
    {
+    "origen": "c003-1.webp",
     "ancho": 537,
-    "alto": 537,
-    "origen": "c003-1.webp"
+    "alto": 537
    }
   ],
   "notas": []
@@ -6660,9 +6465,9 @@
   "pagina": 135,
   "fotos": [
    {
+    "origen": "c004-1.webp",
     "ancho": 957,
-    "alto": 675,
-    "origen": "c004-1.webp"
+    "alto": 675
    }
   ],
   "notas": []
@@ -6677,9 +6482,9 @@
   "pagina": 136,
   "fotos": [
    {
+    "origen": "c005-1.webp",
     "ancho": 1200,
-    "alto": 1068,
-    "origen": "c005-1.webp"
+    "alto": 1068
    }
   ],
   "notas": []
@@ -6694,9 +6499,9 @@
   "pagina": 136,
   "fotos": [
    {
+    "origen": "c006-1.webp",
     "ancho": 1200,
-    "alto": 900,
-    "origen": "c006-1.webp"
+    "alto": 900
    }
   ],
   "notas": []
@@ -6711,9 +6516,9 @@
   "pagina": 136,
   "fotos": [
    {
+    "origen": "c007-1.webp",
     "ancho": 363,
-    "alto": 377,
-    "origen": "c007-1.webp"
+    "alto": 377
    }
   ],
   "notas": []
@@ -6728,14 +6533,14 @@
   "pagina": 137,
   "fotos": [
    {
+    "origen": "c008-1.webp",
     "ancho": 567,
-    "alto": 476,
-    "origen": "c008-1.webp"
+    "alto": 476
    },
    {
+    "origen": "c008-2.webp",
     "ancho": 552,
-    "alto": 476,
-    "origen": "c008-2.webp"
+    "alto": 476
    }
   ],
   "notas": [
@@ -6753,14 +6558,14 @@
   "pagina": 137,
   "fotos": [
    {
+    "origen": "c009-1.webp",
     "ancho": 529,
-    "alto": 506,
-    "origen": "c009-1.webp"
+    "alto": 506
    },
    {
+    "origen": "c009-2.webp",
     "ancho": 287,
-    "alto": 491,
-    "origen": "c009-2.webp"
+    "alto": 491
    }
   ],
   "notas": [
@@ -6780,14 +6585,9 @@
   "pagina": 138,
   "fotos": [
    {
-    "ancho": 529,
-    "alto": 506,
-    "origen": "c010-1.webp"
-   },
-   {
+    "origen": "c010-1.webp",
     "ancho": 750,
-    "alto": 486,
-    "origen": "c010-2.webp"
+    "alto": 486
    }
   ],
   "notas": []
@@ -6802,14 +6602,9 @@
   "pagina": 138,
   "fotos": [
    {
-    "ancho": 529,
-    "alto": 506,
-    "origen": "c011-1.webp"
-   },
-   {
+    "origen": "c011-1.webp",
     "ancho": 1023,
-    "alto": 953,
-    "origen": "c011-2.webp"
+    "alto": 953
    }
   ],
   "notas": []
@@ -6824,14 +6619,14 @@
   "pagina": 138,
   "fotos": [
    {
+    "origen": "c012-1.webp",
     "ancho": 1065,
-    "alto": 1200,
-    "origen": "c012-1.webp"
+    "alto": 1200
    },
    {
+    "origen": "c012-2.webp",
     "ancho": 1086,
-    "alto": 1200,
-    "origen": "c012-2.webp"
+    "alto": 1200
    }
   ],
   "notas": []
@@ -6846,19 +6641,19 @@
   "pagina": 139,
   "fotos": [
    {
+    "origen": "c013-1.webp",
     "ancho": 768,
-    "alto": 1155,
-    "origen": "c013-1.webp"
+    "alto": 1155
    },
    {
+    "origen": "c013-2.webp",
     "ancho": 308,
-    "alto": 479,
-    "origen": "c013-2.webp"
+    "alto": 479
    },
    {
+    "origen": "c013-3.webp",
     "ancho": 262,
-    "alto": 391,
-    "origen": "c013-3.webp"
+    "alto": 391
    }
   ],
   "notas": []
@@ -6873,9 +6668,9 @@
   "pagina": 139,
   "fotos": [
    {
+    "origen": "c014-1.webp",
     "ancho": 1200,
-    "alto": 1059,
-    "origen": "c014-1.webp"
+    "alto": 1059
    }
   ],
   "notas": []
@@ -6890,9 +6685,9 @@
   "pagina": 139,
   "fotos": [
    {
+    "origen": "c015-1.webp",
     "ancho": 575,
-    "alto": 529,
-    "origen": "c015-1.webp"
+    "alto": 529
    }
   ],
   "notas": [
@@ -6911,9 +6706,9 @@
   "pagina": 140,
   "fotos": [
    {
+    "origen": "c016-1.webp",
     "ancho": 575,
-    "alto": 514,
-    "origen": "c016-1.webp"
+    "alto": 514
    }
   ],
   "notas": []
@@ -6928,14 +6723,14 @@
   "pagina": 140,
   "fotos": [
    {
+    "origen": "c017-1.webp",
     "ancho": 600,
-    "alto": 540,
-    "origen": "c017-1.webp"
+    "alto": 540
    },
    {
+    "origen": "c017-2.webp",
     "ancho": 764,
-    "alto": 802,
-    "origen": "c017-2.webp"
+    "alto": 802
    }
   ],
   "notas": []
@@ -6950,9 +6745,9 @@
   "pagina": 140,
   "fotos": [
    {
+    "origen": "c018-1.webp",
     "ancho": 947,
-    "alto": 1200,
-    "origen": "c018-1.webp"
+    "alto": 1200
    }
   ],
   "notas": [
@@ -6970,9 +6765,9 @@
   "pagina": 141,
   "fotos": [
    {
+    "origen": "c019-1.webp",
     "ancho": 703,
-    "alto": 560,
-    "origen": "c019-1.webp"
+    "alto": 560
    }
   ],
   "notas": [
@@ -6993,9 +6788,9 @@
   "pagina": 141,
   "fotos": [
    {
+    "origen": "c020-1.webp",
     "ancho": 960,
-    "alto": 1200,
-    "origen": "c020-1.webp"
+    "alto": 1200
    }
   ],
   "notas": []
@@ -7010,9 +6805,9 @@
   "pagina": 141,
   "fotos": [
    {
+    "origen": "c021-1.webp",
     "ancho": 824,
-    "alto": 718,
-    "origen": "c021-1.webp"
+    "alto": 718
    }
   ],
   "notas": [
@@ -7033,9 +6828,9 @@
   "pagina": 142,
   "fotos": [
    {
+    "origen": "c022-1.webp",
     "ancho": 1154,
-    "alto": 1200,
-    "origen": "c022-1.webp"
+    "alto": 1200
    }
   ],
   "notas": []
@@ -7050,9 +6845,9 @@
   "pagina": 142,
   "fotos": [
    {
+    "origen": "c023-1.webp",
     "ancho": 507,
-    "alto": 559,
-    "origen": "c023-1.webp"
+    "alto": 559
    }
   ],
   "notas": [
@@ -7073,9 +6868,9 @@
   "pagina": 142,
   "fotos": [
    {
+    "origen": "c024-1.webp",
     "ancho": 853,
-    "alto": 1200,
-    "origen": "c024-1.webp"
+    "alto": 1200
    }
   ],
   "notas": [
@@ -7096,29 +6891,29 @@
   "pagina": 143,
   "fotos": [
    {
+    "origen": "c025-1.webp",
     "ancho": 1200,
-    "alto": 727,
-    "origen": "c025-1.webp"
+    "alto": 727
    },
    {
+    "origen": "c025-2.webp",
     "ancho": 921,
-    "alto": 904,
-    "origen": "c025-2.webp"
+    "alto": 904
    },
    {
+    "origen": "c025-3.webp",
     "ancho": 406,
-    "alto": 416,
-    "origen": "c025-3.webp"
+    "alto": 416
    },
    {
+    "origen": "c025-4.webp",
     "ancho": 1179,
-    "alto": 1200,
-    "origen": "c025-4.webp"
+    "alto": 1200
    },
    {
+    "origen": "c025-5.webp",
     "ancho": 781,
-    "alto": 673,
-    "origen": "c025-5.webp"
+    "alto": 673
    }
   ],
   "notas": [
@@ -7139,9 +6934,9 @@
   "pagina": 144,
   "fotos": [
    {
+    "origen": "c026-1.webp",
     "ancho": 998,
-    "alto": 1180,
-    "origen": "c026-1.webp"
+    "alto": 1180
    }
   ],
   "notas": [
@@ -7162,9 +6957,9 @@
   "pagina": 144,
   "fotos": [
    {
+    "origen": "c027-1.webp",
     "ancho": 900,
-    "alto": 1200,
-    "origen": "c027-1.webp"
+    "alto": 1200
    }
   ],
   "notas": []
@@ -7179,9 +6974,9 @@
   "pagina": 144,
   "fotos": [
    {
+    "origen": "c028-1.webp",
     "ancho": 590,
-    "alto": 709,
-    "origen": "c028-1.webp"
+    "alto": 709
    }
   ],
   "notas": []
@@ -7196,9 +6991,9 @@
   "pagina": 145,
   "fotos": [
    {
+    "origen": "c029-1.webp",
     "ancho": 1186,
-    "alto": 1200,
-    "origen": "c029-1.webp"
+    "alto": 1200
    }
   ],
   "notas": [
@@ -7217,9 +7012,9 @@
   "pagina": 145,
   "fotos": [
    {
+    "origen": "c030-1.webp",
     "ancho": 923,
-    "alto": 1200,
-    "origen": "c030-1.webp"
+    "alto": 1200
    }
   ],
   "notas": [
@@ -7239,9 +7034,9 @@
   "pagina": 145,
   "fotos": [
    {
+    "origen": "c031-1.webp",
     "ancho": 370,
-    "alto": 393,
-    "origen": "c031-1.webp"
+    "alto": 393
    }
   ],
   "notas": [
@@ -7261,9 +7056,9 @@
   "pagina": 146,
   "fotos": [
    {
+    "origen": "c032-1.webp",
     "ancho": 957,
-    "alto": 975,
-    "origen": "c032-1.webp"
+    "alto": 975
    }
   ],
   "notas": []
@@ -7278,9 +7073,9 @@
   "pagina": 146,
   "fotos": [
    {
+    "origen": "c033-1.webp",
     "ancho": 1200,
-    "alto": 1063,
-    "origen": "c033-1.webp"
+    "alto": 1063
    }
   ],
   "notas": []
@@ -7295,14 +7090,14 @@
   "pagina": 146,
   "fotos": [
    {
+    "origen": "c034-1.webp",
     "ancho": 1200,
-    "alto": 1200,
-    "origen": "c034-1.webp"
+    "alto": 1200
    },
    {
+    "origen": "c034-2.webp",
     "ancho": 834,
-    "alto": 834,
-    "origen": "c034-2.webp"
+    "alto": 834
    }
   ],
   "notas": []
@@ -7317,9 +7112,9 @@
   "pagina": 147,
   "fotos": [
    {
+    "origen": "c035-1.webp",
     "ancho": 660,
-    "alto": 800,
-    "origen": "c035-1.webp"
+    "alto": 800
    }
   ],
   "notas": [
@@ -7343,9 +7138,9 @@
   "pagina": 147,
   "fotos": [
    {
+    "origen": "c036-1.webp",
     "ancho": 690,
-    "alto": 833,
-    "origen": "c036-1.webp"
+    "alto": 833
    }
   ],
   "notas": [
@@ -7366,9 +7161,9 @@
   "pagina": 148,
   "fotos": [
    {
+    "origen": "c037-1.webp",
     "ancho": 874,
-    "alto": 1043,
-    "origen": "c037-1.webp"
+    "alto": 1043
    }
   ],
   "notas": []
@@ -7383,9 +7178,9 @@
   "pagina": 148,
   "fotos": [
    {
+    "origen": "c038-1.webp",
     "ancho": 750,
-    "alto": 800,
-    "origen": "c038-1.webp"
+    "alto": 800
    }
   ],
   "notas": [
@@ -7407,9 +7202,9 @@
   "pagina": 148,
   "fotos": [
    {
+    "origen": "c039-1.webp",
     "ancho": 935,
-    "alto": 1200,
-    "origen": "c039-1.webp"
+    "alto": 1200
    }
   ],
   "notas": [
@@ -7429,9 +7224,9 @@
   "pagina": 149,
   "fotos": [
    {
+    "origen": "c040-1.webp",
     "ancho": 1084,
-    "alto": 1200,
-    "origen": "c040-1.webp"
+    "alto": 1200
    }
   ],
   "notas": []
@@ -7446,9 +7241,9 @@
   "pagina": 149,
   "fotos": [
    {
+    "origen": "c041-1.webp",
     "ancho": 501,
-    "alto": 652,
-    "origen": "c041-1.webp"
+    "alto": 652
    }
   ],
   "notas": []
@@ -7463,9 +7258,9 @@
   "pagina": 149,
   "fotos": [
    {
+    "origen": "c042-1.webp",
     "ancho": 318,
-    "alto": 379,
-    "origen": "c042-1.webp"
+    "alto": 379
    }
   ],
   "notas": []
@@ -7480,9 +7275,9 @@
   "pagina": 150,
   "fotos": [
    {
+    "origen": "c043-1.webp",
     "ancho": 485,
-    "alto": 765,
-    "origen": "c043-1.webp"
+    "alto": 765
    }
   ],
   "notas": []
@@ -7497,9 +7292,9 @@
   "pagina": 150,
   "fotos": [
    {
+    "origen": "c044-1.webp",
     "ancho": 504,
-    "alto": 557,
-    "origen": "c044-1.webp"
+    "alto": 557
    }
   ],
   "notas": []
@@ -7514,9 +7309,9 @@
   "pagina": 150,
   "fotos": [
    {
+    "origen": "c045-1.webp",
     "ancho": 370,
-    "alto": 438,
-    "origen": "c045-1.webp"
+    "alto": 438
    }
   ],
   "notas": [
@@ -7536,9 +7331,9 @@
   "pagina": 151,
   "fotos": [
    {
+    "origen": "c046-1.webp",
     "ancho": 895,
-    "alto": 1200,
-    "origen": "c046-1.webp"
+    "alto": 1200
    }
   ],
   "notas": []
@@ -7553,9 +7348,9 @@
   "pagina": 151,
   "fotos": [
    {
+    "origen": "c047-1.webp",
     "ancho": 823,
-    "alto": 1200,
-    "origen": "c047-1.webp"
+    "alto": 1200
    }
   ],
   "notas": []
@@ -7570,9 +7365,9 @@
   "pagina": 151,
   "fotos": [
    {
+    "origen": "c048-1.webp",
     "ancho": 900,
-    "alto": 1200,
-    "origen": "c048-1.webp"
+    "alto": 1200
    }
   ],
   "notas": []
@@ -7587,9 +7382,9 @@
   "pagina": 152,
   "fotos": [
    {
+    "origen": "c049-1.webp",
     "ancho": 660,
-    "alto": 800,
-    "origen": "c049-1.webp"
+    "alto": 800
    }
   ],
   "notas": []
@@ -7604,9 +7399,9 @@
   "pagina": 152,
   "fotos": [
    {
+    "origen": "c050-1.webp",
     "ancho": 756,
-    "alto": 960,
-    "origen": "c050-1.webp"
+    "alto": 960
    }
   ],
   "notas": []
@@ -7621,9 +7416,9 @@
   "pagina": 152,
   "fotos": [
    {
+    "origen": "c051-1.webp",
     "ancho": 1200,
-    "alto": 1106,
-    "origen": "c051-1.webp"
+    "alto": 1106
    }
   ],
   "notas": [
@@ -7645,9 +7440,9 @@
   "pagina": 153,
   "fotos": [
    {
+    "origen": "c052-1.webp",
     "ancho": 451,
-    "alto": 551,
-    "origen": "c052-1.webp"
+    "alto": 551
    }
   ],
   "notas": [
@@ -7668,14 +7463,9 @@
   "pagina": 153,
   "fotos": [
    {
-    "ancho": 332,
-    "alto": 400,
-    "origen": "c053-1.webp"
-   },
-   {
+    "origen": "c053-1.webp",
     "ancho": 957,
-    "alto": 1173,
-    "origen": "c053-2.webp"
+    "alto": 1173
    }
   ],
   "notas": []
@@ -7690,9 +7480,9 @@
   "pagina": 153,
   "fotos": [
    {
+    "origen": "c054-1.webp",
     "ancho": 897,
-    "alto": 1200,
-    "origen": "c054-1.webp"
+    "alto": 1200
    }
   ],
   "notas": []
@@ -7707,9 +7497,9 @@
   "pagina": 154,
   "fotos": [
    {
+    "origen": "c055-1.webp",
     "ancho": 922,
-    "alto": 1200,
-    "origen": "c055-1.webp"
+    "alto": 1200
    }
   ],
   "notas": []
@@ -7724,9 +7514,9 @@
   "pagina": 154,
   "fotos": [
    {
+    "origen": "c056-1.webp",
     "ancho": 1141,
-    "alto": 1200,
-    "origen": "c056-1.webp"
+    "alto": 1200
    }
   ],
   "notas": []
@@ -7741,9 +7531,9 @@
   "pagina": 154,
   "fotos": [
    {
+    "origen": "c057-1.webp",
     "ancho": 987,
-    "alto": 1200,
-    "origen": "c057-1.webp"
+    "alto": 1200
    }
   ],
   "notas": []
@@ -7758,9 +7548,9 @@
   "pagina": 155,
   "fotos": [
    {
+    "origen": "c058-1.webp",
     "ancho": 537,
-    "alto": 522,
-    "origen": "c058-1.webp"
+    "alto": 522
    }
   ],
   "notas": []
@@ -7775,9 +7565,9 @@
   "pagina": 155,
   "fotos": [
    {
+    "origen": "c059-1.webp",
     "ancho": 1161,
-    "alto": 1200,
-    "origen": "c059-1.webp"
+    "alto": 1200
    }
   ],
   "notas": []
@@ -7792,9 +7582,9 @@
   "pagina": 155,
   "fotos": [
    {
+    "origen": "c060-1.webp",
     "ancho": 800,
-    "alto": 705,
-    "origen": "c060-1.webp"
+    "alto": 705
    }
   ],
   "notas": [
@@ -7813,9 +7603,9 @@
   "pagina": 156,
   "fotos": [
    {
+    "origen": "c061-1.webp",
     "ancho": 705,
-    "alto": 848,
-    "origen": "c061-1.webp"
+    "alto": 848
    }
   ],
   "notas": [
@@ -7834,9 +7624,9 @@
   "pagina": 156,
   "fotos": [
    {
+    "origen": "c062-1.webp",
     "ancho": 832,
-    "alto": 1200,
-    "origen": "c062-1.webp"
+    "alto": 1200
    }
   ],
   "notas": []
@@ -7851,9 +7641,9 @@
   "pagina": 156,
   "fotos": [
    {
+    "origen": "c063-1.webp",
     "ancho": 582,
-    "alto": 768,
-    "origen": "c063-1.webp"
+    "alto": 768
    }
   ],
   "notas": []
@@ -7868,9 +7658,9 @@
   "pagina": 157,
   "fotos": [
    {
+    "origen": "c064-1.webp",
     "ancho": 575,
-    "alto": 544,
-    "origen": "c064-1.webp"
+    "alto": 544
    }
   ],
   "notas": [
@@ -7891,9 +7681,9 @@
   "pagina": 157,
   "fotos": [
    {
+    "origen": "c065-1.webp",
     "ancho": 742,
-    "alto": 1200,
-    "origen": "c065-1.webp"
+    "alto": 1200
    }
   ],
   "notas": [
@@ -7913,9 +7703,9 @@
   "pagina": 157,
   "fotos": [
    {
+    "origen": "c066-1.webp",
     "ancho": 957,
-    "alto": 998,
-    "origen": "c066-1.webp"
+    "alto": 998
    }
   ],
   "notas": [
@@ -7936,9 +7726,9 @@
   "pagina": 158,
   "fotos": [
    {
+    "origen": "c067-1.webp",
     "ancho": 1157,
-    "alto": 1200,
-    "origen": "c067-1.webp"
+    "alto": 1200
    }
   ],
   "notas": [
@@ -7959,9 +7749,9 @@
   "pagina": 158,
   "fotos": [
    {
+    "origen": "c068-1.webp",
     "ancho": 768,
-    "alto": 764,
-    "origen": "c068-1.webp"
+    "alto": 764
    }
   ],
   "notas": [
@@ -7984,9 +7774,9 @@
   "pagina": 159,
   "fotos": [
    {
+    "origen": "c069-1.webp",
     "ancho": 600,
-    "alto": 600,
-    "origen": "c069-1.webp"
+    "alto": 600
    }
   ],
   "notas": []
@@ -8001,9 +7791,9 @@
   "pagina": 159,
   "fotos": [
    {
+    "origen": "c070-1.webp",
     "ancho": 619,
-    "alto": 534,
-    "origen": "c070-1.webp"
+    "alto": 534
    }
   ],
   "notas": []
@@ -8018,14 +7808,14 @@
   "pagina": 159,
   "fotos": [
    {
+    "origen": "c071-1.webp",
     "ancho": 318,
-    "alto": 365,
-    "origen": "c071-1.webp"
+    "alto": 365
    },
    {
+    "origen": "c071-2.webp",
     "ancho": 233,
-    "alto": 449,
-    "origen": "c071-2.webp"
+    "alto": 449
    }
   ],
   "notas": [
@@ -8047,9 +7837,9 @@
   "pagina": 160,
   "fotos": [
    {
+    "origen": "c072-1.webp",
     "ancho": 415,
-    "alto": 447,
-    "origen": "c072-1.webp"
+    "alto": 447
    }
   ],
   "notas": []
@@ -8064,9 +7854,9 @@
   "pagina": 160,
   "fotos": [
    {
+    "origen": "c073-1.webp",
     "ancho": 392,
-    "alto": 620,
-    "origen": "c073-1.webp"
+    "alto": 620
    }
   ],
   "notas": [
@@ -8087,9 +7877,9 @@
   "pagina": 161,
   "fotos": [
    {
+    "origen": "c074-1.webp",
     "ancho": 658,
-    "alto": 809,
-    "origen": "c074-1.webp"
+    "alto": 809
    }
   ],
   "notas": []
@@ -8104,9 +7894,9 @@
   "pagina": 161,
   "fotos": [
    {
+    "origen": "c075-1.webp",
     "ancho": 825,
-    "alto": 968,
-    "origen": "c075-1.webp"
+    "alto": 968
    }
   ],
   "notas": [
@@ -8128,9 +7918,9 @@
   "pagina": 161,
   "fotos": [
    {
+    "origen": "c076-1.webp",
     "ancho": 960,
-    "alto": 1193,
-    "origen": "c076-1.webp"
+    "alto": 1193
    }
   ],
   "notas": [
@@ -8149,9 +7939,9 @@
   "pagina": 162,
   "fotos": [
    {
+    "origen": "c077-1.webp",
     "ancho": 652,
-    "alto": 614,
-    "origen": "c077-1.webp"
+    "alto": 614
    }
   ],
   "notas": []
@@ -8166,9 +7956,9 @@
   "pagina": 162,
   "fotos": [
    {
+    "origen": "c078-1.webp",
     "ancho": 1054,
-    "alto": 1200,
-    "origen": "c078-1.webp"
+    "alto": 1200
    }
   ],
   "notas": []
@@ -8183,9 +7973,9 @@
   "pagina": 163,
   "fotos": [
    {
+    "origen": "c079-1.webp",
     "ancho": 957,
-    "alto": 1140,
-    "origen": "c079-1.webp"
+    "alto": 1140
    }
   ],
   "notas": []
@@ -8200,9 +7990,9 @@
   "pagina": 163,
   "fotos": [
    {
+    "origen": "c080-1.webp",
     "ancho": 529,
-    "alto": 529,
-    "origen": "c080-1.webp"
+    "alto": 529
    }
   ],
   "notas": []
@@ -8217,9 +8007,9 @@
   "pagina": 163,
   "fotos": [
    {
+    "origen": "c081-1.webp",
     "ancho": 514,
-    "alto": 514,
-    "origen": "c081-1.webp"
+    "alto": 514
    }
   ],
   "notas": []
@@ -8234,9 +8024,9 @@
   "pagina": 164,
   "fotos": [
    {
+    "origen": "c082-1.webp",
     "ancho": 614,
-    "alto": 737,
-    "origen": "c082-1.webp"
+    "alto": 737
    }
   ],
   "notas": []
@@ -8251,9 +8041,9 @@
   "pagina": 164,
   "fotos": [
    {
+    "origen": "c083-1.webp",
     "ancho": 1013,
-    "alto": 1200,
-    "origen": "c083-1.webp"
+    "alto": 1200
    }
   ],
   "notas": []
@@ -8268,9 +8058,9 @@
   "pagina": 164,
   "fotos": [
    {
+    "origen": "c084-1.webp",
     "ancho": 310,
-    "alto": 477,
-    "origen": "c084-1.webp"
+    "alto": 477
    }
   ],
   "notas": [
@@ -8289,9 +8079,9 @@
   "pagina": 165,
   "fotos": [
    {
+    "origen": "c085-1.webp",
     "ancho": 758,
-    "alto": 1200,
-    "origen": "c085-1.webp"
+    "alto": 1200
    }
   ],
   "notas": [
@@ -8313,9 +8103,9 @@
   "pagina": 165,
   "fotos": [
    {
+    "origen": "c086-1.webp",
     "ancho": 896,
-    "alto": 1200,
-    "origen": "c086-1.webp"
+    "alto": 1200
    }
   ],
   "notas": []
@@ -8330,9 +8120,9 @@
   "pagina": 165,
   "fotos": [
    {
+    "origen": "c087-1.webp",
     "ancho": 942,
-    "alto": 1200,
-    "origen": "c087-1.webp"
+    "alto": 1200
    }
   ],
   "notas": []
@@ -8347,9 +8137,9 @@
   "pagina": 166,
   "fotos": [
    {
+    "origen": "c088-1.webp",
     "ancho": 274,
-    "alto": 501,
-    "origen": "c088-1.webp"
+    "alto": 501
    }
   ],
   "notas": []
@@ -8364,9 +8154,9 @@
   "pagina": 166,
   "fotos": [
    {
+    "origen": "c089-1.webp",
     "ancho": 716,
-    "alto": 800,
-    "origen": "c089-1.webp"
+    "alto": 800
    }
   ],
   "notas": []
@@ -8381,9 +8171,9 @@
   "pagina": 166,
   "fotos": [
    {
+    "origen": "c090-1.webp",
     "ancho": 990,
-    "alto": 1200,
-    "origen": "c090-1.webp"
+    "alto": 1200
    }
   ],
   "notas": []
@@ -8398,14 +8188,14 @@
   "pagina": 167,
   "fotos": [
    {
+    "origen": "c091-1.webp",
     "ancho": 700,
-    "alto": 700,
-    "origen": "c091-1.webp"
+    "alto": 700
    },
    {
+    "origen": "c091-2.webp",
     "ancho": 361,
-    "alto": 600,
-    "origen": "c091-2.webp"
+    "alto": 600
    }
   ],
   "notas": []
@@ -8420,9 +8210,9 @@
   "pagina": 167,
   "fotos": [
    {
+    "origen": "c092-1.webp",
     "ancho": 900,
-    "alto": 1200,
-    "origen": "c092-1.webp"
+    "alto": 1200
    }
   ],
   "notas": [
@@ -8440,14 +8230,14 @@
   "pagina": 168,
   "fotos": [
    {
+    "origen": "c093-1.webp",
     "ancho": 800,
-    "alto": 1200,
-    "origen": "c093-1.webp"
+    "alto": 1200
    },
    {
+    "origen": "c093-2.webp",
     "ancho": 764,
-    "alto": 831,
-    "origen": "c093-2.webp"
+    "alto": 831
    }
   ],
   "notas": []
@@ -8462,9 +8252,9 @@
   "pagina": 168,
   "fotos": [
    {
+    "origen": "c094-1.webp",
     "ancho": 900,
-    "alto": 1200,
-    "origen": "c094-1.webp"
+    "alto": 1200
    }
   ],
   "notas": []
@@ -8479,9 +8269,9 @@
   "pagina": 168,
   "fotos": [
    {
+    "origen": "c095-1.webp",
     "ancho": 614,
-    "alto": 653,
-    "origen": "c095-1.webp"
+    "alto": 653
    }
   ],
   "notas": []
@@ -8496,9 +8286,9 @@
   "pagina": 169,
   "fotos": [
    {
+    "origen": "c096-1.webp",
     "ancho": 780,
-    "alto": 1200,
-    "origen": "c096-1.webp"
+    "alto": 1200
    }
   ],
   "notas": []
@@ -8513,14 +8303,9 @@
   "pagina": 169,
   "fotos": [
    {
+    "origen": "c097-1.webp",
     "ancho": 1015,
-    "alto": 1200,
-    "origen": "c097-1.webp"
-   },
-   {
-    "ancho": 257,
-    "alto": 210,
-    "origen": "c097-2.webp"
+    "alto": 1200
    }
   ],
   "notas": [
@@ -8541,9 +8326,9 @@
   "pagina": 169,
   "fotos": [
    {
+    "origen": "c098-1.webp",
     "ancho": 697,
-    "alto": 901,
-    "origen": "c098-1.webp"
+    "alto": 901
    }
   ],
   "notas": [
@@ -8561,9 +8346,9 @@
   "pagina": 170,
   "fotos": [
    {
+    "origen": "c099-1.webp",
     "ancho": 897,
-    "alto": 1200,
-    "origen": "c099-1.webp"
+    "alto": 1200
    }
   ],
   "notas": []
@@ -8578,9 +8363,9 @@
   "pagina": 170,
   "fotos": [
    {
+    "origen": "c100-1.webp",
     "ancho": 849,
-    "alto": 1073,
-    "origen": "c100-1.webp"
+    "alto": 1073
    }
   ],
   "notas": [
@@ -8600,9 +8385,9 @@
   "pagina": 170,
   "fotos": [
    {
+    "origen": "c101-1.webp",
     "ancho": 1091,
-    "alto": 1200,
-    "origen": "c101-1.webp"
+    "alto": 1200
    }
   ],
   "notas": []
@@ -8617,9 +8402,9 @@
   "pagina": 171,
   "fotos": [
    {
+    "origen": "c102-1.webp",
     "ancho": 997,
-    "alto": 1200,
-    "origen": "c102-1.webp"
+    "alto": 1200
    }
   ],
   "notas": [
@@ -8641,9 +8426,9 @@
   "pagina": 171,
   "fotos": [
    {
+    "origen": "c103-1.webp",
     "ancho": 957,
-    "alto": 923,
-    "origen": "c103-1.webp"
+    "alto": 923
    }
   ],
   "notas": []
@@ -8658,9 +8443,9 @@
   "pagina": 171,
   "fotos": [
    {
+    "origen": "c104-1.webp",
     "ancho": 520,
-    "alto": 582,
-    "origen": "c104-1.webp"
+    "alto": 582
    }
   ],
   "notas": [
@@ -8679,9 +8464,9 @@
   "pagina": 172,
   "fotos": [
    {
+    "origen": "c105-1.webp",
     "ancho": 960,
-    "alto": 1008,
-    "origen": "c105-1.webp"
+    "alto": 1008
    }
   ],
   "notas": [
@@ -8705,9 +8490,9 @@
   "pagina": 172,
   "fotos": [
    {
+    "origen": "c106-1.webp",
     "ancho": 786,
-    "alto": 907,
-    "origen": "c106-1.webp"
+    "alto": 907
    }
   ],
   "notas": [
@@ -8734,9 +8519,9 @@
   "pagina": 173,
   "fotos": [
    {
+    "origen": "c107-1.webp",
     "ancho": 960,
-    "alto": 877,
-    "origen": "c107-1.webp"
+    "alto": 877
    }
   ],
   "notas": []
@@ -8751,9 +8536,9 @@
   "pagina": 173,
   "fotos": [
    {
+    "origen": "c108-1.webp",
     "ancho": 1200,
-    "alto": 935,
-    "origen": "c108-1.webp"
+    "alto": 935
    }
   ],
   "notas": []
@@ -8768,9 +8553,9 @@
   "pagina": 173,
   "fotos": [
    {
+    "origen": "c109-1.webp",
     "ancho": 909,
-    "alto": 1200,
-    "origen": "c109-1.webp"
+    "alto": 1200
    }
   ],
   "notas": []
@@ -8785,9 +8570,9 @@
   "pagina": 174,
   "fotos": [
    {
+    "origen": "c110-1.webp",
     "ancho": 756,
-    "alto": 1024,
-    "origen": "c110-1.webp"
+    "alto": 1024
    }
   ],
   "notas": []
@@ -8802,9 +8587,9 @@
   "pagina": 174,
   "fotos": [
    {
+    "origen": "c111-1.webp",
     "ancho": 668,
-    "alto": 900,
-    "origen": "c111-1.webp"
+    "alto": 900
    }
   ],
   "notas": [
@@ -8827,9 +8612,9 @@
   "pagina": 175,
   "fotos": [
    {
+    "origen": "c112-1.webp",
     "ancho": 1200,
-    "alto": 668,
-    "origen": "c112-1.webp"
+    "alto": 668
    }
   ],
   "notas": [
@@ -8850,14 +8635,14 @@
   "pagina": 175,
   "fotos": [
    {
+    "origen": "c113-1.webp",
     "ancho": 873,
-    "alto": 1200,
-    "origen": "c113-1.webp"
+    "alto": 1200
    },
    {
+    "origen": "c113-2.webp",
     "ancho": 676,
-    "alto": 358,
-    "origen": "c113-2.webp"
+    "alto": 358
    }
   ],
   "notas": [
@@ -8879,9 +8664,9 @@
   "pagina": 176,
   "fotos": [
    {
+    "origen": "c114-1.webp",
     "ancho": 960,
-    "alto": 1043,
-    "origen": "c114-1.webp"
+    "alto": 1043
    }
   ],
   "notas": [
@@ -8898,9 +8683,9 @@
   "pagina": 176,
   "fotos": [
    {
+    "origen": "c115-1.webp",
     "ancho": 957,
-    "alto": 870,
-    "origen": "c115-1.webp"
+    "alto": 870
    }
   ],
   "notas": [
@@ -8918,9 +8703,9 @@
   "pagina": 176,
   "fotos": [
    {
+    "origen": "c116-1.webp",
     "ancho": 907,
-    "alto": 1200,
-    "origen": "c116-1.webp"
+    "alto": 1200
    }
   ],
   "notas": []
@@ -8935,9 +8720,9 @@
   "pagina": 177,
   "fotos": [
    {
+    "origen": "c117-1.webp",
     "ancho": 960,
-    "alto": 1043,
-    "origen": "c117-1.webp"
+    "alto": 1043
    }
   ],
   "notas": [
@@ -8955,19 +8740,19 @@
   "pagina": 177,
   "fotos": [
    {
+    "origen": "c118-1.webp",
     "ancho": 900,
-    "alto": 1200,
-    "origen": "c118-1.webp"
+    "alto": 1200
    },
    {
+    "origen": "c118-2.webp",
     "ancho": 947,
-    "alto": 1200,
-    "origen": "c118-2.webp"
+    "alto": 1200
    },
    {
+    "origen": "c118-3.webp",
     "ancho": 676,
-    "alto": 358,
-    "origen": "c118-3.webp"
+    "alto": 358
    }
   ],
   "notas": []
@@ -8982,9 +8767,9 @@
   "pagina": 178,
   "fotos": [
    {
+    "origen": "c119-1.webp",
     "ancho": 660,
-    "alto": 893,
-    "origen": "c119-1.webp"
+    "alto": 893
    }
   ],
   "notas": [
@@ -9003,9 +8788,9 @@
   "pagina": 178,
   "fotos": [
    {
+    "origen": "c120-1.webp",
     "ancho": 1078,
-    "alto": 1200,
-    "origen": "c120-1.webp"
+    "alto": 1200
    }
   ],
   "notas": [
@@ -9024,9 +8809,9 @@
   "pagina": 179,
   "fotos": [
    {
+    "origen": "c121-1.webp",
     "ancho": 1200,
-    "alto": 1032,
-    "origen": "c121-1.webp"
+    "alto": 1032
    }
   ],
   "notas": []
@@ -9041,9 +8826,9 @@
   "pagina": 179,
   "fotos": [
    {
+    "origen": "c122-1.webp",
     "ancho": 800,
-    "alto": 800,
-    "origen": "c122-1.webp"
+    "alto": 800
    }
   ],
   "notas": []
@@ -9058,9 +8843,9 @@
   "pagina": 179,
   "fotos": [
    {
+    "origen": "c123-1.webp",
     "ancho": 973,
-    "alto": 1200,
-    "origen": "c123-1.webp"
+    "alto": 1200
    }
   ],
   "notas": []
@@ -9075,9 +8860,9 @@
   "pagina": 180,
   "fotos": [
    {
+    "origen": "c124-1.webp",
     "ancho": 789,
-    "alto": 1200,
-    "origen": "c124-1.webp"
+    "alto": 1200
    }
   ],
   "notas": [
@@ -9101,9 +8886,9 @@
   "pagina": 180,
   "fotos": [
    {
+    "origen": "c125-1.webp",
     "ancho": 900,
-    "alto": 1200,
-    "origen": "c125-1.webp"
+    "alto": 1200
    }
   ],
   "notas": [
@@ -9125,9 +8910,9 @@
   "pagina": 181,
   "fotos": [
    {
+    "origen": "c126-1.webp",
     "ancho": 678,
-    "alto": 1200,
-    "origen": "c126-1.webp"
+    "alto": 1200
    }
   ],
   "notas": [
@@ -9147,9 +8932,9 @@
   "pagina": 181,
   "fotos": [
    {
+    "origen": "c127-1.webp",
     "ancho": 915,
-    "alto": 1118,
-    "origen": "c127-1.webp"
+    "alto": 1118
    }
   ],
   "notas": [
@@ -9172,9 +8957,9 @@
   "pagina": 182,
   "fotos": [
    {
+    "origen": "c128-1.webp",
     "ancho": 685,
-    "alto": 1200,
-    "origen": "c128-1.webp"
+    "alto": 1200
    }
   ],
   "notas": []
@@ -9189,9 +8974,9 @@
   "pagina": 182,
   "fotos": [
    {
+    "origen": "c129-1.webp",
     "ancho": 624,
-    "alto": 1200,
-    "origen": "c129-1.webp"
+    "alto": 1200
    }
   ],
   "notas": [
@@ -9213,9 +8998,9 @@
   "pagina": 183,
   "fotos": [
    {
+    "origen": "c130-1.webp",
     "ancho": 960,
-    "alto": 960,
-    "origen": "c130-1.webp"
+    "alto": 960
    }
   ],
   "notas": [
@@ -9236,9 +9021,9 @@
   "pagina": 183,
   "fotos": [
    {
+    "origen": "c131-1.webp",
     "ancho": 837,
-    "alto": 1200,
-    "origen": "c131-1.webp"
+    "alto": 1200
    }
   ],
   "notas": [
@@ -9266,9 +9051,9 @@
   "pagina": 184,
   "fotos": [
    {
+    "origen": "c132-1.webp",
     "ancho": 1194,
-    "alto": 1200,
-    "origen": "c132-1.webp"
+    "alto": 1200
    }
   ],
   "notas": []
@@ -9283,9 +9068,9 @@
   "pagina": 184,
   "fotos": [
    {
+    "origen": "c133-1.webp",
     "ancho": 1115,
-    "alto": 1200,
-    "origen": "c133-1.webp"
+    "alto": 1200
    }
   ],
   "notas": []
@@ -9300,9 +9085,9 @@
   "pagina": 184,
   "fotos": [
    {
+    "origen": "c134-1.webp",
     "ancho": 1120,
-    "alto": 1200,
-    "origen": "c134-1.webp"
+    "alto": 1200
    }
   ],
   "notas": []
@@ -9317,9 +9102,9 @@
   "pagina": 185,
   "fotos": [
    {
+    "origen": "c135-1.webp",
     "ancho": 630,
-    "alto": 800,
-    "origen": "c135-1.webp"
+    "alto": 800
    }
   ],
   "notas": [
@@ -9339,9 +9124,9 @@
   "pagina": 185,
   "fotos": [
    {
+    "origen": "c136-1.webp",
     "ancho": 482,
-    "alto": 716,
-    "origen": "c136-1.webp"
+    "alto": 716
    }
   ],
   "notas": [
@@ -9361,9 +9146,9 @@
   "pagina": 186,
   "fotos": [
    {
+    "origen": "c137-1.webp",
     "ancho": 472,
-    "alto": 433,
-    "origen": "c137-1.webp"
+    "alto": 433
    }
   ],
   "notas": []
@@ -9378,14 +9163,14 @@
   "pagina": 186,
   "fotos": [
    {
+    "origen": "c138-1.webp",
     "ancho": 1200,
-    "alto": 920,
-    "origen": "c138-1.webp"
+    "alto": 920
    },
    {
+    "origen": "c138-2.webp",
     "ancho": 826,
-    "alto": 683,
-    "origen": "c138-2.webp"
+    "alto": 683
    }
   ],
   "notas": []
@@ -9400,9 +9185,9 @@
   "pagina": 187,
   "fotos": [
    {
+    "origen": "c139-1.webp",
     "ancho": 900,
-    "alto": 1200,
-    "origen": "c139-1.webp"
+    "alto": 1200
    }
   ],
   "notas": []
@@ -9417,14 +9202,14 @@
   "pagina": 187,
   "fotos": [
    {
+    "origen": "c140-1.webp",
     "ancho": 1200,
-    "alto": 1073,
-    "origen": "c140-1.webp"
+    "alto": 1073
    },
    {
+    "origen": "c140-2.webp",
     "ancho": 704,
-    "alto": 652,
-    "origen": "c140-2.webp"
+    "alto": 652
    }
   ],
   "notas": []
@@ -9439,9 +9224,9 @@
   "pagina": 187,
   "fotos": [
    {
+    "origen": "c141-1.webp",
     "ancho": 1011,
-    "alto": 913,
-    "origen": "c141-1.webp"
+    "alto": 913
    }
   ],
   "notas": [
@@ -9458,9 +9243,9 @@
   "pagina": 188,
   "fotos": [
    {
+    "origen": "c142-1.webp",
     "ancho": 1005,
-    "alto": 1083,
-    "origen": "c142-1.webp"
+    "alto": 1083
    }
   ],
   "notas": [
@@ -9487,9 +9272,9 @@
   "pagina": 188,
   "fotos": [
    {
+    "origen": "c143-1.webp",
     "ancho": 1080,
-    "alto": 1027,
-    "origen": "c143-1.webp"
+    "alto": 1027
    }
   ],
   "notas": []
@@ -9504,14 +9289,14 @@
   "pagina": 189,
   "fotos": [
    {
+    "origen": "c144-1.webp",
     "ancho": 900,
-    "alto": 1200,
-    "origen": "c144-1.webp"
+    "alto": 1200
    },
    {
+    "origen": "c144-2.webp",
     "ancho": 461,
-    "alto": 765,
-    "origen": "c144-2.webp"
+    "alto": 765
    }
   ],
   "notas": []
@@ -9526,14 +9311,9 @@
   "pagina": 189,
   "fotos": [
    {
+    "origen": "c145-1.webp",
     "ancho": 804,
-    "alto": 1200,
-    "origen": "c145-1.webp"
-   },
-   {
-    "ancho": 257,
-    "alto": 210,
-    "origen": "c145-2.webp"
+    "alto": 1200
    }
   ],
   "notas": [
@@ -9553,9 +9333,9 @@
   "pagina": 190,
   "fotos": [
    {
+    "origen": "c146-1.webp",
     "ancho": 1106,
-    "alto": 1200,
-    "origen": "c146-1.webp"
+    "alto": 1200
    }
   ],
   "notas": []
@@ -9570,9 +9350,9 @@
   "pagina": 191,
   "fotos": [
    {
+    "origen": "c147-1.webp",
     "ancho": 1200,
-    "alto": 892,
-    "origen": "c147-1.webp"
+    "alto": 892
    }
   ],
   "notas": [
@@ -9597,9 +9377,9 @@
   "pagina": 192,
   "fotos": [
    {
+    "origen": "c148-1.webp",
     "ancho": 1200,
-    "alto": 1200,
-    "origen": "c148-1.webp"
+    "alto": 1200
    }
   ],
   "notas": [
@@ -9623,9 +9403,9 @@
   "pagina": 193,
   "fotos": [
    {
+    "origen": "c149-1.webp",
     "ancho": 1200,
-    "alto": 1104,
-    "origen": "c149-1.webp"
+    "alto": 1104
    }
   ],
   "notas": [
@@ -9651,9 +9431,9 @@
   "pagina": 194,
   "fotos": [
    {
+    "origen": "c150-1.webp",
     "ancho": 1200,
-    "alto": 900,
-    "origen": "c150-1.webp"
+    "alto": 900
    }
   ],
   "notas": [
@@ -9678,9 +9458,9 @@
   "pagina": 195,
   "fotos": [
    {
+    "origen": "c151-1.webp",
     "ancho": 1135,
-    "alto": 1200,
-    "origen": "c151-1.webp"
+    "alto": 1200
    }
   ],
   "notas": [
@@ -9703,9 +9483,9 @@
   "pagina": 196,
   "fotos": [
    {
+    "origen": "c152-1.webp",
     "ancho": 1200,
-    "alto": 900,
-    "origen": "c152-1.webp"
+    "alto": 900
    }
   ],
   "notas": [
@@ -9730,24 +9510,9 @@
   "pagina": 197,
   "fotos": [
    {
+    "origen": "c153-1.webp",
     "ancho": 1200,
-    "alto": 989,
-    "origen": "c153-1.webp"
-   },
-   {
-    "ancho": 257,
-    "alto": 210,
-    "origen": "c153-2.webp"
-   },
-   {
-    "ancho": 257,
-    "alto": 210,
-    "origen": "c153-3.webp"
-   },
-   {
-    "ancho": 257,
-    "alto": 210,
-    "origen": "c153-4.webp"
+    "alto": 989
    }
   ],
   "notas": [
@@ -9774,9 +9539,9 @@
   "pagina": 198,
   "fotos": [
    {
+    "origen": "c154-1.webp",
     "ancho": 1200,
-    "alto": 1048,
-    "origen": "c154-1.webp"
+    "alto": 1048
    }
   ],
   "notas": [
@@ -9799,9 +9564,9 @@
   "pagina": 199,
   "fotos": [
    {
+    "origen": "c155-1.webp",
     "ancho": 1200,
-    "alto": 965,
-    "origen": "c155-1.webp"
+    "alto": 965
    }
   ],
   "notas": [
@@ -9826,9 +9591,9 @@
   "pagina": 200,
   "fotos": [
    {
+    "origen": "c156-1.webp",
     "ancho": 1200,
-    "alto": 1173,
-    "origen": "c156-1.webp"
+    "alto": 1173
    }
   ],
   "notas": [
@@ -9850,9 +9615,9 @@
   "pagina": 201,
   "fotos": [
    {
+    "origen": "c157-1.webp",
     "ancho": 1200,
-    "alto": 900,
-    "origen": "c157-1.webp"
+    "alto": 900
    }
   ],
   "notas": [
@@ -9876,9 +9641,9 @@
   "pagina": 202,
   "fotos": [
    {
+    "origen": "c158-1.webp",
     "ancho": 1200,
-    "alto": 935,
-    "origen": "c158-1.webp"
+    "alto": 935
    }
   ],
   "notas": [
@@ -9904,14 +9669,14 @@
   "pagina": 203,
   "fotos": [
    {
+    "origen": "c159-1.webp",
     "ancho": 1200,
-    "alto": 923,
-    "origen": "c159-1.webp"
+    "alto": 923
    },
    {
+    "origen": "c159-2.webp",
     "ancho": 1200,
-    "alto": 858,
-    "origen": "c159-2.webp"
+    "alto": 858
    }
   ],
   "notas": [
@@ -9935,14 +9700,14 @@
   "pagina": 204,
   "fotos": [
    {
+    "origen": "c160-1.webp",
     "ancho": 1200,
-    "alto": 900,
-    "origen": "c160-1.webp"
+    "alto": 900
    },
    {
+    "origen": "c160-2.webp",
     "ancho": 800,
-    "alto": 800,
-    "origen": "c160-2.webp"
+    "alto": 800
    }
   ],
   "notas": [
@@ -9971,9 +9736,9 @@
   "pagina": 205,
   "fotos": [
    {
+    "origen": "c161-1.webp",
     "ancho": 1200,
-    "alto": 1033,
-    "origen": "c161-1.webp"
+    "alto": 1033
    }
   ],
   "notas": [
@@ -10005,9 +9770,9 @@
   "pagina": 206,
   "fotos": [
    {
+    "origen": "c162-1.webp",
     "ancho": 1200,
-    "alto": 1120,
-    "origen": "c162-1.webp"
+    "alto": 1120
    }
   ],
   "notas": [
@@ -10028,14 +9793,14 @@
   "pagina": 207,
   "fotos": [
    {
+    "origen": "c163-1.webp",
     "ancho": 1200,
-    "alto": 1010,
-    "origen": "c163-1.webp"
+    "alto": 1010
    },
    {
+    "origen": "c163-2.webp",
     "ancho": 406,
-    "alto": 359,
-    "origen": "c163-2.webp"
+    "alto": 359
    }
   ],
   "notas": [
@@ -10059,9 +9824,9 @@
   "pagina": 208,
   "fotos": [
    {
+    "origen": "c164-1.webp",
     "ancho": 1200,
-    "alto": 1143,
-    "origen": "c164-1.webp"
+    "alto": 1143
    }
   ],
   "notas": [
@@ -10085,9 +9850,9 @@
   "pagina": 209,
   "fotos": [
    {
+    "origen": "c165-1.webp",
     "ancho": 1200,
-    "alto": 999,
-    "origen": "c165-1.webp"
+    "alto": 999
    }
   ],
   "notas": [
@@ -10111,9 +9876,9 @@
   "pagina": 211,
   "fotos": [
    {
+    "origen": "b001-1.webp",
     "ancho": 491,
-    "alto": 536,
-    "origen": "b001-1.webp"
+    "alto": 536
    }
   ],
   "notas": []
@@ -10128,9 +9893,9 @@
   "pagina": 211,
   "fotos": [
    {
+    "origen": "b002-1.webp",
     "ancho": 1200,
-    "alto": 983,
-    "origen": "b002-1.webp"
+    "alto": 983
    }
   ],
   "notas": []
@@ -10145,9 +9910,9 @@
   "pagina": 211,
   "fotos": [
    {
+    "origen": "b003-1.webp",
     "ancho": 491,
-    "alto": 536,
-    "origen": "b003-1.webp"
+    "alto": 536
    }
   ],
   "notas": []
@@ -10162,19 +9927,14 @@
   "pagina": 212,
   "fotos": [
    {
-    "ancho": 498,
-    "alto": 468,
-    "origen": "b004-1.webp"
-   },
-   {
+    "origen": "b004-1.webp",
     "ancho": 809,
-    "alto": 1200,
-    "origen": "b004-2.webp"
+    "alto": 1200
    },
    {
+    "origen": "b004-2.webp",
     "ancho": 1200,
-    "alto": 816,
-    "origen": "b004-3.webp"
+    "alto": 816
    }
   ],
   "notas": []
@@ -10189,14 +9949,9 @@
   "pagina": 212,
   "fotos": [
    {
-    "ancho": 498,
-    "alto": 468,
-    "origen": "b005-1.webp"
-   },
-   {
+    "origen": "b005-1.webp",
     "ancho": 348,
-    "alto": 348,
-    "origen": "b005-2.webp"
+    "alto": 348
    }
   ],
   "notas": []
@@ -10211,9 +9966,9 @@
   "pagina": 212,
   "fotos": [
    {
+    "origen": "b006-1.webp",
     "ancho": 385,
-    "alto": 408,
-    "origen": "b006-1.webp"
+    "alto": 408
    }
   ],
   "notas": []
@@ -10228,9 +9983,9 @@
   "pagina": 213,
   "fotos": [
    {
+    "origen": "b007-1.webp",
     "ancho": 1194,
-    "alto": 1200,
-    "origen": "b007-1.webp"
+    "alto": 1200
    }
   ],
   "notas": []
@@ -10245,14 +10000,9 @@
   "pagina": 213,
   "fotos": [
    {
-    "ancho": 385,
-    "alto": 347,
-    "origen": "b008-1.webp"
-   },
-   {
+    "origen": "b008-1.webp",
     "ancho": 1063,
-    "alto": 1200,
-    "origen": "b008-2.webp"
+    "alto": 1200
    }
   ],
   "notas": []
@@ -10267,9 +10017,9 @@
   "pagina": 213,
   "fotos": [
    {
+    "origen": "b009-1.webp",
     "ancho": 957,
-    "alto": 885,
-    "origen": "b009-1.webp"
+    "alto": 885
    }
   ],
   "notas": [
@@ -10287,9 +10037,9 @@
   "pagina": 214,
   "fotos": [
    {
+    "origen": "b010-1.webp",
     "ancho": 1200,
-    "alto": 1200,
-    "origen": "b010-1.webp"
+    "alto": 1200
    }
   ],
   "notas": []
@@ -10304,9 +10054,9 @@
   "pagina": 214,
   "fotos": [
    {
+    "origen": "b011-1.webp",
     "ancho": 506,
-    "alto": 536,
-    "origen": "b011-1.webp"
+    "alto": 536
    }
   ],
   "notas": []
@@ -10321,9 +10071,9 @@
   "pagina": 214,
   "fotos": [
    {
+    "origen": "b012-1.webp",
     "ancho": 955,
-    "alto": 1200,
-    "origen": "b012-1.webp"
+    "alto": 1200
    }
   ],
   "notas": []
@@ -10338,9 +10088,9 @@
   "pagina": 215,
   "fotos": [
    {
+    "origen": "b013-1.webp",
     "ancho": 1027,
-    "alto": 1200,
-    "origen": "b013-1.webp"
+    "alto": 1200
    }
   ],
   "notas": []
@@ -10355,9 +10105,9 @@
   "pagina": 215,
   "fotos": [
    {
+    "origen": "b014-1.webp",
     "ancho": 968,
-    "alto": 1200,
-    "origen": "b014-1.webp"
+    "alto": 1200
    }
   ],
   "notas": []
@@ -10372,9 +10122,9 @@
   "pagina": 215,
   "fotos": [
    {
+    "origen": "b015-1.webp",
     "ancho": 1196,
-    "alto": 1183,
-    "origen": "b015-1.webp"
+    "alto": 1183
    }
   ],
   "notas": []
@@ -10389,9 +10139,9 @@
   "pagina": 216,
   "fotos": [
    {
+    "origen": "b016-1.webp",
     "ancho": 408,
-    "alto": 378,
-    "origen": "b016-1.webp"
+    "alto": 378
    }
   ],
   "notas": []
@@ -10406,9 +10156,9 @@
   "pagina": 216,
   "fotos": [
    {
+    "origen": "b017-1.webp",
     "ancho": 514,
-    "alto": 461,
-    "origen": "b017-1.webp"
+    "alto": 461
    }
   ],
   "notas": []
@@ -10423,9 +10173,9 @@
   "pagina": 216,
   "fotos": [
    {
+    "origen": "b018-1.webp",
     "ancho": 499,
-    "alto": 408,
-    "origen": "b018-1.webp"
+    "alto": 408
    }
   ],
   "notas": [
@@ -10444,14 +10194,14 @@
   "pagina": 217,
   "fotos": [
    {
+    "origen": "b019-1.webp",
     "ancho": 833,
-    "alto": 1158,
-    "origen": "b019-1.webp"
+    "alto": 1158
    },
    {
+    "origen": "b019-2.webp",
     "ancho": 930,
-    "alto": 795,
-    "origen": "b019-2.webp"
+    "alto": 795
    }
   ],
   "notas": []
@@ -10466,14 +10216,14 @@
   "pagina": 217,
   "fotos": [
    {
+    "origen": "b020-1.webp",
     "ancho": 825,
-    "alto": 1200,
-    "origen": "b020-1.webp"
+    "alto": 1200
    },
    {
+    "origen": "b020-2.webp",
     "ancho": 976,
-    "alto": 695,
-    "origen": "b020-2.webp"
+    "alto": 695
    }
   ],
   "notas": []
@@ -10488,9 +10238,9 @@
   "pagina": 217,
   "fotos": [
    {
+    "origen": "b021-1.webp",
     "ancho": 673,
-    "alto": 724,
-    "origen": "b021-1.webp"
+    "alto": 724
    }
   ],
   "notas": []
@@ -10505,14 +10255,14 @@
   "pagina": 218,
   "fotos": [
    {
+    "origen": "b022-1.webp",
     "ancho": 1088,
-    "alto": 1200,
-    "origen": "b022-1.webp"
+    "alto": 1200
    },
    {
+    "origen": "b022-2.webp",
     "ancho": 1075,
-    "alto": 796,
-    "origen": "b022-2.webp"
+    "alto": 796
    }
   ],
   "notas": []
@@ -10527,9 +10277,9 @@
   "pagina": 218,
   "fotos": [
    {
+    "origen": "b023-1.webp",
     "ancho": 952,
-    "alto": 1200,
-    "origen": "b023-1.webp"
+    "alto": 1200
    }
   ],
   "notas": []
@@ -10544,14 +10294,9 @@
   "pagina": 218,
   "fotos": [
    {
-    "ancho": 498,
-    "alto": 468,
-    "origen": "b024-1.webp"
-   },
-   {
+    "origen": "b024-1.webp",
     "ancho": 514,
-    "alto": 491,
-    "origen": "b024-2.webp"
+    "alto": 491
    }
   ],
   "notas": [
@@ -10570,9 +10315,9 @@
   "pagina": 219,
   "fotos": [
    {
+    "origen": "b025-1.webp",
     "ancho": 1108,
-    "alto": 1200,
-    "origen": "b025-1.webp"
+    "alto": 1200
    }
   ],
   "notas": []
@@ -10587,9 +10332,9 @@
   "pagina": 219,
   "fotos": [
    {
+    "origen": "b026-1.webp",
     "ancho": 1073,
-    "alto": 968,
-    "origen": "b026-1.webp"
+    "alto": 968
    }
   ],
   "notas": []
@@ -10604,14 +10349,9 @@
   "pagina": 219,
   "fotos": [
    {
-    "ancho": 544,
-    "alto": 536,
-    "origen": "b027-1.webp"
-   },
-   {
+    "origen": "b027-1.webp",
     "ancho": 431,
-    "alto": 484,
-    "origen": "b027-2.webp"
+    "alto": 484
    }
   ],
   "notas": []
@@ -10626,14 +10366,14 @@
   "pagina": 220,
   "fotos": [
    {
+    "origen": "b028-1.webp",
     "ancho": 1196,
-    "alto": 1138,
-    "origen": "b028-1.webp"
+    "alto": 1138
    },
    {
+    "origen": "b028-2.webp",
     "ancho": 400,
-    "alto": 400,
-    "origen": "b028-2.webp"
+    "alto": 400
    }
   ],
   "notas": []
@@ -10648,9 +10388,9 @@
   "pagina": 220,
   "fotos": [
    {
+    "origen": "b029-1.webp",
     "ancho": 897,
-    "alto": 1200,
-    "origen": "b029-1.webp"
+    "alto": 1200
    }
   ],
   "notas": []
@@ -10665,14 +10405,14 @@
   "pagina": 220,
   "fotos": [
    {
+    "origen": "b030-1.webp",
     "ancho": 1136,
-    "alto": 1200,
-    "origen": "b030-1.webp"
+    "alto": 1200
    },
    {
+    "origen": "b030-2.webp",
     "ancho": 1200,
-    "alto": 813,
-    "origen": "b030-2.webp"
+    "alto": 813
    }
   ],
   "notas": []
@@ -10687,9 +10427,9 @@
   "pagina": 221,
   "fotos": [
    {
+    "origen": "b031-1.webp",
     "ancho": 522,
-    "alto": 507,
-    "origen": "b031-1.webp"
+    "alto": 507
    }
   ],
   "notas": [
@@ -10708,14 +10448,14 @@
   "pagina": 221,
   "fotos": [
    {
+    "origen": "b032-1.webp",
     "ancho": 998,
-    "alto": 1200,
-    "origen": "b032-1.webp"
+    "alto": 1200
    },
    {
+    "origen": "b032-2.webp",
     "ancho": 1200,
-    "alto": 1043,
-    "origen": "b032-2.webp"
+    "alto": 1043
    }
   ],
   "notas": []
@@ -10730,14 +10470,14 @@
   "pagina": 222,
   "fotos": [
    {
+    "origen": "b033-1.webp",
     "ancho": 976,
-    "alto": 1200,
-    "origen": "b033-1.webp"
+    "alto": 1200
    },
    {
+    "origen": "b033-2.webp",
     "ancho": 968,
-    "alto": 1200,
-    "origen": "b033-2.webp"
+    "alto": 1200
    }
   ],
   "notas": []
@@ -10752,14 +10492,14 @@
   "pagina": 222,
   "fotos": [
    {
+    "origen": "b034-1.webp",
     "ancho": 1159,
-    "alto": 1200,
-    "origen": "b034-1.webp"
+    "alto": 1200
    },
    {
+    "origen": "b034-2.webp",
     "ancho": 1152,
-    "alto": 1200,
-    "origen": "b034-2.webp"
+    "alto": 1200
    }
   ],
   "notas": [
@@ -10776,14 +10516,14 @@
   "pagina": 223,
   "fotos": [
    {
+    "origen": "b035-1.webp",
     "ancho": 961,
-    "alto": 1200,
-    "origen": "b035-1.webp"
+    "alto": 1200
    },
    {
+    "origen": "b035-2.webp",
     "ancho": 1160,
-    "alto": 955,
-    "origen": "b035-2.webp"
+    "alto": 955
    }
   ],
   "notas": []
@@ -10798,14 +10538,14 @@
   "pagina": 223,
   "fotos": [
    {
+    "origen": "b036-1.webp",
     "ancho": 1200,
-    "alto": 856,
-    "origen": "b036-1.webp"
+    "alto": 856
    },
    {
+    "origen": "b036-2.webp",
     "ancho": 1200,
-    "alto": 843,
-    "origen": "b036-2.webp"
+    "alto": 843
    }
   ],
   "notas": []
@@ -10820,14 +10560,14 @@
   "pagina": 224,
   "fotos": [
    {
+    "origen": "b037-1.webp",
     "ancho": 982,
-    "alto": 1200,
-    "origen": "b037-1.webp"
+    "alto": 1200
    },
    {
+    "origen": "b037-2.webp",
     "ancho": 777,
-    "alto": 1200,
-    "origen": "b037-2.webp"
+    "alto": 1200
    }
   ],
   "notas": []
@@ -10842,9 +10582,9 @@
   "pagina": 224,
   "fotos": [
    {
+    "origen": "b038-1.webp",
     "ancho": 1200,
-    "alto": 930,
-    "origen": "b038-1.webp"
+    "alto": 930
    }
   ],
   "notas": [
@@ -10861,9 +10601,9 @@
   "pagina": 224,
   "fotos": [
    {
+    "origen": "b039-1.webp",
     "ancho": 897,
-    "alto": 1200,
-    "origen": "b039-1.webp"
+    "alto": 1200
    }
   ],
   "notas": []
@@ -10878,24 +10618,24 @@
   "pagina": 225,
   "fotos": [
    {
+    "origen": "b040-1.webp",
     "ancho": 680,
-    "alto": 595,
-    "origen": "b040-1.webp"
+    "alto": 595
    },
    {
+    "origen": "b040-2.webp",
     "ancho": 1130,
-    "alto": 1200,
-    "origen": "b040-2.webp"
+    "alto": 1200
    },
    {
+    "origen": "b040-3.webp",
     "ancho": 1080,
-    "alto": 797,
-    "origen": "b040-3.webp"
+    "alto": 797
    },
    {
+    "origen": "b040-4.webp",
     "ancho": 756,
-    "alto": 658,
-    "origen": "b040-4.webp"
+    "alto": 658
    }
   ],
   "notas": []
@@ -10910,9 +10650,9 @@
   "pagina": 226,
   "fotos": [
    {
+    "origen": "b041-1.webp",
     "ancho": 1200,
-    "alto": 1089,
-    "origen": "b041-1.webp"
+    "alto": 1089
    }
   ],
   "notas": []
@@ -10927,9 +10667,9 @@
   "pagina": 226,
   "fotos": [
    {
+    "origen": "b042-1.webp",
     "ancho": 1168,
-    "alto": 1200,
-    "origen": "b042-1.webp"
+    "alto": 1200
    }
   ],
   "notas": []
@@ -10944,9 +10684,9 @@
   "pagina": 226,
   "fotos": [
    {
+    "origen": "b043-1.webp",
     "ancho": 1168,
-    "alto": 1200,
-    "origen": "b043-1.webp"
+    "alto": 1200
    }
   ],
   "notas": []
@@ -10961,9 +10701,9 @@
   "pagina": 227,
   "fotos": [
    {
+    "origen": "b044-1.webp",
     "ancho": 871,
-    "alto": 1200,
-    "origen": "b044-1.webp"
+    "alto": 1200
    }
   ],
   "notas": []
@@ -10978,9 +10718,9 @@
   "pagina": 229,
   "fotos": [
    {
+    "origen": "a001-1.webp",
     "ancho": 1200,
-    "alto": 1140,
-    "origen": "a001-1.webp"
+    "alto": 1140
    }
   ],
   "notas": []
@@ -10995,9 +10735,9 @@
   "pagina": 229,
   "fotos": [
    {
+    "origen": "a002-1.webp",
     "ancho": 1200,
-    "alto": 946,
-    "origen": "a002-1.webp"
+    "alto": 946
    }
   ],
   "notas": []
@@ -11012,9 +10752,9 @@
   "pagina": 229,
   "fotos": [
    {
+    "origen": "a003-1.webp",
     "ancho": 1200,
-    "alto": 763,
-    "origen": "a003-1.webp"
+    "alto": 763
    }
   ],
   "notas": []
@@ -11029,9 +10769,9 @@
   "pagina": 230,
   "fotos": [
    {
+    "origen": "a004-1.webp",
     "ancho": 998,
-    "alto": 1200,
-    "origen": "a004-1.webp"
+    "alto": 1200
    }
   ],
   "notas": []
@@ -11046,14 +10786,9 @@
   "pagina": 230,
   "fotos": [
    {
-    "ancho": 347,
-    "alto": 287,
-    "origen": "a005-1.webp"
-   },
-   {
+    "origen": "a005-1.webp",
     "ancho": 958,
-    "alto": 1095,
-    "origen": "a005-2.webp"
+    "alto": 1095
    }
   ],
   "notas": []
@@ -11068,9 +10803,9 @@
   "pagina": 230,
   "fotos": [
    {
+    "origen": "a006-1.webp",
     "ancho": 347,
-    "alto": 287,
-    "origen": "a006-1.webp"
+    "alto": 287
    }
   ],
   "notas": []
@@ -11085,14 +10820,9 @@
   "pagina": 231,
   "fotos": [
    {
-    "ancho": 506,
-    "alto": 521,
-    "origen": "a007-1.webp"
-   },
-   {
+    "origen": "a007-1.webp",
     "ancho": 504,
-    "alto": 496,
-    "origen": "a007-2.webp"
+    "alto": 496
    }
   ],
   "notas": []
@@ -11107,9 +10837,9 @@
   "pagina": 231,
   "fotos": [
    {
+    "origen": "a008-1.webp",
     "ancho": 1200,
-    "alto": 1079,
-    "origen": "a008-1.webp"
+    "alto": 1079
    }
   ],
   "notas": []
@@ -11124,9 +10854,9 @@
   "pagina": 231,
   "fotos": [
    {
+    "origen": "a009-1.webp",
     "ancho": 1200,
-    "alto": 1200,
-    "origen": "a009-1.webp"
+    "alto": 1200
    }
   ],
   "notas": []
@@ -11141,14 +10871,9 @@
   "pagina": 232,
   "fotos": [
    {
-    "ancho": 536,
-    "alto": 478,
-    "origen": "a010-1.webp"
-   },
-   {
+    "origen": "a010-1.webp",
     "ancho": 1200,
-    "alto": 1010,
-    "origen": "a010-2.webp"
+    "alto": 1010
    }
   ],
   "notas": []
@@ -11163,14 +10888,14 @@
   "pagina": 232,
   "fotos": [
    {
+    "origen": "a011-1.webp",
     "ancho": 514,
-    "alto": 514,
-    "origen": "a011-1.webp"
+    "alto": 514
    },
    {
+    "origen": "a011-2.webp",
     "ancho": 506,
-    "alto": 521,
-    "origen": "a011-2.webp"
+    "alto": 521
    }
   ],
   "notas": []
@@ -11185,14 +10910,9 @@
   "pagina": 232,
   "fotos": [
    {
-    "ancho": 536,
-    "alto": 478,
-    "origen": "a012-1.webp"
-   },
-   {
+    "origen": "a012-1.webp",
     "ancho": 469,
-    "alto": 507,
-    "origen": "a012-2.webp"
+    "alto": 507
    }
   ],
   "notas": []
@@ -11207,9 +10927,9 @@
   "pagina": 233,
   "fotos": [
    {
+    "origen": "a013-1.webp",
     "ancho": 979,
-    "alto": 1200,
-    "origen": "a013-1.webp"
+    "alto": 1200
    }
   ],
   "notas": []
@@ -11224,9 +10944,9 @@
   "pagina": 233,
   "fotos": [
    {
+    "origen": "a014-1.webp",
     "ancho": 531,
-    "alto": 568,
-    "origen": "a014-1.webp"
+    "alto": 568
    }
   ],
   "notas": []
@@ -11241,14 +10961,14 @@
   "pagina": 233,
   "fotos": [
    {
+    "origen": "a015-1.webp",
     "ancho": 1147,
-    "alto": 1200,
-    "origen": "a015-1.webp"
+    "alto": 1200
    },
    {
+    "origen": "a015-2.webp",
     "ancho": 817,
-    "alto": 737,
-    "origen": "a015-2.webp"
+    "alto": 737
    }
   ],
   "notas": [
@@ -11265,9 +10985,9 @@
   "pagina": 234,
   "fotos": [
    {
+    "origen": "a016-1.webp",
     "ancho": 957,
-    "alto": 1190,
-    "origen": "a016-1.webp"
+    "alto": 1190
    }
   ],
   "notas": []
@@ -11282,9 +11002,9 @@
   "pagina": 234,
   "fotos": [
    {
+    "origen": "a017-1.webp",
     "ancho": 1069,
-    "alto": 1176,
-    "origen": "a017-1.webp"
+    "alto": 1176
    }
   ],
   "notas": []
@@ -11299,9 +11019,9 @@
   "pagina": 234,
   "fotos": [
    {
+    "origen": "a018-1.webp",
     "ancho": 988,
-    "alto": 1200,
-    "origen": "a018-1.webp"
+    "alto": 1200
    }
   ],
   "notas": []
@@ -11316,14 +11036,9 @@
   "pagina": 235,
   "fotos": [
    {
-    "ancho": 521,
-    "alto": 453,
-    "origen": "a019-1.webp"
-   },
-   {
+    "origen": "a019-1.webp",
     "ancho": 537,
-    "alto": 514,
-    "origen": "a019-2.webp"
+    "alto": 514
    }
   ],
   "notas": []
@@ -11338,14 +11053,14 @@
   "pagina": 235,
   "fotos": [
    {
+    "origen": "a020-1.webp",
     "ancho": 1200,
-    "alto": 772,
-    "origen": "a020-1.webp"
+    "alto": 772
    },
    {
+    "origen": "a020-2.webp",
     "ancho": 998,
-    "alto": 874,
-    "origen": "a020-2.webp"
+    "alto": 874
    }
   ],
   "notas": []
@@ -11360,9 +11075,9 @@
   "pagina": 235,
   "fotos": [
    {
+    "origen": "a021-1.webp",
     "ancho": 1148,
-    "alto": 1200,
-    "origen": "a021-1.webp"
+    "alto": 1200
    }
   ],
   "notas": [
@@ -11380,9 +11095,9 @@
   "pagina": 236,
   "fotos": [
    {
+    "origen": "a022-1.webp",
     "ancho": 370,
-    "alto": 359,
-    "origen": "a022-1.webp"
+    "alto": 359
    }
   ],
   "notas": []
@@ -11397,9 +11112,9 @@
   "pagina": 236,
   "fotos": [
    {
+    "origen": "a023-1.webp",
     "ancho": 1080,
-    "alto": 1080,
-    "origen": "a023-1.webp"
+    "alto": 1080
    }
   ],
   "notas": []
@@ -11414,9 +11129,9 @@
   "pagina": 236,
   "fotos": [
    {
+    "origen": "a024-1.webp",
     "ancho": 446,
-    "alto": 544,
-    "origen": "a024-1.webp"
+    "alto": 544
    }
   ],
   "notas": []
@@ -11431,9 +11146,9 @@
   "pagina": 237,
   "fotos": [
    {
+    "origen": "a025-1.webp",
     "ancho": 1035,
-    "alto": 1200,
-    "origen": "a025-1.webp"
+    "alto": 1200
    }
   ],
   "notas": []
@@ -11448,9 +11163,9 @@
   "pagina": 237,
   "fotos": [
    {
+    "origen": "a026-1.webp",
     "ancho": 1200,
-    "alto": 1176,
-    "origen": "a026-1.webp"
+    "alto": 1176
    }
   ],
   "notas": []
@@ -11465,9 +11180,9 @@
   "pagina": 237,
   "fotos": [
    {
+    "origen": "a027-1.webp",
     "ancho": 469,
-    "alto": 423,
-    "origen": "a027-1.webp"
+    "alto": 423
    }
   ],
   "notas": []
@@ -11482,9 +11197,9 @@
   "pagina": 238,
   "fotos": [
    {
+    "origen": "a028-1.webp",
     "ancho": 1200,
-    "alto": 1151,
-    "origen": "a028-1.webp"
+    "alto": 1151
    }
   ],
   "notas": []
@@ -11499,9 +11214,9 @@
   "pagina": 238,
   "fotos": [
    {
+    "origen": "a029-1.webp",
     "ancho": 483,
-    "alto": 674,
-    "origen": "a029-1.webp"
+    "alto": 674
    }
   ],
   "notas": []
@@ -11516,9 +11231,9 @@
   "pagina": 238,
   "fotos": [
    {
+    "origen": "a030-1.webp",
     "ancho": 1200,
-    "alto": 682,
-    "origen": "a030-1.webp"
+    "alto": 682
    }
   ],
   "notas": []
@@ -11533,9 +11248,9 @@
   "pagina": 239,
   "fotos": [
    {
+    "origen": "a031-1.webp",
     "ancho": 1192,
-    "alto": 1200,
-    "origen": "a031-1.webp"
+    "alto": 1200
    }
   ],
   "notas": []
@@ -11550,9 +11265,9 @@
   "pagina": 239,
   "fotos": [
    {
+    "origen": "a032-1.webp",
     "ancho": 1106,
-    "alto": 1200,
-    "origen": "a032-1.webp"
+    "alto": 1200
    }
   ],
   "notas": []
@@ -11567,9 +11282,9 @@
   "pagina": 239,
   "fotos": [
    {
+    "origen": "a033-1.webp",
     "ancho": 960,
-    "alto": 1124,
-    "origen": "a033-1.webp"
+    "alto": 1124
    }
   ],
   "notas": []
@@ -11584,9 +11299,9 @@
   "pagina": 240,
   "fotos": [
    {
+    "origen": "a034-1.webp",
     "ancho": 333,
-    "alto": 416,
-    "origen": "a034-1.webp"
+    "alto": 416
    }
   ],
   "notas": []
@@ -11601,9 +11316,9 @@
   "pagina": 240,
   "fotos": [
    {
+    "origen": "a035-1.webp",
     "ancho": 1192,
-    "alto": 1194,
-    "origen": "a035-1.webp"
+    "alto": 1194
    }
   ],
   "notas": []
@@ -11618,9 +11333,9 @@
   "pagina": 240,
   "fotos": [
    {
+    "origen": "a036-1.webp",
     "ancho": 815,
-    "alto": 1158,
-    "origen": "a036-1.webp"
+    "alto": 1158
    }
   ],
   "notas": []
@@ -11635,14 +11350,14 @@
   "pagina": 241,
   "fotos": [
    {
+    "origen": "a037-1.webp",
     "ancho": 862,
-    "alto": 1200,
-    "origen": "a037-1.webp"
+    "alto": 1200
    },
    {
+    "origen": "a037-2.webp",
     "ancho": 960,
-    "alto": 863,
-    "origen": "a037-2.webp"
+    "alto": 863
    }
   ],
   "notas": []
@@ -11657,9 +11372,9 @@
   "pagina": 241,
   "fotos": [
    {
+    "origen": "a038-1.webp",
     "ancho": 1028,
-    "alto": 1200,
-    "origen": "a038-1.webp"
+    "alto": 1200
    }
   ],
   "notas": []
@@ -11674,9 +11389,9 @@
   "pagina": 241,
   "fotos": [
    {
+    "origen": "a039-1.webp",
     "ancho": 960,
-    "alto": 952,
-    "origen": "a039-1.webp"
+    "alto": 952
    }
   ],
   "notas": []
@@ -11691,14 +11406,14 @@
   "pagina": 242,
   "fotos": [
    {
+    "origen": "a040-1.webp",
     "ancho": 1200,
-    "alto": 1159,
-    "origen": "a040-1.webp"
+    "alto": 1159
    },
    {
+    "origen": "a040-2.webp",
     "ancho": 1182,
-    "alto": 1188,
-    "origen": "a040-2.webp"
+    "alto": 1188
    }
   ],
   "notas": []
@@ -11713,9 +11428,9 @@
   "pagina": 242,
   "fotos": [
    {
+    "origen": "a041-1.webp",
     "ancho": 370,
-    "alto": 416,
-    "origen": "a041-1.webp"
+    "alto": 416
    }
   ],
   "notas": []
@@ -11730,14 +11445,14 @@
   "pagina": 242,
   "fotos": [
    {
+    "origen": "a042-1.webp",
     "ancho": 563,
-    "alto": 581,
-    "origen": "a042-1.webp"
+    "alto": 581
    },
    {
+    "origen": "a042-2.webp",
     "ancho": 957,
-    "alto": 952,
-    "origen": "a042-2.webp"
+    "alto": 952
    }
   ],
   "notas": [
@@ -11756,9 +11471,9 @@
   "pagina": 243,
   "fotos": [
    {
+    "origen": "a043-1.webp",
     "ancho": 996,
-    "alto": 1200,
-    "origen": "a043-1.webp"
+    "alto": 1200
    }
   ],
   "notas": []
@@ -11773,14 +11488,14 @@
   "pagina": 243,
   "fotos": [
    {
+    "origen": "a044-1.webp",
     "ancho": 857,
-    "alto": 738,
-    "origen": "a044-1.webp"
+    "alto": 738
    },
    {
+    "origen": "a044-2.webp",
     "ancho": 821,
-    "alto": 852,
-    "origen": "a044-2.webp"
+    "alto": 852
    }
   ],
   "notas": []
@@ -11795,9 +11510,9 @@
   "pagina": 243,
   "fotos": [
    {
+    "origen": "a045-1.webp",
     "ancho": 1200,
-    "alto": 961,
-    "origen": "a045-1.webp"
+    "alto": 961
    }
   ],
   "notas": []
@@ -11812,9 +11527,9 @@
   "pagina": 244,
   "fotos": [
    {
+    "origen": "a046-1.webp",
     "ancho": 242,
-    "alto": 340,
-    "origen": "a046-1.webp"
+    "alto": 340
    }
   ],
   "notas": []
@@ -11829,9 +11544,9 @@
   "pagina": 244,
   "fotos": [
    {
+    "origen": "a047-1.webp",
     "ancho": 640,
-    "alto": 614,
-    "origen": "a047-1.webp"
+    "alto": 614
    }
   ],
   "notas": []
@@ -11846,9 +11561,9 @@
   "pagina": 244,
   "fotos": [
    {
+    "origen": "a048-1.webp",
     "ancho": 1020,
-    "alto": 1200,
-    "origen": "a048-1.webp"
+    "alto": 1200
    }
   ],
   "notas": []
@@ -11863,14 +11578,14 @@
   "pagina": 245,
   "fotos": [
    {
+    "origen": "a049-1.webp",
     "ancho": 1036,
-    "alto": 1200,
-    "origen": "a049-1.webp"
+    "alto": 1200
    },
    {
+    "origen": "a049-2.webp",
     "ancho": 866,
-    "alto": 779,
-    "origen": "a049-2.webp"
+    "alto": 779
    }
   ],
   "notas": []
@@ -11885,9 +11600,9 @@
   "pagina": 245,
   "fotos": [
    {
+    "origen": "a050-1.webp",
     "ancho": 967,
-    "alto": 1200,
-    "origen": "a050-1.webp"
+    "alto": 1200
    }
   ],
   "notas": []
@@ -11902,9 +11617,9 @@
   "pagina": 245,
   "fotos": [
    {
+    "origen": "a051-1.webp",
     "ancho": 1200,
-    "alto": 874,
-    "origen": "a051-1.webp"
+    "alto": 874
    }
   ],
   "notas": []
@@ -11919,9 +11634,9 @@
   "pagina": 246,
   "fotos": [
    {
+    "origen": "a052-1.webp",
     "ancho": 907,
-    "alto": 1200,
-    "origen": "a052-1.webp"
+    "alto": 1200
    }
   ],
   "notas": []
@@ -11936,9 +11651,9 @@
   "pagina": 246,
   "fotos": [
    {
+    "origen": "a053-1.webp",
     "ancho": 1020,
-    "alto": 1148,
-    "origen": "a053-1.webp"
+    "alto": 1148
    }
   ],
   "notas": []
@@ -11953,9 +11668,9 @@
   "pagina": 246,
   "fotos": [
    {
+    "origen": "a054-1.webp",
     "ancho": 302,
-    "alto": 302,
-    "origen": "a054-1.webp"
+    "alto": 302
    }
   ],
   "notas": []
@@ -11970,9 +11685,9 @@
   "pagina": 247,
   "fotos": [
    {
+    "origen": "a055-1.webp",
     "ancho": 1196,
-    "alto": 1148,
-    "origen": "a055-1.webp"
+    "alto": 1148
    }
   ],
   "notas": []
@@ -11987,9 +11702,9 @@
   "pagina": 247,
   "fotos": [
    {
+    "origen": "a056-1.webp",
     "ancho": 1110,
-    "alto": 1200,
-    "origen": "a056-1.webp"
+    "alto": 1200
    }
   ],
   "notas": []
@@ -12004,9 +11719,9 @@
   "pagina": 247,
   "fotos": [
    {
+    "origen": "a057-1.webp",
     "ancho": 921,
-    "alto": 1200,
-    "origen": "a057-1.webp"
+    "alto": 1200
    }
   ],
   "notas": []
@@ -12021,9 +11736,9 @@
   "pagina": 248,
   "fotos": [
    {
+    "origen": "a058-1.webp",
     "ancho": 1123,
-    "alto": 1200,
-    "origen": "a058-1.webp"
+    "alto": 1200
    }
   ],
   "notas": []
@@ -12038,9 +11753,9 @@
   "pagina": 248,
   "fotos": [
    {
+    "origen": "a059-1.webp",
     "ancho": 1144,
-    "alto": 1200,
-    "origen": "a059-1.webp"
+    "alto": 1200
    }
   ],
   "notas": []
@@ -12055,9 +11770,9 @@
   "pagina": 248,
   "fotos": [
    {
+    "origen": "a060-1.webp",
     "ancho": 1200,
-    "alto": 1104,
-    "origen": "a060-1.webp"
+    "alto": 1104
    }
   ],
   "notas": []
@@ -12072,14 +11787,14 @@
   "pagina": 249,
   "fotos": [
    {
+    "origen": "a061-1.webp",
     "ancho": 1200,
-    "alto": 832,
-    "origen": "a061-1.webp"
+    "alto": 832
    },
    {
+    "origen": "a061-2.webp",
     "ancho": 1200,
-    "alto": 998,
-    "origen": "a061-2.webp"
+    "alto": 998
    }
   ],
   "notas": []
@@ -12094,9 +11809,9 @@
   "pagina": 249,
   "fotos": [
    {
+    "origen": "a062-1.webp",
     "ancho": 900,
-    "alto": 1200,
-    "origen": "a062-1.webp"
+    "alto": 1200
    }
   ],
   "notas": [
@@ -12114,9 +11829,9 @@
   "pagina": 249,
   "fotos": [
    {
+    "origen": "a063-1.webp",
     "ancho": 1200,
-    "alto": 1138,
-    "origen": "a063-1.webp"
+    "alto": 1138
    }
   ],
   "notas": []
@@ -12131,9 +11846,9 @@
   "pagina": 250,
   "fotos": [
    {
+    "origen": "a064-1.webp",
     "ancho": 1200,
-    "alto": 1038,
-    "origen": "a064-1.webp"
+    "alto": 1038
    }
   ],
   "notas": []
@@ -12148,19 +11863,19 @@
   "pagina": 250,
   "fotos": [
    {
+    "origen": "a065-1.webp",
     "ancho": 997,
-    "alto": 904,
-    "origen": "a065-1.webp"
+    "alto": 904
    },
    {
+    "origen": "a065-2.webp",
     "ancho": 669,
-    "alto": 669,
-    "origen": "a065-2.webp"
+    "alto": 669
    },
    {
+    "origen": "a065-3.webp",
     "ancho": 986,
-    "alto": 1019,
-    "origen": "a065-3.webp"
+    "alto": 1019
    }
   ],
   "notas": [
@@ -12179,14 +11894,14 @@
   "pagina": 251,
   "fotos": [
    {
+    "origen": "a066-1.webp",
     "ancho": 1200,
-    "alto": 1060,
-    "origen": "a066-1.webp"
+    "alto": 1060
    },
    {
+    "origen": "a066-2.webp",
     "ancho": 1200,
-    "alto": 1075,
-    "origen": "a066-2.webp"
+    "alto": 1075
    }
   ],
   "notas": []
@@ -12201,14 +11916,14 @@
   "pagina": 251,
   "fotos": [
    {
+    "origen": "a067-1.webp",
     "ancho": 1200,
-    "alto": 900,
-    "origen": "a067-1.webp"
+    "alto": 900
    },
    {
+    "origen": "a067-2.webp",
     "ancho": 1094,
-    "alto": 1200,
-    "origen": "a067-2.webp"
+    "alto": 1200
    }
   ],
   "notas": []
@@ -12223,14 +11938,14 @@
   "pagina": 252,
   "fotos": [
    {
+    "origen": "a068-1.webp",
     "ancho": 1200,
-    "alto": 885,
-    "origen": "a068-1.webp"
+    "alto": 885
    },
    {
+    "origen": "a068-2.webp",
     "ancho": 978,
-    "alto": 825,
-    "origen": "a068-2.webp"
+    "alto": 825
    }
   ],
   "notas": []
@@ -12245,9 +11960,9 @@
   "pagina": 252,
   "fotos": [
    {
+    "origen": "a069-1.webp",
     "ancho": 1200,
-    "alto": 855,
-    "origen": "a069-1.webp"
+    "alto": 855
    }
   ],
   "notas": []
@@ -12262,9 +11977,9 @@
   "pagina": 253,
   "fotos": [
    {
+    "origen": "a070-1.webp",
     "ancho": 928,
-    "alto": 1200,
-    "origen": "a070-1.webp"
+    "alto": 1200
    }
   ],
   "notas": []
@@ -12279,9 +11994,9 @@
   "pagina": 253,
   "fotos": [
    {
+    "origen": "a071-1.webp",
     "ancho": 1200,
-    "alto": 749,
-    "origen": "a071-1.webp"
+    "alto": 749
    }
   ],
   "notas": []
@@ -12296,14 +12011,14 @@
   "pagina": 253,
   "fotos": [
    {
+    "origen": "a072-1.webp",
     "ancho": 1200,
-    "alto": 1200,
-    "origen": "a072-1.webp"
+    "alto": 1200
    },
    {
+    "origen": "a072-2.webp",
     "ancho": 1200,
-    "alto": 1125,
-    "origen": "a072-2.webp"
+    "alto": 1125
    }
   ],
   "notas": []
@@ -12318,9 +12033,9 @@
   "pagina": 254,
   "fotos": [
    {
+    "origen": "a073-1.webp",
     "ancho": 500,
-    "alto": 500,
-    "origen": "a073-1.webp"
+    "alto": 500
    }
   ],
   "notas": [
@@ -12340,9 +12055,9 @@
   "pagina": 254,
   "fotos": [
    {
+    "origen": "a074-1.webp",
     "ancho": 860,
-    "alto": 1200,
-    "origen": "a074-1.webp"
+    "alto": 1200
    }
   ],
   "notas": []
@@ -12357,9 +12072,9 @@
   "pagina": 254,
   "fotos": [
    {
+    "origen": "a075-1.webp",
     "ancho": 1200,
-    "alto": 884,
-    "origen": "a075-1.webp"
+    "alto": 884
    }
   ],
   "notas": []
@@ -12374,9 +12089,9 @@
   "pagina": 255,
   "fotos": [
    {
+    "origen": "a076-1.webp",
     "ancho": 642,
-    "alto": 698,
-    "origen": "a076-1.webp"
+    "alto": 698
    }
   ],
   "notas": []
@@ -12391,9 +12106,9 @@
   "pagina": 255,
   "fotos": [
    {
+    "origen": "a077-1.webp",
     "ancho": 1018,
-    "alto": 1200,
-    "origen": "a077-1.webp"
+    "alto": 1200
    }
   ],
   "notas": []
@@ -12408,9 +12123,9 @@
   "pagina": 255,
   "fotos": [
    {
+    "origen": "a078-1.webp",
     "ancho": 900,
-    "alto": 1200,
-    "origen": "a078-1.webp"
+    "alto": 1200
    }
   ],
   "notas": []
@@ -12425,9 +12140,9 @@
   "pagina": 256,
   "fotos": [
    {
+    "origen": "a079-1.webp",
     "ancho": 742,
-    "alto": 915,
-    "origen": "a079-1.webp"
+    "alto": 915
    }
   ],
   "notas": []
@@ -12442,9 +12157,9 @@
   "pagina": 256,
   "fotos": [
    {
+    "origen": "a080-1.webp",
     "ancho": 735,
-    "alto": 855,
-    "origen": "a080-1.webp"
+    "alto": 855
    }
   ],
   "notas": []
@@ -12459,9 +12174,9 @@
   "pagina": 256,
   "fotos": [
    {
+    "origen": "a081-1.webp",
     "ancho": 957,
-    "alto": 735,
-    "origen": "a081-1.webp"
+    "alto": 735
    }
   ],
   "notas": []
@@ -12476,9 +12191,9 @@
   "pagina": 257,
   "fotos": [
    {
+    "origen": "a082-1.webp",
     "ancho": 1118,
-    "alto": 1200,
-    "origen": "a082-1.webp"
+    "alto": 1200
    }
   ],
   "notas": []
@@ -12493,19 +12208,19 @@
   "pagina": 257,
   "fotos": [
    {
+    "origen": "a083-1.webp",
     "ancho": 900,
-    "alto": 1200,
-    "origen": "a083-1.webp"
+    "alto": 1200
    },
    {
+    "origen": "a083-2.webp",
     "ancho": 900,
-    "alto": 1200,
-    "origen": "a083-2.webp"
+    "alto": 1200
    },
    {
+    "origen": "a083-3.webp",
     "ancho": 1013,
-    "alto": 1200,
-    "origen": "a083-3.webp"
+    "alto": 1200
    }
   ],
   "notas": []
@@ -12520,9 +12235,9 @@
   "pagina": 258,
   "fotos": [
    {
+    "origen": "a084-1.webp",
     "ancho": 787,
-    "alto": 1200,
-    "origen": "a084-1.webp"
+    "alto": 1200
    }
   ],
   "notas": []
@@ -12537,14 +12252,14 @@
   "pagina": 258,
   "fotos": [
    {
+    "origen": "a085-1.webp",
     "ancho": 1141,
-    "alto": 1200,
-    "origen": "a085-1.webp"
+    "alto": 1200
    },
    {
+    "origen": "a085-2.webp",
     "ancho": 1200,
-    "alto": 1023,
-    "origen": "a085-2.webp"
+    "alto": 1023
    }
   ],
   "notas": []
@@ -12559,14 +12274,14 @@
   "pagina": 259,
   "fotos": [
    {
+    "origen": "a086-1.webp",
     "ancho": 1178,
-    "alto": 1021,
-    "origen": "a086-1.webp"
+    "alto": 1021
    },
    {
+    "origen": "a086-2.webp",
     "ancho": 960,
-    "alto": 913,
-    "origen": "a086-2.webp"
+    "alto": 913
    }
   ],
   "notas": []
@@ -12581,14 +12296,14 @@
   "pagina": 259,
   "fotos": [
    {
+    "origen": "a087-1.webp",
     "ancho": 1100,
-    "alto": 1200,
-    "origen": "a087-1.webp"
+    "alto": 1200
    },
    {
+    "origen": "a087-2.webp",
     "ancho": 1156,
-    "alto": 1200,
-    "origen": "a087-2.webp"
+    "alto": 1200
    }
   ],
   "notas": []
@@ -12603,14 +12318,14 @@
   "pagina": 260,
   "fotos": [
    {
+    "origen": "a088-1.webp",
     "ancho": 1183,
-    "alto": 1200,
-    "origen": "a088-1.webp"
+    "alto": 1200
    },
    {
+    "origen": "a088-2.webp",
     "ancho": 1200,
-    "alto": 972,
-    "origen": "a088-2.webp"
+    "alto": 972
    }
   ],
   "notas": [
@@ -12627,14 +12342,14 @@
   "pagina": 260,
   "fotos": [
    {
+    "origen": "a089-1.webp",
     "ancho": 968,
-    "alto": 1200,
-    "origen": "a089-1.webp"
+    "alto": 1200
    },
    {
+    "origen": "a089-2.webp",
     "ancho": 1144,
-    "alto": 1200,
-    "origen": "a089-2.webp"
+    "alto": 1200
    }
   ],
   "notas": []
@@ -12649,9 +12364,9 @@
   "pagina": 261,
   "fotos": [
    {
+    "origen": "a090-1.webp",
     "ancho": 1159,
-    "alto": 1200,
-    "origen": "a090-1.webp"
+    "alto": 1200
    }
   ],
   "notas": []
@@ -12666,14 +12381,14 @@
   "pagina": 261,
   "fotos": [
    {
+    "origen": "a091-1.webp",
     "ancho": 1200,
-    "alto": 896,
-    "origen": "a091-1.webp"
+    "alto": 896
    },
    {
+    "origen": "a091-2.webp",
     "ancho": 698,
-    "alto": 931,
-    "origen": "a091-2.webp"
+    "alto": 931
    }
   ],
   "notas": []
@@ -12688,14 +12403,14 @@
   "pagina": 261,
   "fotos": [
    {
+    "origen": "a092-1.webp",
     "ancho": 900,
-    "alto": 1200,
-    "origen": "a092-1.webp"
+    "alto": 1200
    },
    {
+    "origen": "a092-2.webp",
     "ancho": 1200,
-    "alto": 1195,
-    "origen": "a092-2.webp"
+    "alto": 1195
    }
   ],
   "notas": []
@@ -12710,34 +12425,34 @@
   "pagina": 262,
   "fotos": [
    {
+    "origen": "a093-1.webp",
     "ancho": 950,
-    "alto": 1200,
-    "origen": "a093-1.webp"
+    "alto": 1200
    },
    {
+    "origen": "a093-2.webp",
     "ancho": 1200,
-    "alto": 759,
-    "origen": "a093-2.webp"
+    "alto": 759
    },
    {
+    "origen": "a093-3.webp",
     "ancho": 1200,
-    "alto": 726,
-    "origen": "a093-3.webp"
+    "alto": 726
    },
    {
+    "origen": "a093-4.webp",
     "ancho": 600,
-    "alto": 1080,
-    "origen": "a093-4.webp"
+    "alto": 1080
    },
    {
+    "origen": "a093-5.webp",
     "ancho": 1200,
-    "alto": 1152,
-    "origen": "a093-5.webp"
+    "alto": 1152
    },
    {
+    "origen": "a093-6.webp",
     "ancho": 1200,
-    "alto": 722,
-    "origen": "a093-6.webp"
+    "alto": 722
    }
   ],
   "notas": [
@@ -12756,14 +12471,14 @@
   "pagina": 263,
   "fotos": [
    {
+    "origen": "a094-1.webp",
     "ancho": 434,
-    "alto": 504,
-    "origen": "a094-1.webp"
+    "alto": 504
    },
    {
+    "origen": "a094-2.webp",
     "ancho": 1200,
-    "alto": 998,
-    "origen": "a094-2.webp"
+    "alto": 998
    }
   ],
   "notas": []
@@ -12778,9 +12493,9 @@
   "pagina": 263,
   "fotos": [
    {
+    "origen": "a095-1.webp",
     "ancho": 1080,
-    "alto": 915,
-    "origen": "a095-1.webp"
+    "alto": 915
    }
   ],
   "notas": []
@@ -12795,19 +12510,19 @@
   "pagina": 263,
   "fotos": [
    {
+    "origen": "a096-1.webp",
     "ancho": 1200,
-    "alto": 1022,
-    "origen": "a096-1.webp"
+    "alto": 1022
    },
    {
+    "origen": "a096-2.webp",
     "ancho": 850,
-    "alto": 917,
-    "origen": "a096-2.webp"
+    "alto": 917
    },
    {
+    "origen": "a096-3.webp",
     "ancho": 796,
-    "alto": 732,
-    "origen": "a096-3.webp"
+    "alto": 732
    }
   ],
   "notas": []
@@ -12822,14 +12537,14 @@
   "pagina": 264,
   "fotos": [
    {
+    "origen": "a097-1.webp",
     "ancho": 605,
-    "alto": 595,
-    "origen": "a097-1.webp"
+    "alto": 595
    },
    {
+    "origen": "a097-2.webp",
     "ancho": 643,
-    "alto": 576,
-    "origen": "a097-2.webp"
+    "alto": 576
    }
   ],
   "notas": [
@@ -12847,9 +12562,9 @@
   "pagina": 264,
   "fotos": [
    {
+    "origen": "a098-1.webp",
     "ancho": 598,
-    "alto": 635,
-    "origen": "a098-1.webp"
+    "alto": 635
    }
   ],
   "notas": [
@@ -12875,14 +12590,14 @@
   "pagina": 265,
   "fotos": [
    {
+    "origen": "a099-1.webp",
     "ancho": 939,
-    "alto": 1200,
-    "origen": "a099-1.webp"
+    "alto": 1200
    },
    {
+    "origen": "a099-2.webp",
     "ancho": 1200,
-    "alto": 1035,
-    "origen": "a099-2.webp"
+    "alto": 1035
    }
   ],
   "notas": []
@@ -12897,14 +12612,14 @@
   "pagina": 265,
   "fotos": [
    {
+    "origen": "a100-1.webp",
     "ancho": 855,
-    "alto": 848,
-    "origen": "a100-1.webp"
+    "alto": 848
    },
    {
+    "origen": "a100-2.webp",
     "ancho": 643,
-    "alto": 548,
-    "origen": "a100-2.webp"
+    "alto": 548
    }
   ],
   "notas": []
@@ -12919,19 +12634,19 @@
   "pagina": 266,
   "fotos": [
    {
+    "origen": "a101-1.webp",
     "ancho": 965,
-    "alto": 1200,
-    "origen": "a101-1.webp"
+    "alto": 1200
    },
    {
+    "origen": "a101-2.webp",
     "ancho": 742,
-    "alto": 789,
-    "origen": "a101-2.webp"
+    "alto": 789
    },
    {
+    "origen": "a101-3.webp",
     "ancho": 695,
-    "alto": 789,
-    "origen": "a101-3.webp"
+    "alto": 789
    }
   ],
   "notas": []
@@ -12946,9 +12661,9 @@
   "pagina": 266,
   "fotos": [
    {
+    "origen": "a102-1.webp",
     "ancho": 1200,
-    "alto": 887,
-    "origen": "a102-1.webp"
+    "alto": 887
    }
   ],
   "notas": [
@@ -12967,24 +12682,24 @@
   "pagina": 267,
   "fotos": [
    {
+    "origen": "a103-1.webp",
     "ancho": 922,
-    "alto": 1200,
-    "origen": "a103-1.webp"
+    "alto": 1200
    },
    {
+    "origen": "a103-2.webp",
     "ancho": 968,
-    "alto": 1200,
-    "origen": "a103-2.webp"
+    "alto": 1200
    },
    {
+    "origen": "a103-3.webp",
     "ancho": 700,
-    "alto": 906,
-    "origen": "a103-3.webp"
+    "alto": 906
    },
    {
+    "origen": "a103-4.webp",
     "ancho": 922,
-    "alto": 1200,
-    "origen": "a103-4.webp"
+    "alto": 1200
    }
   ],
   "notas": []
@@ -12999,19 +12714,19 @@
   "pagina": 267,
   "fotos": [
    {
+    "origen": "a104-1.webp",
     "ancho": 938,
-    "alto": 1200,
-    "origen": "a104-1.webp"
+    "alto": 1200
    },
    {
+    "origen": "a104-2.webp",
     "ancho": 940,
-    "alto": 1200,
-    "origen": "a104-2.webp"
+    "alto": 1200
    },
    {
+    "origen": "a104-3.webp",
     "ancho": 711,
-    "alto": 771,
-    "origen": "a104-3.webp"
+    "alto": 771
    }
   ],
   "notas": [
@@ -13029,9 +12744,9 @@
   "pagina": 268,
   "fotos": [
    {
+    "origen": "a105-1.webp",
     "ancho": 1200,
-    "alto": 1146,
-    "origen": "a105-1.webp"
+    "alto": 1146
    }
   ],
   "notas": []
@@ -13046,9 +12761,9 @@
   "pagina": 268,
   "fotos": [
    {
+    "origen": "a106-1.webp",
     "ancho": 1166,
-    "alto": 945,
-    "origen": "a106-1.webp"
+    "alto": 945
    }
   ],
   "notas": []
@@ -13063,9 +12778,9 @@
   "pagina": 268,
   "fotos": [
    {
+    "origen": "a107-1.webp",
     "ancho": 1200,
-    "alto": 1190,
-    "origen": "a107-1.webp"
+    "alto": 1190
    }
   ],
   "notas": []
@@ -13080,14 +12795,14 @@
   "pagina": 269,
   "fotos": [
    {
+    "origen": "a108-1.webp",
     "ancho": 1200,
-    "alto": 1176,
-    "origen": "a108-1.webp"
+    "alto": 1176
    },
    {
+    "origen": "a108-2.webp",
     "ancho": 1105,
-    "alto": 792,
-    "origen": "a108-2.webp"
+    "alto": 792
    }
   ],
   "notas": []
@@ -13102,9 +12817,9 @@
   "pagina": 269,
   "fotos": [
    {
+    "origen": "a109-1.webp",
     "ancho": 1200,
-    "alto": 1058,
-    "origen": "a109-1.webp"
+    "alto": 1058
    }
   ],
   "notas": []
@@ -13119,9 +12834,9 @@
   "pagina": 269,
   "fotos": [
    {
+    "origen": "a110-1.webp",
     "ancho": 1200,
-    "alto": 817,
-    "origen": "a110-1.webp"
+    "alto": 817
    }
   ],
   "notas": []
@@ -13136,9 +12851,9 @@
   "pagina": 270,
   "fotos": [
    {
+    "origen": "a111-1.webp",
     "ancho": 1071,
-    "alto": 1021,
-    "origen": "a111-1.webp"
+    "alto": 1021
    }
   ],
   "notas": []
@@ -13153,14 +12868,14 @@
   "pagina": 270,
   "fotos": [
    {
+    "origen": "a112-1.webp",
     "ancho": 1200,
-    "alto": 846,
-    "origen": "a112-1.webp"
+    "alto": 846
    },
    {
+    "origen": "a112-2.webp",
     "ancho": 766,
-    "alto": 895,
-    "origen": "a112-2.webp"
+    "alto": 895
    }
   ],
   "notas": []
@@ -13175,14 +12890,14 @@
   "pagina": 270,
   "fotos": [
    {
+    "origen": "a113-1.webp",
     "ancho": 1130,
-    "alto": 1200,
-    "origen": "a113-1.webp"
+    "alto": 1200
    },
    {
+    "origen": "a113-2.webp",
     "ancho": 1200,
-    "alto": 759,
-    "origen": "a113-2.webp"
+    "alto": 759
    }
   ],
   "notas": []
@@ -13197,9 +12912,9 @@
   "pagina": 271,
   "fotos": [
    {
+    "origen": "a114-1.webp",
     "ancho": 1167,
-    "alto": 1200,
-    "origen": "a114-1.webp"
+    "alto": 1200
    }
   ],
   "notas": []
@@ -13214,9 +12929,9 @@
   "pagina": 271,
   "fotos": [
    {
+    "origen": "a115-1.webp",
     "ancho": 1194,
-    "alto": 1200,
-    "origen": "a115-1.webp"
+    "alto": 1200
    }
   ],
   "notas": []
@@ -13231,9 +12946,9 @@
   "pagina": 271,
   "fotos": [
    {
+    "origen": "a116-1.webp",
     "ancho": 961,
-    "alto": 1200,
-    "origen": "a116-1.webp"
+    "alto": 1200
    }
   ],
   "notas": []
@@ -13248,9 +12963,9 @@
   "pagina": 273,
   "fotos": [
    {
+    "origen": "n001-1.webp",
     "ancho": 1200,
-    "alto": 714,
-    "origen": "n001-1.webp"
+    "alto": 714
    }
   ],
   "notas": []
@@ -13265,14 +12980,14 @@
   "pagina": 273,
   "fotos": [
    {
+    "origen": "n002-1.webp",
     "ancho": 885,
-    "alto": 1187,
-    "origen": "n002-1.webp"
+    "alto": 1187
    },
    {
+    "origen": "n002-2.webp",
     "ancho": 849,
-    "alto": 849,
-    "origen": "n002-2.webp"
+    "alto": 849
    }
   ],
   "notas": []
@@ -13287,9 +13002,9 @@
   "pagina": 273,
   "fotos": [
    {
+    "origen": "n003-1.webp",
     "ancho": 518,
-    "alto": 800,
-    "origen": "n003-1.webp"
+    "alto": 800
    }
   ],
   "notas": [
@@ -13312,9 +13027,9 @@
   "pagina": 274,
   "fotos": [
    {
+    "origen": "n004-1.webp",
     "ancho": 900,
-    "alto": 1200,
-    "origen": "n004-1.webp"
+    "alto": 1200
    }
   ],
   "notas": []
@@ -13329,14 +13044,14 @@
   "pagina": 274,
   "fotos": [
    {
+    "origen": "n005-1.webp",
     "ancho": 800,
-    "alto": 800,
-    "origen": "n005-1.webp"
+    "alto": 800
    },
    {
+    "origen": "n005-2.webp",
     "ancho": 1080,
-    "alto": 690,
-    "origen": "n005-2.webp"
+    "alto": 690
    }
   ],
   "notas": [
@@ -13368,9 +13083,9 @@
   "pagina": 275,
   "fotos": [
    {
+    "origen": "n006-1.webp",
     "ancho": 897,
-    "alto": 1200,
-    "origen": "n006-1.webp"
+    "alto": 1200
    }
   ],
   "notas": [
@@ -13389,14 +13104,14 @@
   "pagina": 275,
   "fotos": [
    {
+    "origen": "n007-1.webp",
     "ancho": 926,
-    "alto": 1200,
-    "origen": "n007-1.webp"
+    "alto": 1200
    },
    {
+    "origen": "n007-2.webp",
     "ancho": 1066,
-    "alto": 1200,
-    "origen": "n007-2.webp"
+    "alto": 1200
    }
   ],
   "notas": [
@@ -13416,9 +13131,9 @@
   "pagina": 276,
   "fotos": [
    {
+    "origen": "n008-1.webp",
     "ancho": 1084,
-    "alto": 1200,
-    "origen": "n008-1.webp"
+    "alto": 1200
    }
   ],
   "notas": [
@@ -13438,9 +13153,9 @@
   "pagina": 276,
   "fotos": [
    {
+    "origen": "n009-1.webp",
     "ancho": 956,
-    "alto": 1200,
-    "origen": "n009-1.webp"
+    "alto": 1200
    }
   ],
   "notas": [
@@ -13460,9 +13175,9 @@
   "pagina": 277,
   "fotos": [
    {
+    "origen": "n010-1.webp",
     "ancho": 1196,
-    "alto": 1049,
-    "origen": "n010-1.webp"
+    "alto": 1049
    }
   ],
   "notas": []
@@ -13477,9 +13192,9 @@
   "pagina": 277,
   "fotos": [
    {
+    "origen": "n011-1.webp",
     "ancho": 1200,
-    "alto": 998,
-    "origen": "n011-1.webp"
+    "alto": 998
    }
   ],
   "notas": []
@@ -13494,14 +13209,14 @@
   "pagina": 277,
   "fotos": [
    {
+    "origen": "n012-1.webp",
     "ancho": 901,
-    "alto": 1200,
-    "origen": "n012-1.webp"
+    "alto": 1200
    },
    {
+    "origen": "n012-2.webp",
     "ancho": 838,
-    "alto": 1200,
-    "origen": "n012-2.webp"
+    "alto": 1200
    }
   ],
   "notas": []
@@ -13516,9 +13231,9 @@
   "pagina": 278,
   "fotos": [
    {
+    "origen": "t001-1.webp",
     "ancho": 1200,
-    "alto": 1198,
-    "origen": "t001-1.webp"
+    "alto": 1198
    }
   ],
   "notas": [],
@@ -13534,9 +13249,9 @@
   "pagina": 278,
   "fotos": [
    {
+    "origen": "t002-1.webp",
     "ancho": 957,
-    "alto": 1068,
-    "origen": "t002-1.webp"
+    "alto": 1068
    }
   ],
   "notas": [],
@@ -13552,9 +13267,9 @@
   "pagina": 278,
   "fotos": [
    {
+    "origen": "t003-1.webp",
     "ancho": 773,
-    "alto": 1200,
-    "origen": "t003-1.webp"
+    "alto": 1200
    }
   ],
   "notas": [],
@@ -13570,14 +13285,9 @@
   "pagina": 279,
   "fotos": [
    {
+    "origen": "t004-1.webp",
     "ancho": 1200,
-    "alto": 1091,
-    "origen": "t004-1.webp"
-   },
-   {
-    "ancho": 720,
-    "alto": 720,
-    "origen": "t004-2.webp"
+    "alto": 1091
    }
   ],
   "notas": [

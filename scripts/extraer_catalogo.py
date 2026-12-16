@@ -3,7 +3,8 @@
 Uso: python scripts/extraer_catalogo.py [--sin-fotos]
 No copia datos bancarios ni personales: solo lee las paginas de producto.
 """
-import fitz, re, json, sys, io, collections, unicodedata
+import fitz
+import numpy as np, re, json, sys, io, collections, unicodedata
 from pathlib import Path
 from PIL import Image
 
@@ -53,6 +54,30 @@ def dist(a, b):
     dx = max(a.x0 - b.x1, b.x0 - a.x1, 0)
     dy = max(a.y0 - b.y1, b.y0 - a.y1, 0)
     return (dx * dx + dy * dy) ** 0.5
+
+
+_adornos = {}
+
+
+def es_adorno(doc, xref):
+    """Stickers y destellos: imagenes con transparencia que no llenan su recuadro,
+    o de un solo color (cuadros negros sin su mascara). Las fotos son rectangulos opacos."""
+    if xref in _adornos:
+        return _adornos[xref]
+    adorno = False
+    info = doc.extract_image(xref)
+    pix = fitz.Pixmap(doc, xref)
+    if info.get("smask"):
+        m = fitz.Pixmap(doc, info["smask"])
+        alfa = np.frombuffer(m.samples, np.uint8)
+        adorno = (alfa > 128).mean() < 0.6
+    if not adorno:
+        if pix.n - pix.alpha >= 4:
+            pix = fitz.Pixmap(fitz.csRGB, pix)
+        a = np.frombuffer(pix.samples, np.uint8).reshape(pix.height, pix.width, pix.n)[..., :3]
+        adorno = float(a[::4, ::4].std()) < 6
+    _adornos[xref] = adorno
+    return adorno
 
 
 def guardar(doc, xref, destino, tr):
@@ -127,9 +152,18 @@ def main():
                 e = min(etiquetas, key=lambda e: dist(e["bb"], c["bb"]))
                 e["notas"].append((c["bb"].y0, c["bb"].x0, limpio(c["t"])))
         area_pag = pag.rect.get_area()
-        for im in pag.get_image_info(xrefs=True):
+        colocadas = pag.get_image_info(xrefs=True)
+        for k, im in enumerate(colocadas):
             r = fitz.Rect(im["bbox"])
             if im["xref"] in marcos or r.get_area() > 0.8 * area_pag or r.get_area() < 2500:
+                continue
+            # Canva deja una imagen de relleno debajo de cada foto, en el mismo recuadro:
+            # solo cuenta la que se dibuja encima (la última que la cubre casi entera)
+            if any((r & fitz.Rect(o["bbox"])).get_area() > 0.9 * r.get_area()
+                   and o["xref"] not in marcos and not es_adorno(doc, o["xref"])
+                   for o in colocadas[k + 1:]):
+                continue
+            if es_adorno(doc, im["xref"]):
                 continue
 
             def clave(e):
