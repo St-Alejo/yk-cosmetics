@@ -1,0 +1,242 @@
+import type { Metadata } from "next";
+import Link from "next/link";
+import { Migas } from "@/components/Migas";
+import { FotosKit } from "@/components/portada/KitsPresupuesto";
+import { TarjetaProducto } from "@/components/TarjetaProducto";
+import { categorias, productos } from "@/lib/catalogo";
+import { enlaceWhatsApp } from "@/lib/contacto";
+import { kitsPresupuesto, surtidos } from "@/lib/portada";
+import { MINIMO_PRIMERA_COMPRA, formatoCOP } from "@/lib/precios";
+import { aTarjeta, rutaProducto } from "@/lib/tarjeta";
+
+export const metadata: Metadata = {
+  title: "Kits y surtidos de maquillaje",
+  description:
+    "Kits de maquillaje por presupuesto (hasta $10.000, $20.000 y $40.000), surtidos para vender por mayor desde $150.000 y los kits del catálogo de YK Cosmetics, Pasto.",
+  alternates: { canonical: "/kits" },
+};
+
+const BALDOSAS_KIT = ["bg-menta", "bg-lila", "bg-rosa"];
+const BOTON =
+  "inline-flex min-h-12 items-center justify-center bg-tinta px-6 font-semibold text-fondo transition-colors hover:bg-beso-hondo";
+
+export default function PaginaKits() {
+  const kits = kitsPresupuesto();
+  const paraVender = surtidos();
+  const orden = new Map(categorias.map((c, i) => [c.slug, i]));
+  const delCatalogo = productos
+    .filter((p) => p.esKit && !p.oferta)
+    .sort((a, b) => (orden.get(a.categoria) ?? 0) - (orden.get(b.categoria) ?? 0) || a.ref.localeCompare(b.ref));
+
+  return (
+    <div className="marco pt-8 sm:pt-12">
+      <Migas
+        pasos={[
+          { nombre: "Inicio", href: "/" },
+          { nombre: "Kits y surtidos", href: "/kits" },
+        ]}
+      />
+      <h1 className="mt-6 text-[clamp(2.25rem,6vw,4.5rem)] font-semibold">Kits y surtidos</h1>
+      <p className="mt-5 max-w-[60ch] text-lg">
+        Kits armados por presupuesto, surtidos listos para vender y los kits que ya trae el catálogo. Todo se suma con
+        los precios del catálogo y se pide por WhatsApp con sus referencias.
+      </p>
+      <nav aria-label="En esta página" className="mt-6 flex flex-wrap gap-2">
+        {[
+          ["#por-presupuesto", "Por presupuesto"],
+          ["#para-vender", "Para vender"],
+          ["#del-catalogo", `Del catálogo (${delCatalogo.length})`],
+        ].map(([href, texto]) => (
+          <a key={href} href={href} className="inline-flex min-h-11 items-center bg-fondo-hondo px-4 font-semibold transition-colors hover:bg-rosa">
+            {texto}
+          </a>
+        ))}
+      </nav>
+
+      <section id="por-presupuesto" aria-labelledby="titulo-por-presupuesto" className="mt-20 scroll-mt-6">
+        <h2 id="titulo-por-presupuesto" className="text-[clamp(1.875rem,3.5vw,2.75rem)] font-semibold">
+          Por presupuesto
+        </h2>
+        <p className="mt-3 max-w-[60ch]">
+          El precio del kit es la suma de lo que trae, al detal. Si lo pides dentro de un pedido surtido por mayor, se
+          cobra al precio por mayor.
+        </p>
+        <div className="mt-10 grid gap-24">
+          {kits.map((k, i) => {
+            const mensaje = [
+              `Hola, quiero el kit «${k.nombre}» (hasta ${formatoCOP(k.tope)}):`,
+              ...k.productos.map((p) => `- ${p.ref} ${p.nombre} x1`),
+              `Total al detal: ${formatoCOP(k.totalDetal)}`,
+            ].join("\n");
+            return (
+              <article id={k.slug} key={k.slug} aria-labelledby={`titulo-${k.slug}`} className="grid scroll-mt-6 gap-8 lg:grid-cols-12">
+                <div className={`relative aspect-[4/3] overflow-hidden lg:col-span-5 ${BALDOSAS_KIT[i % 3]}`}>
+                  <FotosKit tarjetas={k.tarjetas} tam="h-[78%]" />
+                </div>
+                <div className="lg:col-span-7">
+                  <h3 id={`titulo-${k.slug}`} className="text-[clamp(1.5rem,2.6vw,2.25rem)] font-semibold">
+                    Hasta {formatoCOP(k.tope)}: {k.nombre.toLowerCase()}
+                  </h3>
+                  <p className="mt-3 max-w-[52ch]">{k.idea}</p>
+                  <table className="cifras mt-6 w-full text-left text-base">
+                    <thead className="text-[0.9375rem] text-tinta-suave">
+                      <tr>
+                        <th scope="col" className="py-2 pr-4 font-normal">
+                          Producto
+                        </th>
+                        <th scope="col" className="py-2 pr-4 text-right font-normal">
+                          Al detal
+                        </th>
+                        <th scope="col" className="py-2 text-right font-normal">
+                          Por mayor
+                        </th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      {k.tarjetas.map((t) => (
+                        <tr key={t.ref} className="odd:bg-fondo-hondo">
+                          <td className="py-2 pr-4 pl-2">
+                            <Link href={rutaProducto(t.slug)} className="hover:underline">
+                              {t.nombre}
+                            </Link>{" "}
+                            <span className="text-[0.9375rem] text-tinta-suave">{t.ref}</span>
+                          </td>
+                          <td className="py-2 pr-4 text-right">{formatoCOP(t.detal)}</td>
+                          <td className="py-2 pr-2 text-right">{formatoCOP(t.mayor)}</td>
+                        </tr>
+                      ))}
+                    </tbody>
+                    <tfoot className="font-semibold">
+                      <tr>
+                        <th scope="row" className="pt-3 pr-4 pl-2 text-left">
+                          Suma
+                        </th>
+                        <td className="pt-3 pr-4 text-right">{formatoCOP(k.totalDetal)}</td>
+                        <td className="pt-3 pr-2 text-right">{formatoCOP(k.totalMayor)}</td>
+                      </tr>
+                    </tfoot>
+                  </table>
+                  <p className="cifras mt-4">
+                    {k.sobra > 0
+                      ? `Te sobran ${formatoCOP(k.sobra)} del presupuesto.`
+                      : "Llega justo al presupuesto."}{" "}
+                    Por mayor ahorras {formatoCOP(k.ahorroMayor)}, cuando el pedido surtido llega a{" "}
+                    {formatoCOP(MINIMO_PRIMERA_COMPRA)}.
+                  </p>
+                  <a href={enlaceWhatsApp(mensaje)} className={`${BOTON} mt-6`}>
+                    Pedir este kit por WhatsApp
+                  </a>
+                </div>
+              </article>
+            );
+          })}
+        </div>
+      </section>
+
+      <section id="para-vender" aria-labelledby="titulo-para-vender" className="mt-28 scroll-mt-6">
+        <h2 id="titulo-para-vender" className="text-[clamp(1.875rem,3.5vw,2.75rem)] font-semibold">
+          Surtidos para vender
+        </h2>
+        <p className="mt-3 max-w-[60ch]">
+          Pedidos por mayor que ya pasan el mínimo de la primera compra ({formatoCOP(MINIMO_PRIMERA_COMPRA)}). Puedes
+          cambiar cantidades o referencias: lo que cuenta es el total surtido.
+        </p>
+        <div className="mt-10 grid gap-24">
+          {paraVender.map((s, i) => {
+            const r = s.resumen;
+            const mensaje = [
+              `Hola, quiero el ${s.nombre.toLowerCase()} para vender:`,
+              ...r.lineas.map((l) => `- ${l.ref} ${l.nombre} x${l.cantidad}`),
+              `Total por mayor: ${formatoCOP(r.subtotalMayor)}`,
+            ].join("\n");
+            return (
+              <article id={s.slug} key={s.slug} aria-labelledby={`titulo-${s.slug}`} className="grid scroll-mt-6 gap-8 lg:grid-cols-12">
+                <div className={`relative aspect-[4/3] overflow-hidden lg:col-span-5 ${["bg-cielo", "bg-crema"][i % 2]}`}>
+                  <FotosKit tarjetas={s.tarjetas} tam="h-[70%]" />
+                </div>
+                <div className="lg:col-span-7">
+                  <h3 id={`titulo-${s.slug}`} className="text-[clamp(1.5rem,2.6vw,2.25rem)] font-semibold">
+                    {s.nombre}
+                  </h3>
+                  <p className="mt-3 max-w-[52ch]">{s.idea}</p>
+                  <table className="cifras mt-6 w-full text-left text-base">
+                    <thead className="text-[0.9375rem] text-tinta-suave">
+                      <tr>
+                        <th scope="col" className="py-2 pr-4 font-normal">
+                          Producto
+                        </th>
+                        <th scope="col" className="py-2 pr-4 text-right font-normal">
+                          Cantidad
+                        </th>
+                        <th scope="col" className="py-2 pr-4 text-right font-normal">
+                          Pagas
+                        </th>
+                        <th scope="col" className="py-2 text-right font-normal">
+                          Vale al detal
+                        </th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      {r.lineas.map((l) => (
+                        <tr key={l.ref} className="odd:bg-fondo-hondo">
+                          <td className="py-2 pr-4 pl-2">
+                            {l.nombre} <span className="text-[0.9375rem] text-tinta-suave">{l.ref}</span>
+                            {l.bloquesPromo > 0 && (
+                              <span className="block text-[0.9375rem] text-beso-hondo">
+                                Promoción aplicada a {l.bloquesPromo} {l.bloquesPromo === 1 ? "bloque" : "bloques"}
+                              </span>
+                            )}
+                          </td>
+                          <td className="py-2 pr-4 text-right">{l.cantidad}</td>
+                          <td className="py-2 pr-4 text-right">{formatoCOP(l.subtotalMayor)}</td>
+                          <td className="py-2 pr-2 text-right">{formatoCOP(l.subtotalDetal)}</td>
+                        </tr>
+                      ))}
+                    </tbody>
+                    <tfoot className="font-semibold">
+                      <tr>
+                        <th scope="row" className="pt-3 pr-4 pl-2 text-left">
+                          Total
+                        </th>
+                        <td className="pt-3 pr-4 text-right">{r.unidades}</td>
+                        <td className="pt-3 pr-4 text-right">{formatoCOP(r.subtotalMayor)}</td>
+                        <td className="pt-3 pr-2 text-right">{formatoCOP(r.subtotalDetal)}</td>
+                      </tr>
+                    </tfoot>
+                  </table>
+                  <p className="cifras mt-4">
+                    Vendiendo todo al precio sugerido ganas <strong className="font-semibold">{formatoCOP(s.ganancia)}</strong>.
+                  </p>
+                  <a href={enlaceWhatsApp(mensaje)} className={`${BOTON} mt-6`}>
+                    Pedir este surtido por WhatsApp
+                  </a>
+                </div>
+              </article>
+            );
+          })}
+        </div>
+      </section>
+
+      <section id="del-catalogo" aria-labelledby="titulo-del-catalogo" className="mt-28 scroll-mt-6">
+        <div className="flex flex-wrap items-baseline justify-between gap-x-6">
+          <h2 id="titulo-del-catalogo" className="text-[clamp(1.875rem,3.5vw,2.75rem)] font-semibold">
+            Kits del catálogo
+          </h2>
+          <p className="cifras text-base text-tinta-suave">{delCatalogo.length} kits y sets</p>
+        </div>
+        <ul className="mt-8 grid grid-cols-2 gap-x-3 gap-y-10 sm:gap-x-4 md:grid-cols-3 2xl:grid-cols-4">
+          {delCatalogo.map((p) => (
+            <li key={p.ref}>
+              <TarjetaProducto t={aTarjeta(p)} titulo="h3" />
+              {p.incluye && (
+                <p className="mt-2 text-[0.9375rem] text-tinta-suave">
+                  Incluye: {p.incluye.join(", ").replace(/^./, (c) => c.toLowerCase())}.
+                </p>
+              )}
+            </li>
+          ))}
+        </ul>
+      </section>
+    </div>
+  );
+}
