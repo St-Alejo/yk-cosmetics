@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { formatoCOP, gananciaPorUnidad } from "@/lib/precios";
-import { baldosa, rutaProducto, type Tarjeta } from "@/lib/tarjeta";
+import { fondoBaldosa, rutaProducto, type Tarjeta } from "@/lib/tarjeta";
 import { AgregarTarjeta } from "./bolsa/AgregarTarjeta";
 import { CopiarRef } from "./CopiarRef";
 import { FotoProducto } from "./FotoProducto";
@@ -34,7 +34,7 @@ function FilaLista({ t }: { t: Tarjeta }) {
     >
       {/* La miniatura repite el enlace del nombre: fuera del orden del teclado y del lector. */}
       <Link href={ruta} tabIndex={-1} aria-hidden="true" className="row-span-2 md:row-span-1">
-        <span data-foto className={`relative block aspect-[4/5] w-16 overflow-hidden ${baldosa(t.ref)}`}>
+        <span data-foto className={`relative block aspect-[4/5] w-16 overflow-hidden ${fondoBaldosa(t.ref, t.foto)}`}>
           <FotoProducto foto={t.foto} alt="" sizes="64px" />
         </span>
       </Link>

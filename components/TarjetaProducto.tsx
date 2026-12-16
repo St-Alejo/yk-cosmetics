@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { ViewTransition, type ReactNode } from "react";
-import { baldosa, etiquetaTonos, nombreFoto, porcentajeOferta, rutaProducto, srcFoto, srcSetFoto, type Tarjeta } from "@/lib/tarjeta";
+import { etiquetaTonos, fondoBaldosa, nombreFoto, porcentajeOferta, rutaProducto, srcFoto, srcSetFoto, type Tarjeta } from "@/lib/tarjeta";
 import { AgregarTarjeta } from "./bolsa/AgregarTarjeta";
 import { EnlaceBaldosa } from "./EnlaceBaldosa";
 import { FotoProducto, encuadreFoto } from "./FotoProducto";
@@ -32,7 +32,7 @@ const SIZES = "(min-width: 1536px) 18vw, (min-width: 1280px) 23vw, (min-width: 7
  */
 export function TarjetaProducto({ t, prioridad = false, sizes = SIZES, titulo: Titulo = "h2", morph = true }: Props) {
   const foto = (
-    <div data-foto className={`relative aspect-[4/5] overflow-hidden ${baldosa(t.ref)}`}>
+    <div data-foto className={`relative aspect-[4/5] overflow-hidden ${fondoBaldosa(t.ref, t.foto)}`}>
       {t.foto2 && (
         // Sin src: SegundaFoto la pide al primer paso del ratón (ver ese archivo).
         // eslint-disable-next-line @next/next/no-img-element -- fotos pregeneradas en 400 y 800 px

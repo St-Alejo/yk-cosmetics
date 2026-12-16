@@ -1,7 +1,8 @@
 import Link from "next/link";
 import { formatoCOP, precioDetalDesdeMayor } from "@/lib/precios";
 import type { PromoCantidad } from "@/lib/pedido";
-import { baldosa, rutaProducto, srcFoto, type Tarjeta } from "@/lib/tarjeta";
+import { fondoBaldosa, rutaProducto, srcFoto, type Tarjeta } from "@/lib/tarjeta";
+import { encuadreFoto } from "../FotoProducto";
 
 export interface Oferta {
   t: Tarjeta;
@@ -56,7 +57,7 @@ export function OfertasPortada({ ofertas }: { ofertas: Oferta[] }) {
         {ofertas.map(({ t, promo, descripcion }) => (
           <li key={t.ref}>
             <Link href={rutaProducto(t.slug)} className="group grid grid-cols-[3.5rem_1fr] gap-x-5 sm:grid-cols-[4rem_1fr]">
-              <span className={`relative row-span-3 block aspect-[4/5] ${baldosa(t.ref)}`}>
+              <span className={`relative row-span-3 block aspect-[4/5] overflow-hidden ${fondoBaldosa(t.ref, t.foto)}`}>
                 {t.foto && (
                   // eslint-disable-next-line @next/next/no-img-element -- fotos pregeneradas
                   <img
@@ -65,7 +66,7 @@ export function OfertasPortada({ ofertas }: { ofertas: Oferta[] }) {
                     height={1000}
                     alt=""
                     loading="lazy"
-                    className={`absolute ${t.foto.nivel === 1 ? "inset-0 h-full w-full object-contain" : "inset-[8%] h-[84%] w-[84%] object-cover"}`}
+                    className={`absolute ${encuadreFoto(t.foto.nivel)}`}
                   />
                 )}
               </span>

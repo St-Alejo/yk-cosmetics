@@ -1,7 +1,7 @@
 "use client";
 
 import { useRef, useState, ViewTransition } from "react";
-import { baldosa, nombreFoto, type Tarjeta } from "@/lib/tarjeta";
+import { fondoBaldosa, nombreFoto, type Tarjeta } from "@/lib/tarjeta";
 import { FotoProducto } from "./FotoProducto";
 
 type Foto = NonNullable<Tarjeta["foto"]>;
@@ -13,7 +13,7 @@ type Foto = NonNullable<Tarjeta["foto"]>;
 export function Galeria({ fotos, nombre, codigo }: { fotos: Foto[]; nombre: string; codigo: string }) {
   const tira = useRef<HTMLDivElement>(null);
   const [actual, setActual] = useState(0);
-  const color = baldosa(codigo);
+  const color = (f: Foto) => fondoBaldosa(codigo, f);
 
   const irA = (i: number) => {
     const el = tira.current;
@@ -42,14 +42,13 @@ export function Galeria({ fotos, nombre, codigo }: { fotos: Foto[]; nombre: stri
             <div
               key={f.base}
               data-actual={i === actual ? "" : undefined}
-              className={`relative aspect-[4/5] w-full shrink-0 snap-center ${color}`}
+              className={`relative aspect-[4/5] w-full shrink-0 snap-center ${color(f)}`}
             >
               <FotoProducto
                 foto={f}
                 alt={fotos.length > 1 ? `${nombre}, foto ${i + 1} de ${fotos.length}` : nombre}
                 sizes="(min-width: 1024px) 50vw, 100vw"
                 prioridad={i === 0}
-                marcoFino
               />
             </div>
           );
@@ -72,7 +71,7 @@ export function Galeria({ fotos, nombre, codigo }: { fotos: Foto[]; nombre: stri
                 onClick={() => irA(i)}
                 aria-label={`Ver la foto ${i + 1}`}
                 aria-current={i === actual ? "true" : undefined}
-                className={`relative block aspect-[4/5] w-16 transition-[outline-color] sm:w-20 ${color} ${i === actual ? "outline-3 outline-offset-2 outline-tinta" : "outline-3 outline-offset-2 outline-transparent hover:outline-etiqueta"}`}
+                className={`relative block aspect-[4/5] w-16 transition-[outline-color] sm:w-20 ${color(f)} ${i === actual ? "outline-3 outline-offset-2 outline-tinta" : "outline-3 outline-offset-2 outline-transparent hover:outline-etiqueta"}`}
               >
                 <FotoProducto foto={f} alt="" sizes="80px" />
               </button>

@@ -72,6 +72,15 @@ export function rutaProducto(slug: string): string {
  */
 export const BALDOSAS = ["bg-rosa", "bg-lila", "bg-menta", "bg-cielo", "bg-crema"] as const;
 
+/**
+ * Fondo de la baldosa según la foto: el color de la serie para las recortadas (nivel 1); crema
+ * para las de nivel 2, que la cubren entera con su propio fondo y solo dejan ver el color
+ * mientras cargan.
+ */
+export function fondoBaldosa(ref: string, foto: { nivel: 1 | 2 } | null | undefined): string {
+  return foto?.nivel === 2 ? "bg-crema" : baldosa(ref);
+}
+
 const DESFASE_SERIE: Record<string, number> = { S: 1, P: 3, L: 0, R: 4, C: 2, B: 1, A: 4, N: 0, T: 0 };
 
 export function baldosa(ref: string): (typeof BALDOSAS)[number] {
