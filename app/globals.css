@@ -23,6 +23,7 @@
 
   --radius-baldosa: 0;
   --ease-sello: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-expo: cubic-bezier(0.16, 1, 0.3, 1);
 }
 
 @theme inline {
@@ -233,8 +234,143 @@ html[data-modo="mayor"] .segmento-mayor {
   to { transform: translateX(-50%); }
 }
 @media (prefers-reduced-motion: reduce) {
-  .marquesina {
+  .marquesina,
+  .respira {
     animation: none;
+  }
+}
+
+/*
+ * Entradas al hacer scroll (components/Entradas.tsx). Solo esperan las piezas que estaban por
+ * debajo de la pantalla; el estado lo pone el script, así sin JavaScript nada queda escondido.
+ * Las piezas se descubren con una máscara (clip-path) y no con recorrido: con un `transform`
+ * en marcha, Chrome guardaba mal la posición y al volver atrás dejaba la página 400 px arriba.
+ */
+[data-entra]:not([data-entra="baldosas"])[data-yk="espera"] > :not([data-entra]),
+[data-entra="baldosas"] > [data-yk="espera"] {
+  opacity: 0;
+}
+[data-entra]:not([data-entra="baldosas"])[data-yk="activa"] > :not([data-entra]) {
+  animation: entra-sube 900ms var(--ease-expo) both;
+  animation-delay: calc(min(var(--i, 0), 6) * 90ms);
+}
+[data-entra="filas"]:not([data-entra="baldosas"])[data-yk="activa"] > :not([data-entra]) {
+  animation-name: entra-fila;
+  animation-delay: calc(min(var(--i, 0), 10) * 55ms);
+}
+[data-entra="baldosas"] > [data-yk="activa"] {
+  animation: entra-baldosa 1000ms var(--ease-expo) both;
+  animation-delay: calc(min(var(--orden, 0), 8) * 70ms);
+}
+/* El bloque se destapa de arriba abajo, como una línea que se escribe. */
+@keyframes entra-sube {
+  from {
+    opacity: 0;
+    clip-path: inset(0 0 100% 0);
+  }
+  40% {
+    opacity: 1;
+  }
+}
+@keyframes entra-fila {
+  from {
+    opacity: 0;
+    clip-path: inset(0 0 60% 0);
+  }
+}
+/* La baldosa se abre desde el centro, como una caja que se destapa. */
+@keyframes entra-baldosa {
+  from {
+    opacity: 0;
+    clip-path: inset(10% 10% 10% 10%);
+  }
+  50% {
+    opacity: 1;
+  }
+}
+
+/*
+ * El precio de antes se tacha con un trazo de labial al llegar la oferta. El trazo espera a
+ * que la baldosa entre (si está esperando) y con «reducir movimiento» queda puesto.
+ */
+.tachado {
+  position: relative;
+  white-space: nowrap;
+}
+.tachado::after {
+  content: "";
+  position: absolute;
+  inset-inline: -0.15em;
+  top: 50%;
+  height: 0.14em;
+  background: currentColor;
+  transform-origin: left center;
+  rotate: -5deg;
+  animation: tacha 650ms var(--ease-expo) 450ms both;
+}
+[data-yk="espera"] .tachado::after {
+  animation: none;
+}
+@keyframes tacha {
+  from {
+    transform: scaleX(0);
+  }
+}
+
+/* Una foto que respira despacio: el único cuadro que se mueve solo en las páginas de oferta. */
+.respira {
+  animation: respira 12s ease-in-out infinite alternate;
+}
+@keyframes respira {
+  to {
+    transform: scale(1.06);
+  }
+}
+
+@media print {
+  [data-yk],
+  [data-yk] > * {
+    opacity: 1 !important;
+    animation: none !important;
+  }
+}
+
+/* El beso que sella: aparece en el botón al agregar a la bolsa y se queda como marca. */
+.sello {
+  animation: sello 720ms var(--ease-expo) both;
+}
+@keyframes sello {
+  0% {
+    opacity: 0;
+    transform: scale(2.4) rotate(-26deg);
+  }
+  55% {
+    opacity: 1;
+    transform: scale(0.84) rotate(-6deg);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1) rotate(-10deg);
+  }
+}
+
+/* Las unidades de la bolsa laten cuando cambian. */
+.latido {
+  animation: latido 520ms var(--ease-expo);
+}
+@keyframes latido {
+  0% {
+    transform: scale(1.5);
+  }
+  100% {
+    transform: none;
+  }
+}
+
+/* Respuesta bajo el dedo: botones y enlaces con forma de botón bajan un pixel al presionarlos. */
+@layer base {
+  :is(button, a[class*="min-h-"]):active:not(:disabled) {
+    translate: 0 1px;
   }
 }
 

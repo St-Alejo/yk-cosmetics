@@ -33,8 +33,14 @@ export default function PaginaOfertas() {
         Las rebajas que trae el catálogo vigente de YK, con el precio de antes a la vista. Se confirman por WhatsApp
         según existencias.
       </p>
+      <a
+        href={enlaceWhatsApp("Hola, quiero saber qué ofertas del catálogo tienen disponibles hoy.")}
+        className="mt-8 inline-flex min-h-14 items-center bg-beso px-7 text-lg font-semibold text-white transition-colors hover:bg-beso-hondo"
+      >
+        Preguntar por las ofertas
+      </a>
 
-      <ul className="mt-12 grid grid-cols-2 gap-x-3 gap-y-10 sm:gap-x-4 lg:grid-cols-4">
+      <ul data-entra="baldosas" className="mt-12 grid grid-cols-2 gap-x-3 gap-y-10 sm:gap-x-4 lg:grid-cols-4">
         {rebajadas.map(({ t }, i) => (
           <li key={t.ref}>
             <TarjetaProducto t={t} prioridad={i < 2} />
@@ -46,8 +52,8 @@ export default function PaginaOfertas() {
       </ul>
 
       {promo?.promo && (
-        <section aria-labelledby="titulo-promo" className="mt-24 grid gap-8 bg-menta lg:grid-cols-12">
-          <Link href={rutaProducto(promo.t.slug)} className="relative block aspect-[4/3] lg:col-span-6 lg:aspect-auto lg:min-h-[28rem]">
+        <section data-entra aria-labelledby="titulo-promo" className="mt-24 grid gap-8 bg-menta lg:grid-cols-12">
+          <Link href={rutaProducto(promo.t.slug)} className="relative block aspect-[4/3] overflow-hidden lg:col-span-6 lg:aspect-auto lg:min-h-[28rem]">
             {promo.t.foto && (
               // eslint-disable-next-line @next/next/no-img-element -- fotos pregeneradas en 400 y 800 px
               <img
@@ -58,7 +64,7 @@ export default function PaginaOfertas() {
                 height={1000}
                 alt={promo.t.nombre}
                 loading="lazy"
-                className="absolute inset-0 h-full w-full object-contain"
+                className="respira absolute inset-0 h-full w-full object-contain"
               />
             )}
           </Link>

@@ -113,7 +113,7 @@ export default function PaginaTienda() {
         </div>
       </div>
 
-      <section aria-labelledby="visita" className="marco mt-28 sm:mt-40">
+      <section data-entra aria-labelledby="visita" className="marco mt-28 sm:mt-40">
         <div className="bg-crema p-6 sm:p-10">
           <h2
             id="visita"
@@ -121,7 +121,7 @@ export default function PaginaTienda() {
           >
             Antes de venir
           </h2>
-          <dl className="mt-8 grid gap-x-10 gap-y-8 sm:grid-cols-2 lg:grid-cols-4">
+          <dl data-entra="filas" className="mt-8 grid gap-x-10 gap-y-8 sm:grid-cols-2 lg:grid-cols-4">
             <div>
               <dt className="font-texto text-xl font-semibold tracking-normal">
                 Con cita
@@ -168,14 +168,14 @@ export default function PaginaTienda() {
         </div>
       </section>
 
-      <section aria-labelledby="encuentras" className="marco mt-28 sm:mt-40">
+      <section data-entra aria-labelledby="encuentras" className="marco mt-28 sm:mt-40">
         <h2
           id="encuentras"
           className="text-[clamp(1.875rem,4vw,3.25rem)] font-semibold"
         >
           Lo que encuentras en la tienda
         </h2>
-        <ul className="mt-10 grid grid-cols-2 gap-2 md:grid-cols-4">
+        <ul data-entra="baldosas" className="mt-10 grid grid-cols-2 gap-2 md:grid-cols-4">
           {lineas.map((z) => (
             <li key={z.slug}>
               <Link href={`/${z.slug}`} className="group block">

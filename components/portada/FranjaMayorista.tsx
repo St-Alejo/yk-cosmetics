@@ -17,7 +17,7 @@ const PASOS = [
 export function FranjaMayorista({ foto }: { foto: Tarjeta }) {
   return (
     <section id="por-mayor" aria-labelledby="titulo-mayor" className="marco mt-28 scroll-mt-6 sm:mt-40">
-      <div className="grid grid-cols-2 gap-1.5 lg:auto-rows-[minmax(6rem,auto)] lg:grid-cols-12 lg:gap-2">
+      <div data-entra className="grid grid-cols-2 gap-1.5 lg:auto-rows-[minmax(6rem,auto)] lg:grid-cols-12 lg:gap-2">
         <div className="col-span-2 bg-fondo-hondo p-6 lg:col-[7/10] lg:row-[1/3]">
           <h2 id="titulo-mayor" className="text-[clamp(1.875rem,4vw,3.25rem)] font-semibold">
             Compra por mayor

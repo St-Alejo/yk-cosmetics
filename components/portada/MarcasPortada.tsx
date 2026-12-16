@@ -14,7 +14,7 @@ export function MarcasPortada({
 }) {
   return (
     <section aria-labelledby="titulo-marcas" className="marco mt-28 sm:mt-40">
-      <div className="grid grid-cols-2 gap-1.5 lg:grid-cols-4 lg:gap-2">
+      <div data-entra className="grid grid-cols-2 gap-1.5 lg:grid-cols-4 lg:gap-2">
         <div className="col-span-2 flex min-h-30 flex-col justify-between bg-beso p-6 text-fondo lg:aspect-[3/1] lg:min-h-0">
           <h2
             id="titulo-marcas"
@@ -26,7 +26,7 @@ export function MarcasPortada({
             Las que tienen más referencias en el catálogo de YK.
           </p>
         </div>
-        <ul className="contents">
+        <ul data-entra="baldosas" className="contents">
           {marcas.map((m, i) => (
             <li key={m.nombre}>
               <Link

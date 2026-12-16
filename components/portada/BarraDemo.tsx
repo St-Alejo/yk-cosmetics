@@ -38,8 +38,8 @@ export function BarraDemo() {
       />
       <div aria-hidden className="h-4 bg-fondo">
         <div
-          className={`h-full transition-[width,background-color] duration-200 ${falta === 0 ? "bg-beso" : "bg-tinta"}`}
-          style={{ width: `${progreso * 100}%` }}
+          className={`h-full w-full origin-left transition-[transform,background-color] duration-300 ease-sello ${falta === 0 ? "bg-beso" : "bg-tinta"}`}
+          style={{ transform: `scaleX(${progreso})` }}
         />
       </div>
       <p aria-live="polite" className="cifras mt-3 min-h-[3lh] text-base">

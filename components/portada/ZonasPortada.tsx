@@ -24,7 +24,7 @@ export function ZonasPortada({ zonas }: { zonas: ZonaVista[] }) {
   const z = zonas[activa];
   return (
     <section id="zonas" aria-labelledby="titulo-zonas" className="marco mt-24 scroll-mt-6 sm:mt-32">
-      <div className="grid items-end gap-x-10 gap-y-8 lg:grid-cols-12">
+      <div data-entra className="grid items-end gap-x-10 gap-y-8 lg:grid-cols-12">
         <div className="relative lg:order-2 lg:col-span-7">
           <Link
             href={`/${z.slug}`}

@@ -53,7 +53,7 @@ export function TarjetaProducto({ t, grande = false, prioridad = false, sizes, t
 export function Rejilla({ items, titulo = "h2" }: { items: Tarjeta[]; titulo?: "h2" | "h3" }) {
   const conGrandes = items.length >= 9;
   return (
-    <ul className="grid grid-cols-2 gap-x-3 gap-y-9 sm:gap-x-4 md:grid-cols-3 2xl:grid-cols-4">
+    <ul data-entra="baldosas" className="grid grid-cols-2 gap-x-3 gap-y-9 sm:gap-x-4 md:grid-cols-3 2xl:grid-cols-4">
       {items.map((t, i) => {
         const grande = conGrandes && i % 9 === 0;
         return (

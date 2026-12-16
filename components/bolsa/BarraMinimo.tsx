@@ -31,8 +31,8 @@ export function BarraMinimo({ resumen: r, recompra, alCambiarRecompra }: Props) 
         className="mt-2 h-4 bg-fondo"
       >
         <div
-          className={`h-full transition-[width,background-color] duration-300 ${r.alcanzaMayor ? "bg-beso" : "bg-tinta"}`}
-          style={{ width: `${r.progreso * 100}%` }}
+          className={`h-full w-full origin-left transition-[transform,background-color] duration-500 ease-sello ${r.alcanzaMayor ? "bg-beso" : "bg-tinta"}`}
+          style={{ transform: `scaleX(${r.progreso})` }}
         />
       </div>
       <p aria-live="polite" className="cifras mt-3 text-base">

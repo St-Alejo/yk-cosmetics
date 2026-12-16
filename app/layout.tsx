@@ -2,6 +2,7 @@ import type { Metadata, Viewport } from "next";
 import { Figtree, Fraunces } from "next/font/google";
 import { AvisoPromo } from "@/components/AvisoPromo";
 import { Cabecera } from "@/components/Cabecera";
+import { Entradas } from "@/components/Entradas";
 import { Pie } from "@/components/Pie";
 import { SCRIPT_MODO } from "@/lib/modo-script";
 import { INDEXAR, SITIO } from "@/lib/sitio";
@@ -65,6 +66,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
           {children}
         </main>
         <Pie />
+        <Entradas />
       </body>
     </html>
   );

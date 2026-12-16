@@ -16,10 +16,10 @@ export function DetalleOferta({ t, promo }: { t: Tarjeta; promo?: PromoCantidad 
     return (
       <>
         <span className="solo-detal">
-          {promo.unidades} por {formatoCOP(bloqueDetal)} en vez de {formatoCOP(promo.unidades * t.detal)}
+          {promo.unidades} por {formatoCOP(bloqueDetal)} en vez de <span className="tachado">{formatoCOP(promo.unidades * t.detal)}</span>
         </span>
         <span className="solo-mayor">
-          {promo.unidades} por {formatoCOP(promo.precio)} en vez de {formatoCOP(promo.unidades * t.mayor)}
+          {promo.unidades} por {formatoCOP(promo.precio)} en vez de <span className="tachado">{formatoCOP(promo.unidades * t.mayor)}</span>
         </span>
       </>
     );
@@ -28,10 +28,10 @@ export function DetalleOferta({ t, promo }: { t: Tarjeta; promo?: PromoCantidad 
   return (
     <>
       <span className="solo-detal">
-        Antes {formatoCOP(t.antes.detal)}: ahorras {formatoCOP(t.antes.detal - t.detal)}
+        Antes <span className="tachado">{formatoCOP(t.antes.detal)}</span>: ahorras {formatoCOP(t.antes.detal - t.detal)}
       </span>
       <span className="solo-mayor">
-        Antes {formatoCOP(t.antes.mayor)}: ahorras {formatoCOP(t.antes.mayor - t.mayor)}
+        Antes <span className="tachado">{formatoCOP(t.antes.mayor)}</span>: ahorras {formatoCOP(t.antes.mayor - t.mayor)}
       </span>
     </>
   );
@@ -43,7 +43,7 @@ export function DetalleOferta({ t, promo }: { t: Tarjeta; promo?: PromoCantidad 
  */
 export function OfertasPortada({ ofertas }: { ofertas: Oferta[] }) {
   return (
-    <section aria-labelledby="titulo-ofertas" className="marco mt-28 sm:mt-40">
+    <section data-entra aria-labelledby="titulo-ofertas" className="marco mt-28 sm:mt-40">
       <div className="flex items-baseline justify-between gap-6">
         <h2 id="titulo-ofertas" className="text-[clamp(2rem,8.5vw,3.125rem)] font-semibold lg:text-[clamp(2rem,3.4vw,3.125rem)]">
           Ofertas del catálogo
@@ -52,7 +52,7 @@ export function OfertasPortada({ ofertas }: { ofertas: Oferta[] }) {
           {ofertas.length} ofertas
         </Link>
       </div>
-      <ul className="mt-10 grid gap-x-16 gap-y-9 md:grid-cols-2">
+      <ul data-entra="filas" className="mt-10 grid gap-x-16 gap-y-9 md:grid-cols-2">
         {ofertas.map(({ t, promo, descripcion }) => (
           <li key={t.ref}>
             <Link href={rutaProducto(t.slug)} className="group grid grid-cols-[3.5rem_1fr] gap-x-5 sm:grid-cols-[4rem_1fr]">

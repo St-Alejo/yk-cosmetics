@@ -36,7 +36,7 @@ export function FotosKit({ tarjetas, tam = "h-[72%]" }: { tarjetas: Tarjeta[]; t
 export function KitsPresupuesto({ kits }: { kits: KitConFotos[] }) {
   return (
     <section aria-labelledby="titulo-presupuesto" className="marco mt-28 sm:mt-40">
-      <div className="grid gap-y-4 lg:grid-cols-12 lg:gap-x-2.5 lg:gap-y-0">
+      <div data-entra className="grid gap-y-4 lg:grid-cols-12 lg:gap-x-2.5 lg:gap-y-0">
         <div className="mb-4 lg:col-[1/8] lg:row-[1] lg:mb-0 lg:pb-10">
           <h2 id="titulo-presupuesto" className="text-[clamp(1.875rem,4vw,3.25rem)] font-semibold">
             Elige por presupuesto

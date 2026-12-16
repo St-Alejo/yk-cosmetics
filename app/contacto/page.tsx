@@ -34,7 +34,7 @@ export default function PaginaContacto() {
       </p>
 
       <div className="mt-12 grid gap-2 lg:grid-cols-12">
-        <section aria-labelledby="whatsapp" className="flex flex-col justify-between bg-beso p-6 text-fondo sm:p-10 lg:col-span-7 lg:row-span-2">
+        <section data-entra aria-labelledby="whatsapp" className="flex flex-col justify-between bg-beso p-6 text-fondo sm:p-10 lg:col-span-7 lg:row-span-2">
           <h2 id="whatsapp" className="font-texto text-2xl font-semibold tracking-normal">
             WhatsApp
           </h2>
@@ -66,7 +66,7 @@ export default function PaginaContacto() {
             </a>
           </section>
         ))}
-        <section aria-labelledby="visitanos" className="bg-menta p-6 sm:p-8 lg:col-span-5">
+        <section data-entra aria-labelledby="visitanos" className="bg-menta p-6 sm:p-8 lg:col-span-5">
           <h2 id="visitanos" className="font-texto text-2xl font-semibold tracking-normal">
             Local y bodega
           </h2>
@@ -81,12 +81,12 @@ export default function PaginaContacto() {
         </section>
       </div>
 
-      <section aria-labelledby="antes" className="mt-28 grid gap-x-12 gap-y-10 sm:mt-40 lg:grid-cols-12">
+      <section data-entra aria-labelledby="antes" className="mt-28 grid gap-x-12 gap-y-10 sm:mt-40 lg:grid-cols-12">
         <div className="lg:col-span-5">
           <h2 id="antes" className="text-[clamp(1.875rem,4vw,3.25rem)] font-semibold">
             Para que te respondan rápido
           </h2>
-          <ul className="mt-8 grid gap-6 text-lg">
+          <ul data-entra="filas" className="mt-8 grid gap-6 text-lg">
             <li>
               <strong className="font-semibold">Pide por referencia.</strong> Cada producto tiene su código (P034, L046…)
               y se copia con un toque desde la ficha.
@@ -103,7 +103,7 @@ export default function PaginaContacto() {
             </li>
           </ul>
         </div>
-        <ul className="grid grid-cols-3 gap-2 self-start lg:col-span-7">
+        <ul data-entra="baldosas" className="grid grid-cols-3 gap-2 self-start lg:col-span-7">
           {fotos.map((t) => (
             <li key={t.ref}>
               <Especimen t={t} sizes="(min-width: 1024px) 18vw, 33vw" className="aspect-[4/5]" />

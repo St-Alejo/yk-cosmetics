@@ -21,6 +21,7 @@ export function ComprarFicha({ codigo, nombre, variantes = [] }: Props) {
   const [tono, setTono] = useState<string | null>(null);
   const [cantidad, setCantidad] = useState(1);
   const [agregadas, setAgregadas] = useState(0);
+  const [sellos, setSellos] = useState(0);
   const modo = useModo();
   const bolsa = useBolsa();
   const enBolsa = bolsa ? unidades(bolsa) : 0;
@@ -35,6 +36,7 @@ export function ComprarFicha({ codigo, nombre, variantes = [] }: Props) {
   function agregar() {
     agregarABolsa([{ ref: codigo, cantidad, ...(tono ? { variante: tono } : {}) }]);
     setAgregadas(cantidad);
+    setSellos((n) => n + 1);
   }
 
   return (
@@ -80,9 +82,10 @@ export function ComprarFicha({ codigo, nombre, variantes = [] }: Props) {
         <button
           type="button"
           onClick={agregar}
-          className="flex min-h-14 flex-1 items-center justify-center bg-beso px-6 text-lg font-semibold text-white transition-colors hover:bg-beso-hondo active:translate-y-px"
+          className="relative flex min-h-14 flex-1 items-center justify-center gap-3 bg-beso px-6 text-lg font-semibold text-white transition-colors hover:bg-beso-hondo"
         >
-          Agregar a la bolsa
+          {agregadas > 0 && <span key={sellos} aria-hidden className="sello forma-beso h-6 w-8 shrink-0 bg-white" />}
+          {agregadas > 0 ? "Agregar otra vez" : "Agregar a la bolsa"}
         </button>
       </div>
 

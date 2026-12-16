@@ -72,7 +72,7 @@ export default function PaginaMayoristas() {
         </div>
       </div>
 
-      <section aria-labelledby="minimos" className="marco mt-28 sm:mt-40">
+      <section data-entra aria-labelledby="minimos" className="marco mt-28 sm:mt-40">
         <h2 id="minimos" className="text-[clamp(1.875rem,4vw,3.25rem)] font-semibold">
           Los mínimos, sin letra pequeña
         </h2>
@@ -106,12 +106,12 @@ export default function PaginaMayoristas() {
         </p>
       </section>
 
-      <section aria-labelledby="pasos" className="marco mt-28 grid gap-x-12 gap-y-10 sm:mt-40 lg:grid-cols-12">
+      <section data-entra aria-labelledby="pasos" className="marco mt-28 grid gap-x-12 gap-y-10 sm:mt-40 lg:grid-cols-12">
         <div className="lg:col-span-6">
           <h2 id="pasos" className="text-[clamp(1.875rem,4vw,3.25rem)] font-semibold">
             Así haces tu pedido
           </h2>
-          <ol className="mt-8 grid gap-6">
+          <ol data-entra="filas" className="mt-8 grid gap-6">
             {PASOS_MAYOR.map((p) => (
               <li key={p.titulo} className="border-l-4 border-beso pl-5">
                 <h3 className="font-texto text-xl font-semibold tracking-normal">{p.titulo}</h3>
@@ -125,7 +125,7 @@ export default function PaginaMayoristas() {
         </div>
       </section>
 
-      <section aria-labelledby="ganancia" className="marco mt-28 sm:mt-40">
+      <section data-entra aria-labelledby="ganancia" className="marco mt-28 sm:mt-40">
         <h2 id="ganancia" className="text-[clamp(1.875rem,4vw,3.25rem)] font-semibold">
           Cuánto ganas con una docena
         </h2>
@@ -151,7 +151,7 @@ export default function PaginaMayoristas() {
                 </th>
               </tr>
             </thead>
-            <tbody>
+            <tbody data-entra="filas">
               {ejemplo.map((t) => (
                 <tr key={t.ref} className="odd:bg-fondo-hondo">
                   <th scope="row" className="py-3 pr-3 pl-2 font-normal sm:pr-4 sm:pl-3">
@@ -170,11 +170,11 @@ export default function PaginaMayoristas() {
         </div>
       </section>
 
-      <section aria-labelledby="preguntas" className="marco mt-28 sm:mt-40">
+      <section data-entra aria-labelledby="preguntas" className="marco mt-28 sm:mt-40">
         <h2 id="preguntas" className="text-[clamp(1.875rem,4vw,3.25rem)] font-semibold">
           Preguntas de mayoristas
         </h2>
-        <dl className="mt-10 grid gap-x-12 gap-y-10 md:grid-cols-2">
+        <dl data-entra="filas" className="mt-10 grid gap-x-12 gap-y-10 md:grid-cols-2">
           {PREGUNTAS_MAYOR.map((q) => (
             <div key={q.pregunta}>
               <dt className="font-texto text-xl font-semibold tracking-normal">{q.pregunta}</dt>
@@ -184,7 +184,7 @@ export default function PaginaMayoristas() {
         </dl>
       </section>
 
-      <section aria-labelledby="cierre" className="mt-28 bg-beso py-16 text-fondo sm:mt-40 sm:py-24">
+      <section data-entra aria-labelledby="cierre" className="mt-28 bg-beso py-16 text-fondo sm:mt-40 sm:py-24">
         <div className="marco grid items-end gap-8 lg:grid-cols-12">
           <div className="lg:col-span-7">
             <h2 id="cierre" className="text-[clamp(2rem,5vw,4rem)] font-semibold">

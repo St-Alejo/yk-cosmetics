@@ -72,11 +72,11 @@ export default function PaginaEnviosYPagos() {
         </ul>
       </div>
 
-      <section aria-labelledby="entregas" className="mt-24 sm:mt-32">
+      <section data-entra aria-labelledby="entregas" className="mt-24 sm:mt-32">
         <h2 id="entregas" className="text-[clamp(1.875rem,4vw,3.25rem)] font-semibold">
           Cuatro formas de recibirlo
         </h2>
-        <ul className="mt-10 grid gap-2 sm:grid-cols-2 lg:grid-cols-4">
+        <ul data-entra="baldosas" className="mt-10 grid gap-2 sm:grid-cols-2 lg:grid-cols-4">
           {ENTREGAS.map((e, i) => (
             <li key={e.id} className={`flex min-h-64 flex-col p-6 ${FONDOS[i]}`}>
               <p className="cifras font-titular text-[clamp(2.25rem,3.4vw,3rem)] leading-none font-semibold">
@@ -93,14 +93,14 @@ export default function PaginaEnviosYPagos() {
         </p>
       </section>
 
-      <section aria-labelledby="pagos" className="mt-28 grid gap-x-12 gap-y-8 sm:mt-40 lg:grid-cols-12">
+      <section data-entra aria-labelledby="pagos" className="mt-28 grid gap-x-12 gap-y-8 sm:mt-40 lg:grid-cols-12">
         <div className="lg:col-span-5">
           <h2 id="pagos" className="text-[clamp(1.875rem,4vw,3.25rem)] font-semibold">
             Cómo pagas
           </h2>
           <p className="mt-5 max-w-[44ch] text-lg">{AVISO_DATOS_DE_PAGO}</p>
         </div>
-        <dl className="grid gap-10 lg:col-span-7">
+        <dl data-entra="filas" className="grid gap-10 lg:col-span-7">
           {MEDIOS_DE_PAGO.map((m) => (
             <div key={m.nombre}>
               <dt className="font-titular text-[clamp(1.75rem,3vw,2.5rem)] leading-tight font-semibold">{m.nombre}</dt>
@@ -110,11 +110,11 @@ export default function PaginaEnviosYPagos() {
         </dl>
       </section>
 
-      <section aria-labelledby="recorrido" className="mt-28 sm:mt-40">
+      <section data-entra aria-labelledby="recorrido" className="mt-28 sm:mt-40">
         <h2 id="recorrido" className="text-[clamp(1.875rem,4vw,3.25rem)] font-semibold">
           Del pedido a tu puerta
         </h2>
-        <ol className="mt-10 grid gap-x-6 gap-y-8 sm:grid-cols-2 lg:grid-cols-5">
+        <ol data-entra="filas" className="mt-10 grid gap-x-6 gap-y-8 sm:grid-cols-2 lg:grid-cols-5">
           {RECORRIDO.map((r) => (
             <li key={r.titulo} className="border-t-4 border-tinta pt-4">
               <h3 className="font-texto text-xl font-semibold tracking-normal">{r.titulo}</h3>

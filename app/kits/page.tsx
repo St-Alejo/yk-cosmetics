@@ -54,7 +54,7 @@ export default function PaginaKits() {
         ))}
       </nav>
 
-      <section id="por-presupuesto" aria-labelledby="titulo-por-presupuesto" className="mt-20 scroll-mt-6">
+      <section data-entra id="por-presupuesto" aria-labelledby="titulo-por-presupuesto" className="mt-20 scroll-mt-6">
         <h2 id="titulo-por-presupuesto" className="text-[clamp(1.875rem,3.5vw,2.75rem)] font-semibold">
           Por presupuesto
         </h2>
@@ -137,7 +137,7 @@ export default function PaginaKits() {
         </div>
       </section>
 
-      <section id="para-vender" aria-labelledby="titulo-para-vender" className="mt-28 scroll-mt-6">
+      <section data-entra id="para-vender" aria-labelledby="titulo-para-vender" className="mt-28 scroll-mt-6">
         <h2 id="titulo-para-vender" className="text-[clamp(1.875rem,3.5vw,2.75rem)] font-semibold">
           Surtidos para vender
         </h2>
@@ -224,14 +224,14 @@ export default function PaginaKits() {
         </div>
       </section>
 
-      <section id="del-catalogo" aria-labelledby="titulo-del-catalogo" className="mt-28 scroll-mt-6">
+      <section data-entra id="del-catalogo" aria-labelledby="titulo-del-catalogo" className="mt-28 scroll-mt-6">
         <div className="flex flex-wrap items-baseline justify-between gap-x-6">
           <h2 id="titulo-del-catalogo" className="text-[clamp(1.875rem,3.5vw,2.75rem)] font-semibold">
             Kits del catálogo
           </h2>
           <p className="cifras text-base text-tinta-suave">{delCatalogo.length} kits y sets</p>
         </div>
-        <ul className="mt-8 grid grid-cols-2 gap-x-3 gap-y-10 sm:gap-x-4 md:grid-cols-3 2xl:grid-cols-4">
+        <ul data-entra="baldosas" className="mt-8 grid grid-cols-2 gap-x-3 gap-y-10 sm:gap-x-4 md:grid-cols-3 2xl:grid-cols-4">
           {delCatalogo.map((p) => (
             <li key={p.ref}>
               <TarjetaProducto t={aTarjeta(p)} titulo="h3" />
