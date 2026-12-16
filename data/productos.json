@@ -52,6 +52,14 @@
   "descripcion": "",
   "fotos": [
    {
+    "origen": "estudio",
+    "base": "/productos/s002-estudio",
+    "ancho": 800,
+    "alto": 1000,
+    "nivel": 1,
+    "estudio": true
+   },
+   {
     "origen": "s002-1.webp",
     "base": "/productos/s002-1",
     "ancho": 800,
@@ -106,6 +114,14 @@
   "descripcion": "",
   "fotos": [
    {
+    "origen": "estudio",
+    "base": "/productos/s004-estudio",
+    "ancho": 800,
+    "alto": 1000,
+    "nivel": 1,
+    "estudio": true
+   },
+   {
     "origen": "s004-1.webp",
     "base": "/productos/s004-1",
     "ancho": 800,
@@ -128,6 +144,14 @@
   "esKit": false,
   "descripcion": "",
   "fotos": [
+   {
+    "origen": "estudio",
+    "base": "/productos/s005-estudio",
+    "ancho": 800,
+    "alto": 1000,
+    "nivel": 1,
+    "estudio": true
+   },
    {
     "origen": "s005-1.webp",
     "base": "/productos/s005-1",
@@ -175,6 +199,14 @@
   "descripcion": "",
   "fotos": [
    {
+    "origen": "estudio",
+    "base": "/productos/s007-estudio",
+    "ancho": 800,
+    "alto": 1000,
+    "nivel": 1,
+    "estudio": true
+   },
+   {
     "origen": "s007-1.webp",
     "base": "/productos/s007-1",
     "ancho": 800,
@@ -204,6 +236,14 @@
   "esKit": false,
   "descripcion": "",
   "fotos": [
+   {
+    "origen": "estudio",
+    "base": "/productos/s008-estudio",
+    "ancho": 800,
+    "alto": 1000,
+    "nivel": 1,
+    "estudio": true
+   },
    {
     "origen": "s008-1.webp",
     "base": "/productos/s008-1",
@@ -1856,6 +1896,14 @@
   "descripcion": "Súper resistente y a prueba de agua.",
   "fotos": [
    {
+    "origen": "estudio",
+    "base": "/productos/p001-estudio",
+    "ancho": 800,
+    "alto": 1000,
+    "nivel": 1,
+    "estudio": true
+   },
+   {
     "origen": "p001-1.webp",
     "base": "/productos/p001-1",
     "ancho": 800,
@@ -1908,6 +1956,14 @@
   "esKit": false,
   "descripcion": "",
   "fotos": [
+   {
+    "origen": "estudio",
+    "base": "/productos/p003-estudio",
+    "ancho": 800,
+    "alto": 1000,
+    "nivel": 1,
+    "estudio": true
+   },
    {
     "origen": "p003-1.webp",
     "base": "/productos/p003-1",
@@ -2092,6 +2148,14 @@
   "esKit": false,
   "descripcion": "",
   "fotos": [
+   {
+    "origen": "estudio",
+    "base": "/productos/p010-estudio",
+    "ancho": 800,
+    "alto": 1000,
+    "nivel": 1,
+    "estudio": true
+   },
    {
     "origen": "p010-1.webp",
     "base": "/productos/p010-1",
@@ -2839,6 +2903,14 @@
   "esKit": false,
   "descripcion": "",
   "fotos": [
+   {
+    "origen": "estudio",
+    "base": "/productos/p037-estudio",
+    "ancho": 800,
+    "alto": 1000,
+    "nivel": 1,
+    "estudio": true
+   },
    {
     "origen": "p037-1.webp",
     "base": "/productos/p037-1",
@@ -4497,6 +4569,14 @@
   "descripcion": "",
   "fotos": [
    {
+    "origen": "estudio",
+    "base": "/productos/l003-estudio",
+    "ancho": 800,
+    "alto": 1000,
+    "nivel": 1,
+    "estudio": true
+   },
+   {
     "origen": "l003-1.webp",
     "base": "/productos/l003-1",
     "ancho": 800,
@@ -4611,6 +4691,14 @@
   "esKit": false,
   "descripcion": "Brillo color rosa magic.",
   "fotos": [
+   {
+    "origen": "estudio",
+    "base": "/productos/l008-estudio",
+    "ancho": 800,
+    "alto": 1000,
+    "nivel": 1,
+    "estudio": true
+   },
    {
     "origen": "l008-1.webp",
     "base": "/productos/l008-1",
@@ -6741,6 +6829,14 @@
   "descripcion": "",
   "fotos": [
    {
+    "origen": "estudio",
+    "base": "/productos/r002-estudio",
+    "ancho": 800,
+    "alto": 1000,
+    "nivel": 1,
+    "estudio": true
+   },
+   {
     "origen": "r002-1.webp",
     "base": "/productos/r002-1",
     "ancho": 800,
@@ -6793,6 +6889,14 @@
   "esKit": false,
   "descripcion": "",
   "fotos": [
+   {
+    "origen": "estudio",
+    "base": "/productos/r004-estudio",
+    "ancho": 800,
+    "alto": 1000,
+    "nivel": 1,
+    "estudio": true
+   },
    {
     "origen": "r004-1.webp",
     "base": "/productos/r004-1",
@@ -6847,6 +6951,14 @@
   "descripcion": "",
   "fotos": [
    {
+    "origen": "estudio",
+    "base": "/productos/r006-estudio",
+    "ancho": 800,
+    "alto": 1000,
+    "nivel": 1,
+    "estudio": true
+   },
+   {
     "origen": "r006-1.webp",
     "base": "/productos/r006-1",
     "ancho": 800,
@@ -6899,6 +7011,14 @@
   "esKit": false,
   "descripcion": "",
   "fotos": [
+   {
+    "origen": "estudio",
+    "base": "/productos/r008-estudio",
+    "ancho": 800,
+    "alto": 1000,
+    "nivel": 1,
+    "estudio": true
+   },
    {
     "origen": "r008-1.webp",
     "base": "/productos/r008-1",
@@ -8836,6 +8956,14 @@
   "descripcion": "",
   "fotos": [
    {
+    "origen": "estudio",
+    "base": "/productos/c004-estudio",
+    "ancho": 800,
+    "alto": 1000,
+    "nivel": 1,
+    "estudio": true
+   },
+   {
     "origen": "c004-1.webp",
     "base": "/productos/c004-1",
     "ancho": 800,
@@ -8858,6 +8986,14 @@
   "esKit": false,
   "descripcion": "",
   "fotos": [
+   {
+    "origen": "estudio",
+    "base": "/productos/c005-estudio",
+    "ancho": 800,
+    "alto": 1000,
+    "nivel": 1,
+    "estudio": true
+   },
    {
     "origen": "c005-1.webp",
     "base": "/productos/c005-1",
@@ -17588,6 +17724,14 @@
    "detalAntes": 5000
   },
   "fotos": [
+   {
+    "origen": "estudio",
+    "base": "/productos/t004-estudio",
+    "ancho": 800,
+    "alto": 1000,
+    "nivel": 1,
+    "estudio": true
+   },
    {
     "origen": "t004-1.webp",
     "base": "/productos/t004-1",

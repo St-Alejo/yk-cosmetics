@@ -35,6 +35,34 @@
   "estado": "aprobada",
   "nota": "Empaque, textos principales y número de piezas iguales al original."
  },
+ "C002": {
+  "estado": "directa",
+  "nota": "La del catálogo ya está bien (nivel 1, nítida, completa y de frente): no se regenera."
+ },
+ "C003": {
+  "estado": "descartada",
+  "nota": "Dos intentos: el reintento corrigió las líneas de abajo, pero el globo dice «就是找到改善黑眼圈膜» y en la real dice «就是帮助改善眼周肌肤». Se queda la real."
+ },
+ "C004": {
+  "estado": "aprobada",
+  "nota": "ChatGPT, un reintento: la primera cambió las etiquetas (MOISTURIZING, CLEANSER); la segunda pone ESSENCE, TONER y CREAM con su chino como en los frascos reales. Recortada con birefnet."
+ },
+ "C005": {
+  "estado": "aprobada",
+  "nota": "ChatGPT: los dos sobres SENANA Bamboo Charcoal Blackhead Mask con el mismo texto (DEEP CLEANSING AND DELICATE SKIN, 6g); sin la mano."
+ },
+ "C006": {
+  "estado": "directa",
+  "nota": "La del catálogo ya está bien (nivel 1, nítida, completa y de frente): no se regenera."
+ },
+ "C007": {
+  "estado": "directa",
+  "nota": "La del catálogo ya está bien (nivel 1, nítida, completa y de frente): no se regenera."
+ },
+ "C008": {
+  "estado": "directa",
+  "nota": "La del catálogo ya está bien (nivel 1, nítida, completa y de frente): no se regenera."
+ },
  "C029": {
   "estado": "aprobada",
   "nota": "Empaque, textos principales y número de piezas iguales al original."
@@ -67,13 +95,49 @@
   "estado": "aprobada",
   "nota": "Revisado de cerca: «Factor 85 FPS» y textos de etiqueta iguales."
  },
+ "L001": {
+  "estado": "directa",
+  "nota": "La del catálogo ya está bien (nivel 1, nítida, completa y de frente): no se regenera."
+ },
  "L002": {
   "estado": "aprobada",
   "nota": "Empaque, textos principales y número de piezas iguales al original."
  },
+ "L003": {
+  "estado": "aprobada",
+  "nota": "ChatGPT: los 4 bálsamos Peinifen (durazno, aguacate, arándano, fresa) en el mismo orden; sin las perlas."
+ },
+ "L004": {
+  "estado": "directa",
+  "nota": "La del catálogo ya está bien (nivel 1, nítida, completa y de frente): no se regenera."
+ },
+ "L005": {
+  "estado": "descartada",
+  "nota": "El chorro de jugo tapa el texto chino del cartón y ChatGPT lo completó con frases que no están en la real. Se queda la real."
+ },
+ "L006": {
+  "estado": "directa",
+  "nota": "La del catálogo ya está bien (nivel 1, nítida, completa y de frente): no se regenera."
+ },
+ "L007": {
+  "estado": "directa",
+  "nota": "La del catálogo ya está bien (nivel 1, nítida, completa y de frente): no se regenera."
+ },
+ "L008": {
+  "estado": "aprobada",
+  "nota": "ChatGPT: los 3 brillos en forma de helado (amarillo, verde, morado) completos, en el mismo orden; ya no salen cortados ni con la mano."
+ },
  "L010": {
   "estado": "aprobada",
   "nota": "Empaque, textos principales y número de piezas iguales al original."
+ },
+ "L018": {
+  "estado": "directa",
+  "nota": "La del catálogo ya está bien (nivel 1, nítida, completa y de frente): no se regenera."
+ },
+ "L021": {
+  "estado": "directa",
+  "nota": "La del catálogo ya está bien (nivel 1, nítida, completa y de frente): no se regenera."
  },
  "L045": {
   "estado": "aprobada",
@@ -91,25 +155,97 @@
   "estado": "aprobada",
   "nota": "Empaque, textos principales y número de piezas iguales al original."
  },
+ "P001": {
+  "estado": "aprobada",
+  "nota": "ChatGPT, un reintento: la primera cortaba AQUA RESIST en QUA ESIST; la segunda lo escribe completo como en el tubo. Recortada con birefnet."
+ },
+ "P002": {
+  "estado": "directa",
+  "nota": "La del catálogo ya está bien (nivel 1, nítida, completa y de frente): no se regenera."
+ },
+ "P003": {
+  "estado": "aprobada",
+  "nota": "ChatGPT: caja y plumón Kiss Bèauty Super Princess Liner brown waterproof con el mismo texto; sin las perlas."
+ },
  "P004": {
   "estado": "aprobada",
   "nota": "Empaque, textos principales y número de piezas iguales al original."
+ },
+ "P005": {
+  "estado": "descartada",
+  "nota": "El texto de la banda y la letra cursiva del tubo no se leen en la real; ChatGPT puso KLEANCOLOR y «Lash Brow Gel» sin poder comprobarlo. Se queda la real."
  },
  "P006": {
   "estado": "aprobada",
   "nota": "Empaque, textos principales y número de piezas iguales al original."
  },
+ "P007": {
+  "estado": "directa",
+  "nota": "La del catálogo ya está bien (nivel 1, nítida, completa y de frente): no se regenera."
+ },
+ "P008": {
+  "estado": "directa",
+  "nota": "La del catálogo ya está bien (nivel 1, nítida, completa y de frente): no se regenera."
+ },
+ "P010": {
+  "estado": "aprobada",
+  "nota": "ChatGPT, un reintento para corregir la marca (CHANLANYA) y WATERPROOF; recortada con birefnet porque la edición llegó con el damero pintado. Dos tubos en el mismo orden."
+ },
  "P035": {
   "estado": "aprobada",
   "nota": "Empaque, textos principales y número de piezas iguales al original."
+ },
+ "P037": {
+  "estado": "aprobada",
+  "nota": "ChatGPT: el lápiz y el de tapa azul con tajalápiz, con la franja turquesa; ya no sale cortado."
  },
  "P078": {
   "estado": "aprobada",
   "nota": "Empaque, textos principales y número de piezas iguales al original."
  },
+ "P089": {
+  "estado": "directa",
+  "nota": "La del catálogo ya está bien (nivel 1, nítida, completa y de frente): no se regenera."
+ },
+ "R001": {
+  "estado": "directa",
+  "nota": "La del catálogo ya está bien (nivel 1, nítida, completa y de frente): no se regenera."
+ },
+ "R002": {
+  "estado": "aprobada",
+  "nota": "ChatGPT: paleta Moccallure HIGHLIGHTER con los 3 tonos y las estrellas en relieve; la tapa se lee al derecho como el texto real visto por dentro."
+ },
+ "R003": {
+  "estado": "directa",
+  "nota": "La del catálogo ya está bien (nivel 1, nítida, completa y de frente): no se regenera."
+ },
+ "R004": {
+  "estado": "aprobada",
+  "nota": "ChatGPT: las 3 paletas Bright Pearl de MK con ROSE, PEARL y GLOW en el mismo orden de tonos, y la caja; sin la mano."
+ },
+ "R005": {
+  "estado": "directa",
+  "nota": "La del catálogo ya está bien (nivel 1, nítida, completa y de frente): no se regenera."
+ },
+ "R006": {
+  "estado": "aprobada",
+  "nota": "ChatGPT: los rubores #1, #2, #3 y #5 con el ángel en relieve y la caja Strawberry Blush de E&L con @englobemakeup; sin perlas ni vidrio."
+ },
+ "R007": {
+  "estado": "directa",
+  "nota": "La del catálogo ya está bien (nivel 1, nítida, completa y de frente): no se regenera."
+ },
+ "R008": {
+  "estado": "aprobada",
+  "nota": "ChatGPT: los 6 tubos Color Castle GAME ON! BLUSH LIQUIDO de pie, con las mismas tapas rojas; sin la mano."
+ },
  "R009": {
   "estado": "aprobada",
   "nota": "Empaque, textos principales y número de piezas iguales al original."
+ },
+ "R018": {
+  "estado": "directa",
+  "nota": "La del catálogo ya está bien (nivel 1, nítida, completa y de frente): no se regenera."
  },
  "R022": {
   "estado": "aprobada",
@@ -119,17 +255,45 @@
   "estado": "aprobada",
   "nota": "Empaque, textos principales y número de piezas iguales al original."
  },
+ "R047": {
+  "estado": "directa",
+  "nota": "La del catálogo ya está bien (nivel 1, nítida, completa y de frente): no se regenera."
+ },
+ "R056": {
+  "estado": "directa",
+  "nota": "La del catálogo ya está bien (nivel 1, nítida, completa y de frente): no se regenera."
+ },
  "S001": {
   "estado": "aprobada",
   "nota": "Empaque, textos principales y número de piezas iguales al original."
+ },
+ "S002": {
+  "estado": "aprobada",
+  "nota": "ChatGPT: paleta CmaaDU con los 9 brillos y sus nombres en el mismo lugar."
  },
  "S003": {
   "estado": "aprobada",
   "nota": "Empaque, textos principales y número de piezas iguales al original."
  },
+ "S004": {
+  "estado": "aprobada",
+  "nota": "ChatGPT, un reintento: la primera inventó el sello «Niña Make Up»; la segunda pone «The Mii's» como la funda real. Recortada con birefnet."
+ },
+ "S005": {
+  "estado": "aprobada",
+  "nota": "ChatGPT: 18 sombras con los mismos colores y orden y la tapa transparente; los nombres legibles en la real (LEGACY, BEST SELF, VISIONARY, WINNER, REBEL, WORTHY, BIG DREAMS, PURPOSE) coinciden."
+ },
+ "S006": {
+  "estado": "directa",
+  "nota": "La del catálogo ya está bien (nivel 1, nítida, completa y de frente): no se regenera."
+ },
  "S007": {
-  "estado": "descartada",
-  "nota": "El texto en relieve de la tapa sale deformado."
+  "estado": "aprobada",
+  "nota": "ChatGPT: 18 corazones con los mismos colores y orden; tapa «Sweet Heart By DAPOP» sin deformar. Sin la etiqueta #1 del vendedor."
+ },
+ "S008": {
+  "estado": "aprobada",
+  "nota": "ChatGPT: 9 sombras con los mismos colores y orden; ya no sale cortada ni con la mano."
  },
  "S024": {
   "estado": "aprobada",
@@ -156,7 +320,7 @@
   "nota": "Empaque, textos principales y número de piezas iguales al original."
  },
  "T004": {
-  "estado": "descartada",
-  "nota": "Muestra solo la tinta de uva; el producto son tintas surtidas de varias frutas."
+  "estado": "aprobada",
+  "nota": "ChatGPT: el surtido de 5 frutas (uva, aguacate, piña, fresa, naranja) con la etiqueta M: 8144 igual."
  }
 }
