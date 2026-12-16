@@ -85,3 +85,9 @@ export function productosDe(categoria: string, subcategoria?: string): Producto[
 export function productosEnOferta(): Producto[] {
   return productos.filter((p) => p.oferta);
 }
+
+/** Precio al detal más bajo y más alto del catálogo, para los datos de la tienda. */
+export function rangoDetal(): { min: number; max: number } {
+  const precios = productos.map((p) => p.precioDetal);
+  return { min: Math.min(...precios), max: Math.max(...precios) };
+}

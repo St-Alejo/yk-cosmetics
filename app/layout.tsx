@@ -4,6 +4,7 @@ import { AvisoPromo } from "@/components/AvisoPromo";
 import { Cabecera } from "@/components/Cabecera";
 import { Pie } from "@/components/Pie";
 import { SCRIPT_MODO } from "@/lib/modo-script";
+import { INDEXAR, SITIO } from "@/lib/sitio";
 import "./globals.css";
 
 // Todo el sitio se genera en el build: catálogo estático, sin datos por petición.
@@ -22,10 +23,8 @@ const figtree = Figtree({
   display: "swap",
 });
 
-const sitio = process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000";
-
 export const metadata: Metadata = {
-  metadataBase: new URL(sitio),
+  metadataBase: new URL(SITIO),
   title: {
     default: "YK Cosmetics · Maquillaje por mayor y al detal en Pasto",
     template: "%s | YK Cosmetics Pasto",
@@ -34,12 +33,13 @@ export const metadata: Metadata = {
     "Maquillaje, cuidado facial, brochas y accesorios por mayor y al detal en Pasto, Nariño. 653 referencias, envíos a toda Colombia y pedido por WhatsApp.",
   applicationName: "YK Cosmetics",
   // Propuesta simulada: no se indexa hasta que la dueña apruebe (decisión 8 del PLAN).
-  robots: { index: false, follow: false },
+  robots: INDEXAR ? { index: true, follow: true } : { index: false, follow: false },
   openGraph: {
     locale: "es_CO",
     siteName: "YK Cosmetics",
     type: "website",
   },
+  twitter: { card: "summary_large_image" },
 };
 
 export const viewport: Viewport = {

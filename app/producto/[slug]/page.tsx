@@ -2,9 +2,11 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { categoriaPorSlug, productoPorSlug, productos, productosDe, type Producto } from "@/lib/catalogo";
 import { rutaSeccion } from "@/lib/indice";
+import { esquemaProducto } from "@/lib/esquema";
 import { DOMICILIO_PASTO, formatoCOP } from "@/lib/precios";
 import { aTarjeta, baldosa, srcFoto } from "@/lib/tarjeta";
 import { CopiarRef } from "@/components/CopiarRef";
+import { DatosEstructurados } from "@/components/DatosEstructurados";
 import { FilaProductos } from "@/components/FilaProductos";
 import { Galeria } from "@/components/Galeria";
 import { Migas } from "@/components/Migas";
@@ -66,8 +68,15 @@ export default async function Ficha({ params }: PageProps<"/producto/[slug]">) {
     { nombre: p.nombre, href: `/producto/${p.slug}` },
   ];
 
+  const esquema = esquemaProducto(
+    p,
+    [categoria?.nombre, seccion && seccion.slug !== categoria?.slug ? seccion.nombre : null].filter(Boolean).join(" > "),
+    fotos.map((f) => srcFoto(f.base, 800)),
+  );
+
   return (
     <>
+      <DatosEstructurados datos={esquema} />
       <div className="marco pt-6 sm:pt-8">
         <Migas pasos={pasos} />
         <div className="mt-6 grid gap-x-16 gap-y-10 lg:grid-cols-[min(52%,68svh)_minmax(0,1fr)] xl:gap-x-20">

@@ -8,6 +8,8 @@ export const metadata: Metadata = {
   description:
     "Tu pedido de YK Cosmetics: precio por mayor desde $150.000 surtidos, domicilio en Pasto o envío a tu ciudad, y envío del pedido por WhatsApp.",
   alternates: { canonical: "/pedido" },
+  // La bolsa es de cada quien: no se indexa aunque el sitio sí.
+  robots: { index: false, follow: true },
 };
 
 export default function PaginaPedido() {

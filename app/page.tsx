@@ -1,3 +1,5 @@
+import type { Metadata } from "next";
+import { DatosEstructurados } from "@/components/DatosEstructurados";
 import { FilaProductos } from "@/components/FilaProductos";
 import { ArcoPortada } from "@/components/portada/ArcoPortada";
 import { FranjaMayorista } from "@/components/portada/FranjaMayorista";
@@ -17,6 +19,15 @@ import {
   tarjetas,
   zonas,
 } from "@/lib/portada";
+import { productos, rangoDetal } from "@/lib/catalogo";
+import { esquemaTienda } from "@/lib/esquema";
+import { MINIMO_PRIMERA_COMPRA, formatoCOP } from "@/lib/precios";
+
+export const metadata: Metadata = {
+  title: { absolute: "YK Cosmetics · Maquillaje en Pasto, al detal y por mayor" },
+  description: `Maquillaje, cuidado facial, brochas y accesorios en Pasto, Nariño: ${productos.length} referencias al detal y por mayor desde ${formatoCOP(MINIMO_PRIMERA_COMPRA)} surtidos. Pide por WhatsApp con envíos a toda Colombia.`,
+  alternates: { canonical: "/" },
+};
 
 /* Portada (PLAN §3.1): de arriba abajo, qué es y qué hacer, las zonas, los elegidos, los kits
    por presupuesto, la compra por mayor, las ofertas, las marcas y dónde queda la tienda. */
@@ -32,6 +43,7 @@ export default function Inicio() {
   }));
   return (
     <>
+      <DatosEstructurados datos={esquemaTienda(rangoDetal())} />
       <ArcoPortada items={tarjetas(REFS_ARCO)} inicial={Math.floor(REFS_ARCO.length / 2)} />
       <ZonasPortada zonas={vistas} />
       <FilaProductos titulo="Elegidos de cada zona" items={tarjetas(REFS_ELEGIDOS)} />
