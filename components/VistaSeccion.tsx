@@ -6,6 +6,7 @@ import { INTRO_CATEGORIA, introSubcategoria } from "@/lib/textos";
 import type { Tarjeta } from "@/lib/tarjeta";
 import { Catalogo, VistaCatalogo } from "./Catalogo";
 import { BarraPedido } from "./bolsa/BarraPedido";
+import { franjasSeccion } from "./FranjaRejilla";
 import { Migas } from "./Migas";
 
 interface Props {
@@ -21,6 +22,7 @@ export function VistaSeccion({ categoria, subcategoria, items }: Props) {
     ? introSubcategoria(subcategoria.nombre, categoria.nombre, subcategoria.productos)
     : INTRO_CATEGORIA[categoria.slug];
   const secciones = categoria.subcategorias.filter((s) => s.slug !== categoria.slug);
+  const franjas = franjasSeccion(items);
   const pasos = [
     { nombre: "Inicio", href: "/" },
     { nombre: categoria.nombre, href: rutaSeccion(categoria.slug) },
@@ -56,8 +58,8 @@ export function VistaSeccion({ categoria, subcategoria, items }: Props) {
       )}
 
       <div className="mt-10">
-        <Suspense fallback={<VistaCatalogo items={items} />}>
-          <Catalogo items={items} />
+        <Suspense fallback={<VistaCatalogo items={items} franjas={franjas} />}>
+          <Catalogo items={items} franjas={franjas} />
         </Suspense>
       </div>
       <BarraPedido />

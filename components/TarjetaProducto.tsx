@@ -1,15 +1,14 @@
 import Link from "next/link";
-import { ViewTransition } from "react";
-import { baldosa, nombreFoto, rutaProducto, type Tarjeta } from "@/lib/tarjeta";
+import { ViewTransition, type ReactNode } from "react";
+import { baldosa, etiquetaTonos, nombreFoto, porcentajeOferta, rutaProducto, srcFoto, srcSetFoto, type Tarjeta } from "@/lib/tarjeta";
 import { AgregarTarjeta } from "./bolsa/AgregarTarjeta";
 import { EnlaceBaldosa } from "./EnlaceBaldosa";
-import { FotoProducto } from "./FotoProducto";
+import { FotoProducto, encuadreFoto } from "./FotoProducto";
 import { PrecioTarjeta } from "./Precio";
+import { SegundaFoto } from "./SegundaFoto";
 
 interface Props {
   t: Tarjeta;
-  /** Baldosa doble (2 × 2): una de cada nueve en la rejilla. */
-  grande?: boolean;
   prioridad?: boolean;
   sizes?: string;
   titulo?: "h2" | "h3";
@@ -21,46 +20,57 @@ interface Props {
   morph?: boolean;
 }
 
-const SIZES = "(min-width: 1536px) 20vw, (min-width: 768px) 30vw, 50vw";
-const SIZES_GRANDE = "(min-width: 1536px) 40vw, (min-width: 768px) 60vw, 100vw";
+/** 2 columnas en el celular, 3 desde 768 px, 4 desde 1280 y 5 desde 1536 (Rejilla). */
+const SIZES = "(min-width: 1536px) 18vw, (min-width: 1280px) 23vw, (min-width: 768px) 31vw, 48vw";
 
 /**
- * Un «espécimen»: el producto solo sobre su baldosa, y debajo, fuera del color,
- * nombre, precio y referencia (dirección de arte, PLAN §4).
+ * Un «espécimen»: el producto solo sobre su baldosa, y debajo, fuera del color, la marca, el
+ * nombre, el precio y la referencia (dirección de arte, PLAN §4). El enlace a la ficha lleva
+ * la foto y el nombre; el «+» y la referencia que se copia van al lado, porque son botones.
+ * El precio baja hasta el pie de la tarjeta (crece dentro de un `li` en columna), así los
+ * precios de una fila quedan parejos.
  */
-export function TarjetaProducto({
-  t,
-  grande = false,
-  prioridad = false,
-  sizes,
-  titulo: Titulo = "h2",
-  morph = true,
-}: Props) {
+export function TarjetaProducto({ t, prioridad = false, sizes = SIZES, titulo: Titulo = "h2", morph = true }: Props) {
   const foto = (
-    <div
-      data-foto
-      className={`relative overflow-hidden ${baldosa(t.ref)} ${grande ? "aspect-square md:aspect-auto md:min-h-0 md:flex-1" : "aspect-[4/5]"}`}
-    >
+    <div data-foto className={`relative aspect-[4/5] overflow-hidden ${baldosa(t.ref)}`}>
+      {t.foto2 && (
+        // Sin src: SegundaFoto la pide al primer paso del ratón (ver ese archivo).
+        // eslint-disable-next-line @next/next/no-img-element -- fotos pregeneradas en 400 y 800 px
+        <img
+          data-foto2
+          data-src={srcFoto(t.foto2.base, 400)}
+          data-srcset={srcSetFoto(t.foto2.base)}
+          sizes={sizes}
+          width={800}
+          height={1000}
+          alt=""
+          decoding="async"
+          className={`absolute ${encuadreFoto(t.foto2.nivel)}`}
+        />
+      )}
       <FotoProducto
         foto={t.foto}
         alt=""
-        sizes={sizes ?? (grande ? SIZES_GRANDE : SIZES)}
+        sizes={sizes}
         prioridad={prioridad}
-        className="transition-transform duration-500 ease-[cubic-bezier(0.16,1,0.3,1)] group-hover:scale-[1.04] motion-reduce:transition-none"
+        className={
+          t.foto2
+            ? "foto-uno transition-opacity duration-300 motion-reduce:transition-none"
+            : "transition-transform duration-500 ease-[cubic-bezier(0.16,1,0.3,1)] group-hover:scale-[1.04] motion-reduce:transition-none"
+        }
       />
     </div>
   );
-  const clase = "group relative flex h-full flex-col outline-offset-4";
   const texto = (
     <div className="pt-3">
-      <Titulo
-        className={`font-texto font-medium tracking-normal text-pretty group-hover:underline ${grande ? "text-xl leading-tight" : "line-clamp-2 text-base leading-snug"}`}
-      >
+      {t.marca && <p className="versalitas text-[0.9375rem] leading-tight text-tinta-suave">{t.marca}</p>}
+      <Titulo className="line-clamp-2 font-texto text-base leading-snug font-medium tracking-normal text-pretty group-hover:underline">
         {t.nombre}
       </Titulo>
-      <PrecioTarjeta t={t} />
+      <Etiquetas t={t} />
     </div>
   );
+  const clase = "group relative flex flex-col outline-offset-4";
   // La foto de la baldosa tocada se transforma en la primera foto de la ficha (Galeria).
   const enlace = morph ? (
     <EnlaceBaldosa href={rutaProducto(t.slug)} nombre={nombreFoto(t.ref)} foto={foto} className={clase}>
@@ -72,49 +82,94 @@ export function TarjetaProducto({
       {texto}
     </Link>
   );
-  // El «+» va al lado del enlace, no dentro (un botón dentro de un enlace no se puede usar con
-  // el teclado ni con un lector de pantalla), sobre la esquina de abajo de la foto.
   return (
-    <div data-tarjeta className="relative h-full">
+    <div data-tarjeta className="relative flex grow flex-col">
       {enlace}
-      {/* En la baldosa doble la foto estira hasta el texto: ahí el «+» va arriba. */}
-      <div className={`pointer-events-none absolute inset-x-0 top-0 ${grande ? "aspect-square md:aspect-auto md:h-16" : "aspect-[4/5]"}`}>
-        <AgregarTarjeta
-          t={t}
-          className={`pointer-events-auto absolute right-2 ${grande ? "bottom-2 md:top-2 md:bottom-auto" : "bottom-2"}`}
-        />
+      <div className="pointer-events-none absolute inset-x-0 top-0 aspect-[4/5]">
+        <AgregarTarjeta t={t} className="pointer-events-auto absolute right-2 bottom-2" />
+      </div>
+      <div className="mt-auto">
+        <PrecioTarjeta t={t} />
       </div>
     </div>
   );
 }
 
 /**
- * Rejilla del catálogo. 2, 3 o 4 columnas; la primera de cada nueve va doble. Con 1 doble
- * (4 celdas) + 8 sencillas = 12 celdas, el bloque llena justo 3 o 4 columnas; en el celular
- * la doble ocupa una fila entera (2 + 8 = 10 celdas). Nunca deja huecos ni cambia el orden.
+ * Lo que distingue a un producto de un vistazo, arriba a la izquierda de la foto. Va dentro
+ * del enlace pero después del nombre, para que el lector de pantalla diga primero qué es.
  */
-export function Rejilla({ items, titulo = "h2" }: { items: Tarjeta[]; titulo?: "h2" | "h3" }) {
-  const conGrandes = items.length >= 9;
+function Etiquetas({ t }: { t: Tarjeta }) {
+  const oferta = porcentajeOferta(t);
+  const tonos = etiquetaTonos(t);
+  if (oferta === null && !t.kit && !tonos) return null;
   return (
-    <ul data-entra="baldosas" className="grid grid-cols-2 gap-x-3 gap-y-9 sm:gap-x-4 md:grid-cols-3 2xl:grid-cols-4">
-      {items.map((t, i) => {
-        const grande = conGrandes && i % 9 === 0;
-        return (
-          // Al filtrar (transición «filtro», components/Catalogo.tsx) las baldosas que quedan
-          // se reacomodan, las nuevas aparecen y las que sobran se desvanecen.
-          <ViewTransition
-            key={t.ref}
-            update={{ filtro: "reacomoda", default: "none" }}
-            enter={{ filtro: "entra", default: "none" }}
-            exit={{ filtro: "sale", default: "none" }}
-            default="none"
-          >
-            <li className={grande ? "col-span-2 md:row-span-2" : undefined}>
-              <TarjetaProducto t={t} grande={grande} prioridad={i < 3} titulo={titulo} />
-            </li>
-          </ViewTransition>
-        );
-      })}
-    </ul>
+    <span className="absolute top-2 left-2 flex flex-col items-start gap-1 text-sm leading-6 font-semibold">
+      {oferta !== null && <span className="cifras bg-beso px-2 text-white">Oferta −{oferta} %</span>}
+      {t.kit && <span className="bg-tinta px-2 text-fondo">Kit</span>}
+      {tonos && <span className="cifras bg-fondo px-2 text-tinta">{tonos}</span>}
+    </span>
+  );
+}
+
+export interface Franja {
+  clave: string;
+  nodo: ReactNode;
+}
+
+/**
+ * Rejilla del catálogo: 2, 3, 4 o 5 columnas, todas las baldosas iguales. Cada 12 productos
+ * puede ir una franja editorial a todo el ancho (components/FranjaRejilla.tsx); 12 llena filas
+ * enteras con 2, 3 y 4 columnas. Con 5 la franja va cada 15, así nunca queda un hueco: las dos
+ * copias están en el HTML y el CSS muestra la que corresponde al ancho.
+ */
+export function Rejilla({ items, titulo = "h2", franjas = [] }: { items: Tarjeta[]; titulo?: "h2" | "h3"; franjas?: Franja[] }) {
+  const hijos: ReactNode[] = [];
+  items.forEach((t, i) => {
+    hijos.push(
+      // Al filtrar (transición «filtro», components/Catalogo.tsx) las baldosas que quedan
+      // se reacomodan, las nuevas aparecen y las que sobran se desvanecen.
+      <ViewTransition
+        key={t.ref}
+        update={{ filtro: "reacomoda", default: "none" }}
+        enter={{ filtro: "entra", default: "none" }}
+        exit={{ filtro: "sale", default: "none" }}
+        default="none"
+      >
+        <li className="flex flex-col">
+          <TarjetaProducto t={t} prioridad={i < 3} titulo={titulo} />
+        </li>
+      </ViewTransition>,
+    );
+    const n = i + 1;
+    if (n >= items.length) return;
+    for (const [cada, clase] of [
+      [12, "col-span-full 2xl:hidden"],
+      [15, "col-span-full hidden 2xl:block"],
+    ] as const) {
+      const franja = n % cada === 0 ? franjas[n / cada - 1] : undefined;
+      if (!franja) continue;
+      hijos.push(
+        <ViewTransition
+          key={`${franja.clave}-${cada}`}
+          enter={{ filtro: "entra", default: "none" }}
+          exit={{ filtro: "sale", default: "none" }}
+          default="none"
+        >
+          <li className={`${clase} py-3`}>{franja.nodo}</li>
+        </ViewTransition>,
+      );
+    }
+  });
+  return (
+    <>
+      <ul
+        data-entra="baldosas"
+        className="grid grid-cols-2 gap-x-3 gap-y-9 sm:gap-x-4 md:grid-cols-3 xl:grid-cols-4 2xl:grid-cols-5"
+      >
+        {hijos}
+      </ul>
+      <SegundaFoto />
+    </>
   );
 }

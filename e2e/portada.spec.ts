@@ -122,7 +122,7 @@ test("cada surtido para vender pasa el mínimo y su total cuadra", async ({ page
 test("/ofertas trae las 4 rebajas y la promo de mascarillas", async ({ page }) => {
   await page.goto("/ofertas");
   for (const ref of ["T001", "T002", "T003", "T004"])
-    await expect(page.getByRole("link", { name: new RegExp(`Referencia ${ref}`) })).toBeVisible();
+    await expect(page.getByRole("button", { name: `Copiar la referencia ${ref}` })).toBeVisible();
   await expect(page.getByRole("heading", { level: 2, name: /Mascarillas Surtidas: 10 por \$25\.000/ })).toBeVisible();
   await expect(page.getByText("Antes $6.500: ahorras $2.000")).toBeVisible();
 });

@@ -258,7 +258,7 @@ export default function PaginaKits() {
           </div>
           <ul data-entra="baldosas" className="mt-8 grid grid-cols-2 gap-x-3 gap-y-10 sm:gap-x-4 md:grid-cols-3 2xl:grid-cols-4">
             {delCatalogo.map((p) => (
-              <li key={p.ref}>
+              <li key={p.ref} className="flex flex-col">
                 <TarjetaProducto t={aTarjeta(p)} titulo="h3" />
                 {p.incluye && (
                   <p className="mt-2 text-base text-tinta-suave">

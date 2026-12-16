@@ -3,8 +3,17 @@
 import { useState } from "react";
 import { Chulo, Copiar } from "./Iconos";
 
+interface Props {
+  codigo: string;
+  /**
+   * En la tarjeta de la rejilla: una pastilla pequeña con la referencia a la vista. Por fuera
+   * mide lo de un texto, pero se puede tocar en 44 px de alto (el ::before agranda el blanco).
+   */
+  pastilla?: boolean;
+}
+
 /** Copia la referencia para pegarla en WhatsApp, como ya piden las clientas de YK. */
-export function CopiarRef({ codigo }: { codigo: string }) {
+export function CopiarRef({ codigo, pastilla = false }: Props) {
   const [copiada, setCopiada] = useState(false);
   const copiar = async () => {
     try {
@@ -15,6 +24,27 @@ export function CopiarRef({ codigo }: { codigo: string }) {
       // Sin permiso de portapapeles: la referencia sigue a la vista para copiarla a mano.
     }
   };
+  const aviso = (
+    <span role="status" className="sr-only">
+      {copiada ? `Referencia ${codigo} copiada` : ""}
+    </span>
+  );
+  if (pastilla) {
+    return (
+      <>
+        <button
+          type="button"
+          onClick={copiar}
+          className="cifras relative flex h-7 shrink-0 items-center gap-1 bg-fondo-hondo px-2 text-sm text-tinta-suave transition-colors before:absolute before:-inset-y-2 before:inset-x-0 before:content-[''] hover:bg-rosa hover:text-tinta"
+        >
+          <span className="sr-only">Copiar la referencia </span>
+          {codigo}
+          {copiada ? <Chulo width={14} height={14} /> : <Copiar width={14} height={14} />}
+        </button>
+        {aviso}
+      </>
+    );
+  }
   return (
     <>
       <button
@@ -26,9 +56,7 @@ export function CopiarRef({ codigo }: { codigo: string }) {
         {copiada ? "Copiada" : "Copiar"}
         <span className="sr-only"> la referencia {codigo}</span>
       </button>
-      <span role="status" className="sr-only">
-        {copiada ? `Referencia ${codigo} copiada` : ""}
-      </span>
+      {aviso}
     </>
   );
 }

@@ -17,7 +17,7 @@ import {
 import { useModo } from "@/lib/modo";
 import { enlaceWhatsApp } from "@/lib/contacto";
 import type { Tarjeta } from "@/lib/tarjeta";
-import { Rejilla } from "./TarjetaProducto";
+import { Rejilla, type Franja } from "./TarjetaProducto";
 import { Abajo, Ajustes, Cerrar, Chulo } from "./Iconos";
 
 /**
@@ -25,7 +25,7 @@ import { Abajo, Ajustes, Cerrar, Chulo } from "./Iconos";
  * dentro de <Suspense>); el HTML estático muestra <VistaCatalogo> sin filtros, que es
  * también lo que ve quien no tiene JavaScript.
  */
-export function Catalogo({ items }: { items: Tarjeta[] }) {
+export function Catalogo({ items, franjas }: { items: Tarjeta[]; franjas?: Franja[] }) {
   const parametros = useSearchParams();
   const router = useRouter();
   const ruta = usePathname();
@@ -62,18 +62,22 @@ export function Catalogo({ items }: { items: Tarjeta[] }) {
     router.replace(qs ? `${ruta}?${qs}` : ruta, { scroll: false });
   };
 
-  return <VistaCatalogo items={items} visibles={visibles} filtros={filtros} opciones={opciones} cambiar={cambiar} />;
+  return (
+    <VistaCatalogo items={items} franjas={franjas} visibles={visibles} filtros={filtros} opciones={opciones} cambiar={cambiar} />
+  );
 }
 
 interface PropsVista {
   items: Tarjeta[];
+  /** Franjas editoriales entre las baldosas (solo en la lista sin filtrar). */
+  franjas?: Franja[];
   visibles?: Tarjeta[];
   filtros?: Filtros;
   opciones?: OpcionesFiltro;
   cambiar?: (f: Filtros) => void;
 }
 
-export function VistaCatalogo({ items, visibles = items, filtros = SIN_FILTROS, opciones, cambiar }: PropsVista) {
+export function VistaCatalogo({ items, franjas, visibles = items, filtros = SIN_FILTROS, opciones, cambiar }: PropsVista) {
   const ops = opciones ?? opcionesFiltro(items, SIN_FILTROS, "detal");
   const panel = useRef<HTMLDialogElement>(null);
   const activos = cuantosActivos(filtros);
@@ -117,7 +121,7 @@ export function VistaCatalogo({ items, visibles = items, filtros = SIN_FILTROS, 
         {activos > 0 && <FiltrosActivos filtros={filtros} opciones={ops} poner={poner} limpiar={limpiar} />}
 
         {visibles.length > 0 ? (
-          <Rejilla items={visibles} />
+          <Rejilla items={visibles} franjas={activos === 0 ? franjas : undefined} />
         ) : (
           <div className="bg-fondo-hondo px-6 py-12 sm:px-10">
             <p className="font-titular text-3xl font-semibold">Nada con esos filtros.</p>

@@ -99,3 +99,73 @@ test("una sección que no existe da 404", async ({ page }) => {
   expect(r?.status()).toBe(404);
   await expect(page.getByRole("heading", { level: 1 })).toHaveText("Esta página no existe");
 });
+
+test("la rejilla es pareja y cada 12 productos trae una franja que llena la fila", async ({ page }) => {
+  await page.goto("/ojos");
+  const rejilla = page.locator('main ul[data-entra="baldosas"]').first();
+  const ancho = page.viewportSize()!.width;
+  const columnas = ancho >= 1536 ? 5 : ancho >= 1280 ? 4 : ancho >= 768 ? 3 : 2;
+  // Con reintento: al hidratar, la rejilla del HTML se cambia por la de React y un nodo suelto
+  // no tiene estilo.
+  await expect
+    .poll(() => rejilla.evaluate((ul) => getComputedStyle(ul).gridTemplateColumns.split(" ").length))
+    .toBe(columnas);
+
+  // Todas las baldosas miden lo mismo.
+  const anchos = await rejilla.locator(":scope > li:not(.col-span-full)").evaluateAll((lis) =>
+    [...new Set(lis.slice(0, 24).map((li) => Math.round(li.getBoundingClientRect().width)))],
+  );
+  expect(anchos).toHaveLength(1);
+
+  // La primera franja visible va después de una fila completa y ocupa todo el ancho.
+  const posicion = await rejilla.evaluate((ul) => {
+    const hijos = [...ul.children] as HTMLElement[];
+    const i = hijos.findIndex((li) => li.classList.contains("col-span-full") && li.offsetParent !== null);
+    return { antes: i, ancho: hijos[i].offsetWidth, total: ul.clientWidth };
+  });
+  expect(posicion.antes % columnas).toBe(0);
+  expect(posicion.ancho).toBe(posicion.total);
+  await expect(page.getByText("Surte tu tienda desde $150.000").filter({ visible: true })).toBeVisible();
+
+  // Con un filtro puesto no hay franjas.
+  await page.goto("/ojos?precio=hasta-5000");
+  await expect(page.locator("main ul.grid > li.col-span-full")).toHaveCount(0);
+});
+
+test("la tarjeta dice marca, etiquetas y, al por mayor, cuánto se gana", async ({ page, context }) => {
+  await page.goto("/ojos");
+  const tarjeta = page.locator("[data-tarjeta]", { has: page.getByRole("heading", { name: "Kit Warda 3 en 1" }) });
+  await expect(tarjeta.getByText("Kit", { exact: true })).toBeVisible();
+  await expect(tarjeta.getByText("Por mayor $7.800")).toBeVisible();
+
+  const ushas = page.locator("[data-tarjeta]").first();
+  await expect(ushas.getByText("Ushas", { exact: true })).toBeVisible();
+  await expect(ushas.getByRole("link")).toHaveAccessibleName(/^Ushas Fijador Cejas Ushas Aqua/);
+
+  // La referencia es una pastilla que copia.
+  await context.grantPermissions(["clipboard-read", "clipboard-write"]);
+  await ushas.getByRole("button", { name: "Copiar la referencia P001" }).click();
+  await expect(ushas.getByRole("status")).toHaveText("Referencia P001 copiada");
+
+  // Al por mayor: lo que se gana por unidad (10.500 − 6.900).
+  await page.evaluate(() => localStorage.setItem("yk-modo", "mayor"));
+  await page.reload();
+  await expect(page.locator("[data-tarjeta]").first().getByText("Ganas $3.600 c/u")).toBeVisible();
+
+  // Una oferta lleva su porcentaje.
+  await page.goto("/labios");
+  await expect(page.getByText("Oferta −31 %").first()).toBeVisible();
+});
+
+test("al pasar el ratón la baldosa muestra la segunda foto", async ({ page, isMobile }) => {
+  test.skip(isMobile || test.info().project.name !== "escritorio", "solo con ratón");
+  await page.goto("/ojos");
+  const tarjeta = page.locator("[data-tarjeta]", { has: page.locator("img[data-foto2]") }).first();
+  const segunda = tarjeta.locator("img[data-foto2]");
+  await expect(segunda).not.toHaveAttribute("src", /./);
+  await tarjeta.scrollIntoViewIfNeeded();
+  await tarjeta.locator("[data-foto]").hover();
+  await expect(segunda).toHaveAttribute("data-lista", "");
+  await expect(segunda).toHaveCSS("opacity", "1");
+  await expect(tarjeta.locator(".foto-uno")).toHaveCSS("opacity", "0");
+});

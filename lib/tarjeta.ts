@@ -24,10 +24,12 @@ export interface Tarjeta {
   /** Los tonos mismos, para elegir uno al agregar desde la rejilla (solo si hay). */
   variantes?: string[];
   foto: { base: string; nivel: 1 | 2 } | null;
+  /** Segunda foto, que aparece al pasar el puntero por la baldosa (si el producto tiene). */
+  foto2?: { base: string; nivel: 1 | 2 };
 }
 
 export function aTarjeta(p: Producto): Tarjeta {
-  const foto = p.fotos.find((f) => f.base);
+  const [foto, segunda] = p.fotos.filter((f) => f.base);
   return {
     ref: p.ref,
     slug: p.slug,
@@ -42,7 +44,22 @@ export function aTarjeta(p: Producto): Tarjeta {
     tonos: p.variantes?.length ?? 0,
     ...(p.variantes?.length ? { variantes: p.variantes } : {}),
     foto: foto?.base ? { base: foto.base, nivel: foto.nivel ?? 2 } : null,
+    ...(segunda?.base ? { foto2: { base: segunda.base, nivel: segunda.nivel ?? 2 } } : {}),
   };
+}
+
+/** Cuánto baja una oferta, en por ciento del precio al detal de antes («Oferta −31 %»). */
+export function porcentajeOferta(t: Pick<Tarjeta, "detal" | "antes">): number | null {
+  if (!t.antes || t.antes.detal <= t.detal) return null;
+  return Math.round(((t.antes.detal - t.detal) / t.antes.detal) * 100);
+}
+
+/** En maquillaje las variantes son tonos; en brochas, accesorios o cuidado, opciones. */
+const CON_TONOS = new Set(["labios", "sombras", "rostro", "ojos"]);
+
+export function etiquetaTonos(t: Pick<Tarjeta, "tonos" | "categoria">): string | null {
+  if (t.tonos < 2) return null;
+  return `${t.tonos} ${CON_TONOS.has(t.categoria) ? "tonos" : "opciones"}`;
 }
 
 export function rutaProducto(slug: string): string {

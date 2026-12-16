@@ -49,7 +49,7 @@ export default function PaginaOfertas() {
 
         <ul data-entra="baldosas" className="mt-12 grid grid-cols-2 gap-x-3 gap-y-10 sm:gap-x-4 lg:grid-cols-4">
           {rebajadas.map(({ t }, i) => (
-            <li key={t.ref}>
+            <li key={t.ref} className="flex flex-col">
               <TarjetaProducto t={t} prioridad={i < 2} />
               <p className="cifras mt-1 text-sm font-semibold text-beso-hondo">
                 <DetalleOferta t={t} />

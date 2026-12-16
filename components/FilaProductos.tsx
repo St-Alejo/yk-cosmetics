@@ -28,7 +28,7 @@ export function FilaProductos({ titulo, items, enlace, morph = true }: Props) {
       </div>
       <ul data-entra="baldosas" className="fila mt-6 gap-3 pb-4 sm:gap-4">
         {items.map((t) => (
-          <li key={t.ref} className="w-[42vw] sm:w-56 lg:w-64">
+          <li key={t.ref} className="flex w-[42vw] flex-col sm:w-56 lg:w-64">
             <TarjetaProducto t={t} titulo="h3" morph={morph} sizes="(min-width: 1024px) 256px, (min-width: 640px) 224px, 42vw" />
           </li>
         ))}

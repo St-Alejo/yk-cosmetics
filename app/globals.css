@@ -930,6 +930,29 @@ html[data-modo="mayor"] .segmento-mayor {
   }
 }
 
+/* La marca encima del nombre en la tarjeta: versalitas, no mayúsculas espaciadas. */
+.versalitas {
+  font-variant-caps: small-caps;
+  letter-spacing: 0.02em;
+}
+
+/*
+ * Segunda foto de la baldosa (TarjetaProducto, SegundaFoto): está debajo de la primera y sin
+ * pintar; al pasar el ratón, si ya cargó, la primera se desvanece y queda la segunda.
+ */
+[data-foto2] {
+  opacity: 0;
+  transition: opacity 300ms var(--ease-salida);
+}
+.group:hover [data-foto2][data-lista],
+.group:focus-visible [data-foto2][data-lista] {
+  opacity: 1;
+}
+.group:hover [data-foto2][data-lista] ~ .foto-uno,
+.group:focus-visible [data-foto2][data-lista] ~ .foto-uno {
+  opacity: 0;
+}
+
 /*
  * Agregar desde la rejilla (components/bolsa/AgregarTarjeta.tsx): sin JavaScript no hay bolsa,
  * así que el «+» no se muestra y la ficha sigue siendo el camino.

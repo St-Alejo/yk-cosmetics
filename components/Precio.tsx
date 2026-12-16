@@ -1,38 +1,43 @@
 import { MINIMO_PRIMERA_COMPRA, formatoCOP, gananciaPorUnidad } from "@/lib/precios";
 import type { Tarjeta } from "@/lib/tarjeta";
+import { CopiarRef } from "./CopiarRef";
 
 /*
  * Los dos precios van siempre en el HTML; el modo (html[data-modo]) esconde el que no
  * aplica con CSS. Así no hay parpadeo ni diferencia entre servidor y navegador.
  */
 
-/** Precio de la tarjeta de la rejilla: el del modo, la referencia y el otro precio. */
+/**
+ * Precio de la tarjeta de la rejilla: el del modo, la referencia que se copia y una sola línea
+ * más debajo: al detal, el precio por mayor; al por mayor, lo que se gana por unidad. Va fuera
+ * del enlace de la tarjeta, porque la pastilla de la referencia es un botón.
+ */
 export function PrecioTarjeta({ t }: { t: Tarjeta }) {
   const oferta = !!t.antes;
   return (
-    <>
-      <p className="mt-1 flex items-baseline justify-between gap-3">
-        <span className={`cifras text-[1.0625rem] font-semibold ${oferta ? "text-beso" : ""}`}>
+    <div className="mt-1">
+      <div className="flex items-center justify-between gap-2">
+        <p className={`cifras flex flex-wrap items-baseline gap-x-2 text-[1.0625rem] font-semibold ${oferta ? "text-beso" : ""}`}>
           <span className="solo-detal">{formatoCOP(t.detal)}</span>
           <span className="solo-mayor">{formatoCOP(t.mayor)}</span>
           {t.antes && (
-            <s className="ml-2 text-sm font-normal text-tinta-suave">
+            <s className="text-sm font-normal text-tinta-suave [&>span]:line-through">
               <span className="sr-only">antes </span>
               <span className="solo-detal">{formatoCOP(t.antes.detal)}</span>
               <span className="solo-mayor">{formatoCOP(t.antes.mayor)}</span>
             </s>
           )}
-        </span>
-        <span className="cifras text-sm text-tinta-suave">
-          <span className="sr-only">Referencia </span>
-          {t.ref}
-        </span>
-      </p>
+        </p>
+        <CopiarRef codigo={t.ref} pastilla />
+      </div>
       <p className="cifras text-sm text-tinta-suave">
         <span className="solo-detal">Por mayor {formatoCOP(t.mayor)}</span>
-        <span className="solo-mayor">Se vende a {formatoCOP(t.detal)}</span>
+        <span className="solo-mayor">
+          Ganas <strong className="font-semibold text-tinta">{formatoCOP(gananciaPorUnidad(t.mayor, t.detal))}</strong> c/u
+          <span className="sr-only">, vendiéndolo a {formatoCOP(t.detal)}</span>
+        </span>
       </p>
-    </>
+    </div>
   );
 }
 
