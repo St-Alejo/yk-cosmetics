@@ -21,3 +21,8 @@ research/fotos-pdf/
 research/revision/
 # herramientas de diseño
 .taste-skill/
+
+# pruebas en navegador (Playwright)
+/test-results/
+/playwright-report/
+/blob-report/
