@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { AgregarVarios } from "@/components/bolsa/AgregarVarios";
 import { Migas } from "@/components/Migas";
 import { FotosKit } from "@/components/portada/KitsPresupuesto";
 import { TarjetaProducto } from "@/components/TarjetaProducto";
@@ -18,7 +19,7 @@ export const metadata: Metadata = {
 
 const BALDOSAS_KIT = ["bg-menta", "bg-lila", "bg-rosa"];
 const BOTON =
-  "inline-flex min-h-12 items-center justify-center bg-tinta px-6 font-semibold text-fondo transition-colors hover:bg-beso-hondo";
+  "inline-flex min-h-13 items-center justify-center bg-fondo-hondo px-6 font-semibold transition-colors hover:bg-rosa";
 
 export default function PaginaKits() {
   const kits = kitsPresupuesto();
@@ -123,9 +124,12 @@ export default function PaginaKits() {
                     Por mayor ahorras {formatoCOP(k.ahorroMayor)}, cuando el pedido surtido llega a{" "}
                     {formatoCOP(MINIMO_PRIMERA_COMPRA)}.
                   </p>
-                  <a href={enlaceWhatsApp(mensaje)} className={`${BOTON} mt-6`}>
-                    Pedir este kit por WhatsApp
-                  </a>
+                  <div className="mt-6 flex flex-wrap items-start gap-3">
+                    <AgregarVarios lineas={k.productos.map((p) => ({ ref: p.ref, cantidad: 1 }))} />
+                    <a href={enlaceWhatsApp(mensaje)} className={BOTON}>
+                      Pedir este kit por WhatsApp
+                    </a>
+                  </div>
                 </div>
               </article>
             );
@@ -207,9 +211,12 @@ export default function PaginaKits() {
                   <p className="cifras mt-4">
                     Vendiendo todo al precio sugerido ganas <strong className="font-semibold">{formatoCOP(s.ganancia)}</strong>.
                   </p>
-                  <a href={enlaceWhatsApp(mensaje)} className={`${BOTON} mt-6`}>
-                    Pedir este surtido por WhatsApp
-                  </a>
+                  <div className="mt-6 flex flex-wrap items-start gap-3">
+                    <AgregarVarios lineas={r.lineas.map((l) => ({ ref: l.ref, cantidad: l.cantidad }))} />
+                    <a href={enlaceWhatsApp(mensaje)} className={BOTON}>
+                      Pedir este surtido por WhatsApp
+                    </a>
+                  </div>
                 </div>
               </article>
             );

@@ -15,7 +15,7 @@ export function AccionPortada({ ancho = false }: { ancho?: boolean }) {
       <Link href="#zonas" className={`solo-detal ${BOTON} ${w}`}>
         Ver el catálogo
       </Link>
-      <Link href="/kits#para-vender" className={`solo-mayor ${BOTON} ${w}`}>
+      <Link href="/mayoristas/pedido-rapido" className={`solo-mayor ${BOTON} ${w}`}>
         Armar mi pedido mayorista
       </Link>
     </>

@@ -1,0 +1,69 @@
+"use client";
+
+import type { ResumenPedido } from "@/lib/pedido";
+import { MINIMO_RECOMPRA, formatoCOP } from "@/lib/precios";
+
+interface Props {
+  resumen: ResumenPedido;
+  recompra: boolean;
+  /** Sin esta función no se muestra «ya he comprado antes» (p. ej. con la promo encendida). */
+  alCambiarRecompra?: (recompra: boolean) => void;
+}
+
+/**
+ * La barra hacia el precio por mayor (PLAN §2): cuenta a precio por mayor, dice cuánto falta
+ * y, al cruzar el mínimo, lo confirma con lo que se ahorra frente al detal.
+ */
+export function BarraMinimo({ resumen: r, recompra, alCambiarRecompra }: Props) {
+  return (
+    <div>
+      <p className="flex items-baseline justify-between gap-4 text-base">
+        <span>Precio por mayor desde {formatoCOP(r.minimo)}</span>
+        <span className="cifras font-semibold">{formatoCOP(r.subtotalMayor)}</span>
+      </p>
+      <div
+        role="progressbar"
+        aria-label="Camino al precio por mayor"
+        aria-valuemin={0}
+        aria-valuemax={r.minimo}
+        aria-valuenow={Math.min(r.subtotalMayor, r.minimo)}
+        aria-valuetext={`${formatoCOP(r.subtotalMayor)} de ${formatoCOP(r.minimo)}`}
+        className="mt-2 h-4 bg-fondo"
+      >
+        <div
+          className={`h-full transition-[width,background-color] duration-300 ${r.alcanzaMayor ? "bg-beso" : "bg-tinta"}`}
+          style={{ width: `${r.progreso * 100}%` }}
+        />
+      </div>
+      <p aria-live="polite" className="cifras mt-3 text-base">
+        {r.alcanzaMayor ? (
+          <>
+            Ya tienes precio por mayor
+            {r.ahorro > 0 && (
+              <>
+                : ahorras <strong className="font-semibold">{formatoCOP(r.ahorro)}</strong> frente al detal
+              </>
+            )}
+            .
+          </>
+        ) : (
+          <>
+            Te faltan <strong className="font-semibold">{formatoCOP(r.falta)}</strong> para el precio por mayor.
+            Mientras tanto, la bolsa cobra al detal.
+          </>
+        )}
+      </p>
+      {alCambiarRecompra && (
+        <label className="mt-2 flex min-h-11 cursor-pointer items-center gap-3 text-base">
+          <input
+            type="checkbox"
+            checked={recompra}
+            onChange={(e) => alCambiarRecompra(e.target.checked)}
+            className="size-5 accent-beso"
+          />
+          Ya les he comprado antes (mínimo {formatoCOP(MINIMO_RECOMPRA)})
+        </label>
+      )}
+    </div>
+  );
+}

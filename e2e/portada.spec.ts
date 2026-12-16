@@ -34,7 +34,7 @@ test("el primer pantallazo dice qué es, dónde y qué hacer", async ({ page }) 
   await dentroDelPrimerPantallazo(page, mayor);
   await expect(page.getByRole("link", { name: "Ver el catálogo" })).toHaveCount(0);
   await mayor.click();
-  await expect(page).toHaveURL(/\/kits#para-vender$/);
+  await expect(page).toHaveURL(/\/mayoristas\/pedido-rapido$/);
 });
 
 test("el arco trae al centro el producto que se toca", async ({ page }, info) => {
