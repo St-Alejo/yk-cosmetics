@@ -63,7 +63,8 @@ test("filtrar en escritorio reacomoda la rejilla con una transición «filtro»"
   await page.goto("/labios");
   await page.waitForLoadState("networkidle");
   const antes = await page.locator("main ul[data-entra=baldosas] > li").count();
-  await page.locator("aside input[type=checkbox]").first().check();
+  await page.getByRole("group", { name: "Filtros" }).getByRole("button", { name: "Marca" }).click();
+  await page.locator("[popover] input[type=checkbox]").first().check();
   await expect.poll(async () => (await transiciones(page)).some((t) => t.tipos.includes("filtro"))).toBe(true);
   await expect.poll(() => page.locator("main ul[data-entra=baldosas] > li").count()).toBeLessThan(antes);
 });

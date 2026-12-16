@@ -1,6 +1,6 @@
 "use client";
 
-import { addTransitionType, startTransition, useMemo, useRef, useState, type ReactNode } from "react";
+import { addTransitionType, startTransition, useEffect, useId, useMemo, useRef, useState, type ReactNode } from "react";
 import { usePathname, useRouter, useSearchParams } from "next/navigation";
 import {
   ORDENES,
@@ -14,7 +14,8 @@ import {
   type OpcionesFiltro,
   type Orden,
 } from "@/lib/filtros";
-import { useModo } from "@/lib/modo";
+import { useBolsa } from "@/lib/bolsa";
+import { useModo, type Modo } from "@/lib/modo";
 import { enlaceWhatsApp } from "@/lib/contacto";
 import type { Tarjeta } from "@/lib/tarjeta";
 import { Rejilla, type Franja } from "./TarjetaProducto";
@@ -39,8 +40,13 @@ export function Catalogo({ items, franjas }: { items: Tarjeta[]; franjas?: Franj
   const [enRejilla, setEnRejilla] = useState<{ base: Filtros; f: Filtros } | null>(null);
   const filtros = marcado?.base === desdeUrl ? marcado.f : desdeUrl;
   const filtrosRejilla = enRejilla?.base === desdeUrl ? enRejilla.f : desdeUrl;
-  const visibles = useMemo(() => aplicarFiltros(items, filtrosRejilla, modo), [items, filtrosRejilla, modo]);
-  const opciones = useMemo(() => opcionesFiltro(items, filtros, modo), [items, filtros, modo]);
+  const bolsa = useBolsa();
+  const enBolsa = useMemo(() => new Set(bolsa?.lineas.map((l) => l.ref)), [bolsa]);
+  const visibles = useMemo(
+    () => aplicarFiltros(items, filtrosRejilla, modo, enBolsa),
+    [items, filtrosRejilla, modo, enBolsa],
+  );
+  const opciones = useMemo(() => opcionesFiltro(items, filtros, modo, enBolsa), [items, filtros, modo, enBolsa]);
 
   // replace (no push): el botón «atrás» desde una ficha vuelve a la lista filtrada,
   // no a cada paso del filtro. scroll:false deja la página donde está.
@@ -63,7 +69,15 @@ export function Catalogo({ items, franjas }: { items: Tarjeta[]; franjas?: Franj
   };
 
   return (
-    <VistaCatalogo items={items} franjas={franjas} visibles={visibles} filtros={filtros} opciones={opciones} cambiar={cambiar} />
+    <VistaCatalogo
+      items={items}
+      franjas={franjas}
+      visibles={visibles}
+      filtros={filtros}
+      opciones={opciones}
+      modo={modo}
+      cambiar={cambiar}
+    />
   );
 }
 
@@ -74,10 +88,19 @@ interface PropsVista {
   visibles?: Tarjeta[];
   filtros?: Filtros;
   opciones?: OpcionesFiltro;
+  modo?: Modo;
   cambiar?: (f: Filtros) => void;
 }
 
-export function VistaCatalogo({ items, franjas, visibles = items, filtros = SIN_FILTROS, opciones, cambiar }: PropsVista) {
+export function VistaCatalogo({
+  items,
+  franjas,
+  visibles = items,
+  filtros = SIN_FILTROS,
+  opciones,
+  modo = "detal",
+  cambiar,
+}: PropsVista) {
   const ops = opciones ?? opcionesFiltro(items, SIN_FILTROS, "detal");
   const panel = useRef<HTMLDialogElement>(null);
   const activos = cuantosActivos(filtros);
@@ -87,37 +110,53 @@ export function VistaCatalogo({ items, franjas, visibles = items, filtros = SIN_
   // Sin `cambiar` es la vista estática (antes de hidratar): los controles esperan quietos.
   const quieto = !cambiar;
 
+  const rango = ops.rangos.find((r) => r.id === filtros.precio);
+  const masMarcados = Number(filtros.tonos) + Number(filtros.kit) + Number(filtros.oferta) + Number(filtros.bolsa);
+
   return (
-    <div className="lg:grid lg:grid-cols-[15rem_minmax(0,1fr)] lg:gap-12">
-      {hayFiltros && (
-        <aside aria-label="Filtros" className="hidden lg:block">
-          <div className="sticky top-6">
-            <PanelFiltros filtros={filtros} opciones={ops} poner={poner} total={items.length} quieto={quieto} />
+    <div>
+      {/*
+        En escritorio los filtros van en una barra que se queda arriba al bajar, cada grupo en su
+        desplegable (los mismos grupos del panel del celular). En el celular, el botón «Filtrar»
+        abre el panel en un diálogo.
+      */}
+      <div className="z-30 mb-6 flex flex-wrap items-center gap-x-4 gap-y-3 bg-fondo lg:sticky lg:top-0 lg:flex-nowrap lg:py-3">
+        {hayFiltros && (
+          <div role="group" aria-label="Filtros" className="hidden gap-2 lg:flex">
+            <Desplegable etiqueta={rango?.nombre ?? "Precio"} marcados={rango ? 1 : 0} quieto={quieto} cerrarAlElegir contar={false}>
+              <GrupoPrecio filtros={filtros} opciones={ops} poner={poner} quieto={quieto} fila="min-h-10" nombre="precio-barra" />
+            </Desplegable>
+            {ops.marcas.length > 1 && (
+              <Desplegable etiqueta="Marca" marcados={filtros.marcas.length} quieto={quieto}>
+                <GrupoMarca filtros={filtros} opciones={ops} poner={poner} quieto={quieto} fila="min-h-10" todas />
+              </Desplegable>
+            )}
+            {hayMas(filtros, ops) && (
+              <Desplegable etiqueta="Más filtros" marcados={masMarcados} quieto={quieto}>
+                <GrupoMas filtros={filtros} opciones={ops} poner={poner} quieto={quieto} fila="min-h-10" />
+              </Desplegable>
+            )}
           </div>
-        </aside>
-      )}
+        )}
+        <p className="cifras mr-auto text-base" aria-live="polite" data-cuenta>
+          <strong className="font-semibold">{visibles.length}</strong> {visibles.length === 1 ? "producto" : "productos"}
+          {activos > 0 && <span className="text-tinta-suave"> de {items.length}</span>}
+        </p>
+        {hayFiltros && (
+          <button
+            type="button"
+            disabled={quieto}
+            onClick={() => panel.current?.showModal()}
+            className="flex min-h-11 items-center gap-2 bg-fondo-hondo px-4 text-base font-medium transition-colors hover:bg-rosa lg:hidden"
+          >
+            <Ajustes />
+            Filtrar{activos > 0 && <span className="cifras">({activos})</span>}
+          </button>
+        )}
+        <SelectorOrden orden={filtros.orden} modo={modo} poner={(orden) => poner({ orden })} quieto={quieto} />
+      </div>
 
-      <div className={hayFiltros ? "" : "lg:col-span-2"}>
-        <div className="mb-6 flex flex-wrap items-center gap-x-4 gap-y-3">
-          <p className="cifras mr-auto text-base" aria-live="polite" data-cuenta>
-            <strong className="font-semibold">{visibles.length}</strong>{" "}
-            {visibles.length === 1 ? "producto" : "productos"}
-            {activos > 0 && <span className="text-tinta-suave"> de {items.length}</span>}
-          </p>
-          {hayFiltros && (
-            <button
-              type="button"
-              disabled={quieto}
-              onClick={() => panel.current?.showModal()}
-              className="flex min-h-11 items-center gap-2 bg-fondo-hondo px-4 text-base font-medium transition-colors hover:bg-rosa lg:hidden"
-            >
-              <Ajustes />
-              Filtrar{activos > 0 && <span className="cifras">({activos})</span>}
-            </button>
-          )}
-          <SelectorOrden orden={filtros.orden} poner={(orden) => poner({ orden })} quieto={quieto} />
-        </div>
-
+      <div>
         {activos > 0 && <FiltrosActivos filtros={filtros} opciones={ops} poner={poner} limpiar={limpiar} />}
 
         {visibles.length > 0 ? (
@@ -167,7 +206,7 @@ export function VistaCatalogo({ items, franjas, visibles = items, filtros = SIN_
               </button>
             </div>
             <div className="flex-1 overflow-y-auto px-5 pb-6">
-              <PanelFiltros filtros={filtros} opciones={ops} poner={poner} total={items.length} quieto={quieto} amplio />
+              <PanelFiltros filtros={filtros} opciones={ops} poner={poner} total={items.length} quieto={quieto} />
             </div>
             <div className="flex gap-3 bg-fondo-hondo px-5 py-4">
               {activos > 0 && (
@@ -190,7 +229,19 @@ export function VistaCatalogo({ items, franjas, visibles = items, filtros = SIN_
   );
 }
 
-function SelectorOrden({ orden, poner, quieto }: { orden: Orden; poner: (o: Orden) => void; quieto: boolean }) {
+function SelectorOrden({
+  orden,
+  modo,
+  poner,
+  quieto,
+}: {
+  orden: Orden;
+  modo: Modo;
+  poner: (o: Orden) => void;
+  quieto: boolean;
+}) {
+  // «Más ganancia» es para quien revende; si llegó en la URL se deja a la vista igual.
+  const ordenes = ORDENES.filter((o) => !o.soloMayor || modo === "mayor" || o.id === orden);
   return (
     <label className="flex items-center gap-2 text-base">
       <span className="text-tinta-suave">Ordenar</span>
@@ -201,7 +252,7 @@ function SelectorOrden({ orden, poner, quieto }: { orden: Orden; poner: (o: Orde
           onChange={(e) => poner(e.target.value as Orden)}
           className="min-h-11 cursor-pointer appearance-none bg-fondo-hondo py-2 pr-10 pl-3 font-medium transition-colors hover:bg-rosa"
         >
-          {ORDENES.map((o) => (
+          {ordenes.map((o) => (
             <option key={o.id} value={o.id}>
               {o.nombre}
             </option>
@@ -236,6 +287,7 @@ function FiltrosActivos({
   if (filtros.tonos) chips.push({ clave: "tonos", texto: "Con tonos", quitar: () => poner({ tonos: false }) });
   if (filtros.kit) chips.push({ clave: "kit", texto: "Kits y sets", quitar: () => poner({ kit: false }) });
   if (filtros.oferta) chips.push({ clave: "oferta", texto: "En oferta", quitar: () => poner({ oferta: false }) });
+  if (filtros.bolsa) chips.push({ clave: "bolsa", texto: "Ya en mi bolsa", quitar: () => poner({ bolsa: false }) });
 
   return (
     <ul className="-mt-2 mb-6 flex flex-wrap items-center gap-2" aria-label="Filtros puestos">
@@ -263,112 +315,215 @@ function FiltrosActivos({
   );
 }
 
+interface PropsGrupo {
+  filtros: Filtros;
+  opciones: OpcionesFiltro;
+  poner: (c: Partial<Filtros>) => void;
+  quieto: boolean;
+  /** Alto de cada fila: más alto en el panel del celular, para el pulgar. */
+  fila: string;
+}
+
+/** El panel completo, en el diálogo del celular. */
 function PanelFiltros({
   filtros,
   opciones,
   poner,
   total,
   quieto,
-  amplio = false,
 }: {
   filtros: Filtros;
   opciones: OpcionesFiltro;
   poner: (c: Partial<Filtros>) => void;
   total: number;
   quieto: boolean;
-  /** En el panel del celular las filas son más altas para el pulgar. */
-  amplio?: boolean;
 }) {
-  const [todasLasMarcas, setTodasLasMarcas] = useState(false);
-  const fila = amplio ? "min-h-12" : "min-h-9";
+  const g = { filtros, opciones, poner, quieto, fila: "min-h-12" };
+  return (
+    <div className="space-y-9">
+      <GrupoPrecio {...g} nombre="precio-panel" />
+      {opciones.marcas.length > 1 && <GrupoMarca {...g} />}
+      {hayMas(filtros, opciones) && <GrupoMas {...g} />}
+      <p className="cifras text-sm text-tinta-suave">{total} productos en esta sección</p>
+    </div>
+  );
+}
+
+function GrupoPrecio({ filtros, opciones, poner, quieto, fila, nombre }: PropsGrupo & { nombre: string }) {
+  return (
+    <Grupo titulo="Precio">
+      <Opcion
+        quieto={quieto}
+        tipo="radio"
+        nombre={nombre}
+        clase={fila}
+        marcada={!filtros.precio}
+        onChange={() => poner({ precio: null })}
+        n={null}
+      >
+        Cualquier precio
+      </Opcion>
+      {opciones.rangos.map((r) => (
+        <Opcion
+          key={r.id}
+          quieto={quieto}
+          tipo="radio"
+          nombre={nombre}
+          clase={fila}
+          marcada={filtros.precio === r.id}
+          onChange={() => poner({ precio: r.id })}
+          n={r.n}
+        >
+          {r.nombre}
+        </Opcion>
+      ))}
+    </Grupo>
+  );
+}
+
+/** Marcas de la más a la menos frecuente; en el panel, las primeras siete y «Ver todas». */
+function GrupoMarca({ filtros, opciones, poner, quieto, fila, todas = false }: PropsGrupo & { todas?: boolean }) {
+  const [todasLasMarcas, setTodasLasMarcas] = useState(todas);
   const marcasVisibles =
     todasLasMarcas || opciones.marcas.length <= 8
       ? opciones.marcas
       : opciones.marcas.filter((m, i) => i < 7 || filtros.marcas.includes(m.slug));
-  const nombreGrupo = amplio ? "movil" : "lado";
-
   return (
-    <div className="space-y-9">
-      <Grupo titulo="Precio">
+    <Grupo titulo="Marca">
+      {marcasVisibles.map((m) => (
         <Opcion
+          key={m.slug}
           quieto={quieto}
-          tipo="radio"
-          nombre={`precio-${nombreGrupo}`}
+          tipo="checkbox"
           clase={fila}
-          marcada={!filtros.precio}
-          onChange={() => poner({ precio: null })}
-          n={null}
+          marcada={filtros.marcas.includes(m.slug)}
+          onChange={(si) => poner({ marcas: si ? [...filtros.marcas, m.slug] : filtros.marcas.filter((x) => x !== m.slug) })}
+          n={m.n}
         >
-          Cualquier precio
+          {m.nombre}
         </Opcion>
-        {opciones.rangos.map((r) => (
-          <Opcion
-            key={r.id}
-            quieto={quieto}
-            tipo="radio"
-            nombre={`precio-${nombreGrupo}`}
-            clase={fila}
-            marcada={filtros.precio === r.id}
-            onChange={() => poner({ precio: r.id })}
-            n={r.n}
-          >
-            {r.nombre}
-          </Opcion>
-        ))}
-      </Grupo>
-
-      {opciones.marcas.length > 1 && (
-        <Grupo titulo="Marca">
-          {marcasVisibles.map((m) => (
-            <Opcion
-              key={m.slug}
-              quieto={quieto}
-              tipo="checkbox"
-              clase={fila}
-              marcada={filtros.marcas.includes(m.slug)}
-              onChange={(si) =>
-                poner({ marcas: si ? [...filtros.marcas, m.slug] : filtros.marcas.filter((x) => x !== m.slug) })
-              }
-              n={m.n}
-            >
-              {m.nombre}
-            </Opcion>
-          ))}
-          {marcasVisibles.length < opciones.marcas.length && (
-            <button
-              type="button"
-              disabled={quieto}
-              onClick={() => setTodasLasMarcas(true)}
-              className={`${fila} text-left text-base font-medium underline hover:text-beso`}
-            >
-              Ver las {opciones.marcas.length} marcas
-            </button>
-          )}
-        </Grupo>
+      ))}
+      {marcasVisibles.length < opciones.marcas.length && (
+        <button
+          type="button"
+          disabled={quieto}
+          onClick={() => setTodasLasMarcas(true)}
+          className={`${fila} text-left text-base font-medium underline hover:text-beso`}
+        >
+          Ver las {opciones.marcas.length} marcas
+        </button>
       )}
+    </Grupo>
+  );
+}
 
-      {(opciones.tonos > 0 || opciones.kit > 0 || opciones.oferta > 0 || filtros.tonos || filtros.kit || filtros.oferta) && (
-        <Grupo titulo="Más filtros">
-          {(opciones.tonos > 0 || filtros.tonos) && (
-            <Opcion quieto={quieto} tipo="checkbox" clase={fila} marcada={filtros.tonos} onChange={(si) => poner({ tonos: si })} n={opciones.tonos}>
-              Con tonos o variantes
-            </Opcion>
-          )}
-          {(opciones.kit > 0 || filtros.kit) && (
-            <Opcion quieto={quieto} tipo="checkbox" clase={fila} marcada={filtros.kit} onChange={(si) => poner({ kit: si })} n={opciones.kit}>
-              Kits y sets
-            </Opcion>
-          )}
-          {(opciones.oferta > 0 || filtros.oferta) && (
-            <Opcion quieto={quieto} tipo="checkbox" clase={fila} marcada={filtros.oferta} onChange={(si) => poner({ oferta: si })} n={opciones.oferta}>
-              En oferta
-            </Opcion>
-          )}
-        </Grupo>
+const hayMas = (f: Filtros, o: OpcionesFiltro) =>
+  o.tonos > 0 || o.kit > 0 || o.oferta > 0 || o.bolsa > 0 || f.tonos || f.kit || f.oferta || f.bolsa;
+
+function GrupoMas({ filtros, opciones, poner, quieto, fila }: PropsGrupo) {
+  return (
+    <Grupo titulo="Más filtros">
+      {(opciones.tonos > 0 || filtros.tonos) && (
+        <Opcion quieto={quieto} tipo="checkbox" clase={fila} marcada={filtros.tonos} onChange={(si) => poner({ tonos: si })} n={opciones.tonos}>
+          Con tonos o variantes
+        </Opcion>
       )}
+      {(opciones.kit > 0 || filtros.kit) && (
+        <Opcion quieto={quieto} tipo="checkbox" clase={fila} marcada={filtros.kit} onChange={(si) => poner({ kit: si })} n={opciones.kit}>
+          Kits y sets
+        </Opcion>
+      )}
+      {(opciones.oferta > 0 || filtros.oferta) && (
+        <Opcion quieto={quieto} tipo="checkbox" clase={fila} marcada={filtros.oferta} onChange={(si) => poner({ oferta: si })} n={opciones.oferta}>
+          En oferta
+        </Opcion>
+      )}
+      {(opciones.bolsa > 0 || filtros.bolsa) && (
+        <Opcion quieto={quieto} tipo="checkbox" clase={fila} marcada={filtros.bolsa} onChange={(si) => poner({ bolsa: si })} n={opciones.bolsa}>
+          Ya en mi bolsa
+        </Opcion>
+      )}
+    </Grupo>
+  );
+}
 
-      <p className="cifras text-sm text-tinta-suave">{total} productos en esta sección</p>
-    </div>
+/**
+ * Botón de la barra de filtros con su desplegable (popover del navegador: se cierra con Esc o
+ * tocando fuera y va por encima de todo). Se abre pegado debajo del botón y lo sigue si la
+ * página se mueve. Con `cerrarAlElegir` (el precio, que es una sola opción) se cierra al elegir.
+ */
+function Desplegable({
+  etiqueta,
+  marcados,
+  quieto,
+  cerrarAlElegir = false,
+  contar = true,
+  children,
+}: {
+  etiqueta: string;
+  marcados: number;
+  /** El precio no lleva «(1)»: su botón ya dice el rango elegido. */
+  contar?: boolean;
+  quieto: boolean;
+  cerrarAlElegir?: boolean;
+  children: ReactNode;
+}) {
+  const id = useId();
+  const boton = useRef<HTMLButtonElement>(null);
+  const caja = useRef<HTMLDivElement>(null);
+  useEffect(() => {
+    const c = caja.current;
+    if (!c) return;
+    const colocar = () => {
+      const b = boton.current?.getBoundingClientRect();
+      if (!b) return;
+      const ancho = c.offsetWidth || 320;
+      c.style.top = `${Math.round(b.bottom + 8)}px`;
+      c.style.left = `${Math.round(Math.max(16, Math.min(b.left, innerWidth - ancho - 16)))}px`;
+    };
+    const alCambiar = (e: Event) => {
+      if ((e as ToggleEvent).newState === "open") {
+        colocar();
+        addEventListener("scroll", colocar, { passive: true });
+        addEventListener("resize", colocar);
+      } else {
+        removeEventListener("scroll", colocar);
+        removeEventListener("resize", colocar);
+      }
+    };
+    // Antes de abrir para que no aparezca en otro lado; al abrir, otra vez con su ancho real.
+    c.addEventListener("beforetoggle", alCambiar);
+    c.addEventListener("toggle", colocar);
+    return () => {
+      c.removeEventListener("beforetoggle", alCambiar);
+      c.removeEventListener("toggle", colocar);
+      removeEventListener("scroll", colocar);
+      removeEventListener("resize", colocar);
+    };
+  }, []);
+  return (
+    <>
+      <button
+        ref={boton}
+        type="button"
+        popoverTarget={id}
+        disabled={quieto}
+        className={`flex min-h-11 items-center gap-2 px-4 text-base font-medium transition-colors ${marcados > 0 ? "bg-tinta text-fondo hover:bg-beso" : "bg-fondo-hondo hover:bg-rosa"}`}
+      >
+        {etiqueta}
+        {contar && marcados > 0 && <span className="cifras">({marcados})</span>}
+        <Abajo />
+      </button>
+      <div
+        ref={caja}
+        id={id}
+        popover="auto"
+        onChange={cerrarAlElegir ? () => caja.current?.hidePopover() : undefined}
+        className="fixed inset-auto m-0 max-h-[min(70vh,34rem)] w-80 overflow-y-auto bg-fondo p-5 text-tinta shadow-[0_16px_48px_rgb(28_16_20/0.18)]" // taste-skill-ignore: desplegable que flota sobre la rejilla
+      >
+        {children}
+      </div>
+    </>
   );
 }
 

@@ -44,7 +44,9 @@ test("filtrar, abrir una ficha y volver conserva filtros y posición", async ({ 
   await expect(total).toHaveText(/166 productos/);
 
   if (info.project.name === "escritorio") {
-    await page.getByRole("complementary", { name: "Filtros" }).getByRole("checkbox", { name: /Bioaqua/ }).check();
+    await page.getByRole("group", { name: "Filtros" }).getByRole("button", { name: "Marca" }).click();
+    await page.getByRole("checkbox", { name: /Bioaqua/ }).check();
+    await page.keyboard.press("Escape");
   } else {
     await page.getByRole("button", { name: /Filtrar/ }).click();
     const panel = page.getByRole("dialog", { name: "Filtrar productos" });
@@ -80,7 +82,73 @@ test("filtrar, abrir una ficha y volver conserva filtros y posición", async ({ 
 test("el filtro sobrevive a recargar y a compartir el enlace", async ({ page }) => {
   await page.goto("/labios?precio=hasta-5000&orden=mayor-precio");
   await expect(page.locator("[data-cuenta]")).toHaveText(/^\d+ productos de 84$/);
-  await expect(page.getByRole("button", { name: /Hasta \$5\.000/ })).toBeVisible();
+  await expect(
+    page.getByRole("list", { name: "Filtros puestos" }).getByRole("button", { name: /Hasta \$5\.000/ }),
+  ).toBeVisible();
+});
+
+test("en escritorio los filtros van en una barra que se queda arriba, con desplegables", async ({ page }, info) => {
+  test.skip(info.project.name !== "escritorio", "en celular y tableta los filtros van en un diálogo");
+  await page.goto("/cuidado-facial");
+  const barra = page.getByRole("group", { name: "Filtros" });
+  await expect(page.getByRole("complementary")).toHaveCount(0);
+
+  // El precio es una sola opción: al elegirla el desplegable se cierra y el botón la dice.
+  await barra.getByRole("button", { name: "Precio" }).click();
+  const hasta = page.getByRole("radio", { name: /Hasta \$5\.000/ });
+  await expect(hasta).toBeVisible();
+  await hasta.check();
+  await expect(hasta).toBeHidden();
+  await expect(page).toHaveURL(/precio=hasta-5000/);
+  await expect(barra.getByRole("button", { name: /^Hasta \$5\.000/ })).toBeVisible();
+
+  // Las marcas se eligen varias seguidas; Esc lo cierra.
+  await barra.getByRole("button", { name: "Marca" }).click();
+  await page.getByRole("checkbox", { name: /Bioaqua/ }).check();
+  await expect(page.getByRole("checkbox", { name: /Bioaqua/ })).toBeVisible();
+  await expect(page).toHaveURL(/marca=bioaqua/);
+  await page.keyboard.press("Escape");
+  await expect(page.getByRole("checkbox", { name: /Bioaqua/ })).toBeHidden();
+  await expect(barra.getByRole("button", { name: "Marca (1)" })).toBeVisible();
+
+  // Al bajar, la barra sigue arriba.
+  await page.mouse.wheel(0, 1600);
+  await expect.poll(() => page.evaluate(() => window.scrollY)).toBeGreaterThan(1000);
+  await expect.poll(async () => (await barra.boundingBox())!.y).toBeLessThan(40);
+});
+
+test("«Ya en mi bolsa» deja lo que hay en la bolsa y «Más ganancia» solo sale al por mayor", async ({ page }, info) => {
+  await page.goto("/ojos/cejas");
+  await page.getByRole("button", { name: "Agregar Fijador Cejas Ushas Aqua a la bolsa" }).click();
+  await page.getByRole("button", { name: "Agregar Sombra Cejas Osito a la bolsa" }).click();
+  await expect(page.getByRole("link", { name: "Bolsa 2 unidades" })).toBeVisible();
+
+  const ordenar = page.getByRole("combobox", { name: "Ordenar" });
+  await expect(ordenar.getByRole("option", { name: "Más ganancia" })).toHaveCount(0);
+
+  if (info.project.name === "escritorio") {
+    await page.getByRole("group", { name: "Filtros" }).getByRole("button", { name: "Más filtros" }).click();
+    await page.getByRole("checkbox", { name: /Ya en mi bolsa/ }).check();
+    await page.keyboard.press("Escape");
+  } else {
+    await page.getByRole("button", { name: /Filtrar/ }).click();
+    const panel = page.getByRole("dialog", { name: "Filtrar productos" });
+    await panel.getByRole("checkbox", { name: /Ya en mi bolsa/ }).check();
+    await panel.getByRole("button", { name: /^Ver 2 productos/ }).click();
+  }
+  await expect(page).toHaveURL(/bolsa=1/);
+  await expect(page.locator("[data-cuenta]")).toHaveText(/^2 productos de \d+$/);
+  await expect(page.getByRole("list", { name: "Filtros puestos" })).toContainText("Ya en mi bolsa");
+
+  // Al por mayor aparece «Más ganancia» y ordena por lo que se gana por unidad.
+  await page.evaluate(() => localStorage.setItem("yk-modo", "mayor"));
+  await page.goto("/ojos/cejas?orden=mas-ganancia");
+  await expect(ordenar).toHaveValue("mas-ganancia");
+  const ganancias = await page
+    .locator("main ul[data-entra=baldosas] > li .solo-mayor strong")
+    .evaluateAll((els) => els.slice(0, 8).map((e) => Number(e.textContent!.replace(/\D/g, ""))));
+  expect(ganancias.length).toBeGreaterThan(4);
+  expect([...ganancias].sort((a, b) => b - a)).toEqual(ganancias);
 });
 
 test("«Compro para vender» muestra el precio por mayor y se recuerda", async ({ page }) => {

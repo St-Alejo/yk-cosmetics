@@ -75,6 +75,39 @@ test("orden por precio, estable a igual precio", () => {
   assert.deepEqual(filtrar({ orden: "mayor-precio" }), ["P004", "P003", "P002", "P005", "P001"]);
 });
 
+test("«Más ganancia» ordena por lo que se gana por unidad, estable a igual ganancia", () => {
+  // Ganancia = detal − mayor (el mayor de prueba es detal / 1,45): P002 y P005 empatan.
+  assert.deepEqual(
+    items.map((x) => [x.ref, x.detal - x.mayor]),
+    [
+      ["P001", 1_397],
+      ["P002", 2_793],
+      ["P003", 4_655],
+      ["P004", 9_310],
+      ["P005", 2_793],
+    ],
+  );
+  assert.deepEqual(filtrar({ orden: "mas-ganancia" }), ["P004", "P003", "P002", "P005", "P001"]);
+  assert.deepEqual(filtrar({ orden: "mas-ganancia" }, "mayor"), ["P004", "P003", "P002", "P005", "P001"]);
+  assert.equal(escribirFiltros({ ...SIN_FILTROS, orden: "mas-ganancia" }), "orden=mas-ganancia");
+});
+
+test("«Ya en mi bolsa» deja solo lo que está en la bolsa y se guarda en la URL", () => {
+  const enBolsa = new Set(["P002", "P004", "X999"]);
+  const f = { ...SIN_FILTROS, bolsa: true };
+  assert.deepEqual(
+    aplicarFiltros(items, f, "detal", enBolsa).map((x) => x.ref),
+    ["P002", "P004"],
+  );
+  // Sin bolsa (en el servidor) no queda nada, pero no falla.
+  assert.deepEqual(aplicarFiltros(items, f, "detal"), []);
+  assert.equal(escribirFiltros(f), "bolsa=1");
+  assert.deepEqual(leerFiltros(new URLSearchParams("bolsa=1")), f);
+  assert.equal(cuantosActivos(f), 1);
+  // Su conteo respeta los demás filtros: con Karité solo queda P002.
+  assert.equal(opcionesFiltro(items, { ...SIN_FILTROS, marcas: ["karite"] }, "detal", enBolsa).bolsa, 1);
+});
+
 test("cada opción cuenta cuántos quedarían con los demás filtros", () => {
   const o = opcionesFiltro(items, { ...SIN_FILTROS, marcas: ["bioaqua"] }, "detal");
   // Marcas: se cuentan sin aplicar el filtro de marca.
