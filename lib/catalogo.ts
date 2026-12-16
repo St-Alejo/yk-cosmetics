@@ -18,6 +18,8 @@ export interface Foto {
   alto?: number;
   /** 1 = recortada sobre baldosa; 2 = foto real encuadrada. */
   nivel?: 1 | 2;
+  /** Recreación de estudio de la foto real (scripts/fotos_estudio.py); va primero. */
+  estudio?: boolean;
 }
 
 export interface Producto {

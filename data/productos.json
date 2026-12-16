@@ -14,6 +14,14 @@
   "descripcion": "",
   "fotos": [
    {
+    "origen": "estudio",
+    "base": "/productos/s001-estudio",
+    "ancho": 800,
+    "alto": 1000,
+    "nivel": 1,
+    "estudio": true
+   },
+   {
     "origen": "s001-1.webp",
     "base": "/productos/s001-1",
     "ancho": 800,
@@ -66,6 +74,14 @@
   "esKit": false,
   "descripcion": "",
   "fotos": [
+   {
+    "origen": "estudio",
+    "base": "/productos/s003-estudio",
+    "ancho": 800,
+    "alto": 1000,
+    "nivel": 1,
+    "estudio": true
+   },
    {
     "origen": "s003-1.webp",
     "base": "/productos/s003-1",
@@ -604,6 +620,14 @@
   ],
   "fotos": [
    {
+    "origen": "estudio",
+    "base": "/productos/s024-estudio",
+    "ancho": 800,
+    "alto": 1000,
+    "nivel": 1,
+    "estudio": true
+   },
+   {
     "origen": "s024-1.webp",
     "base": "/productos/s024-1",
     "ancho": 800,
@@ -659,6 +683,14 @@
    "Paleta de contorno"
   ],
   "fotos": [
+   {
+    "origen": "estudio",
+    "base": "/productos/s025-estudio",
+    "ancho": 800,
+    "alto": 1000,
+    "nivel": 1,
+    "estudio": true
+   },
    {
     "origen": "s025-1.webp",
     "base": "/productos/s025-1",
@@ -1259,6 +1291,14 @@
    "1 tono de corrector en crema"
   ],
   "fotos": [
+   {
+    "origen": "estudio",
+    "base": "/productos/s042-estudio",
+    "ancho": 800,
+    "alto": 1000,
+    "nivel": 1,
+    "estudio": true
+   },
    {
     "origen": "s042-1.webp",
     "base": "/productos/s042-1",
@@ -1892,6 +1932,14 @@
   "descripcion": "",
   "fotos": [
    {
+    "origen": "estudio",
+    "base": "/productos/p004-estudio",
+    "ancho": 800,
+    "alto": 1000,
+    "nivel": 1,
+    "estudio": true
+   },
+   {
     "origen": "p004-1.webp",
     "base": "/productos/p004-1",
     "ancho": 800,
@@ -1944,6 +1992,14 @@
   "esKit": false,
   "descripcion": "",
   "fotos": [
+   {
+    "origen": "estudio",
+    "base": "/productos/p006-estudio",
+    "ancho": 800,
+    "alto": 1000,
+    "nivel": 1,
+    "estudio": true
+   },
    {
     "origen": "p006-1.webp",
     "base": "/productos/p006-1",
@@ -2725,6 +2781,14 @@
    "Lápiz negro"
   ],
   "fotos": [
+   {
+    "origen": "estudio",
+    "base": "/productos/p035-estudio",
+    "ancho": 800,
+    "alto": 1000,
+    "nivel": 1,
+    "estudio": true
+   },
    {
     "origen": "p035-1.webp",
     "base": "/productos/p035-1",
@@ -3872,6 +3936,14 @@
   ],
   "fotos": [
    {
+    "origen": "estudio",
+    "base": "/productos/p078-estudio",
+    "ancho": 800,
+    "alto": 1000,
+    "nivel": 1,
+    "estudio": true
+   },
+   {
     "origen": "p078-1.webp",
     "base": "/productos/p078-1",
     "ancho": 800,
@@ -4394,6 +4466,14 @@
   "descripcion": "",
   "fotos": [
    {
+    "origen": "estudio",
+    "base": "/productos/l002-estudio",
+    "ancho": 800,
+    "alto": 1000,
+    "nivel": 1,
+    "estudio": true
+   },
+   {
     "origen": "l002-1.webp",
     "base": "/productos/l002-1",
     "ancho": 800,
@@ -4577,6 +4657,14 @@
   "esKit": false,
   "descripcion": "",
   "fotos": [
+   {
+    "origen": "estudio",
+    "base": "/productos/l010-estudio",
+    "ancho": 800,
+    "alto": 1000,
+    "nivel": 1,
+    "estudio": true
+   },
    {
     "origen": "l010-1.webp",
     "base": "/productos/l010-1",
@@ -5537,6 +5625,14 @@
   "descripcion": "",
   "fotos": [
    {
+    "origen": "estudio",
+    "base": "/productos/l045-estudio",
+    "ancho": 800,
+    "alto": 1000,
+    "nivel": 1,
+    "estudio": true
+   },
+   {
     "origen": "l045-1.webp",
     "base": "/productos/l045-1",
     "ancho": 800,
@@ -5559,6 +5655,14 @@
   "esKit": false,
   "descripcion": "",
   "fotos": [
+   {
+    "origen": "estudio",
+    "base": "/productos/l046-estudio",
+    "ancho": 800,
+    "alto": 1000,
+    "nivel": 1,
+    "estudio": true
+   },
    {
     "origen": "l046-1.webp",
     "base": "/productos/l046-1",
@@ -6819,6 +6923,14 @@
   "descripcion": "",
   "fotos": [
    {
+    "origen": "estudio",
+    "base": "/productos/r009-estudio",
+    "ancho": 800,
+    "alto": 1000,
+    "nivel": 1,
+    "estudio": true
+   },
+   {
     "origen": "r009-1.webp",
     "base": "/productos/r009-1",
     "ancho": 800,
@@ -7159,6 +7271,14 @@
   "esKit": false,
   "descripcion": "",
   "fotos": [
+   {
+    "origen": "estudio",
+    "base": "/productos/r022-estudio",
+    "ancho": 800,
+    "alto": 1000,
+    "nivel": 1,
+    "estudio": true
+   },
    {
     "origen": "r022-1.webp",
     "base": "/productos/r022-1",
@@ -7741,6 +7861,14 @@
   "esKit": false,
   "descripcion": "Acabado matte y profesional. Resistente a la humedad y el calor, con protector solar.",
   "fotos": [
+   {
+    "origen": "estudio",
+    "base": "/productos/r044-estudio",
+    "ancho": 800,
+    "alto": 1000,
+    "nivel": 1,
+    "estudio": true
+   },
    {
     "origen": "r044-1.webp",
     "base": "/productos/r044-1",
@@ -8596,6 +8724,14 @@
   },
   "fotos": [
    {
+    "origen": "estudio",
+    "base": "/productos/c001-estudio",
+    "ancho": 800,
+    "alto": 1000,
+    "nivel": 1,
+    "estudio": true
+   },
+   {
     "origen": "c001-1.webp",
     "base": "/productos/c001-1",
     "ancho": 800,
@@ -9356,6 +9492,14 @@
   "descripcion": "Hidrata la piel a profundidad, renueva celular y unifica el tono de la piel.",
   "fotos": [
    {
+    "origen": "estudio",
+    "base": "/productos/c029-estudio",
+    "ancho": 800,
+    "alto": 1000,
+    "nivel": 1,
+    "estudio": true
+   },
+   {
     "origen": "c029-1.webp",
     "base": "/productos/c029-1",
     "ancho": 800,
@@ -9708,6 +9852,14 @@
   "descripcion": "",
   "fotos": [
    {
+    "origen": "estudio",
+    "base": "/productos/c044-estudio",
+    "ancho": 800,
+    "alto": 1000,
+    "nivel": 1,
+    "estudio": true
+   },
+   {
     "origen": "c044-1.webp",
     "base": "/productos/c044-1",
     "ancho": 800,
@@ -9914,6 +10066,14 @@
   "esKit": false,
   "descripcion": "",
   "fotos": [
+   {
+    "origen": "estudio",
+    "base": "/productos/c053-estudio",
+    "ancho": 800,
+    "alto": 1000,
+    "nivel": 1,
+    "estudio": true
+   },
    {
     "origen": "c053-1.webp",
     "base": "/productos/c053-1",
@@ -12153,6 +12313,14 @@
   ],
   "fotos": [
    {
+    "origen": "estudio",
+    "base": "/productos/c147-estudio",
+    "ancho": 800,
+    "alto": 1000,
+    "nivel": 1,
+    "estudio": true
+   },
+   {
     "origen": "c147-1.webp",
     "base": "/productos/c147-1",
     "ancho": 800,
@@ -12210,6 +12378,14 @@
   ],
   "fotos": [
    {
+    "origen": "estudio",
+    "base": "/productos/c149-estudio",
+    "ancho": 800,
+    "alto": 1000,
+    "nivel": 1,
+    "estudio": true
+   },
+   {
     "origen": "c149-1.webp",
     "base": "/productos/c149-1",
     "ancho": 800,
@@ -12240,6 +12416,14 @@
    "Mascarilla velo"
   ],
   "fotos": [
+   {
+    "origen": "estudio",
+    "base": "/productos/c150-estudio",
+    "ancho": 800,
+    "alto": 1000,
+    "nivel": 1,
+    "estudio": true
+   },
    {
     "origen": "c150-1.webp",
     "base": "/productos/c150-1",
@@ -12328,6 +12512,14 @@
    "Mascarilla velo"
   ],
   "fotos": [
+   {
+    "origen": "estudio",
+    "base": "/productos/c153-estudio",
+    "ancho": 800,
+    "alto": 1000,
+    "nivel": 1,
+    "estudio": true
+   },
    {
     "origen": "c153-1.webp",
     "base": "/productos/c153-1",
@@ -12584,6 +12776,14 @@
   ],
   "fotos": [
    {
+    "origen": "estudio",
+    "base": "/productos/c161-estudio",
+    "ancho": 800,
+    "alto": 1000,
+    "nivel": 1,
+    "estudio": true
+   },
+   {
     "origen": "c161-1.webp",
     "base": "/productos/c161-1",
     "ancho": 800,
@@ -12757,6 +12957,14 @@
   "descripcion": "",
   "fotos": [
    {
+    "origen": "estudio",
+    "base": "/productos/b002-estudio",
+    "ancho": 800,
+    "alto": 1000,
+    "nivel": 1,
+    "estudio": true
+   },
+   {
     "origen": "b002-1.webp",
     "base": "/productos/b002-1",
     "ancho": 800,
@@ -12856,6 +13064,14 @@
   "descripcion": "",
   "fotos": [
    {
+    "origen": "estudio",
+    "base": "/productos/b006-estudio",
+    "ancho": 800,
+    "alto": 1000,
+    "nivel": 1,
+    "estudio": true
+   },
+   {
     "origen": "b006-1.webp",
     "base": "/productos/b006-1",
     "ancho": 800,
@@ -12878,6 +13094,14 @@
   "esKit": true,
   "descripcion": "",
   "fotos": [
+   {
+    "origen": "estudio",
+    "base": "/productos/b007-estudio",
+    "ancho": 800,
+    "alto": 1000,
+    "nivel": 1,
+    "estudio": true
+   },
    {
     "origen": "b007-1.webp",
     "base": "/productos/b007-1",
@@ -13985,6 +14209,14 @@
   "descripcion": "",
   "fotos": [
    {
+    "origen": "estudio",
+    "base": "/productos/a006-estudio",
+    "ancho": 800,
+    "alto": 1000,
+    "nivel": 1,
+    "estudio": true
+   },
+   {
     "origen": "a006-1.webp",
     "base": "/productos/a006-1",
     "ancho": 800,
@@ -14256,6 +14488,14 @@
   "descripcion": "",
   "fotos": [
    {
+    "origen": "estudio",
+    "base": "/productos/a017-estudio",
+    "ancho": 800,
+    "alto": 1000,
+    "nivel": 1,
+    "estudio": true
+   },
+   {
     "origen": "a017-1.webp",
     "base": "/productos/a017-1",
     "ancho": 800,
@@ -14324,6 +14564,14 @@
   "esKit": false,
   "descripcion": "",
   "fotos": [
+   {
+    "origen": "estudio",
+    "base": "/productos/a020-estudio",
+    "ancho": 800,
+    "alto": 1000,
+    "nivel": 1,
+    "estudio": true
+   },
    {
     "origen": "a020-1.webp",
     "base": "/productos/a020-1",
@@ -14544,6 +14792,14 @@
   "descripcion": "",
   "fotos": [
    {
+    "origen": "estudio",
+    "base": "/productos/a029-estudio",
+    "ancho": 800,
+    "alto": 1000,
+    "nivel": 1,
+    "estudio": true
+   },
+   {
     "origen": "a029-1.webp",
     "base": "/productos/a029-1",
     "ancho": 800,
@@ -14612,6 +14868,14 @@
   "esKit": false,
   "descripcion": "",
   "fotos": [
+   {
+    "origen": "estudio",
+    "base": "/productos/a032-estudio",
+    "ancho": 800,
+    "alto": 1000,
+    "nivel": 1,
+    "estudio": true
+   },
    {
     "origen": "a032-1.webp",
     "base": "/productos/a032-1",
@@ -16949,6 +17213,14 @@
   "descripcion": "",
   "fotos": [
    {
+    "origen": "estudio",
+    "base": "/productos/n004-estudio",
+    "ancho": 800,
+    "alto": 1000,
+    "nivel": 1,
+    "estudio": true
+   },
+   {
     "origen": "n004-1.webp",
     "base": "/productos/n004-1",
     "ancho": 800,
@@ -16975,6 +17247,14 @@
    "Crema con destellos de 140 ml"
   ],
   "fotos": [
+   {
+    "origen": "estudio",
+    "base": "/productos/n005-estudio",
+    "ancho": 800,
+    "alto": 1000,
+    "nivel": 1,
+    "estudio": true
+   },
    {
     "origen": "n005-1.webp",
     "base": "/productos/n005-1",
@@ -17204,6 +17484,14 @@
   },
   "fotos": [
    {
+    "origen": "estudio",
+    "base": "/productos/t001-estudio",
+    "ancho": 800,
+    "alto": 1000,
+    "nivel": 1,
+    "estudio": true
+   },
+   {
     "origen": "t001-1.webp",
     "base": "/productos/t001-1",
     "ancho": 800,
@@ -17231,6 +17519,14 @@
   },
   "fotos": [
    {
+    "origen": "estudio",
+    "base": "/productos/t002-estudio",
+    "ancho": 800,
+    "alto": 1000,
+    "nivel": 1,
+    "estudio": true
+   },
+   {
     "origen": "t002-1.webp",
     "base": "/productos/t002-1",
     "ancho": 800,
@@ -17257,6 +17553,14 @@
    "detalAntes": 7000
   },
   "fotos": [
+   {
+    "origen": "estudio",
+    "base": "/productos/t003-estudio",
+    "ancho": 800,
+    "alto": 1000,
+    "nivel": 1,
+    "estudio": true
+   },
    {
     "origen": "t003-1.webp",
     "base": "/productos/t003-1",

@@ -5,6 +5,7 @@ Entradas:
   data/catalogo-pdf.json  extraccion del PDF (scripts/extraer_catalogo.py)
   data/ajustes.json       correcciones a mano por referencia
   data/fotos.json         fotos tratadas (scripts/tratar_fotos.py), opcional
+  data/fotos-estudio.json fotos de estudio revisadas (scripts/fotos_estudio.py), opcional
 Salidas:
   data/productos.json     un registro por referencia
   data/categorias.json    categorias y subcategorias con conteos
@@ -241,6 +242,8 @@ def main():
     ajustes = json.loads((RAIZ / "data/ajustes.json").read_text(encoding="utf-8"))
     ruta_fotos = RAIZ / "data/fotos.json"
     fotos = json.loads(ruta_fotos.read_text(encoding="utf-8")) if ruta_fotos.exists() else {}
+    ruta_estudio = RAIZ / "data/fotos-estudio.json"
+    estudio = json.loads(ruta_estudio.read_text(encoding="utf-8")) if ruta_estudio.exists() else {}
     productos = []
     for p in crudo:
         aj = ajustes.get(p["ref"], {})
@@ -274,6 +277,10 @@ def main():
         if aj.get("promo"):
             r["promo"] = aj["promo"]
         r["fotos"] = []
+        if estudio.get(p["ref"], {}).get("estado") == "aprobada":
+            # recreación de estudio de la foto real (scripts/fotos_estudio.py); las reales van detrás
+            base = f"/productos/{p['ref'].lower()}-estudio"
+            r["fotos"].append({"origen": "estudio", "base": base, "ancho": 800, "alto": 1000, "nivel": 1, "estudio": True})
         for f in p["fotos"]:
             tratada = fotos.get(f["origen"].removesuffix(".webp"), {})
             r["fotos"].append({"origen": f["origen"], **{k: tratada[k] for k in ("base", "ancho", "alto", "nivel") if k in tratada}})
