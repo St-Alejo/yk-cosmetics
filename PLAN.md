@@ -202,14 +202,21 @@ Un commit por cambio coherente y al cierre de cada fase, con las pruebas en verd
 - `.gitignore`: `research/fuentes/` (PDF de 97 MB con datos personales), `node_modules`, `.next`, `.env*`.
 - Como el repo es público, se revisa antes del primer push que ningún archivo contenga la cuenta, la cédula ni el nombre de la titular.
 
-## 10. Decisiones que debe tomar Steven
+## 10. Decisiones
 
-1. **Precio al detal (no existe en el catálogo).** Propuesta: mayor × 1,45, redondeado hacia arriba al múltiplo de $500. Ejemplos: $3.200 → $5.000; $6.200 → $9.000; $12.900 → $19.000; $45.900 → $67.000. Alternativas: margen por tramos (más alto en lo barato) o pedirle la lista real a la dueña.
-2. **Precios por mayor:** visibles para todos con el interruptor (recomendado: ayuda al SEO «por mayor» y el PDF ya circula) o solo tras un registro simulado.
-3. **Fotos:** aprobar los tres niveles de la sección 5, en particular rehacer unas 40 con Codex imagegen.
-4. **Alcance del catálogo:** las 653 referencias (recomendado) o una selección curada de unas 150 para la propuesta.
-5. **Envío al resto del país:** dejarlo como «se cotiza por WhatsApp» (recomendado, es lo real) o mostrar una tarifa estimada inventada.
-6. **Nombres de personajes y marcas ajenas** en los productos: tal como están en el catálogo o genéricos.
-7. **Promoción de Instagram** («precio mayorista desde $30.000» algunas semanas): incluirla como banner configurable o dejar solo los mínimos de $150.000 y $120.000.
-8. **Despliegue de muestra:** con `noindex` hasta que la dueña apruebe (recomendado) o indexable desde el primer día.
+Steven aprobó el plan con las recomendaciones (15-dic-2026). Quedan así:
+
+1. **Precio al detal:** mayor × 1,45, redondeado hacia arriba al múltiplo de $500, marcado como supuesto en la propuesta.
+2. **Precios por mayor visibles para todos**, con el interruptor «Compro para mí / Compro para vender» guardado en el navegador.
+3. **Fotos en tres niveles** (sección 5). Las ~40 protagonistas se rehacen con Codex imagegen en la fase 3. Higgsfield no se usa sin preguntar.
+4. **Las 653 referencias.**
+5. **Envío al resto del país:** «se cotiza por WhatsApp».
+6. **Nombres de personajes y marcas:** tal como vienen en el catálogo (con tildes y mayúsculas corregidas; el nombre original se guarda en `nombreCatalogo`).
+7. **Promoción de Instagram ($30.000):** banner configurable, apagado por defecto; rigen los mínimos de $150.000 y $120.000.
+8. **Despliegue de muestra con `noindex`** hasta que la dueña apruebe.
 9. **Pendientes de Steven o de la dueña:** el TikTok, el horario del local, fotos autorizadas de clientas y, si existe, el logo en alta o vectorial.
+
+Supuestos añadidos al construir (se señalan en la propuesta):
+
+- Bajo el mínimo mayorista la bolsa cobra precio al detal y dice cuánto falta para el precio por mayor («tu precio actual», como Dumashe).
+- Las promociones por cantidad del catálogo (p. ej. «10 mascarillas surtidas por $17.000») se aplican por bloques completos; al detal el precio del bloque sigue la misma regla de 1,45.

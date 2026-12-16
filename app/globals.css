@@ -1,0 +1,82 @@
+@import "tailwindcss";
+
+/*
+ * Tokens de YK Cosmetics (PLAN, sección 4).
+ * Colores medidos del logo y del fondo del catálogo. Sin degradados ni sombras en reposo:
+ * el «tornasol» de la marca se logra rotando baldosas planas.
+ */
+@theme {
+  --color-fondo: #fffbfa;
+  --color-tinta: #1c1014;
+  --color-tinta-suave: #5c4a51;
+  --color-beso: #d81445;
+  --color-beso-hondo: #b00f37;
+  --color-beso-claro: #ef8faa;
+  --color-rosa: #f6d7e0;
+  --color-lila: #e7d9f6;
+  --color-menta: #e4f7e3;
+  --color-cielo: #dae8f5;
+  --color-crema: #f5eae4;
+  --color-etiqueta: #d9989a;
+
+  --radius-baldosa: 0;
+  --ease-sello: cubic-bezier(0.2, 0.9, 0.25, 1.2);
+}
+
+@theme inline {
+  --font-titular: var(--font-fraunces), "Georgia", serif;
+  --font-texto: var(--font-figtree), system-ui, sans-serif;
+}
+
+@layer base {
+  html {
+    -webkit-text-size-adjust: 100%;
+    text-size-adjust: 100%;
+  }
+
+  body {
+    background: var(--color-fondo);
+    color: var(--color-tinta);
+    font-family: var(--font-texto);
+    font-size: 1.0625rem;
+    line-height: 1.55;
+  }
+
+  h1,
+  h2,
+  h3 {
+    font-family: var(--font-titular);
+    font-variation-settings: "SOFT" 100;
+    letter-spacing: -0.02em;
+    line-height: 1;
+    text-wrap: balance;
+  }
+
+  :focus-visible {
+    outline: 3px solid var(--color-beso);
+    outline-offset: 3px;
+  }
+
+  ::selection {
+    background: var(--color-rosa);
+    color: var(--color-tinta);
+  }
+}
+
+@layer utilities {
+  /* Precios y referencias alineados en columna. */
+  .cifras {
+    font-variant-numeric: tabular-nums lining-nums;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

@@ -1,7 +1,23 @@
-research/fuentes/
-# fotos extraidas del PDF: se regeneran con scripts/extraer_catalogo.py; se versionan ya tratadas en la fase 1
-public/productos/
-node_modules/
-.next/
+# dependencias y build
+/node_modules
+/.next/
+/out/
+/build
+/coverage
+*.tsbuildinfo
+next-env.d.ts
+.vercel
+.DS_Store
+*.pem
+npm-debug.log*
+
+# secretos
 .env*
+
+# fuentes del cliente: el PDF trae datos personales (cuenta, cédula)
+research/fuentes/
+# fotos crudas sacadas del PDF (se regeneran con scripts/extraer_catalogo.py)
+research/fotos-pdf/
+research/revision/
+# herramientas de diseño
 .taste-skill/
