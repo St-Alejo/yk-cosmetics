@@ -4,6 +4,7 @@ import { AvisoPromo } from "@/components/AvisoPromo";
 import { Cabecera } from "@/components/Cabecera";
 import { Entradas } from "@/components/Entradas";
 import { Pie } from "@/components/Pie";
+import { PreciosEnVista } from "@/components/PreciosEnVista";
 import { ScrollSuave } from "@/components/ScrollSuave";
 import { SCRIPT_MODO } from "@/lib/modo-script";
 import { INDEXAR, SITIO } from "@/lib/sitio";
@@ -69,6 +70,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         <Pie />
         <Entradas />
         <ScrollSuave />
+        <PreciosEnVista />
       </body>
     </html>
   );

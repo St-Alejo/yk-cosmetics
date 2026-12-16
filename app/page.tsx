@@ -22,6 +22,7 @@ import {
 import { productos, rangoDetal } from "@/lib/catalogo";
 import { esquemaTienda } from "@/lib/esquema";
 import { MINIMO_PRIMERA_COMPRA, formatoCOP } from "@/lib/precios";
+import { Pagina } from "@/components/Pagina";
 
 export const metadata: Metadata = {
   title: { absolute: "YK Cosmetics · Maquillaje en Pasto, al detal y por mayor" },
@@ -42,7 +43,7 @@ export default function Inicio() {
     pieza: z.t.nombre,
   }));
   return (
-    <>
+    <Pagina>
       <DatosEstructurados datos={esquemaTienda(rangoDetal())} />
       <ArcoPortada items={tarjetas(REFS_ARCO)} inicial={Math.floor(REFS_ARCO.length / 2)} />
       <ZonasPortada zonas={vistas} />
@@ -52,6 +53,6 @@ export default function Inicio() {
       <OfertasPortada ofertas={ofertas()} />
       <MarcasPortada marcas={marcasPrincipales(5)} />
       <VisitanosPortada fotos={tarjetas(REFS_TIRA)} />
-    </>
+    </Pagina>
   );
 }

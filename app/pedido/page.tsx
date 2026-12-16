@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Bolsa } from "@/components/bolsa/Bolsa";
 import { Migas } from "@/components/Migas";
 import { enlaceWhatsApp } from "@/lib/contacto";
+import { Pagina } from "@/components/Pagina";
 
 export const metadata: Metadata = {
   title: "Tu bolsa",
@@ -14,24 +15,26 @@ export const metadata: Metadata = {
 
 export default function PaginaPedido() {
   return (
-    <div className="marco pt-8 sm:pt-12">
-      <Migas
-        pasos={[
-          { nombre: "Inicio", href: "/" },
-          { nombre: "Tu bolsa", href: "/pedido" },
-        ]}
-      />
-      <h1 className="mt-6 text-[clamp(2.25rem,6vw,4.5rem)] font-semibold">Tu bolsa</h1>
-      <Bolsa />
-      <noscript>
-        <p className="mt-8 max-w-prose text-lg">
-          La bolsa necesita JavaScript para guardar tu pedido en este navegador. También puedes{" "}
-          <a href={enlaceWhatsApp("Hola YK, quiero hacer este pedido:")} className="font-semibold underline">
-            escribirnos tu lista por WhatsApp
-          </a>
-          .
-        </p>
-      </noscript>
-    </div>
+    <Pagina>
+      <div className="marco pt-8 sm:pt-12">
+        <Migas
+          pasos={[
+            { nombre: "Inicio", href: "/" },
+            { nombre: "Tu bolsa", href: "/pedido" },
+          ]}
+        />
+        <h1 className="mt-6 text-[clamp(2.25rem,6vw,4.5rem)] font-semibold">Tu bolsa</h1>
+        <Bolsa />
+        <noscript>
+          <p className="mt-8 max-w-prose text-lg">
+            La bolsa necesita JavaScript para guardar tu pedido en este navegador. También puedes{" "}
+            <a href={enlaceWhatsApp("Hola YK, quiero hacer este pedido:")} className="font-semibold underline">
+              escribirnos tu lista por WhatsApp
+            </a>
+            .
+          </p>
+        </noscript>
+      </div>
+    </Pagina>
   );
 }

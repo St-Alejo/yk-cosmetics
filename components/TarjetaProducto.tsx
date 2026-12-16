@@ -1,5 +1,7 @@
 import Link from "next/link";
-import { baldosa, rutaProducto, type Tarjeta } from "@/lib/tarjeta";
+import { ViewTransition } from "react";
+import { baldosa, nombreFoto, rutaProducto, type Tarjeta } from "@/lib/tarjeta";
+import { EnlaceBaldosa } from "./EnlaceBaldosa";
 import { FotoProducto } from "./FotoProducto";
 import { PrecioTarjeta } from "./Precio";
 
@@ -10,6 +12,12 @@ interface Props {
   prioridad?: boolean;
   sizes?: string;
   titulo?: "h2" | "h3";
+  /**
+   * La foto se transforma en la de la ficha al abrirla (desde la rejilla, las filas de la
+   * portada, ofertas y kits). En las filas de la propia ficha no, para que la foto de la
+   * ficha que se deja no vuele hacia una baldosa de abajo.
+   */
+  morph?: boolean;
 }
 
 const SIZES = "(min-width: 1536px) 20vw, (min-width: 768px) 30vw, 50vw";
@@ -19,29 +27,51 @@ const SIZES_GRANDE = "(min-width: 1536px) 40vw, (min-width: 768px) 60vw, 100vw";
  * Un «espécimen»: el producto solo sobre su baldosa, y debajo, fuera del color,
  * nombre, precio y referencia (dirección de arte, PLAN §4).
  */
-export function TarjetaProducto({ t, grande = false, prioridad = false, sizes, titulo: Titulo = "h2" }: Props) {
-  return (
-    <Link href={rutaProducto(t.slug)} className="group relative flex h-full flex-col outline-offset-4">
-      <div
-        className={`relative overflow-hidden ${baldosa(t.ref)} ${grande ? "aspect-square md:aspect-auto md:min-h-0 md:flex-1" : "aspect-[4/5]"}`}
+export function TarjetaProducto({
+  t,
+  grande = false,
+  prioridad = false,
+  sizes,
+  titulo: Titulo = "h2",
+  morph = true,
+}: Props) {
+  const foto = (
+    <div
+      className={`relative overflow-hidden ${baldosa(t.ref)} ${grande ? "aspect-square md:aspect-auto md:min-h-0 md:flex-1" : "aspect-[4/5]"}`}
+    >
+      <FotoProducto
+        foto={t.foto}
+        alt=""
+        sizes={sizes ?? (grande ? SIZES_GRANDE : SIZES)}
+        prioridad={prioridad}
+        className="transition-transform duration-500 ease-[cubic-bezier(0.16,1,0.3,1)] group-hover:scale-[1.04] motion-reduce:transition-none"
+      />
+    </div>
+  );
+  const clase = "group relative flex h-full flex-col outline-offset-4";
+  const texto = (
+    <div className="pt-3">
+      <Titulo
+        className={`font-texto font-medium tracking-normal text-pretty group-hover:underline ${grande ? "text-xl leading-tight" : "line-clamp-2 text-base leading-snug"}`}
       >
-        <FotoProducto
-          foto={t.foto}
-          alt=""
-          sizes={sizes ?? (grande ? SIZES_GRANDE : SIZES)}
-          prioridad={prioridad}
-          className="transition-transform duration-500 ease-[cubic-bezier(0.16,1,0.3,1)] group-hover:scale-[1.04] motion-reduce:transition-none"
-        />
-      </div>
-      <div className="pt-3">
-        <Titulo
-          className={`font-texto font-medium tracking-normal text-pretty group-hover:underline ${grande ? "text-xl leading-tight" : "line-clamp-2 text-base leading-snug"}`}
-        >
-          {t.nombre}
-        </Titulo>
-        <PrecioTarjeta t={t} />
-      </div>
-    </Link>
+        {t.nombre}
+      </Titulo>
+      <PrecioTarjeta t={t} />
+    </div>
+  );
+  if (!morph) {
+    return (
+      <Link href={rutaProducto(t.slug)} className={clase}>
+        {foto}
+        {texto}
+      </Link>
+    );
+  }
+  // La foto de la baldosa tocada se transforma en la primera foto de la ficha (Galeria).
+  return (
+    <EnlaceBaldosa href={rutaProducto(t.slug)} nombre={nombreFoto(t.ref)} foto={foto} className={clase}>
+      {texto}
+    </EnlaceBaldosa>
   );
 }
 
@@ -57,9 +87,19 @@ export function Rejilla({ items, titulo = "h2" }: { items: Tarjeta[]; titulo?: "
       {items.map((t, i) => {
         const grande = conGrandes && i % 9 === 0;
         return (
-          <li key={t.ref} className={grande ? "col-span-2 md:row-span-2" : undefined}>
-            <TarjetaProducto t={t} grande={grande} prioridad={i < 3} titulo={titulo} />
-          </li>
+          // Al filtrar (transición «filtro», components/Catalogo.tsx) las baldosas que quedan
+          // se reacomodan, las nuevas aparecen y las que sobran se desvanecen.
+          <ViewTransition
+            key={t.ref}
+            update={{ filtro: "reacomoda", default: "none" }}
+            enter={{ filtro: "entra", default: "none" }}
+            exit={{ filtro: "sale", default: "none" }}
+            default="none"
+          >
+            <li className={grande ? "col-span-2 md:row-span-2" : undefined}>
+              <TarjetaProducto t={t} grande={grande} prioridad={i < 3} titulo={titulo} />
+            </li>
+          </ViewTransition>
         );
       })}
     </ul>

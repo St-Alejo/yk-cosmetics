@@ -3,6 +3,7 @@ import { notFound } from "next/navigation";
 import { categoriaPorSlug, categorias, productosDe } from "@/lib/catalogo";
 import { aTarjeta } from "@/lib/tarjeta";
 import { VistaSeccion } from "@/components/VistaSeccion";
+import { Pagina } from "@/components/Pagina";
 
 export function generateStaticParams() {
   return categorias.flatMap((c) =>
@@ -30,5 +31,9 @@ export async function generateMetadata({ params }: PageProps<"/[categoria]/[subc
 export default async function PaginaSubcategoria({ params }: PageProps<"/[categoria]/[subcategoria]">) {
   const r = await buscarSeccion(params);
   if (!r) notFound();
-  return <VistaSeccion categoria={r.c} subcategoria={r.s} items={productosDe(r.c.slug, r.s.slug).map(aTarjeta)} />;
+  return (
+    <Pagina>
+      <VistaSeccion categoria={r.c} subcategoria={r.s} items={productosDe(r.c.slug, r.s.slug).map(aTarjeta)} />
+    </Pagina>
+  );
 }

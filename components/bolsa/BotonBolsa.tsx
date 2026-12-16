@@ -9,7 +9,7 @@ export function BotonBolsa() {
   const bolsa = useBolsa();
   const n = bolsa ? unidades(bolsa) : 0;
   return (
-    <Link href="/pedido" className="flex min-h-11 items-center gap-2 px-1 font-semibold hover:text-beso">
+    <Link href="/pedido" data-bolsa className="flex min-h-11 items-center gap-2 px-1 font-semibold hover:text-beso">
       <Bolsa width={26} height={26} />
       {/* El nombre que se lee es el texto visible: «Bolsa 3 unidades». En el celular la palabra se oculta a la vista. */}
       <span className="sr-only sm:not-sr-only">Bolsa</span>

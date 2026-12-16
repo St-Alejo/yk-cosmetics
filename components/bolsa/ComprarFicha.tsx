@@ -1,11 +1,13 @@
 "use client";
 
 import Link from "next/link";
-import { useState } from "react";
+import { useState, type MouseEvent } from "react";
 import { agregarABolsa, unidades, useBolsa } from "@/lib/bolsa";
 import { enlaceWhatsApp } from "@/lib/contacto";
 import { useModo } from "@/lib/modo";
+import { volarABolsa } from "@/lib/vuelo";
 import { Cantidad } from "./Cantidad";
+import { Rueda } from "@/components/Rueda";
 
 interface Props {
   codigo: string;
@@ -33,7 +35,8 @@ export function ComprarFicha({ codigo, nombre, variantes = [] }: Props) {
     "¿Está disponible?",
   ].filter(Boolean);
 
-  function agregar() {
+  function agregar(e: MouseEvent<HTMLButtonElement>) {
+    volarABolsa(document.querySelector<HTMLElement>("[data-galeria] [data-actual]"), e.currentTarget);
     agregarABolsa([{ ref: codigo, cantidad, ...(tono ? { variante: tono } : {}) }]);
     setAgregadas(cantidad);
     setSellos((n) => n + 1);
@@ -85,7 +88,7 @@ export function ComprarFicha({ codigo, nombre, variantes = [] }: Props) {
           className="relative flex min-h-14 flex-1 items-center justify-center gap-3 bg-beso px-6 text-lg font-semibold text-white transition-colors hover:bg-beso-hondo"
         >
           {agregadas > 0 && <span key={sellos} aria-hidden className="sello forma-beso h-6 w-8 shrink-0 bg-white" />}
-          {agregadas > 0 ? "Agregar otra vez" : "Agregar a la bolsa"}
+          <Rueda>{agregadas > 0 ? "Agregar otra vez" : "Agregar a la bolsa"}</Rueda>
         </button>
       </div>
 

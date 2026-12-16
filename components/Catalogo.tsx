@@ -1,6 +1,6 @@
 "use client";
 
-import { useMemo, useRef, useState, type ReactNode } from "react";
+import { addTransitionType, startTransition, useMemo, useRef, useState, type ReactNode } from "react";
 import { usePathname, useRouter, useSearchParams } from "next/navigation";
 import {
   ORDENES,
@@ -34,14 +34,30 @@ export function Catalogo({ items }: { items: Tarjeta[] }) {
   // Lo que se acaba de marcar se ve al instante; la URL llega un momento después y, al
   // llegar, manda ella (el estado local queda atado a la URL de la que partió).
   const [marcado, setMarcado] = useState<{ base: Filtros; f: Filtros } | null>(null);
+  // La rejilla sigue a lo marcado en una transición aparte («filtro»): el panel responde en
+  // el acto y las baldosas se reacomodan con una view transition (TarjetaProducto.tsx).
+  const [enRejilla, setEnRejilla] = useState<{ base: Filtros; f: Filtros } | null>(null);
   const filtros = marcado?.base === desdeUrl ? marcado.f : desdeUrl;
-  const visibles = useMemo(() => aplicarFiltros(items, filtros, modo), [items, filtros, modo]);
+  const filtrosRejilla = enRejilla?.base === desdeUrl ? enRejilla.f : desdeUrl;
+  const visibles = useMemo(() => aplicarFiltros(items, filtrosRejilla, modo), [items, filtrosRejilla, modo]);
   const opciones = useMemo(() => opcionesFiltro(items, filtros, modo), [items, filtros, modo]);
 
   // replace (no push): el botón «atrás» desde una ficha vuelve a la lista filtrada,
   // no a cada paso del filtro. scroll:false deja la página donde está.
   const cambiar = (f: Filtros) => {
-    setMarcado({ base: desdeUrl, f });
+    const nuevo = { base: desdeUrl, f };
+    setMarcado(nuevo);
+    // En escritorio la rejilla está a la vista mientras se filtra. Con el panel en diálogo
+    // (celular) queda detrás, y con «reducir movimiento» no se anima: cambio directo.
+    const conVista = !document.querySelector("dialog[open]") && !matchMedia("(prefers-reduced-motion: reduce)").matches;
+    if (conVista) {
+      startTransition(() => {
+        addTransitionType("filtro");
+        setEnRejilla(nuevo);
+      });
+    } else {
+      setEnRejilla(nuevo);
+    }
     const qs = escribirFiltros(f);
     router.replace(qs ? `${ruta}?${qs}` : ruta, { scroll: false });
   };

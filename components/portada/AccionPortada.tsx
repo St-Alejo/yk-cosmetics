@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { Rueda } from "@/components/Rueda";
 
 const BOTON =
   "inline-flex min-h-13 items-center justify-center bg-tinta px-7 text-[1.0625rem] font-semibold text-fondo transition-[background-color,transform] duration-200 hover:bg-beso-hondo active:scale-[0.98]";
@@ -13,10 +14,10 @@ export function AccionPortada({ ancho = false }: { ancho?: boolean }) {
   return (
     <>
       <Link href="#zonas" className={`solo-detal ${BOTON} ${w}`}>
-        Ver el catálogo
+        <Rueda>Ver el catálogo</Rueda>
       </Link>
       <Link href="/mayoristas/pedido-rapido" className={`solo-mayor ${BOTON} ${w}`}>
-        Armar mi pedido mayorista
+        <Rueda>Armar mi pedido mayorista</Rueda>
       </Link>
     </>
   );

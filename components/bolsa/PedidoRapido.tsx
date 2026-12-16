@@ -11,6 +11,7 @@ import { formatoCOP } from "@/lib/precios";
 import { PROMO_INSTAGRAM } from "@/lib/promo";
 import { rutaProducto } from "@/lib/tarjeta";
 import { BarraMinimo } from "./BarraMinimo";
+import { Rueda } from "@/components/Rueda";
 
 /** Una lista como las que llegan por WhatsApp, con diez referencias del catálogo. */
 export const EJEMPLO = [
@@ -177,8 +178,10 @@ export function PedidoRapido() {
                   onClick={pasarABolsa}
                   className="mt-5 flex min-h-14 w-full items-center justify-center bg-beso px-6 text-lg font-semibold text-white transition-colors hover:bg-beso-hondo active:translate-y-px"
                 >
-                  Agregar {resumen.lineas.length} {resumen.lineas.length === 1 ? "referencia" : "referencias"} a la
-                  bolsa
+                  <Rueda>
+                    Agregar {resumen.lineas.length} {resumen.lineas.length === 1 ? "referencia" : "referencias"} a la
+                    bolsa
+                  </Rueda>
                 </button>
                 {yaEnBolsa > 0 && (
                   <p className="mt-3 text-base">

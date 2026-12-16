@@ -30,8 +30,25 @@ function suscribir(avisar: () => void): () => void {
   };
 }
 
+let finRueda: ReturnType<typeof setTimeout> | undefined;
+
+/**
+ * Los precios que aparecen ruedan de una cifra a la otra (globals.css, «rueda»): html[data-rueda]
+ * dura lo que la animación. No hace falta reiniciarla: lo que aparece venía de display:none y
+ * su animación arranca de nuevo sola. Sin lecturas de layout aquí, para no frenar el clic.
+ */
+function rodarPrecios(html: HTMLElement): void {
+  if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+  html.dataset.rueda = "";
+  clearTimeout(finRueda);
+  finRueda = setTimeout(() => delete html.dataset.rueda, 520);
+}
+
 export function cambiarModo(modo: Modo): void {
-  document.documentElement.dataset.modo = modo;
+  const html = document.documentElement;
+  const antes: Modo = html.dataset.modo === "mayor" ? "mayor" : "detal";
+  if (antes !== modo) rodarPrecios(html);
+  html.dataset.modo = modo;
   try {
     localStorage.setItem(CLAVE_MODO, modo);
   } catch {

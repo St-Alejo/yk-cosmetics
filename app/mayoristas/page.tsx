@@ -12,6 +12,8 @@ import { MARGEN_DETAL_POR_CIEN, MINIMO_PRIMERA_COMPRA, MINIMO_RECOMPRA, formatoC
 import { PASOS_MAYOR, PREGUNTAS_MAYOR } from "@/lib/servicio";
 import { rutaProducto } from "@/lib/tarjeta";
 import { TitularLineas } from "@/components/TitularLineas";
+import { Pagina } from "@/components/Pagina";
+import { Rueda } from "@/components/Rueda";
 
 export const metadata: Metadata = {
   title: "Maquillaje al por mayor en Pasto",
@@ -31,7 +33,7 @@ export default function PaginaMayoristas() {
   const ejemplo = tarjetas(REFS_GANANCIA);
 
   return (
-    <>
+    <Pagina>
       <DatosEstructurados datos={esquemaPreguntas(PREGUNTAS_MAYOR)} />
       <div className="marco pt-8 sm:pt-12">
         <Migas
@@ -51,10 +53,10 @@ export default function PaginaMayoristas() {
             </p>
             <div className="mt-8 flex flex-wrap gap-3">
               <Link href="/mayoristas/pedido-rapido" className={`${BOTON} bg-beso text-white hover:bg-beso-hondo`}>
-                Hacer mi pedido rápido
+                <Rueda>Hacer mi pedido rápido</Rueda>
               </Link>
               <Link href="/kits#para-vender" className={`${BOTON} bg-fondo-hondo hover:bg-rosa`}>
-                Ver surtidos para vender
+                <Rueda>Ver surtidos para vender</Rueda>
               </Link>
             </div>
           </div>
@@ -209,6 +211,6 @@ export default function PaginaMayoristas() {
           </div>
         </div>
       </section>
-    </>
+    </Pagina>
   );
 }

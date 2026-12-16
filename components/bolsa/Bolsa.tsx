@@ -23,6 +23,7 @@ import { baldosa, rutaProducto } from "@/lib/tarjeta";
 import { FotoProducto } from "../FotoProducto";
 import { BarraMinimo } from "./BarraMinimo";
 import { Cantidad } from "./Cantidad";
+import { Rueda } from "@/components/Rueda";
 
 /**
  * La bolsa (/pedido): la cosa viva del sitio. Lee lo guardado en el navegador, toma nombres
@@ -174,7 +175,10 @@ function BolsaLlena({ bolsa, indice }: { bolsa: EstadoBolsa; indice: Indice }) {
             </dd>
             <dt className="pt-2 text-xl font-semibold">Total</dt>
             <dd className="pt-2 text-right text-xl font-semibold">
-              {total === null ? `${formatoCOP(r.total)} + envío` : formatoCOP(total)}
+              {/* La cifra nueva sube cada vez que el total cambia (globals.css, .cifra-nueva). */}
+              <span key={total ?? r.total} className="cifra-nueva">
+                {total === null ? `${formatoCOP(r.total)} + envío` : formatoCOP(total)}
+              </span>
             </dd>
           </dl>
 
@@ -182,7 +186,7 @@ function BolsaLlena({ bolsa, indice }: { bolsa: EstadoBolsa; indice: Indice }) {
             href={enlaceWhatsApp(mensaje)}
             className="mt-6 flex min-h-14 items-center justify-center bg-beso px-6 text-center text-lg font-semibold text-white transition-colors hover:bg-beso-hondo active:translate-y-px"
           >
-            Enviar el pedido por WhatsApp
+            <Rueda>Enviar el pedido por WhatsApp</Rueda>
           </a>
           <p className="mt-3 text-base">
             YK te confirma existencias y te manda la foto del pedido antes de pagar. Pagas por transferencia
@@ -200,6 +204,20 @@ function BolsaLlena({ bolsa, indice }: { bolsa: EstadoBolsa; indice: Indice }) {
       </section>
     </div>
   );
+}
+
+/** La fila se desliza y se desvanece antes de salir de la lista (sin movimiento: sale de una). */
+function salirYQuitar(fila: HTMLElement | null, quitar: () => void) {
+  if (!fila || matchMedia("(prefers-reduced-motion: reduce)").matches) return quitar();
+  fila.style.pointerEvents = "none";
+  fila
+    .animate([{ opacity: 1 }, { opacity: 0, transform: "translateX(-1.5rem)" }], {
+      duration: 200,
+      easing: "cubic-bezier(0.22, 1, 0.36, 1)",
+      fill: "forwards",
+    })
+    .finished.catch(() => {})
+    .finally(quitar);
 }
 
 function LineaBolsa({
@@ -256,7 +274,7 @@ function LineaBolsa({
         <p className="cifras text-lg font-semibold">{formatoCOP(subtotal)}</p>
         <button
           type="button"
-          onClick={() => fijarCantidad(l.ref, l.variante, 0)}
+          onClick={(e) => salirYQuitar(e.currentTarget.closest("li"), () => fijarCantidad(l.ref, l.variante, 0))}
           className="min-h-11 text-[0.9375rem] underline underline-offset-4 hover:text-beso sm:min-h-0"
         >
           Quitar<span className="sr-only"> {l.nombre}</span>

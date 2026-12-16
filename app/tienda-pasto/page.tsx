@@ -17,6 +17,8 @@ import { esquemaTienda } from "@/lib/esquema";
 import { zonas } from "@/lib/portada";
 import { baldosa } from "@/lib/tarjeta";
 import { TitularLineas } from "@/components/TitularLineas";
+import { Pagina } from "@/components/Pagina";
+import { Rueda } from "@/components/Rueda";
 
 export const metadata: Metadata = {
   title: "Tienda de maquillaje en Pasto, Barrio Obrero",
@@ -51,7 +53,7 @@ const LUGARES = [
 export default function PaginaTienda() {
   const lineas = zonas();
   return (
-    <>
+    <Pagina>
       <DatosEstructurados datos={esquemaTienda(rangoDetal())} />
       <div className="marco pt-8 sm:pt-12">
         <Migas
@@ -76,7 +78,7 @@ export default function PaginaTienda() {
               )}
               className="mt-8 inline-flex min-h-14 items-center bg-beso px-7 text-lg font-semibold text-white transition-colors hover:bg-beso-hondo"
             >
-              Pedir cita por WhatsApp
+              <Rueda>Pedir cita por WhatsApp</Rueda>
             </a>
             <ul className="mt-10 grid gap-2 sm:grid-cols-2 lg:grid-cols-1">
               {LUGARES.map((l) => (
@@ -205,6 +207,6 @@ export default function PaginaTienda() {
           ))}
         </ul>
       </section>
-    </>
+    </Pagina>
   );
 }

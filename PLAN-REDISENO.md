@@ -178,6 +178,7 @@ apruebe.
 | Fase | Estado | Medido |
 |---|---|---|
 | R1 · Cimientos | Hecha (16-dic) | JS de primera carga sin cambio (celular `/`: 129 KB br, antes 128); llegan en reposo SplitText 3 KB y Lenis 6 KB (este solo en escritorio). Lighthouse local móvil 99–100 y escritorio 100 en `/`, `/mayoristas`, `/labios` y ficha; CLS 0. Playwright 152 + 4 omitidas (las de escritorio en tableta y celular); inspector 0 FAIL en 7 páginas. |
+| R2 · Transiciones y microinteracciones | Hecha (16-dic) | JS de primera carga 126–130 KB br por ruta (R1: 129 en `/`); las transiciones son de React y del navegador, 0 KB de librerías nuevas. Lighthouse local móvil 99–100 y escritorio 100 en las mismas cuatro páginas; CLS 0. Respuesta al clic (Event Timing, CPU 4× más lenta): cambio de modo 56–128 ms, filtro 56–96 ms, abrir ficha 16–64 ms, agregar 40–64 ms; todo < 200 ms. Playwright 165 + 6 omitidas, 13 de ellas nuevas en `e2e/transiciones.spec.ts`; inspector 0 FAIL en 7 páginas, y `/labios` y `/pedido` 0 FAIL como pantallas (`--app`). |
 
 Notas de R1:
 
@@ -187,3 +188,28 @@ Notas de R1:
   leía como texto tapado por el párrafo de abajo.
 - Los titulares van por frases en cajas en línea; cada frase tiene que caber en una línea a 390 px
   (por eso «Maquillaje al por / mayor en Pasto», el mismo corte que daba `text-wrap: balance`).
+
+Notas de R2:
+
+- Next 16.5 no pasa a React los `transitionTypes` de `<Link>` (su navegación termina fuera del
+  `startTransition`), así que el morph no puede depender de un tipo. Solo lleva nombre la baldosa que
+  se tocó (`EnlaceBaldosa`); si todas lo llevaran, una subcategoría emparejaría con la categoría de
+  la que viene cada baldosa repetida. Las fichas relacionadas de la ficha no hacen morph.
+- El fundido entre páginas va en cada `page.tsx` (`<Pagina>`), no en el layout: React anima los
+  límites que entran y salen, y el layout no sale nunca. Al saltar desde el pie, la página vieja no
+  está a la vista y React cancela su salida; se ve el fundido de la raíz, que basta.
+- Filtros: en lugar de GSAP Flip, `<ViewTransition>` por baldosa con el tipo «filtro» (0 KB). La
+  casilla cambia en el acto y la rejilla sigue en una transición aparte; con las dos en la misma
+  transición la casilla tardaba en marcarse.
+- Precios que ruedan: solo los que están en pantalla (`PreciosEnVista`, un IntersectionObserver en
+  reposo). Animar los 300 de una categoría duplicaba lo que tarda el clic en pintarse (272 ms).
+- Bolsa: las filas que se quitan salen con una animación corta antes de quitarse; el total rueda.
+  No hizo falta Flip.
+- Preguntas frecuentes: en `/mayoristas` son una lista abierta (`<dl>`), no hay acordeón. La altura
+  animada quedó para todo `<details>` (hoy, el detalle del pedido en la bolsa).
+- Pendiente del cuadro de la sección 4: el subrayado que se dibuja en los enlaces, la segunda foto
+  al pasar el puntero en las baldosas y el fundido entre fotos de la galería. Se miden en R6 contra
+  su peso; la galería ya se arrastra en táctil.
+- La ficha sigue con el FAIL `focal-point` del inspector (ninguna foto ocupa un tercio de la
+  primera pantalla), igual que en la URL pública antes de R2. Ensanchar la galería no lo resuelve;
+  queda para R6.

@@ -4,6 +4,7 @@ import { categoriaPorSlug, categorias, productosDe } from "@/lib/catalogo";
 import { aTarjeta } from "@/lib/tarjeta";
 import { INTRO_CATEGORIA } from "@/lib/textos";
 import { VistaSeccion } from "@/components/VistaSeccion";
+import { Pagina } from "@/components/Pagina";
 
 export function generateStaticParams() {
   return categorias.map((c) => ({ categoria: c.slug }));
@@ -24,5 +25,9 @@ export default async function PaginaCategoria({ params }: PageProps<"/[categoria
   const { categoria } = await params;
   const c = categoriaPorSlug(categoria);
   if (!c) notFound();
-  return <VistaSeccion categoria={c} subcategoria={null} items={productosDe(c.slug).map(aTarjeta)} />;
+  return (
+    <Pagina>
+      <VistaSeccion categoria={c} subcategoria={null} items={productosDe(c.slug).map(aTarjeta)} />
+    </Pagina>
+  );
 }

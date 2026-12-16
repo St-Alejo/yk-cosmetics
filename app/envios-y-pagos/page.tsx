@@ -8,6 +8,8 @@ import { tarjetas } from "@/lib/portada";
 import { DOMICILIO_PASTO, formatoCOP } from "@/lib/precios";
 import { AVISO_DATOS_DE_PAGO, MEDIOS_DE_PAGO } from "@/lib/servicio";
 import { TitularLineas } from "@/components/TitularLineas";
+import { Pagina } from "@/components/Pagina";
+import { Rueda } from "@/components/Rueda";
 
 export const metadata: Metadata = {
   title: "Envíos y pagos",
@@ -35,97 +37,99 @@ const RECORRIDO = [
 export default function PaginaEnviosYPagos() {
   const fotos = tarjetas(["A017", "B006", "C150", "N004"]);
   return (
-    <div className="marco pt-8 sm:pt-12">
-      <Migas
-        pasos={[
-          { nombre: "Inicio", href: "/" },
-          { nombre: "Envíos y pagos", href: "/envios-y-pagos" },
-        ]}
-      />
-      <div className="mt-6 grid gap-x-12 gap-y-8 lg:grid-cols-12">
-        <div className="lg:col-span-7">
-          <h1 className="titular-lineas text-[clamp(2.5rem,6.4vw,5.5rem)] leading-[0.98] font-semibold">
-            <TitularLineas partes={["Envíos", "y pagos"]} />
-          </h1>
-          <p className="mt-8 max-w-[48ch] text-xl leading-relaxed">
-            Pides por WhatsApp, te confirmamos con la foto de tu pedido y pagas antes del despacho, o al recibir si estás
-            en Pasto.
-          </p>
-          <div className="mt-8 flex flex-wrap gap-3">
-            <a
-              href={enlaceWhatsApp("Hola YK, quiero cotizar un envío a mi ciudad.")}
-              className="inline-flex min-h-14 items-center bg-beso px-7 text-lg font-semibold text-white transition-colors hover:bg-beso-hondo"
-            >
-              Cotizar un envío por WhatsApp
-            </a>
-            <Link
-              href="/pedido"
-              className="inline-flex min-h-14 items-center bg-fondo-hondo px-7 text-lg font-semibold transition-colors hover:bg-rosa"
-            >
-              Ver mi bolsa
-            </Link>
-          </div>
-        </div>
-        <ul className="grid grid-cols-4 gap-2 self-end lg:col-span-5">
-          {fotos.map((t, i) => (
-            <li key={t.ref}>
-              <Especimen t={t} sizes="(min-width: 1024px) 10vw, 25vw" prioridad={i < 2} className="aspect-[4/5]" />
-            </li>
-          ))}
-        </ul>
-      </div>
-
-      <section data-entra aria-labelledby="entregas" className="mt-24 sm:mt-32">
-        <h2 data-lineas id="entregas" className="text-[clamp(1.875rem,4vw,3.25rem)] font-semibold">
-          Cuatro formas de recibirlo
-        </h2>
-        <ul data-entra="baldosas" className="mt-10 grid gap-2 sm:grid-cols-2 lg:grid-cols-4">
-          {ENTREGAS.map((e, i) => (
-            <li key={e.id} className={`flex min-h-64 flex-col p-6 ${FONDOS[i]}`}>
-              <p className="cifras font-titular text-[clamp(2.25rem,3.4vw,3rem)] leading-none font-semibold">
-                {e.costo === null ? "Se cotiza" : e.costo === 0 ? "Sin costo" : formatoCOP(e.costo)}
-              </p>
-              <h3 className="mt-6 font-texto text-xl font-semibold tracking-normal">{e.nombre}</h3>
-              <p className="mt-2 text-lg">{e.detalle}</p>
-            </li>
-          ))}
-        </ul>
-        <p className="mt-6 max-w-[64ch] text-lg">
-          Fuera de Pasto despachamos con Envía o Interrapidísimo. El valor depende de la ciudad y del peso del paquete; te
-          lo decimos antes de que pagues.
-        </p>
-      </section>
-
-      <section data-entra aria-labelledby="pagos" className="mt-28 grid gap-x-12 gap-y-8 sm:mt-40 lg:grid-cols-12">
-        <div data-entra className="lg:col-span-5">
-          <h2 data-lineas id="pagos" className="text-[clamp(1.875rem,4vw,3.25rem)] font-semibold">
-            Cómo pagas
-          </h2>
-          <p className="mt-5 max-w-[44ch] text-lg">{AVISO_DATOS_DE_PAGO}</p>
-        </div>
-        <dl data-entra="filas" className="grid gap-10 lg:col-span-7">
-          {MEDIOS_DE_PAGO.map((m) => (
-            <div key={m.nombre}>
-              <dt className="font-titular text-[clamp(1.75rem,3vw,2.5rem)] leading-tight font-semibold">{m.nombre}</dt>
-              <dd className="mt-2 max-w-[48ch] text-lg">{m.texto}</dd>
+    <Pagina>
+      <div className="marco pt-8 sm:pt-12">
+        <Migas
+          pasos={[
+            { nombre: "Inicio", href: "/" },
+            { nombre: "Envíos y pagos", href: "/envios-y-pagos" },
+          ]}
+        />
+        <div className="mt-6 grid gap-x-12 gap-y-8 lg:grid-cols-12">
+          <div className="lg:col-span-7">
+            <h1 className="titular-lineas text-[clamp(2.5rem,6.4vw,5.5rem)] leading-[0.98] font-semibold">
+              <TitularLineas partes={["Envíos", "y pagos"]} />
+            </h1>
+            <p className="mt-8 max-w-[48ch] text-xl leading-relaxed">
+              Pides por WhatsApp, te confirmamos con la foto de tu pedido y pagas antes del despacho, o al recibir si estás
+              en Pasto.
+            </p>
+            <div className="mt-8 flex flex-wrap gap-3">
+              <a
+                href={enlaceWhatsApp("Hola YK, quiero cotizar un envío a mi ciudad.")}
+                className="inline-flex min-h-14 items-center bg-beso px-7 text-lg font-semibold text-white transition-colors hover:bg-beso-hondo"
+              >
+                <Rueda>Cotizar un envío por WhatsApp</Rueda>
+              </a>
+              <Link
+                href="/pedido"
+                className="inline-flex min-h-14 items-center bg-fondo-hondo px-7 text-lg font-semibold transition-colors hover:bg-rosa"
+              >
+                Ver mi bolsa
+              </Link>
             </div>
-          ))}
-        </dl>
-      </section>
+          </div>
+          <ul className="grid grid-cols-4 gap-2 self-end lg:col-span-5">
+            {fotos.map((t, i) => (
+              <li key={t.ref}>
+                <Especimen t={t} sizes="(min-width: 1024px) 10vw, 25vw" prioridad={i < 2} className="aspect-[4/5]" />
+              </li>
+            ))}
+          </ul>
+        </div>
 
-      <section data-entra aria-labelledby="recorrido" className="mt-28 sm:mt-40">
-        <h2 data-lineas id="recorrido" className="text-[clamp(1.875rem,4vw,3.25rem)] font-semibold">
-          Del pedido a tu puerta
-        </h2>
-        <ol data-entra="filas" className="mt-10 grid gap-x-6 gap-y-8 sm:grid-cols-2 lg:grid-cols-5">
-          {RECORRIDO.map((r) => (
-            <li key={r.titulo} className="border-t-4 border-tinta pt-4">
-              <h3 className="font-texto text-xl font-semibold tracking-normal">{r.titulo}</h3>
-              <p className="mt-2 text-lg">{r.texto}</p>
-            </li>
-          ))}
-        </ol>
-      </section>
-    </div>
+        <section data-entra aria-labelledby="entregas" className="mt-24 sm:mt-32">
+          <h2 data-lineas id="entregas" className="text-[clamp(1.875rem,4vw,3.25rem)] font-semibold">
+            Cuatro formas de recibirlo
+          </h2>
+          <ul data-entra="baldosas" className="mt-10 grid gap-2 sm:grid-cols-2 lg:grid-cols-4">
+            {ENTREGAS.map((e, i) => (
+              <li key={e.id} className={`flex min-h-64 flex-col p-6 ${FONDOS[i]}`}>
+                <p className="cifras font-titular text-[clamp(2.25rem,3.4vw,3rem)] leading-none font-semibold">
+                  {e.costo === null ? "Se cotiza" : e.costo === 0 ? "Sin costo" : formatoCOP(e.costo)}
+                </p>
+                <h3 className="mt-6 font-texto text-xl font-semibold tracking-normal">{e.nombre}</h3>
+                <p className="mt-2 text-lg">{e.detalle}</p>
+              </li>
+            ))}
+          </ul>
+          <p className="mt-6 max-w-[64ch] text-lg">
+            Fuera de Pasto despachamos con Envía o Interrapidísimo. El valor depende de la ciudad y del peso del paquete; te
+            lo decimos antes de que pagues.
+          </p>
+        </section>
+
+        <section data-entra aria-labelledby="pagos" className="mt-28 grid gap-x-12 gap-y-8 sm:mt-40 lg:grid-cols-12">
+          <div data-entra className="lg:col-span-5">
+            <h2 data-lineas id="pagos" className="text-[clamp(1.875rem,4vw,3.25rem)] font-semibold">
+              Cómo pagas
+            </h2>
+            <p className="mt-5 max-w-[44ch] text-lg">{AVISO_DATOS_DE_PAGO}</p>
+          </div>
+          <dl data-entra="filas" className="grid gap-10 lg:col-span-7">
+            {MEDIOS_DE_PAGO.map((m) => (
+              <div key={m.nombre}>
+                <dt className="font-titular text-[clamp(1.75rem,3vw,2.5rem)] leading-tight font-semibold">{m.nombre}</dt>
+                <dd className="mt-2 max-w-[48ch] text-lg">{m.texto}</dd>
+              </div>
+            ))}
+          </dl>
+        </section>
+
+        <section data-entra aria-labelledby="recorrido" className="mt-28 sm:mt-40">
+          <h2 data-lineas id="recorrido" className="text-[clamp(1.875rem,4vw,3.25rem)] font-semibold">
+            Del pedido a tu puerta
+          </h2>
+          <ol data-entra="filas" className="mt-10 grid gap-x-6 gap-y-8 sm:grid-cols-2 lg:grid-cols-5">
+            {RECORRIDO.map((r) => (
+              <li key={r.titulo} className="border-t-4 border-tinta pt-4">
+                <h3 className="font-texto text-xl font-semibold tracking-normal">{r.titulo}</h3>
+                <p className="mt-2 text-lg">{r.texto}</p>
+              </li>
+            ))}
+          </ol>
+        </section>
+      </div>
+    </Pagina>
   );
 }

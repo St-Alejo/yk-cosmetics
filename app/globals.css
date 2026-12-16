@@ -121,6 +121,34 @@ html:not([data-modo="mayor"]) .solo-mayor {
   display: none;
 }
 
+/*
+ * Al cambiar de modo, el precio que aparece sube desde su propia línea base (lib/modo.ts pone
+ * html[data-rueda] mientras dura). Recorrido y recorte van juntos, así el borde de la máscara
+ * queda quieto donde termina la cifra.
+ */
+html[data-rueda]:not([data-modo="mayor"]) [data-vista] > .solo-detal,
+html[data-rueda][data-modo="mayor"] [data-vista] > .solo-mayor {
+  /* Solo los que están en pantalla (components/PreciosEnVista.tsx). */
+  animation: cifra-rueda 450ms var(--ease-expo) both;
+}
+/* Siempre en bloque en línea (para poder desplazarse): cambiar el display en cada clic obligaba
+   a recalcular el layout de todas las baldosas. El precio oculto sigue con display: none. */
+span.solo-detal,
+span.solo-mayor {
+  display: inline-block;
+}
+/* Cifra que cambia y sube (el total de la bolsa). */
+.cifra-nueva {
+  display: inline-block;
+  animation: cifra-rueda 450ms var(--ease-expo) both;
+}
+@keyframes cifra-rueda {
+  from {
+    translate: 0 100%;
+    clip-path: inset(0 0 100% 0);
+  }
+}
+
 /* Segmento activo del interruptor de modo (components/InterruptorModo.tsx). */
 html:not([data-modo="mayor"]) .segmento-detal,
 html[data-modo="mayor"] .segmento-mayor {
@@ -377,6 +405,132 @@ html[data-modo="mayor"] .segmento-mayor {
 @keyframes respira {
   to {
     transform: scale(1.06);
+  }
+}
+
+/*
+ * Transiciones entre páginas (React <ViewTransition>, components/Pagina.tsx). La página que se
+ * va se desvanece donde estaba; la que llega aparece con un leve ascenso. La cabecera y el pie
+ * no participan: quedan quietos. Los clics atraviesan la capa de la transición.
+ */
+::view-transition {
+  pointer-events: none;
+}
+::view-transition-old(.pagina-sale) {
+  animation: vt-desvanece 140ms var(--ease-salida) both;
+}
+::view-transition-new(.pagina-entra) {
+  animation: vt-aparece 240ms var(--ease-salida) 60ms both;
+}
+
+/* La foto de la baldosa se vuelve la foto de la ficha (TarjetaProducto, Galeria). */
+::view-transition-group(.morph) {
+  animation-duration: 420ms;
+  animation-timing-function: var(--ease-salida);
+  overflow: clip;
+}
+::view-transition-old(.morph),
+::view-transition-new(.morph) {
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Al filtrar en escritorio (Catalogo): las baldosas se reacomodan, entran y salen. */
+::view-transition-group(.reacomoda) {
+  animation-duration: 380ms;
+  animation-timing-function: var(--ease-salida);
+}
+::view-transition-new(.entra) {
+  animation: vt-aparece 260ms var(--ease-salida) 120ms both;
+}
+::view-transition-old(.sale) {
+  animation: vt-desvanece 140ms var(--ease-salida) both;
+}
+
+@keyframes vt-desvanece {
+  to {
+    opacity: 0;
+  }
+}
+@keyframes vt-aparece {
+  from {
+    opacity: 0;
+    translate: 0 12px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  ::view-transition-group(*),
+  ::view-transition-old(*),
+  ::view-transition-new(*) {
+    animation: none !important;
+  }
+}
+
+/*
+ * Etiqueta que rueda (components/Rueda.tsx): al pasar el puntero, la etiqueta sale hacia arriba
+ * por su máscara y vuelve a entrar desde abajo. Un solo nodo: nada que los lectores lean dos veces.
+ */
+.rueda {
+  display: inline-block;
+  overflow: clip;
+  vertical-align: top;
+  white-space: nowrap;
+}
+.rueda > span {
+  display: inline-block;
+}
+@media (hover: hover) and (pointer: fine) {
+  :hover > .rueda > span,
+  :focus-visible > .rueda > span {
+    animation: etiqueta-rueda 560ms both;
+  }
+}
+@keyframes etiqueta-rueda {
+  0% {
+    translate: 0 0;
+    animation-timing-function: cubic-bezier(0.55, 0, 0.75, 0.2);
+  }
+  42% {
+    translate: 0 -110%;
+  }
+  42.01% {
+    translate: 0 110%;
+    animation-timing-function: cubic-bezier(0.22, 1, 0.36, 1);
+  }
+  100% {
+    translate: 0 0;
+  }
+}
+
+/* Copia de la foto que vuela a la bolsa (lib/vuelo.ts). */
+.vuelo {
+  position: fixed;
+  z-index: 60;
+  margin: 0;
+  pointer-events: none;
+  transform-origin: center;
+  contain: layout paint;
+  background: var(--color-fondo);
+}
+
+/*
+ * Lo que se despliega (el detalle del pedido en la bolsa) abre con altura animada donde el
+ * navegador sabe interpolar hasta «auto»; en los demás abre de golpe, como siempre.
+ */
+@supports (interpolate-size: allow-keywords) {
+  details {
+    interpolate-size: allow-keywords;
+  }
+  details::details-content {
+    block-size: 0;
+    overflow: clip;
+    transition:
+      block-size 280ms var(--ease-salida),
+      content-visibility 280ms allow-discrete;
+  }
+  details[open]::details-content {
+    block-size: auto;
   }
 }
 

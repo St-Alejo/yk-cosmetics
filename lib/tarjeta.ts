@@ -68,3 +68,6 @@ export function srcFoto(base: string, ancho: 400 | 800 = 400): string {
 export function srcSetFoto(base: string): string {
   return `${srcFoto(base, 400)} 400w, ${srcFoto(base, 800)} 800w`;
 }
+
+/** Nombre de la transición compartida entre la baldosa y la foto de la ficha (ViewTransition). */
+export const nombreFoto = (ref: string) => `foto-${ref}`;

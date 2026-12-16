@@ -1,7 +1,7 @@
 "use client";
 
-import { useRef, useState } from "react";
-import { baldosa, type Tarjeta } from "@/lib/tarjeta";
+import { useRef, useState, ViewTransition } from "react";
+import { baldosa, nombreFoto, type Tarjeta } from "@/lib/tarjeta";
 import { FotoProducto } from "./FotoProducto";
 
 type Foto = NonNullable<Tarjeta["foto"]>;
@@ -33,19 +33,34 @@ export function Galeria({ fotos, nombre, codigo }: { fotos: Foto[]; nombre: stri
         }}
         tabIndex={fotos.length > 1 ? 0 : -1}
         role="region"
+        data-galeria
         aria-label={fotos.length > 1 ? `Fotos de ${nombre}, ${fotos.length} en total` : `Foto de ${nombre}`}
         className="flex snap-x snap-mandatory overflow-x-auto overscroll-x-contain [scrollbar-width:none]"
       >
-        {fotos.map((f, i) => (
-          <div key={f.base} className={`relative aspect-[4/5] w-full shrink-0 snap-center ${color}`}>
-            <FotoProducto
-              foto={f}
-              alt={fotos.length > 1 ? `${nombre}, foto ${i + 1} de ${fotos.length}` : nombre}
-              sizes="(min-width: 1024px) 45vw, 100vw"
-              prioridad={i === 0}
-            />
-          </div>
-        ))}
+        {fotos.map((f, i) => {
+          const foto = (
+            <div
+              key={f.base}
+              data-actual={i === actual ? "" : undefined}
+              className={`relative aspect-[4/5] w-full shrink-0 snap-center ${color}`}
+            >
+              <FotoProducto
+                foto={f}
+                alt={fotos.length > 1 ? `${nombre}, foto ${i + 1} de ${fotos.length}` : nombre}
+                sizes="(min-width: 1024px) 45vw, 100vw"
+                prioridad={i === 0}
+              />
+            </div>
+          );
+          // La primera foto es la misma de la baldosa: al abrir la ficha, una se vuelve la otra.
+          return i === 0 ? (
+            <ViewTransition key={f.base} name={nombreFoto(codigo)} share="morph" default="none">
+              {foto}
+            </ViewTransition>
+          ) : (
+            foto
+          );
+        })}
       </div>
       {fotos.length > 1 && (
         <ul className="mt-3 flex flex-wrap gap-2">

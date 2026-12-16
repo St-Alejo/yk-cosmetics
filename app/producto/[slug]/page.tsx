@@ -12,6 +12,7 @@ import { Galeria } from "@/components/Galeria";
 import { Migas } from "@/components/Migas";
 import { ComprarFicha } from "@/components/bolsa/ComprarFicha";
 import { PrecioFicha } from "@/components/Precio";
+import { Pagina } from "@/components/Pagina";
 
 export function generateStaticParams() {
   return productos.map((p) => ({ slug: p.slug }));
@@ -75,7 +76,7 @@ export default async function Ficha({ params }: PageProps<"/producto/[slug]">) {
   );
 
   return (
-    <>
+    <Pagina>
       <DatosEstructurados datos={esquema} />
       <div className="marco pt-6 sm:pt-8">
         <Migas pasos={pasos} />
@@ -141,6 +142,7 @@ export default async function Ficha({ params }: PageProps<"/producto/[slug]">) {
 
       {hermanos.length > 0 && seccion && categoria && (
         <FilaProductos
+          morph={false}
           titulo={`Más en ${seccion.nombre.toLowerCase()}`}
           items={hermanos.slice(0, 12).map(aTarjeta)}
           enlace={
@@ -152,11 +154,12 @@ export default async function Ficha({ params }: PageProps<"/producto/[slug]">) {
       )}
       {zona.length > 0 && categoria && (
         <FilaProductos
+          morph={false}
           titulo={`También en ${categoria.nombre.toLowerCase()}`}
           items={zona.map(aTarjeta)}
           enlace={{ href: rutaSeccion(categoria.slug), texto: `Ver ${categoria.nombre.toLowerCase()}` }}
         />
       )}
-    </>
+    </Pagina>
   );
 }
