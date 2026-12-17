@@ -499,17 +499,93 @@
   "estado": "directa",
   "nota": "La del catálogo ya está bien (nivel 1, nítida, completa y de frente): no se regenera."
  },
+ "L022": {
+  "estado": "aprobada",
+  "nota": "Codex: los cuatro tintes con forma de paleta en fila, frascos cuadrados con el tinte rojo a rosado, la parte de arriba en el mismo orden (menta, lila, durazno y rosado claro) y el palito amarillo, cada uno con «pola aylr®», «TINTS», «DEAR DARLING» y «LIPGLOSS». Cuatro tintes; sin la mesa."
+ },
+ "L023": {
+  "estado": "directa",
+  "nota": "En la mano: la fila de atrás sale cortada por arriba y los dedos tapan el envase del frente."
+ },
+ "L024": {
+  "estado": "aprobada",
+  "nota": "Codex, reintento: los cinco brillos Engol de pie, tubos delgados con tapa plateada larga y el brillo en el mismo orden (transparente, rosado claro, fucsia, durazno y lila), cada uno con «Engol®», «Hi-tech Lip gloss» y «NET:5ml». La primera escribió «proissional» en la línea pequeña; esa línea y los ingredientes, que la foto no deja leer, se quitan. Cinco brillos."
+ },
  "L025": {
   "estado": "aprobada",
   "nota": "ChatGPT: aceite de labios en forma de bombillo con líquido rosado y escamas doradas, tapón rosado y su base transparente; sin la mano ni los de atrás."
+ },
+ "L026": {
+  "estado": "aprobada",
+  "nota": "Codex: el brillo Kiss Bèauty con forma de caja de leche, rojo con la tapa en punta, las rayas blancas arriba y abajo, el círculo rosado «LIP», «Kiss Bèauty®», las dos estrellas y el sello «STRAW BERRY JUICE». Un brillo; sin la mano, la caja ni las perlas."
+ },
+ "L027": {
+  "estado": "aprobada",
+  "nota": "Codex: la exhibidora rosada Rimocoo con la foto impresa de las dos mujeres con coronas de flores, el logo «Rimocoo», los dibujos de los brillos y «Lustrous coloration Lasting Lip Makeup», el frente con la flor, «Rimocoo» y «NO:R1085», y las seis columnas de brillos redondos en el mismo orden de color (dorado, morado, verde limón, verde azulado, rojo y naranja). Las caras impresas conservan pose y peinado. Una exhibidora."
+ },
+ "L028": {
+  "estado": "aprobada",
+  "nota": "Codex: los cinco tubos Victoria's Spirit de pie sobre su tapa negra en el mismo orden («Caramel Kiss» naranja, «Honey Shine» dorado con el panal, «Pink Mimosa» rosado con estrellas, «Cherry Bomb» rojo con la cereza y «Punchy» fucsia con los círculos de puntos), cada uno con «VICTORIA'S SPIRIT» y «FLAVORED LIP GLOSS». Cinco tubos."
+ },
+ "L029": {
+  "estado": "directa",
+  "nota": "Primer plano en la mano: el envase del frente sale girado y tapado por los dedos, y los de atrás cortados."
+ },
+ "L030": {
+  "estado": "aprobada",
+  "nota": "Codex, reintento: los seis brillos con figura en la tapa, en el mismo orden (tapa naranja con conejo azul, rosada con flor, rosada con nube, lila con gato amarillo, azul con rana rosada y verde agua con hongo), con el aplicador rosado dentro. La primera llenó los tubos de letras que no se leen; la impresión tenue de la real, ilegible, se deja fuera y los tubos quedan lisos. Seis brillos."
+ },
+ "L031": {
+  "estado": "aprobada",
+  "nota": "Codex: los seis brillos con cabeza de conejo en fila, en el mismo orden (blanco, amarillo, lila, verde, fucsia y rosado claro), con la carita feliz y «Bom Bom Lip Gloss» con el sello B en cada tubo. Seis brillos."
+ },
+ "L032": {
+  "estado": "directa",
+  "nota": "En la mano: los dos del frente van montados sobre los de atrás y los dedos tapan las tarjetas."
+ },
+ "L033": {
+  "estado": "aprobada",
+  "nota": "Codex: la caja exhibidora Miis «LIP GLOSS Vitamina E» rosada y roja con fresas y cerezas, el frente con el sello Miis, «LIP GLOSS», «Vitamina E» y «CEREZA», llena de brillos rojos de tapa blanca, y el brillo rojo suelto delante. Una caja con sus brillos y uno al frente."
+ },
+ "L034": {
+  "estado": "directa",
+  "nota": "En la mano y de cerca: los dedos tapan las dos figuras y las del fondo salen cortadas."
  },
  "L035": {
   "estado": "aprobada",
   "nota": "ChatGPT: las dos tarjetas Miis® de helado, rosada y azul, con sus bálsamos en forma de cono y las caritas como en la real; sin la mano."
  },
+ "L036": {
+  "estado": "aprobada",
+  "nota": "Codex, reintento: el bálsamo rojo con forma de fresa, cerrado, con las hojas verdes y la etiqueta blanca con el ángel Engol, «Engol®», «Collections», «Strawberry» y «Lip Balm»; abajo el bálsamo rosado abierto, la esfera sobre su base y la tapa rosada de fresa al lado. La primera cambió «collections» por un garabato. Dos bálsamos y una tapa suelta; sin la mano ni los cristales."
+ },
+ "L037": {
+  "estado": "aprobada",
+  "nota": "Codex: los 12 delineadores de labios en abanico (5 a la izquierda y 7 a la derecha), con el cuerpo de cuadros beige, el sello redondo y la banda negra con letras, y las puntas en los mismos tonos de vino, rojo, terracota y café. Doce lápices, como en la real."
+ },
+ "L038": {
+  "estado": "aprobada",
+  "nota": "Codex: la exhibidora menta Trendy «Smoothie lips» con frutas y margaritas, la fila de cajitas rosadas y lila «Smoothie lips», y al frente la caja menta con sandías y «8 ml» y el producto abierto con el bálsamo rojo. Una exhibidora, una caja y un producto al frente."
+ },
  "L039": {
   "estado": "aprobada",
   "nota": "ChatGPT: labial rosado abierto y su tubo con «LASTING LIP COL PLU VOL» como se alcanza a leer en la real; sin las flores."
+ },
+ "L040": {
+  "estado": "aprobada",
+  "nota": "Codex: la caja rosada karité con labios impresos, la banda dorada «karité®», «LIP PLUMP», la jeringa con la cruz roja y «Net wt:5 ml», y al lado el frasco con el aceite amarillo, el cuello dorado, la tapa rosada con labios y «LIP PLUMP karité®» con la jeringa. Una caja, un frasco."
+ },
+ "L041": {
+  "estado": "aprobada",
+  "nota": "Codex: la bolsa rosada Kiss Bèauty con estrellas doradas, los labios impresos, «LIP MAXIMIZER plumping», el gato y «VOLUME LIPS MOISTURIZING», y delante los dos frascos ovalados de tapa rosada con orejitas y aceite naranja, cada uno con «Kiss Bèauty» y «LIP MAXIMIZER plumping». Una bolsa, dos frascos."
+ },
+ "L042": {
+  "estado": "directa",
+  "nota": "La foto mide 529 px y la mano tapa el envase."
+ },
+ "L043": {
+  "estado": "directa",
+  "nota": "La foto mide 552 px y no deja leer el texto."
  },
  "L044": {
   "estado": "aprobada",
@@ -523,6 +599,18 @@
   "estado": "aprobada",
   "nota": "Empaque, textos principales y número de piezas iguales al original."
  },
+ "L047": {
+  "estado": "aprobada",
+  "nota": "Codex: los tres tintes USHAS «Lip ink» en fila, con las tapas blancas de cerezas, sandías y fresas y las etiquetas en el mismo orden («Cherry» morado, «Watermelon» rojo naranja y «Strawberry» rojo), cada una con «USHAS®», «MAKE UP» y «NET WT. 4.4ML/0.15FL.OZ». Tres tintes; sin los cristales ni la perla."
+ },
+ "L048": {
+  "estado": "directa",
+  "nota": "La foto mide 431 px y no deja leer el texto."
+ },
+ "L049": {
+  "estado": "aprobada",
+  "nota": "Codex: el tinte con forma de tetero, frasco transparente con el tinte rojo oscuro, el aro crema, la tapa transparente en forma de chupo, y en blanco «MAGIC YOUR LIFE®» con el conejito dibujado. Un tetero; sin la mano ni el segundo tetero del fondo."
+ },
  "L050": {
   "estado": "aprobada",
   "nota": "ChatGPT: brillo en tubo cuadrado transparente con la tapa de personaje verde y su flor rosada; sin la mano ni los demás."
@@ -530,6 +618,18 @@
  "L051": {
   "estado": "aprobada",
   "nota": "ChatGPT: tinte en forma de caramelo rojo con «Color water candy tint» y «Soft Persimmon» como en la real; sin la mano ni los demás."
+ },
+ "L052": {
+  "estado": "aprobada",
+  "nota": "Codex: los tres tintes inclinados en fila, tubos cuadrados transparentes de tapa negra con el tinte en el mismo orden (vino, rojo naranja y rojo) y la letra negra vertical como se ve en la real («ELAYA», «BELLEZA», «TINTA» y «zen»). Tres tintes."
+ },
+ "L053": {
+  "estado": "aprobada",
+  "nota": "Codex: el tinte con forma de paleta, frasco cuadrado con el tinte rojo oscuro, la parte de arriba y el palito crema, y en blanco «MAGIC YOUR LIFE®», «TINTS», «DEAR DARLING» y «LIPGLOSS». Un tinte; sin la mano ni los tintes borrosos del fondo."
+ },
+ "L054": {
+  "estado": "directa",
+  "nota": "En la mano: las botellas de atrás quedan tapadas por la del frente y los dedos cubren su base."
  },
  "L060": {
   "estado": "aprobada",

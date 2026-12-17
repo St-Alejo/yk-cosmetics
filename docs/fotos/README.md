@@ -396,3 +396,37 @@ Toda con Codex, cada candidata leída ampliada contra la original, con las pieza
 
 Conteo al cerrar la tanda 11: 261 aprobadas, 56 directas, 14 descartadas y 322 pendientes de 653,
 que salen en 13 tandas.
+
+## Tanda 12 · prioridad 3 (labios: tintes, brillos, bálsamos y voluminizadores)
+
+Hoja: [tanda-12.jpg](tanda-12.jpg), contra la foto original completa.
+
+Toda con Codex, cada candidata leída ampliada contra la original, con las piezas contadas.
+
+- **17 aprobadas**, 14 a la primera y 3 con el único reintento:
+  - L024: la primera escribió «proissional» en la línea pequeña; esa línea y los ingredientes, que la
+    foto no deja leer, se quitan y quedan «Engol®», «Hi-tech Lip gloss» y «NET:5ml».
+  - L030: la primera llenó los tubos de letras que no se leen; la impresión tenue de la original,
+    ilegible, se deja fuera y los tubos quedan lisos.
+  - L036: la primera cambió «collections» de la etiqueta por un garabato; ahora dice «Collections».
+- Piezas contadas contra la original: L022 (4 tintes), L024 (5 brillos), L026 (1 brillo), L027
+  (exhibidora con 6 columnas de color), L028 (5 tubos), L030 y L031 (6 brillos), L033 (caja llena y 1
+  brillo al frente), L036 (2 bálsamos y la tapa suelta del rosado), L037 (12 lápices: 5 y 7), L038
+  (exhibidora, caja y producto al frente), L040 (caja y frasco), L041 (bolsa y 2 frascos), L047 (3
+  tintes), L049 (1 tetero), L052 (3 tintes) y L053 (1 tinte).
+- Las caras impresas de la exhibidora L027 conservan pose y peinado. En L052 la letra que se ve a
+  través del tubo («ELAYA», «BELLEZA», «TINTA», «zen») queda como en la original.
+- **0 descartadas**.
+- **8 directas**, se queda la real:
+  - L023: en la mano, con la fila de atrás cortada por arriba y los dedos sobre el envase del frente.
+  - L029: primer plano en la mano, con el envase girado y tapado por los dedos.
+  - L032: en la mano, con los dos del frente montados sobre los de atrás.
+  - L034: en la mano y de cerca; las figuras del fondo salen cortadas.
+  - L042: la foto mide 529 px y la mano tapa el envase.
+  - L043: la foto mide 552 px y no deja leer el texto.
+  - L048: la foto mide 431 px y no deja leer el texto.
+  - L054: en la mano, con las botellas de atrás tapadas por la del frente.
+- Ninguna cambió el color del envase ni añadió tapas, cajas o caras que la original no muestra.
+
+Conteo al cerrar la tanda 12: 278 aprobadas, 64 directas, 14 descartadas y 297 pendientes de 653,
+que salen en 12 tandas.
