@@ -11832,6 +11832,14 @@
   "descripcion": "",
   "fotos": [
    {
+    "origen": "estudio",
+    "base": "/productos/c048-estudio",
+    "ancho": 800,
+    "alto": 1000,
+    "nivel": 1,
+    "estudio": true
+   },
+   {
     "origen": "c048-1.webp",
     "base": "/productos/c048-1",
     "ancho": 800,
@@ -11854,6 +11862,14 @@
   "esKit": false,
   "descripcion": "",
   "fotos": [
+   {
+    "origen": "estudio",
+    "base": "/productos/c049-estudio",
+    "ancho": 800,
+    "alto": 1000,
+    "nivel": 1,
+    "estudio": true
+   },
    {
     "origen": "c049-1.webp",
     "base": "/productos/c049-1",
@@ -11878,6 +11894,14 @@
   "descripcion": "",
   "fotos": [
    {
+    "origen": "estudio",
+    "base": "/productos/c050-estudio",
+    "ancho": 800,
+    "alto": 1000,
+    "nivel": 1,
+    "estudio": true
+   },
+   {
     "origen": "c050-1.webp",
     "base": "/productos/c050-1",
     "ancho": 800,
@@ -11900,6 +11924,14 @@
   "esKit": false,
   "descripcion": "Suero hidratante, antiedad, antiarrugas, reafirmante, nutritivo. ayudar a la piel a fortalecer la capacidad de repararse a sí misma y reconstruir la barrera protectora, mantiene la piel sana.",
   "fotos": [
+   {
+    "origen": "estudio",
+    "base": "/productos/c051-estudio",
+    "ancho": 800,
+    "alto": 1000,
+    "nivel": 1,
+    "estudio": true
+   },
    {
     "origen": "c051-1.webp",
     "base": "/productos/c051-1",
@@ -11978,6 +12010,14 @@
   "descripcion": "",
   "fotos": [
    {
+    "origen": "estudio",
+    "base": "/productos/c054-estudio",
+    "ancho": 800,
+    "alto": 1000,
+    "nivel": 1,
+    "estudio": true
+   },
+   {
     "origen": "c054-1.webp",
     "base": "/productos/c054-1",
     "ancho": 800,
@@ -12000,6 +12040,14 @@
   "esKit": false,
   "descripcion": "",
   "fotos": [
+   {
+    "origen": "estudio",
+    "base": "/productos/c055-estudio",
+    "ancho": 800,
+    "alto": 1000,
+    "nivel": 1,
+    "estudio": true
+   },
    {
     "origen": "c055-1.webp",
     "base": "/productos/c055-1",
@@ -12024,6 +12072,14 @@
   "descripcion": "",
   "fotos": [
    {
+    "origen": "estudio",
+    "base": "/productos/c056-estudio",
+    "ancho": 800,
+    "alto": 1000,
+    "nivel": 1,
+    "estudio": true
+   },
+   {
     "origen": "c056-1.webp",
     "base": "/productos/c056-1",
     "ancho": 800,
@@ -12046,6 +12102,14 @@
   "esKit": false,
   "descripcion": "",
   "fotos": [
+   {
+    "origen": "estudio",
+    "base": "/productos/c057-estudio",
+    "ancho": 800,
+    "alto": 1000,
+    "nivel": 1,
+    "estudio": true
+   },
    {
     "origen": "c057-1.webp",
     "base": "/productos/c057-1",
@@ -12092,6 +12156,14 @@
   "esKit": false,
   "descripcion": "",
   "fotos": [
+   {
+    "origen": "estudio",
+    "base": "/productos/c059-estudio",
+    "ancho": 800,
+    "alto": 1000,
+    "nivel": 1,
+    "estudio": true
+   },
    {
     "origen": "c059-1.webp",
     "base": "/productos/c059-1",
@@ -12161,6 +12233,14 @@
   "esKit": false,
   "descripcion": "",
   "fotos": [
+   {
+    "origen": "estudio",
+    "base": "/productos/c062-estudio",
+    "ancho": 800,
+    "alto": 1000,
+    "nivel": 1,
+    "estudio": true
+   },
    {
     "origen": "c062-1.webp",
     "base": "/productos/c062-1",
@@ -12239,6 +12319,14 @@
   "descripcion": "Vegano Arcilla blanca: limpia y absorbe la grasa sin resecar y favorece una hidratación intensa.",
   "fotos": [
    {
+    "origen": "estudio",
+    "base": "/productos/c065-estudio",
+    "ancho": 800,
+    "alto": 1000,
+    "nivel": 1,
+    "estudio": true
+   },
+   {
     "origen": "c065-1.webp",
     "base": "/productos/c065-1",
     "ancho": 800,
@@ -12261,6 +12349,14 @@
   "esKit": false,
   "descripcion": "Ayuda a mejorar la sequedad de la piel y la escasez de agua, nutre y cuida la piel, la suaviza. Para uso día y noche.",
   "fotos": [
+   {
+    "origen": "estudio",
+    "base": "/productos/c066-estudio",
+    "ancho": 800,
+    "alto": 1000,
+    "nivel": 1,
+    "estudio": true
+   },
    {
     "origen": "c066-1.webp",
     "base": "/productos/c066-1",
@@ -12492,6 +12588,14 @@
   "descripcion": "Con extractos naturales que protegen del envejecimiento prematuro. Libre de parabenos.",
   "fotos": [
    {
+    "origen": "estudio",
+    "base": "/productos/c075-estudio",
+    "ancho": 800,
+    "alto": 1000,
+    "nivel": 1,
+    "estudio": true
+   },
+   {
     "origen": "c075-1.webp",
     "base": "/productos/c075-1",
     "ancho": 800,
@@ -12515,6 +12619,14 @@
   "descripcion": "Uso en la mañana y la noche, hidratación profunda.",
   "fotos": [
    {
+    "origen": "estudio",
+    "base": "/productos/c076-estudio",
+    "ancho": 800,
+    "alto": 1000,
+    "nivel": 1,
+    "estudio": true
+   },
+   {
     "origen": "c076-1.webp",
     "base": "/productos/c076-1",
     "ancho": 800,
@@ -12537,6 +12649,14 @@
   "esKit": false,
   "descripcion": "",
   "fotos": [
+   {
+    "origen": "estudio",
+    "base": "/productos/c077-estudio",
+    "ancho": 800,
+    "alto": 1000,
+    "nivel": 1,
+    "estudio": true
+   },
    {
     "origen": "c077-1.webp",
     "base": "/productos/c077-1",

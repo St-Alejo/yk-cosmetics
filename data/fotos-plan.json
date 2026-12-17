@@ -5,10 +5,10 @@
  "prompt_kit": "Keep all {n} items, same arrangement order.",
  "parada": null,
  "cuenta": {
-  "aprobada": 338,
-  "descartada": 18,
-  "directa": 100,
-  "pendiente": 197
+  "aprobada": 353,
+  "descartada": 20,
+  "directa": 108,
+  "pendiente": 172
  },
  "prioridades": {
   "1": 99,
@@ -5720,8 +5720,8 @@
    "nivel": 1,
    "foto": "c048-1.webp",
    "kit": false,
-   "estado": "pendiente",
-   "tanda": 1
+   "estado": "aprobada",
+   "nota": "Codex: el limpiador Peach Extract de Bioaqua sin la pared de mármol, la mesa, las perlas ni los cristales: el tubo rosa de pie sobre su tapa blanca, con los duraznos, las tajadas y las hojas, «BIOAQUA», el emblema del durazno, «Peach Extract Amino Acid Cleanser», «泊泉雅水蜜桃氨基酸洁面乳» y «BIOAQUA为注册商标，无具体含义». La primera inventó la línea de abajo y escribió un código en el pliegue; en el reintento la línea dice lo que dice el tubo y el pliegue queda liso. Un tubo."
   },
   {
    "ref": "C049",
@@ -5732,8 +5732,8 @@
    "nivel": 1,
    "foto": "c049-1.webp",
    "kit": false,
-   "estado": "pendiente",
-   "tanda": 1
+   "estado": "aprobada",
+   "nota": "Codex: el limpiador Vitamin C de Bioaqua y su caja sin la pared lila ni la mesa: a la izquierda la caja blanca y a la derecha el tubo blanco de pie sobre su tapa plateada, cada uno con «BIOAQUA», «VITAMIN C» en rojo entre dos rayas, la tajada de naranja, la franja roja con «维生素C晳润洁面乳» y «Vitamin C Moisturizing Cleanser», «Clear Refreshing Moisturizing Clean», «清透净爽 水润清洁» y «100g ℮ 3.52FL.OZ». La primera cambió 晳 por 哲; el reintento lo corrige. Una caja y un tubo."
   },
   {
    "ref": "C050",
@@ -5744,8 +5744,8 @@
    "nivel": 1,
    "foto": "c050-1.webp",
    "kit": false,
-   "estado": "pendiente",
-   "tanda": 1
+   "estado": "aprobada",
+   "nota": "Codex: el limpiador Rose Hyaluronic Acid de Bioaqua y su caja sin la pared ni la mesa: a la izquierda la caja blanca con el filo rosa, «Rose Hyaluronic Acid», «ROSE HYALURONIC ACID MOISTURIZING CLEANSER», «98%», las cuatro líneas, la foto de las rosas con el sello redondo y «BIOAQUA»; a la derecha el tubo rosa con la tapa blanca, recostado en la caja como en la original, con el mismo texto, la rosa de trazo y «BIOAQUA». La primera escribió «CLEANSER» en el sello; el reintento dice «ROSE HYALURONIC ACID EXTRACT» como la caja. El código del pliegue queda liso. Una caja y un tubo."
   },
   {
    "ref": "C051",
@@ -5756,8 +5756,8 @@
    "nivel": 1,
    "foto": "c051-1.webp",
    "kit": false,
-   "estado": "pendiente",
-   "tanda": 1
+   "estado": "aprobada",
+   "nota": "Codex: el sérum de Bioaqua y su caja sin la pared ni la mesa: a la izquierda el frasco gotero ámbar con el cuello dorado y la pera blanca, la «B» dorada, «BIOAQUA», «滋润修护晶透精华露» y «Moisten and repair crystal and penetrate essence dew»; a la derecha la caja turquesa con los filos dorados, la «B», «BIOAQUA», «泊泉雅®», las mismas líneas en chino y en inglés, «30ml ℮ 1.05 FL.OZ» y «BIOAQUA为注册商标，无具体含义». Las dos líneas menudas del frasco y la impresión del hombro, que la original no deja leer, quedan lisas. Un frasco y una caja."
   },
   {
    "ref": "C052",
@@ -5768,8 +5768,8 @@
    "nivel": 1,
    "foto": "c052-1.webp",
    "kit": false,
-   "estado": "pendiente",
-   "tanda": 1
+   "estado": "directa",
+   "nota": "La foto mide 451×551."
   },
   {
    "ref": "C054",
@@ -5780,8 +5780,8 @@
    "nivel": 1,
    "foto": "c054-1.webp",
    "kit": false,
-   "estado": "pendiente",
-   "tanda": 1
+   "estado": "aprobada",
+   "nota": "Codex: el Fixing Spray de MyK y su caja sin la pared de mármol ni la mesa: a la izquierda el frasco transparente con la sobretapa, la bomba y el cuello rosa metálico, «MyK COSMETICS®», «Fixing Spray» en letra rosa metalizada, «LONG LASTING MOISTURIZING» entre rayas, «2.71 FL.OZ / 80 ML» y la bolita plateada adentro; a la derecha la caja nacarada con el logo morado, «MAKE UP», «Fixing Spray», «SHIMMER», «LONG LASTING MOISTURIZING» y «2.71 FL.OZ / 80 ML». Un frasco y una caja."
   },
   {
    "ref": "C055",
@@ -5792,8 +5792,8 @@
    "nivel": 1,
    "foto": "c055-1.webp",
    "kit": false,
-   "estado": "pendiente",
-   "tanda": 1
+   "estado": "aprobada",
+   "nota": "Codex: el fijador de maquillaje de Elaya sin la pared de mármol ni la mesa: el frasco negro con la bomba negra, «ELAYA», «BELLEZA», «SPRAY», «FIJADOR.», «DE MAQUILLAJE», «MEJORA», «PROLONGA», «REFRESCA», «REVITALIZA», «TU MAQUILLAJE», el triángulo rosa y blanco y «100ML»; a la derecha su tapa negra de pie, como en la original. Un frasco y una tapa."
   },
   {
    "ref": "C056",
@@ -5804,8 +5804,8 @@
    "nivel": 1,
    "foto": "c056-1.webp",
    "kit": false,
-   "estado": "pendiente",
-   "tanda": 1
+   "estado": "aprobada",
+   "nota": "Codex: los dos frascos de Kiss Beauty sin la pared ni la mesa: a la izquierda el Make Up Fix Spray coral con la tapa de spray coral y la etiqueta amarilla y coral, «Kiss Bèauty®», las insignias redondas «NEW» y «HIGH», «Make Up», «FIX SPRAY», «Soothing & Gentle», «WITH VITAMINS C&E», «OIL CONTROL», «NATURAL INGREDIENTS», «ANTIOXIDANT» y «Net wt:110 ml»; a la derecha el Face Primer transparente con el cuello coral, la bomba blanca y la sobretapa transparente, «FACE PRIMER», la insignia roja «HIGH», las tres líneas y «Kiss Bèauty». La letra menuda de las insignias, que la original no deja leer, queda lisa. Dos frascos."
   },
   {
    "ref": "C057",
@@ -5816,8 +5816,8 @@
    "nivel": 1,
    "foto": "c057-1.webp",
    "kit": false,
-   "estado": "pendiente",
-   "tanda": 1
+   "estado": "aprobada",
+   "nota": "Codex: el desmaquillante bifásico de Elaya sin la pared ni la mesa: el frasco transparente con el líquido azul, la franja clara de arriba con las burbujas y la tapa abatible transparente, «ELAYA», «BELLEZA», las gotas, «Desmaquillador. Bifásico», «Rostro, ojos y labios», «Remueve fácilmente el maquillaje», «Mantiene la hidratación de la piel» y «Cont. neto 200ML», como se alcanzan a leer en la original. Un frasco."
   },
   {
    "ref": "C058",
@@ -5828,8 +5828,8 @@
    "nivel": 1,
    "foto": "c058-1.webp",
    "kit": false,
-   "estado": "pendiente",
-   "tanda": 1
+   "estado": "directa",
+   "nota": "La foto mide 537×522."
   },
   {
    "ref": "C059",
@@ -5840,8 +5840,8 @@
    "nivel": 1,
    "foto": "c059-1.webp",
    "kit": false,
-   "estado": "pendiente",
-   "tanda": 1
+   "estado": "aprobada",
+   "nota": "Codex: el agua limpiadora de fresa de Mecow de pie, sin la pared, la mesa, los cristales ni la perla: el frasco transparente con la tapa rosa, «MECOW», la niña del gorro de fresa con las manos junto a los ojos, el osito, «STRAWBERRY», «cleansing», «gentle», «CLEAN MAKEUP», «Fresh Water Feel Comfortable» y «75ml/2.64fl.oz». La primera inventó «PROFESSIONAL» en la etiqueta menuda bajo la marca; en el reintento queda lisa. La niña y el osito conservan rasgos y pose. Un frasco."
   },
   {
    "ref": "C060",
@@ -5852,8 +5852,8 @@
    "nivel": 1,
    "foto": "c060-1.webp",
    "kit": false,
-   "estado": "pendiente",
-   "tanda": 1
+   "estado": "descartada",
+   "nota": "La primera escribió «CLEANSING» en vez de «CLEANING» e inventó la línea en chino que la original no deja leer; el reintento corrige el texto pero borra la mancha verde detrás de «AVOCADO CLEANING CREAM» y el punto de «3.52FL.OZ». Se queda la foto real."
   },
   {
    "ref": "C062",
@@ -5864,8 +5864,8 @@
    "nivel": 1,
    "foto": "c062-1.webp",
    "kit": false,
-   "estado": "pendiente",
-   "tanda": 1
+   "estado": "aprobada",
+   "nota": "Codex: el exfoliante corporal de fresa de BPDE sin la pared ni la mesa: el tubo rosa pálido de pie sobre su tapa, con «BPDE», «草莓水嫩净肤沐浴磨砂膏», «STRAWBERRY MOISTURIZING NET SKIN BATH SCRUB», la fresa blanca con las hojas rosadas y los puntos, «STRAWBERRY», «Moisturizing and cleansing Skin smooth», «深润洁净 肌肤水润嫩滑» y «净含量:200g». Un tubo."
   },
   {
    "ref": "C064",
@@ -5876,8 +5876,8 @@
    "nivel": 1,
    "foto": "c064-1.webp",
    "kit": false,
-   "estado": "pendiente",
-   "tanda": 1
+   "estado": "directa",
+   "nota": "La foto mide 575×544."
   },
   {
    "ref": "C065",
@@ -5888,8 +5888,8 @@
    "nivel": 1,
    "foto": "c065-1.webp",
    "kit": false,
-   "estado": "pendiente",
-   "tanda": 1
+   "estado": "aprobada",
+   "nota": "Codex: la mascarilla facial y exfoliante Ruby Skin de Ruby Rose y su caja sin la pared rosada ni la mesa: a la izquierda la caja verde lima con el costado blanco y a la derecha el tubo verde lima, cada uno con «Ruby Skin», «proteção urbana», «MÁSCARA FACIAL + ESFOLIANTE», la franja blanca «antipoluição», «detox e iluminadora», la cruz, «argila branca», «chá verde», «algas marinhas», «* semente de damasco» y «RubyRose». Una caja y un tubo."
   },
   {
    "ref": "C066",
@@ -5900,8 +5900,8 @@
    "nivel": 1,
    "foto": "c066-1.webp",
    "kit": false,
-   "estado": "pendiente",
-   "tanda": 1
+   "estado": "aprobada",
+   "nota": "Codex: la crema Green tea water cream de Horec y su caja sin el mármol, las perlas ni los cristales: arriba el tarro verde con la tapa verde oscuro, «Green tea skin care series», «Green Tea essence moisturizing cream», «韩婵®绿茶精萃清润保湿面霜», «horec» y «净含量: 50g»; abajo la caja verde claro con la rama de té, el mismo chino, «Green tea water cream», «Natural green tea water high moisture cream tea refreshing pleasant rust.» y el sello «韩婵绿茶护肤系列 · GREEN TEA». La primera cambió 婵 por 媛 y el sello; el reintento los copia como la caja. El tarro, que en la original va inclinado, queda derecho sobre la caja. Un tarro y una caja."
   },
   {
    "ref": "C067",
@@ -5912,8 +5912,8 @@
    "nivel": 1,
    "foto": "c067-1.webp",
    "kit": false,
-   "estado": "pendiente",
-   "tanda": 1
+   "estado": "descartada",
+   "nota": "La primera y el reintento enredan la línea vertical del costado de la caja, «BIOAQUA为注册商标，7为设计元素，无具体含义»: el reintento escribe «BIOAOUA» y cambia 册, 设 y 体 por otros caracteres."
   },
   {
    "ref": "C069",
@@ -5924,8 +5924,8 @@
    "nivel": 1,
    "foto": "c069-1.webp",
    "kit": false,
-   "estado": "pendiente",
-   "tanda": 1
+   "estado": "directa",
+   "nota": "En la mano, con los dedos sobre el tubo."
   },
   {
    "ref": "C070",
@@ -5936,8 +5936,8 @@
    "nivel": 1,
    "foto": "c070-1.webp",
    "kit": false,
-   "estado": "pendiente",
-   "tanda": 1
+   "estado": "directa",
+   "nota": "La foto mide 619×534."
   },
   {
    "ref": "C072",
@@ -5948,8 +5948,8 @@
    "nivel": 1,
    "foto": "c072-1.webp",
    "kit": false,
-   "estado": "pendiente",
-   "tanda": 1
+   "estado": "directa",
+   "nota": "La foto mide 415×447."
   },
   {
    "ref": "C073",
@@ -5960,8 +5960,8 @@
    "nivel": 1,
    "foto": "c073-1.webp",
    "kit": false,
-   "estado": "pendiente",
-   "tanda": 1
+   "estado": "directa",
+   "nota": "La foto mide 392×620 y el tubo va en la mano."
   },
   {
    "ref": "C074",
@@ -5972,8 +5972,8 @@
    "nivel": 1,
    "foto": "c074-1.webp",
    "kit": false,
-   "estado": "pendiente",
-   "tanda": 1
+   "estado": "directa",
+   "nota": "En la mano, con los dedos sobre el tubo."
   },
   {
    "ref": "C075",
@@ -5984,8 +5984,8 @@
    "nivel": 1,
    "foto": "c075-1.webp",
    "kit": false,
-   "estado": "pendiente",
-   "tanda": 1
+   "estado": "aprobada",
+   "nota": "Codex: la crema multiactiva de día Ginkgo Biloba de Dolce Bella sin la pared rosada, las flores naranjas, el ovillo de pita ni las estrellas: el tubo blanco de pie sobre su tapa negra con la pestaña, «DOLCE BELLA» con la rosa negra, «SKIN CARE», «Ginkgo Biloba», «Crema Multiactiva Dia», «• Contiene filtro solar», «• Con Vitamina E, Emolientes y Humectantes» y «60 g.». La mancha roja del borde, que era del fondo, se quita. Un tubo."
   },
   {
    "ref": "C076",
@@ -5996,8 +5996,8 @@
    "nivel": 1,
    "foto": "c076-1.webp",
    "kit": false,
-   "estado": "pendiente",
-   "tanda": 1
+   "estado": "aprobada",
+   "nota": "Codex: la crema Day & Night de Karité y su caja sin la pared ni la mesa: arriba el tarro lila transparente con la tapa de estrías, «DAY & NIGHT», «Facial Cream», la etiqueta negra «improve skin Moisturizing + Oil Control», la insignia negra «12H» y el «karite» tenue; abajo la caja blanca con los brochazos naranja, lila, amarillo y rosa, «karité®», «12H», «DAY & NIGHT», «Facial Cream», la etiqueta negra, el dibujo del tarro y «Net wt:40 ml». Un tarro y una caja."
   },
   {
    "ref": "C077",
@@ -6008,8 +6008,8 @@
    "nivel": 1,
    "foto": "c077-1.webp",
    "kit": false,
-   "estado": "pendiente",
-   "tanda": 1
+   "estado": "aprobada",
+   "nota": "Codex: la crema Rose Hyaluronic Acid de Bioaqua sin el fondo rosa ni la base blanca: el tarro abierto acostado, con la crema, y el tarro cerrado con la tapa rosa, cada uno con «Rose Hyaluronic Acid», «ROSE HYALURONIC ACID MOISTURIZING CREAM», «98%», «HYDRATION LOCK WATER», «ANTI-OXIDATION», «ANTI-AGING», «SHRINK PORES», la rosa de trazo y «BIOAQUA». La primera cambió dos de las cuatro líneas menudas; el reintento las copia. Dos tarros y una tapa."
   },
   {
    "ref": "C078",
@@ -6021,7 +6021,7 @@
    "foto": "c078-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 2
+   "tanda": 1
   },
   {
    "ref": "C079",
@@ -6033,7 +6033,7 @@
    "foto": "c079-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 2
+   "tanda": 1
   },
   {
    "ref": "C080",
@@ -6045,7 +6045,7 @@
    "foto": "c080-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 2
+   "tanda": 1
   },
   {
    "ref": "C081",
@@ -6057,7 +6057,7 @@
    "foto": "c081-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 2
+   "tanda": 1
   },
   {
    "ref": "C082",
@@ -6069,7 +6069,7 @@
    "foto": "c082-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 2
+   "tanda": 1
   },
   {
    "ref": "C083",
@@ -6081,7 +6081,7 @@
    "foto": "c083-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 2
+   "tanda": 1
   },
   {
    "ref": "C084",
@@ -6093,7 +6093,7 @@
    "foto": "c084-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 2
+   "tanda": 1
   },
   {
    "ref": "C085",
@@ -6105,7 +6105,7 @@
    "foto": "c085-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 2
+   "tanda": 1
   },
   {
    "ref": "C086",
@@ -6117,7 +6117,7 @@
    "foto": "c086-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 2
+   "tanda": 1
   },
   {
    "ref": "C087",
@@ -6129,7 +6129,7 @@
    "foto": "c087-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 2
+   "tanda": 1
   },
   {
    "ref": "C088",
@@ -6141,7 +6141,7 @@
    "foto": "c088-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 2
+   "tanda": 1
   },
   {
    "ref": "C089",
@@ -6153,7 +6153,7 @@
    "foto": "c089-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 2
+   "tanda": 1
   },
   {
    "ref": "C090",
@@ -6165,7 +6165,7 @@
    "foto": "c090-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 2
+   "tanda": 1
   },
   {
    "ref": "C091",
@@ -6177,7 +6177,7 @@
    "foto": "c091-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 2
+   "tanda": 1
   },
   {
    "ref": "C092",
@@ -6189,7 +6189,7 @@
    "foto": "c092-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 2
+   "tanda": 1
   },
   {
    "ref": "C093",
@@ -6201,7 +6201,7 @@
    "foto": "c093-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 2
+   "tanda": 1
   },
   {
    "ref": "C094",
@@ -6213,7 +6213,7 @@
    "foto": "c094-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 2
+   "tanda": 1
   },
   {
    "ref": "C095",
@@ -6225,7 +6225,7 @@
    "foto": "c095-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 2
+   "tanda": 1
   },
   {
    "ref": "C096",
@@ -6237,7 +6237,7 @@
    "foto": "c096-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 2
+   "tanda": 1
   },
   {
    "ref": "C097",
@@ -6249,7 +6249,7 @@
    "foto": "c097-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 2
+   "tanda": 1
   },
   {
    "ref": "C098",
@@ -6261,7 +6261,7 @@
    "foto": "c098-1.webp",
    "kit": true,
    "estado": "pendiente",
-   "tanda": 2
+   "tanda": 1
   },
   {
    "ref": "C099",
@@ -6273,7 +6273,7 @@
    "foto": "c099-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 2
+   "tanda": 1
   },
   {
    "ref": "C100",
@@ -6285,7 +6285,7 @@
    "foto": "c100-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 2
+   "tanda": 1
   },
   {
    "ref": "C101",
@@ -6297,7 +6297,7 @@
    "foto": "c101-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 2
+   "tanda": 1
   },
   {
    "ref": "C102",
@@ -6309,7 +6309,7 @@
    "foto": "c102-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 2
+   "tanda": 1
   },
   {
    "ref": "C103",
@@ -6321,7 +6321,7 @@
    "foto": "c103-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 3
+   "tanda": 2
   },
   {
    "ref": "C104",
@@ -6333,7 +6333,7 @@
    "foto": "c104-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 3
+   "tanda": 2
   },
   {
    "ref": "C105",
@@ -6345,7 +6345,7 @@
    "foto": "c105-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 3
+   "tanda": 2
   },
   {
    "ref": "C106",
@@ -6357,7 +6357,7 @@
    "foto": "c106-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 3
+   "tanda": 2
   },
   {
    "ref": "C107",
@@ -6369,7 +6369,7 @@
    "foto": "c107-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 3
+   "tanda": 2
   },
   {
    "ref": "C108",
@@ -6381,7 +6381,7 @@
    "foto": "c108-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 3
+   "tanda": 2
   },
   {
    "ref": "C110",
@@ -6393,7 +6393,7 @@
    "foto": "c110-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 3
+   "tanda": 2
   },
   {
    "ref": "C111",
@@ -6405,7 +6405,7 @@
    "foto": "c111-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 3
+   "tanda": 2
   },
   {
    "ref": "C112",
@@ -6417,7 +6417,7 @@
    "foto": "c112-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 3
+   "tanda": 2
   },
   {
    "ref": "C113",
@@ -6429,7 +6429,7 @@
    "foto": "c113-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 3
+   "tanda": 2
   },
   {
    "ref": "C114",
@@ -6441,7 +6441,7 @@
    "foto": "c114-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 3
+   "tanda": 2
   },
   {
    "ref": "C115",
@@ -6453,7 +6453,7 @@
    "foto": "c115-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 3
+   "tanda": 2
   },
   {
    "ref": "C116",
@@ -6465,7 +6465,7 @@
    "foto": "c116-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 3
+   "tanda": 2
   },
   {
    "ref": "C117",
@@ -6477,7 +6477,7 @@
    "foto": "c117-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 3
+   "tanda": 2
   },
   {
    "ref": "C118",
@@ -6489,7 +6489,7 @@
    "foto": "c118-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 3
+   "tanda": 2
   },
   {
    "ref": "C119",
@@ -6501,7 +6501,7 @@
    "foto": "c119-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 3
+   "tanda": 2
   },
   {
    "ref": "C120",
@@ -6513,7 +6513,7 @@
    "foto": "c120-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 3
+   "tanda": 2
   },
   {
    "ref": "C121",
@@ -6525,7 +6525,7 @@
    "foto": "c121-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 3
+   "tanda": 2
   },
   {
    "ref": "C122",
@@ -6537,7 +6537,7 @@
    "foto": "c122-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 3
+   "tanda": 2
   },
   {
    "ref": "C123",
@@ -6549,7 +6549,7 @@
    "foto": "c123-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 3
+   "tanda": 2
   },
   {
    "ref": "C124",
@@ -6561,7 +6561,7 @@
    "foto": "c124-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 3
+   "tanda": 2
   },
   {
    "ref": "C125",
@@ -6573,7 +6573,7 @@
    "foto": "c125-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 3
+   "tanda": 2
   },
   {
    "ref": "C126",
@@ -6585,7 +6585,7 @@
    "foto": "c126-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 3
+   "tanda": 2
   },
   {
    "ref": "C127",
@@ -6597,7 +6597,7 @@
    "foto": "c127-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 3
+   "tanda": 2
   },
   {
    "ref": "C128",
@@ -6609,7 +6609,7 @@
    "foto": "c128-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 3
+   "tanda": 2
   },
   {
    "ref": "C129",
@@ -6621,7 +6621,7 @@
    "foto": "c129-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 4
+   "tanda": 3
   },
   {
    "ref": "C131",
@@ -6633,7 +6633,7 @@
    "foto": "c131-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 4
+   "tanda": 3
   },
   {
    "ref": "C132",
@@ -6645,7 +6645,7 @@
    "foto": "c132-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 4
+   "tanda": 3
   },
   {
    "ref": "C133",
@@ -6657,7 +6657,7 @@
    "foto": "c133-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 4
+   "tanda": 3
   },
   {
    "ref": "C134",
@@ -6669,7 +6669,7 @@
    "foto": "c134-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 4
+   "tanda": 3
   },
   {
    "ref": "C135",
@@ -6681,7 +6681,7 @@
    "foto": "c135-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 4
+   "tanda": 3
   },
   {
    "ref": "C136",
@@ -6693,7 +6693,7 @@
    "foto": "c136-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 4
+   "tanda": 3
   },
   {
    "ref": "C138",
@@ -6705,7 +6705,7 @@
    "foto": "c138-1.webp",
    "kit": true,
    "estado": "pendiente",
-   "tanda": 4
+   "tanda": 3
   },
   {
    "ref": "C139",
@@ -6717,7 +6717,7 @@
    "foto": "c139-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 4
+   "tanda": 3
   },
   {
    "ref": "C140",
@@ -6729,7 +6729,7 @@
    "foto": "c140-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 4
+   "tanda": 3
   },
   {
    "ref": "C144",
@@ -6741,7 +6741,7 @@
    "foto": "c144-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 4
+   "tanda": 3
   },
   {
    "ref": "C145",
@@ -6753,7 +6753,7 @@
    "foto": "c145-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 4
+   "tanda": 3
   },
   {
    "ref": "C146",
@@ -6765,7 +6765,7 @@
    "foto": "c146-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 4
+   "tanda": 3
   },
   {
    "ref": "C148",
@@ -6777,7 +6777,7 @@
    "foto": "c148-1.webp",
    "kit": true,
    "estado": "pendiente",
-   "tanda": 4
+   "tanda": 3
   },
   {
    "ref": "C151",
@@ -6789,7 +6789,7 @@
    "foto": "c151-1.webp",
    "kit": true,
    "estado": "pendiente",
-   "tanda": 4
+   "tanda": 3
   },
   {
    "ref": "C152",
@@ -6801,7 +6801,7 @@
    "foto": "c152-1.webp",
    "kit": true,
    "estado": "pendiente",
-   "tanda": 4
+   "tanda": 3
   },
   {
    "ref": "C154",
@@ -6813,7 +6813,7 @@
    "foto": "c154-1.webp",
    "kit": true,
    "estado": "pendiente",
-   "tanda": 4
+   "tanda": 3
   },
   {
    "ref": "C155",
@@ -6825,7 +6825,7 @@
    "foto": "c155-1.webp",
    "kit": true,
    "estado": "pendiente",
-   "tanda": 4
+   "tanda": 3
   },
   {
    "ref": "C156",
@@ -6837,7 +6837,7 @@
    "foto": "c156-1.webp",
    "kit": true,
    "estado": "pendiente",
-   "tanda": 4
+   "tanda": 3
   },
   {
    "ref": "C157",
@@ -6849,7 +6849,7 @@
    "foto": "c157-1.webp",
    "kit": true,
    "estado": "pendiente",
-   "tanda": 4
+   "tanda": 3
   },
   {
    "ref": "C158",
@@ -6861,7 +6861,7 @@
    "foto": "c158-1.webp",
    "kit": true,
    "estado": "pendiente",
-   "tanda": 4
+   "tanda": 3
   },
   {
    "ref": "C159",
@@ -6873,7 +6873,7 @@
    "foto": "c159-1.webp",
    "kit": true,
    "estado": "pendiente",
-   "tanda": 4
+   "tanda": 3
   },
   {
    "ref": "C160",
@@ -6885,7 +6885,7 @@
    "foto": "c160-1.webp",
    "kit": true,
    "estado": "pendiente",
-   "tanda": 4
+   "tanda": 3
   },
   {
    "ref": "C162",
@@ -6897,7 +6897,7 @@
    "foto": "c162-1.webp",
    "kit": true,
    "estado": "pendiente",
-   "tanda": 4
+   "tanda": 3
   },
   {
    "ref": "C163",
@@ -6909,7 +6909,7 @@
    "foto": "c163-1.webp",
    "kit": true,
    "estado": "pendiente",
-   "tanda": 4
+   "tanda": 3
   },
   {
    "ref": "C164",
@@ -6921,7 +6921,7 @@
    "foto": "c164-1.webp",
    "kit": true,
    "estado": "pendiente",
-   "tanda": 5
+   "tanda": 4
   },
   {
    "ref": "C165",
@@ -6933,7 +6933,7 @@
    "foto": "c165-1.webp",
    "kit": true,
    "estado": "pendiente",
-   "tanda": 5
+   "tanda": 4
   },
   {
    "ref": "B010",
@@ -6945,7 +6945,7 @@
    "foto": "b010-1.webp",
    "kit": true,
    "estado": "pendiente",
-   "tanda": 5
+   "tanda": 4
   },
   {
    "ref": "B011",
@@ -6957,7 +6957,7 @@
    "foto": "b011-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 5
+   "tanda": 4
   },
   {
    "ref": "B013",
@@ -6969,7 +6969,7 @@
    "foto": "b013-1.webp",
    "kit": true,
    "estado": "pendiente",
-   "tanda": 5
+   "tanda": 4
   },
   {
    "ref": "B015",
@@ -6981,7 +6981,7 @@
    "foto": "b015-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 5
+   "tanda": 4
   },
   {
    "ref": "B016",
@@ -6993,7 +6993,7 @@
    "foto": "b016-1.webp",
    "kit": true,
    "estado": "pendiente",
-   "tanda": 5
+   "tanda": 4
   },
   {
    "ref": "B017",
@@ -7005,7 +7005,7 @@
    "foto": "b017-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 5
+   "tanda": 4
   },
   {
    "ref": "B018",
@@ -7017,7 +7017,7 @@
    "foto": "b018-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 5
+   "tanda": 4
   },
   {
    "ref": "B019",
@@ -7029,7 +7029,7 @@
    "foto": "b019-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 5
+   "tanda": 4
   },
   {
    "ref": "B022",
@@ -7041,7 +7041,7 @@
    "foto": "b022-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 5
+   "tanda": 4
   },
   {
    "ref": "B024",
@@ -7053,7 +7053,7 @@
    "foto": "b024-1.webp",
    "kit": true,
    "estado": "pendiente",
-   "tanda": 5
+   "tanda": 4
   },
   {
    "ref": "B025",
@@ -7065,7 +7065,7 @@
    "foto": "b025-1.webp",
    "kit": true,
    "estado": "pendiente",
-   "tanda": 5
+   "tanda": 4
   },
   {
    "ref": "B028",
@@ -7077,7 +7077,7 @@
    "foto": "b028-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 5
+   "tanda": 4
   },
   {
    "ref": "B031",
@@ -7089,7 +7089,7 @@
    "foto": "b031-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 5
+   "tanda": 4
   },
   {
    "ref": "B032",
@@ -7101,7 +7101,7 @@
    "foto": "b032-1.webp",
    "kit": true,
    "estado": "pendiente",
-   "tanda": 5
+   "tanda": 4
   },
   {
    "ref": "B033",
@@ -7113,7 +7113,7 @@
    "foto": "b033-1.webp",
    "kit": true,
    "estado": "pendiente",
-   "tanda": 5
+   "tanda": 4
   },
   {
    "ref": "B034",
@@ -7125,7 +7125,7 @@
    "foto": "b034-1.webp",
    "kit": true,
    "estado": "pendiente",
-   "tanda": 5
+   "tanda": 4
   },
   {
    "ref": "B035",
@@ -7137,7 +7137,7 @@
    "foto": "b035-1.webp",
    "kit": true,
    "estado": "pendiente",
-   "tanda": 5
+   "tanda": 4
   },
   {
    "ref": "B036",
@@ -7149,7 +7149,7 @@
    "foto": "b036-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 5
+   "tanda": 4
   },
   {
    "ref": "B038",
@@ -7161,7 +7161,7 @@
    "foto": "b038-1.webp",
    "kit": true,
    "estado": "pendiente",
-   "tanda": 5
+   "tanda": 4
   },
   {
    "ref": "B039",
@@ -7173,7 +7173,7 @@
    "foto": "b039-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 5
+   "tanda": 4
   },
   {
    "ref": "B040",
@@ -7185,7 +7185,7 @@
    "foto": "b040-1.webp",
    "kit": true,
    "estado": "pendiente",
-   "tanda": 5
+   "tanda": 4
   },
   {
    "ref": "B043",
@@ -7197,7 +7197,7 @@
    "foto": "b043-1.webp",
    "kit": true,
    "estado": "pendiente",
-   "tanda": 5
+   "tanda": 4
   },
   {
    "ref": "A009",
@@ -7209,7 +7209,7 @@
    "foto": "a009-1.webp",
    "kit": true,
    "estado": "pendiente",
-   "tanda": 5
+   "tanda": 4
   },
   {
    "ref": "A010",
@@ -7221,7 +7221,7 @@
    "foto": "a010-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 6
+   "tanda": 5
   },
   {
    "ref": "A014",
@@ -7233,7 +7233,7 @@
    "foto": "a014-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 6
+   "tanda": 5
   },
   {
    "ref": "A021",
@@ -7245,7 +7245,7 @@
    "foto": "a021-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 6
+   "tanda": 5
   },
   {
    "ref": "A022",
@@ -7257,7 +7257,7 @@
    "foto": "a022-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 6
+   "tanda": 5
   },
   {
    "ref": "A023",
@@ -7269,7 +7269,7 @@
    "foto": "a023-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 6
+   "tanda": 5
   },
   {
    "ref": "A025",
@@ -7281,7 +7281,7 @@
    "foto": "a025-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 6
+   "tanda": 5
   },
   {
    "ref": "A026",
@@ -7293,7 +7293,7 @@
    "foto": "a026-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 6
+   "tanda": 5
   },
   {
    "ref": "A027",
@@ -7305,7 +7305,7 @@
    "foto": "a027-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 6
+   "tanda": 5
   },
   {
    "ref": "A028",
@@ -7317,7 +7317,7 @@
    "foto": "a028-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 6
+   "tanda": 5
   },
   {
    "ref": "A030",
@@ -7329,7 +7329,7 @@
    "foto": "a030-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 6
+   "tanda": 5
   },
   {
    "ref": "A031",
@@ -7341,7 +7341,7 @@
    "foto": "a031-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 6
+   "tanda": 5
   },
   {
    "ref": "A035",
@@ -7353,7 +7353,7 @@
    "foto": "a035-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 6
+   "tanda": 5
   },
   {
    "ref": "A038",
@@ -7365,7 +7365,7 @@
    "foto": "a038-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 6
+   "tanda": 5
   },
   {
    "ref": "A039",
@@ -7377,7 +7377,7 @@
    "foto": "a039-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 6
+   "tanda": 5
   },
   {
    "ref": "A041",
@@ -7389,7 +7389,7 @@
    "foto": "a041-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 6
+   "tanda": 5
   },
   {
    "ref": "A042",
@@ -7401,7 +7401,7 @@
    "foto": "a042-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 6
+   "tanda": 5
   },
   {
    "ref": "A043",
@@ -7413,7 +7413,7 @@
    "foto": "a043-1.webp",
    "kit": true,
    "estado": "pendiente",
-   "tanda": 6
+   "tanda": 5
   },
   {
    "ref": "A044",
@@ -7425,7 +7425,7 @@
    "foto": "a044-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 6
+   "tanda": 5
   },
   {
    "ref": "A047",
@@ -7437,7 +7437,7 @@
    "foto": "a047-1.webp",
    "kit": true,
    "estado": "pendiente",
-   "tanda": 6
+   "tanda": 5
   },
   {
    "ref": "A048",
@@ -7449,7 +7449,7 @@
    "foto": "a048-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 6
+   "tanda": 5
   },
   {
    "ref": "A051",
@@ -7461,7 +7461,7 @@
    "foto": "a051-1.webp",
    "kit": true,
    "estado": "pendiente",
-   "tanda": 6
+   "tanda": 5
   },
   {
    "ref": "A053",
@@ -7473,7 +7473,7 @@
    "foto": "a053-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 6
+   "tanda": 5
   },
   {
    "ref": "A055",
@@ -7485,7 +7485,7 @@
    "foto": "a055-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 6
+   "tanda": 5
   },
   {
    "ref": "A056",
@@ -7497,7 +7497,7 @@
    "foto": "a056-1.webp",
    "kit": true,
    "estado": "pendiente",
-   "tanda": 6
+   "tanda": 5
   },
   {
    "ref": "A057",
@@ -7509,7 +7509,7 @@
    "foto": "a057-1.webp",
    "kit": true,
    "estado": "pendiente",
-   "tanda": 6
+   "tanda": 5
   },
   {
    "ref": "A058",
@@ -7521,7 +7521,7 @@
    "foto": "a058-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 7
+   "tanda": 6
   },
   {
    "ref": "A060",
@@ -7533,7 +7533,7 @@
    "foto": "a060-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 7
+   "tanda": 6
   },
   {
    "ref": "A061",
@@ -7545,7 +7545,7 @@
    "foto": "a061-1.webp",
    "kit": true,
    "estado": "pendiente",
-   "tanda": 7
+   "tanda": 6
   },
   {
    "ref": "A062",
@@ -7557,7 +7557,7 @@
    "foto": "a062-1.webp",
    "kit": true,
    "estado": "pendiente",
-   "tanda": 7
+   "tanda": 6
   },
   {
    "ref": "A063",
@@ -7569,7 +7569,7 @@
    "foto": "a063-1.webp",
    "kit": true,
    "estado": "pendiente",
-   "tanda": 7
+   "tanda": 6
   },
   {
    "ref": "A064",
@@ -7581,7 +7581,7 @@
    "foto": "a064-1.webp",
    "kit": true,
    "estado": "pendiente",
-   "tanda": 7
+   "tanda": 6
   },
   {
    "ref": "A065",
@@ -7593,7 +7593,7 @@
    "foto": "a065-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 7
+   "tanda": 6
   },
   {
    "ref": "A066",
@@ -7605,7 +7605,7 @@
    "foto": "a066-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 7
+   "tanda": 6
   },
   {
    "ref": "A067",
@@ -7617,7 +7617,7 @@
    "foto": "a067-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 7
+   "tanda": 6
   },
   {
    "ref": "A068",
@@ -7629,7 +7629,7 @@
    "foto": "a068-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 7
+   "tanda": 6
   },
   {
    "ref": "A069",
@@ -7641,7 +7641,7 @@
    "foto": "a069-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 7
+   "tanda": 6
   },
   {
    "ref": "A071",
@@ -7653,7 +7653,7 @@
    "foto": "a071-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 7
+   "tanda": 6
   },
   {
    "ref": "A073",
@@ -7665,7 +7665,7 @@
    "foto": "a073-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 7
+   "tanda": 6
   },
   {
    "ref": "A075",
@@ -7677,7 +7677,7 @@
    "foto": "a075-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 7
+   "tanda": 6
   },
   {
    "ref": "A076",
@@ -7689,7 +7689,7 @@
    "foto": "a076-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 7
+   "tanda": 6
   },
   {
    "ref": "A078",
@@ -7701,7 +7701,7 @@
    "foto": "a078-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 7
+   "tanda": 6
   },
   {
    "ref": "A083",
@@ -7713,7 +7713,7 @@
    "foto": "a083-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 7
+   "tanda": 6
   },
   {
    "ref": "A084",
@@ -7725,7 +7725,7 @@
    "foto": "a084-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 7
+   "tanda": 6
   },
   {
    "ref": "A086",
@@ -7737,7 +7737,7 @@
    "foto": "a086-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 7
+   "tanda": 6
   },
   {
    "ref": "A087",
@@ -7749,7 +7749,7 @@
    "foto": "a087-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 7
+   "tanda": 6
   },
   {
    "ref": "A088",
@@ -7761,7 +7761,7 @@
    "foto": "a088-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 7
+   "tanda": 6
   },
   {
    "ref": "A089",
@@ -7773,7 +7773,7 @@
    "foto": "a089-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 7
+   "tanda": 6
   },
   {
    "ref": "A090",
@@ -7785,7 +7785,7 @@
    "foto": "a090-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 7
+   "tanda": 6
   },
   {
    "ref": "A091",
@@ -7797,7 +7797,7 @@
    "foto": "a091-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 7
+   "tanda": 6
   },
   {
    "ref": "A093",
@@ -7809,7 +7809,7 @@
    "foto": "a093-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 7
+   "tanda": 6
   },
   {
    "ref": "A095",
@@ -7821,7 +7821,7 @@
    "foto": "a095-1.webp",
    "kit": true,
    "estado": "pendiente",
-   "tanda": 8
+   "tanda": 7
   },
   {
    "ref": "A096",
@@ -7833,7 +7833,7 @@
    "foto": "a096-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 8
+   "tanda": 7
   },
   {
    "ref": "A097",
@@ -7845,7 +7845,7 @@
    "foto": "a097-1.webp",
    "kit": true,
    "estado": "pendiente",
-   "tanda": 8
+   "tanda": 7
   },
   {
    "ref": "A098",
@@ -7857,7 +7857,7 @@
    "foto": "a098-1.webp",
    "kit": true,
    "estado": "pendiente",
-   "tanda": 8
+   "tanda": 7
   },
   {
    "ref": "A099",
@@ -7869,7 +7869,7 @@
    "foto": "a099-1.webp",
    "kit": true,
    "estado": "pendiente",
-   "tanda": 8
+   "tanda": 7
   },
   {
    "ref": "A100",
@@ -7881,7 +7881,7 @@
    "foto": "a100-1.webp",
    "kit": true,
    "estado": "pendiente",
-   "tanda": 8
+   "tanda": 7
   },
   {
    "ref": "A102",
@@ -7893,7 +7893,7 @@
    "foto": "a102-1.webp",
    "kit": true,
    "estado": "pendiente",
-   "tanda": 8
+   "tanda": 7
   },
   {
    "ref": "A103",
@@ -7905,7 +7905,7 @@
    "foto": "a103-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 8
+   "tanda": 7
   },
   {
    "ref": "A105",
@@ -7917,7 +7917,7 @@
    "foto": "a105-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 8
+   "tanda": 7
   },
   {
    "ref": "A107",
@@ -7929,7 +7929,7 @@
    "foto": "a107-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 8
+   "tanda": 7
   },
   {
    "ref": "A108",
@@ -7941,7 +7941,7 @@
    "foto": "a108-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 8
+   "tanda": 7
   },
   {
    "ref": "A109",
@@ -7953,7 +7953,7 @@
    "foto": "a109-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 8
+   "tanda": 7
   },
   {
    "ref": "A110",
@@ -7965,7 +7965,7 @@
    "foto": "a110-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 8
+   "tanda": 7
   },
   {
    "ref": "A111",
@@ -7977,7 +7977,7 @@
    "foto": "a111-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 8
+   "tanda": 7
   },
   {
    "ref": "A112",
@@ -7989,7 +7989,7 @@
    "foto": "a112-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 8
+   "tanda": 7
   },
   {
    "ref": "A113",
@@ -8001,7 +8001,7 @@
    "foto": "a113-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 8
+   "tanda": 7
   },
   {
    "ref": "A114",
@@ -8013,7 +8013,7 @@
    "foto": "a114-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 8
+   "tanda": 7
   },
   {
    "ref": "A115",
@@ -8025,7 +8025,7 @@
    "foto": "a115-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 8
+   "tanda": 7
   },
   {
    "ref": "A116",
@@ -8037,7 +8037,7 @@
    "foto": "a116-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 8
+   "tanda": 7
   },
   {
    "ref": "N009",
@@ -8049,7 +8049,7 @@
    "foto": "n009-1.webp",
    "kit": true,
    "estado": "pendiente",
-   "tanda": 8
+   "tanda": 7
   },
   {
    "ref": "N010",
@@ -8061,7 +8061,7 @@
    "foto": "n010-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 8
+   "tanda": 7
   },
   {
    "ref": "N011",
@@ -8073,7 +8073,7 @@
    "foto": "n011-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 8
+   "tanda": 7
   }
  ]
 }

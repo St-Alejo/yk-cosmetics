@@ -606,3 +606,51 @@ Toda con Codex, cada candidata leída ampliada contra la original, con las pieza
 
 Conteo al cerrar la tanda 16: 338 aprobadas, 100 directas, 18 descartadas y 197 pendientes de 653,
 que salen en 8 tandas.
+
+## Tanda 17 · prioridad 3 (cuidado de la piel: limpiadores, desmaquillantes y cremas)
+
+Hoja: [tanda-17.jpg](tanda-17.jpg), contra la foto original completa.
+
+Toda con Codex, cada candidata leída ampliada contra la original, con las piezas contadas. A mitad
+de la tanda Codex llegó al tope de uso de la cuenta y se retomó cuando se liberó, a las 13:57.
+
+- **15 aprobadas**, 9 a la primera y 6 con el único reintento:
+  - C048: la primera inventó la línea de abajo del tubo y un código en el pliegue; ahora la línea
+    dice «BIOAQUA为注册商标，无具体含义», como el tubo, y el pliegue queda liso.
+  - C049: la primera cambió 晳 por 哲 en «维生素C晳润洁面乳»; el reintento lo corrige.
+  - C050: la primera escribió «CLEANSER» en el sello redondo de la caja; ahora dice «ROSE
+    HYALURONIC ACID EXTRACT».
+  - C059: la primera inventó «PROFESSIONAL» en la etiqueta menuda bajo «MECOW»; ahora queda lisa.
+  - C066: la primera cambió 婵 por 媛 en la marca «韩婵®» y el texto del sello de la caja; el
+    reintento copia los dos.
+  - C077: la primera cambió dos de las cuatro líneas menudas de los tarros; ahora dicen
+    «HYDRATION LOCK WATER», «ANTI-OXIDATION», «ANTI-AGING» y «SHRINK PORES».
+- Piezas contadas contra la original: C048 (1 tubo), C049 (caja y tubo), C050 (caja y tubo), C051
+  (frasco y caja), C054 (frasco y caja), C055 (frasco y tapa), C056 (2 frascos), C057 (1 frasco),
+  C059 (1 frasco), C062 (1 tubo), C065 (caja y tubo), C066 (tarro y caja), C075 (1 tubo), C076
+  (tarro y caja) y C077 (2 tarros, uno abierto y otro con su tapa).
+- El chino de C048, C049, C051, C062 y C066 sale tal cual. La niña del gorro de fresa y el osito de
+  C059 conservan rasgos y pose. Lo que la original no deja leer se quita: las dos líneas menudas y la
+  impresión del hombro del frasco de C051, la letra menuda de las insignias de C056 y la etiqueta
+  bajo «MECOW» en C059. En C066 el tarro, que en la original va inclinado, queda derecho sobre la
+  caja.
+- **2 descartadas**, se queda la real:
+  - C060: la primera escribió «CLEANSING» en vez de «CLEANING», como dice el tarro, e inventó la
+    línea en chino; el reintento corrige el texto, pero borra la mancha verde de detrás de
+    «AVOCADO CLEANING CREAM» y el punto de «3.52FL.OZ».
+  - C067: la primera y el reintento enredan la línea vertical del costado de la caja,
+    «BIOAQUA为注册商标，7为设计元素，无具体含义»; el reintento escribe «BIOAOUA» y cambia tres
+    caracteres por otros.
+- **8 directas**, se queda la real:
+  - C052: la foto mide 451×551.
+  - C058: la foto mide 537×522.
+  - C064: la foto mide 575×544.
+  - C069: en la mano, con los dedos sobre el tubo.
+  - C070: la foto mide 619×534.
+  - C072: la foto mide 415×447.
+  - C073: la foto mide 392×620 y el tubo va en la mano.
+  - C074: en la mano, con los dedos sobre el tubo.
+- Ninguna cambió el color del envase ni añadió tapas, cajas o caras que la original no muestra.
+
+Conteo al cerrar la tanda 17: 353 aprobadas, 108 directas, 20 descartadas y 172 pendientes de 653,
+que salen en 7 tandas.
