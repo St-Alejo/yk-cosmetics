@@ -699,3 +699,53 @@ referencia sigue pendiente, con la parada anotada en el plan.
 
 Conteo al cerrar la tanda 18: 365 aprobadas, 117 directas, 23 descartadas y 148 pendientes de 653,
 que salen en 6 tandas.
+
+## Tanda 19 · prioridad 3 (cuidado de la piel: sérums, toallitas, protectores solares y tónicos)
+
+Hoja: [tanda-19.jpg](tanda-19.jpg), contra la foto original completa.
+
+Toda con Gemini (Nano Banana) en el Chrome de Steven, un chat nuevo por producto, porque Codex y
+ChatGPT comparten el tope de uso de imágenes y estaban parados hasta la noche. C097, que se había
+quedado pendiente en la tanda 18, tuvo su reintento aquí. Cada candidata se leyó ampliada contra la
+original, con las piezas contadas, y el registro anota qué herramienta hizo cada una.
+
+- **12 aprobadas**, 9 a la primera y 3 con el único reintento:
+  - C106: la primera cambió «修» por «傪» y «底» por «庡» en la línea china del frasco; en el
+    reintento, con los nueve caracteres pedidos uno a uno, se lee «水嫩修护肌底精华液».
+  - C110: la primera revolvió «补水滋润 莹润焕颜» en la caja; en el reintento se lee bien en la caja
+    y en el frasco.
+  - C118: la primera puso el tubo sobre una tapa cilíndrica plana; en el reintento lleva la tapa
+    rosada redonda de la original.
+- Piezas contadas contra la original: C105 (caja y frasco), C106 (caja y frasco), C107 (2 paquetes),
+  C108 (1 paquete), C110 (frasco y caja), C114 (caja y frasco), C115 (3 cajas y 1 tubo), C116 (caja
+  y tubo), C117 (caja y frasco), C118 (caja y tubo), C120 (caja y tubo) y C121 (caja y frasco).
+- Las erratas del envase se respetan: «TENDER SKIN E LASTIC» en C105, «MOISTURIZ» cortado en C106 y
+  «Suns creen» partido en C116. Las caras dibujadas conservan rasgos y pose: la chica de C108, las
+  cuatro de C115, los dos tigres de C116, las dos chicas de C118 y las dos que guiñan en C120. Lo que
+  la original no deja leer se quita: el costado de la caja de C105 y la línea borrosa de la caja de
+  C106. C117 es el mismo archivo que C114, así que lleva la misma foto de estudio.
+- **7 descartadas**, se queda la real:
+  - C097: Codex cambió 滢 por 莹 y 护 por 拍; el reintento con Gemini corrige el frasco y la línea de
+    arriba, pero el frasco dibujado en la caja lleva «泊泉雅» revuelto y la línea de abajo sale
+    trocada en vez de «BIOAQUA为注册商标，无具体含义».
+  - C103: el sello pequeño del frasco salió revuelto («NATURAL E3TRACTION») y en el reintento siguió
+    revuelto y además escribió «dry fine linne».
+  - C123: el sello redondo de la caja, que en la original se lee «ROSE HYALURONIC ACID» y «EXTRACT»,
+    salió con letras revueltas en la primera y en el reintento.
+  - C124, C125, C126 y C127, las aguas de Athos: Gemini no logra escribir bien la etiqueta dorada ni
+    pidiéndola letra por letra. El sello «Fórmula Mejorada» sale como «Fgamwo Mejotade», «Dómula
+    Mejórada», «Fórmule Mejərada», «Fórniuls Mejorsña» o «Fermele Majarade»; el año 1956 sale como
+    «10o6», «1990» o revuelto; y en C125 aparecen «Vitamine», «Fredición», «Tonifice» y «Reafirms».
+    C124 se había dado por buena a la primera; al revisar el sello de cerca volvió a la cola, tuvo
+    su reintento y se descartó.
+- **6 directas**, se queda la real:
+  - C104: la foto mide 520×582.
+  - C111: la caja sale cortada por el borde izquierdo y desenfocada, detrás de las flores.
+  - C112: la caja sale cortada por el borde de arriba, con «BIOAQUA» partido.
+  - C113: en la mano, con los dedos sobre el frasco.
+  - C119: en la mano, con los dedos sobre el frasco.
+  - C122: ya es una foto publicitaria de estudio, con las rosas de fondo.
+- Ninguna cambió el color del envase ni añadió tapas, cajas o caras que la original no muestra.
+
+Conteo al cerrar la tanda 19: 377 aprobadas, 123 directas, 30 descartadas y 123 pendientes de 653,
+que salen en 5 tandas.

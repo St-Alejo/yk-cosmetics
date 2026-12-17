@@ -13412,6 +13412,14 @@
   "descripcion": "Estimula la producción de colágeno y ácido hialurónico, combate las arrugas, reduce el tamaño de los poros y aclara las manchas.",
   "fotos": [
    {
+    "origen": "estudio",
+    "base": "/productos/c105-estudio",
+    "ancho": 800,
+    "alto": 1000,
+    "nivel": 1,
+    "estudio": true
+   },
+   {
     "origen": "c105-1.webp",
     "base": "/productos/c105-1",
     "ancho": 800,
@@ -13434,6 +13442,14 @@
   "esKit": false,
   "descripcion": "Al retener la hidratación, la Niacinamida propor ciona a la piel la hidratación que necesita para que la renovación natural de las células se produzca de forma adecuada. Ayuda a combatir la piel grasa.",
   "fotos": [
+   {
+    "origen": "estudio",
+    "base": "/productos/c106-estudio",
+    "ancho": 800,
+    "alto": 1000,
+    "nivel": 1,
+    "estudio": true
+   },
    {
     "origen": "c106-1.webp",
     "base": "/productos/c106-1",
@@ -13458,6 +13474,14 @@
   "descripcion": "",
   "fotos": [
    {
+    "origen": "estudio",
+    "base": "/productos/c107-estudio",
+    "ancho": 800,
+    "alto": 1000,
+    "nivel": 1,
+    "estudio": true
+   },
+   {
     "origen": "c107-1.webp",
     "base": "/productos/c107-1",
     "ancho": 800,
@@ -13480,6 +13504,14 @@
   "esKit": false,
   "descripcion": "",
   "fotos": [
+   {
+    "origen": "estudio",
+    "base": "/productos/c108-estudio",
+    "ancho": 800,
+    "alto": 1000,
+    "nivel": 1,
+    "estudio": true
+   },
    {
     "origen": "c108-1.webp",
     "base": "/productos/c108-1",
@@ -13534,6 +13566,14 @@
   "esKit": false,
   "descripcion": "",
   "fotos": [
+   {
+    "origen": "estudio",
+    "base": "/productos/c110-estudio",
+    "ancho": 800,
+    "alto": 1000,
+    "nivel": 1,
+    "estudio": true
+   },
    {
     "origen": "c110-1.webp",
     "base": "/productos/c110-1",
@@ -13640,6 +13680,14 @@
   "descripcion": "Sin color.",
   "fotos": [
    {
+    "origen": "estudio",
+    "base": "/productos/c114-estudio",
+    "ancho": 800,
+    "alto": 1000,
+    "nivel": 1,
+    "estudio": true
+   },
+   {
     "origen": "c114-1.webp",
     "base": "/productos/c114-1",
     "ancho": 800,
@@ -13662,6 +13710,14 @@
   "esKit": false,
   "descripcion": "Cuida en el día a día la piel de los niños.",
   "fotos": [
+   {
+    "origen": "estudio",
+    "base": "/productos/c115-estudio",
+    "ancho": 800,
+    "alto": 1000,
+    "nivel": 1,
+    "estudio": true
+   },
    {
     "origen": "c115-1.webp",
     "base": "/productos/c115-1",
@@ -13686,6 +13742,14 @@
   "descripcion": "",
   "fotos": [
    {
+    "origen": "estudio",
+    "base": "/productos/c116-estudio",
+    "ancho": 800,
+    "alto": 1000,
+    "nivel": 1,
+    "estudio": true
+   },
+   {
     "origen": "c116-1.webp",
     "base": "/productos/c116-1",
     "ancho": 800,
@@ -13709,6 +13773,14 @@
   "descripcion": "Con color universal.",
   "fotos": [
    {
+    "origen": "estudio",
+    "base": "/productos/c117-estudio",
+    "ancho": 800,
+    "alto": 1000,
+    "nivel": 1,
+    "estudio": true
+   },
+   {
     "origen": "c117-1.webp",
     "base": "/productos/c117-1",
     "ancho": 800,
@@ -13731,6 +13803,14 @@
   "esKit": false,
   "descripcion": "",
   "fotos": [
+   {
+    "origen": "estudio",
+    "base": "/productos/c118-estudio",
+    "ancho": 800,
+    "alto": 1000,
+    "nivel": 1,
+    "estudio": true
+   },
    {
     "origen": "c118-1.webp",
     "base": "/productos/c118-1",
@@ -13792,6 +13872,14 @@
   "descripcion": "Con color unifica el tono del rostro.",
   "fotos": [
    {
+    "origen": "estudio",
+    "base": "/productos/c120-estudio",
+    "ancho": 800,
+    "alto": 1000,
+    "nivel": 1,
+    "estudio": true
+   },
+   {
     "origen": "c120-1.webp",
     "base": "/productos/c120-1",
     "ancho": 800,
@@ -13814,6 +13902,14 @@
   "esKit": false,
   "descripcion": "",
   "fotos": [
+   {
+    "origen": "estudio",
+    "base": "/productos/c121-estudio",
+    "ancho": 800,
+    "alto": 1000,
+    "nivel": 1,
+    "estudio": true
+   },
    {
     "origen": "c121-1.webp",
     "base": "/productos/c121-1",

@@ -655,6 +655,11 @@
   "estado": "aprobada",
   "nota": "Codex: la espuma limpiadora facial de Mocallure sin la pared ni la mesa: el frasco transparente con la bomba blanca, «Mocallure» con el corazón, «Foaming», «Facial Cleanser», el círculo de espuma, el conejito en su cono con el lazo, «Soft-free» y «foaming»; al lado la tapa transparente. El conejito conserva rasgos y pose. Un frasco y una tapa."
  },
+ "C097": {
+  "estado": "descartada",
+  "nota": "Se queda la real: Codex escribió 莹 por 滢 y 拍 por 护, y en el reintento con Gemini el frasco y la línea de arriba quedaron bien, pero el frasco dibujado en la caja lleva «泊泉雅» revuelto y la línea de abajo sale «BIOAQUA力…» con los caracteres trocados en vez de «BIOAQUA为注册商标，无具体含义».",
+  "herramienta": "Codex y Gemini"
+ },
  "C098": {
   "estado": "aprobada",
   "nota": "Codex: la crema Fit Skin de Karité y su caja sin la pared, la mesa, las perlas ni los cristales: arriba el tarro turquesa transparente con «FIT Skin!», «karité®», «WATER BURSTING CREAM», la fila de flechas y «MOISTURIZING+OIL CONTROL»; abajo la caja verde petróleo y negra con el cuadro negro «FIT Skin!», el dibujo del tarro, el sello «24 hours matte light», «karité®» en la placa dorada, el mismo texto y «Net Wt:40 ml». El tarro dibujado en la caja lleva el texto del tarro real, que en la original apenas se ve. Un tarro y una caja."
@@ -675,9 +680,123 @@
   "estado": "aprobada",
   "nota": "Codex: la esencia Vitamin C Moisturizing Essence Water de Bioaqua y su caja sin la pared ni la mesa: a la izquierda la caja blanca y a la derecha el frasco esmerilado con la tapa plateada, cada uno con «BIOAQUA», «VITAMIN C» entre dos rayas, la tajada de naranja, la franja roja con «维生素C皙润精华水» y «Vitamin C Moisturizing Essence Water», «Deep Moisturizing Refreshing Softening», «深入沁润 清爽柔肤» y «120ml℮4.23FL.OZ». Una caja y un frasco."
  },
+ "C103": {
+  "estado": "descartada",
+  "nota": "Se queda la real: Gemini dejó bien la caja y el frasco, pero el sello pequeño del frasco salió revuelto («NATURAL E3TRACTION») y en el reintento siguió revuelto y además escribió «dry fine linne».",
+  "herramienta": "Gemini"
+ },
+ "C104": {
+  "estado": "directa",
+  "nota": "Se queda la real: la foto mide 520×582."
+ },
+ "C105": {
+  "estado": "aprobada",
+  "nota": "Gemini: el sérum de retinol de Bioaqua y su caja morada sin la pared ni la mesa: «BIOAQUA», «Serum», «ANTI-WRINKLE TIGHTEN», «TENDER SKIN E LASTIC» como viene impreso, la «R», «RETINOL SERUM», el bloque entre corchetes con «8.5% RETINOL», «5% HYALURONIC ACID», «EVENS SKIN TONE», «BABY SOFT SKIN» e «IMPROVES SKIN FIRMNESS», y «Net wt.1oz/30ml»; el costado de la caja queda liso. Una caja y un frasco.",
+  "herramienta": "Gemini"
+ },
+ "C106": {
+  "estado": "aprobada",
+  "nota": "Gemini, con reintento: en la primera, la línea china del frasco decía «傪» por «修» y «庡» por «底»; en el reintento, con los nueve caracteres pedidos uno a uno, dice «水嫩修护肌底精华液» en la caja y en el frasco. Esencia Senana Marina Niacinome sin la pared ni la mesa: la caja blanca con el borde dorado, el logo café «SENANA 色娜娜», «SENANA MARINA», «NIACINOME», «MOISTURIZING», «And Repairing Skin», «Bottom Essence», «SEAUCYSKET» y «30ml ℮1.05FL.OZ», con la línea borrosa de abajo lisa; el frasco cuadrado ámbar con la virola dorada y el gotero negro, «REPAIR ESSENCE», «HYDRATING», «MOISTURIZ» (así, cortado como en el empaque), «Experience Beautiful», «Create Water Restoration», «Hydra Essence» y «30ml ℮1.05FL.OZ». Una caja y un frasco.",
+  "herramienta": "Gemini"
+ },
+ "C107": {
+  "estado": "aprobada",
+  "nota": "Gemini: los dos paquetes de toallitas desmaquillantes de pepino de Iman of Noble, uno sobre otro, sin la pared ni la mesa: el plástico verde brillante con la tapa blanca, «IMAN OF NOBLE®», «MAKE UP», «REMOVER», «Cleansing Wipes», «25PCS», el pepino en rodajas, la franja «Cucumber Series | Serie Cucumber», y «25 Wipes» con «160g» junto a la tapa; del paquete de atrás solo asoma parte de la etiqueta, como en la real. Dos paquetes.",
+  "herramienta": "Gemini"
+ },
+ "C108": {
+  "estado": "aprobada",
+  "nota": "Gemini: el paquete de toallitas desmaquillantes de Bioaqua sin la pared ni la mesa: «BIOAQUA», «泊泉雅®», «清护卸妆湿巾», «Makeup Removing Wipes», «CLEAN REFRESHING», «洁净卸妆 棉柔清爽», los dos algodones, el globo «别妆了» con «做个爽妹纸», la flecha «OPEN» y la chica dibujada con la diadema rosa, los ojos cerrados y el algodón en la mejilla, igual que en la real. Un paquete.",
+  "herramienta": "Gemini"
+ },
  "C109": {
   "estado": "aprobada",
   "nota": "ChatGPT: frasco transparente BIOAQUA «Amino Acid Makeup Remover» con tapa negra, sus líneas en chino, el ícono de la gota y «净含量:50ml» como en la real; sin la mano."
+ },
+ "C110": {
+  "estado": "aprobada",
+  "nota": "Gemini, con reintento: en la primera, la línea china de la caja salía con caracteres cambiados en «补水滋润 莹润焕颜»; en el reintento, con los ocho caracteres pedidos uno a uno, se lee bien en la caja y en el frasco. Esencia de vitamina C de Bioaqua sin la luz morada ni la tela: el frasco ámbar con el gotero negro y la etiqueta blanca con la naranja, «BIOAQUA», «ESSENCE», «VITAMIN», la «C» naranja, la franja «维生素C精华液» con «Vitamin C Essence», «Moisturizing Bright Radiant» y «100ml ℮3.52FL.OZ»; la caja blanca con la misma impresión. Un frasco y una caja.",
+  "herramienta": "Gemini"
+ },
+ "C111": {
+  "estado": "directa",
+  "nota": "Se queda la real: la caja sale cortada por el borde izquierdo y desenfocada, detrás de las flores."
+ },
+ "C112": {
+  "estado": "directa",
+  "nota": "Se queda la real: la caja sale cortada por el borde de arriba, con «BIOAQUA» partido."
+ },
+ "C113": {
+  "estado": "directa",
+  "nota": "Se queda la real: en la mano, con los dedos sobre el frasco."
+ },
+ "C114": {
+  "estado": "aprobada",
+  "nota": "Gemini: el protector solar Paulis 24K Gold con su caja, sin la pared de listones ni la mesa: la caja con el degradado crema a dorado y el borde plateado, la flor roja y rosa, «Paulis», «Makeup», los rayos, el sol dorado con la cara, «24K GOLD», «Protector solar», «SPF», «90+», «PA+++», los lingotes sobre la escarcha dorada y «Net wt:50 ml»; a la derecha el frasco blanco ovalado sobre su tapa dorada con la misma impresión en dorado. Una caja y un frasco.",
+  "herramienta": "Gemini"
+ },
+ "C115": {
+  "estado": "aprobada",
+  "nota": "Gemini: el set de protector solar infantil de Kiss Beauty en el mismo orden, sin la pared ni la mesa: las cajas celeste «Aloe Vera», rosa «Avocado» y menta «Strawberry», cada una con las orejas de gato, «Kiss Bèauty®», el sol sonriente, «SPF 50 PA+++», «Kids Suncream for Delicate Skin», su chica dibujada, la franja con el nombre, «CHILDREN SUNSCREEN», «TRULY NATURAL» y «Net wt:70 ml»; a la derecha el tubo «Aloe Vera» con la chica de moños rosados y pelo verde con las hojas de sábila. Las cuatro chicas conservan cara, ojos y pose. Tres cajas y un tubo.",
+  "herramienta": "Gemini"
+ },
+ "C116": {
+  "estado": "aprobada",
+  "nota": "Gemini: la caja y el tubo del protector solar del tigre de Kiss Beauty, uno al lado del otro, sin la pared, la mesa ni las perlas: la caja naranja y lila con las orejas de tigre, el tigre dibujado, el corazón, «Suns creen» partido como en el empaque, la sombrilla con el sol, «SPF90PA+++», «HIGH PROTECTION» y «Kiss Bèauty®» en dorado; el tubo sobre su tapa lila redonda con el tigre, el corazón, «Suns creen», «SPF90PA+++», «HIGH PROTECTION» y «Kiss Bèauty®». Los dos tigres conservan la cara. Una caja y un tubo.",
+  "herramienta": "Gemini"
+ },
+ "C117": {
+  "estado": "aprobada",
+  "nota": "Gemini: misma foto que C114 (el mismo archivo), así que lleva la misma foto de estudio aprobada: caja y frasco del protector solar Paulis 24K Gold. Una caja y un frasco.",
+  "herramienta": "Gemini"
+ },
+ "C118": {
+  "estado": "aprobada",
+  "nota": "Gemini, con reintento: en la primera, el tubo quedó sobre una tapa cilíndrica plana; en el reintento lleva la tapa rosada redonda, como en la real. Protector solar Hyaluronic de Kiss Beauty sin la pared ni la mesa: la caja rosada con la sombrilla y el corazón arriba, las burbujas, «Kiss Bèauty®», los corazones, la chica dibujada con la boina naranja, el pelo rojo, los ojos de corazón y el atomizador, «Hyaluronic», «SUNSCREEN», «SPF90+++», el salvavidas con el ancla y las palmeras; el tubo con la misma impresión. Las dos chicas conservan la cara y la pose. Una caja y un tubo.",
+  "herramienta": "Gemini"
+ },
+ "C119": {
+  "estado": "directa",
+  "nota": "Se queda la real: en la mano, con los dedos sobre el frasco."
+ },
+ "C120": {
+  "estado": "aprobada",
+  "nota": "Gemini: la caja y el tubo del protector solar Rose de Karité, sin la pared, la mesa ni las perlas: la caja blanca con «karité®», las rosas, «Rose Sunscreen», «HIGH PROTECTION», la insignia rosada con el sol, «SPF 60», «PA+++», «UVA», «UVB» y «Protection», y la chica dibujada que guiña un ojo, con la rosa en la cabeza y las manos en la cara; el tubo blanco sobre su tapa blanca con la misma impresión. Las dos chicas conservan el guiño, la sonrisa y las manos. Una caja y un tubo.",
+  "herramienta": "Gemini"
+ },
+ "C121": {
+  "estado": "aprobada",
+  "nota": "Gemini: la caja y el frasco del protector solar VEZE Whitening, uno al lado del otro, sin la pared ni la mesa: la caja gris plateada con «VEZE», «WHITENING» en naranja, «ANTI-FRECKLE SUNSCREEN», «肤研美白祛斑防晒霜», el sol plateado con «SPF» y el «35» naranja, «国妆特字G20200137» y «净含量：45ml»; el frasco blanco en forma de huevo sobre su tapa blanca con la misma impresión. Una caja y un frasco.",
+  "herramienta": "Gemini"
+ },
+ "C122": {
+  "estado": "directa",
+  "nota": "Se queda la real: ya es una foto publicitaria de estudio, con las rosas de fondo."
+ },
+ "C123": {
+  "estado": "descartada",
+  "nota": "Gemini: el sello redondo de la caja, que en la real se lee «ROSE HYALURONIC ACID» arriba y «EXTRACT» abajo, salió con letras revueltas en la primera y otra vez en el reintento, aunque se pidió palabra por palabra; el resto del tónico Rose Hyaluronic Acid de Bioaqua estaba bien. Se queda la real.",
+  "herramienta": "Gemini"
+ },
+ "C124": {
+  "estado": "descartada",
+  "nota": "Gemini: el sello redondo «Fórmula Mejorada», que en la real se lee, salió revuelto en la primera («Fgamwo Mejotade») y mal escrito en el reintento («Dómula Mejórada»); el resto del Agua de Fresas Athos de 500 ml estaba bien. Se queda la real.",
+  "herramienta": "Gemini"
+ },
+ "C125": {
+  "estado": "descartada",
+  "nota": "Gemini: las dos botellas de Agua de Rosas Athos de 250 ml con atomizador salieron con erratas que la real no tiene: en la primera «Desde 10o6», «Desde 1990» y «Vitamine E»; en el reintento, aunque se pidió letra por letra, «Fredición», el año revuelto, «Vitamine», «Tonifice» y «Reafirms». Se queda la real.",
+  "herramienta": "Gemini"
+ },
+ "C126": {
+  "estado": "descartada",
+  "nota": "Gemini: el sello redondo «Fórmula Mejorada» del Agua de Rosas Athos de 500 ml, que en la real se lee, salió mal escrito en la primera («Fórmule Mejərada») y en el reintento («Fórniuls Mejorsña»), aunque se pidió letra por letra; el resto de la etiqueta estaba bien. Se queda la real.",
+  "herramienta": "Gemini"
+ },
+ "C127": {
+  "estado": "descartada",
+  "nota": "Gemini: las dos botellas de Agua de Rosas Athos de 120 ml salieron con el año revuelto («Devde 1956», «Desdo» y un año ilegible en la primera; «Desde f8σ9» en el reintento) y el sello «Fórmula Mejorada», que en la real se lee, mal escrito («Fermele Majarade»), aunque el reintento lo pidió letra por letra. Se queda la real.",
+  "herramienta": "Gemini"
  },
  "C130": {
   "estado": "aprobada",
