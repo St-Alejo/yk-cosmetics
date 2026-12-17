@@ -12704,6 +12704,14 @@
   "descripcion": "",
   "fotos": [
    {
+    "origen": "estudio",
+    "base": "/productos/c079-estudio",
+    "ancho": 800,
+    "alto": 1000,
+    "nivel": 1,
+    "estudio": true
+   },
+   {
     "origen": "c079-1.webp",
     "base": "/productos/c079-1",
     "ancho": 800,
@@ -12796,6 +12804,14 @@
   "descripcion": "",
   "fotos": [
    {
+    "origen": "estudio",
+    "base": "/productos/c083-estudio",
+    "ancho": 800,
+    "alto": 1000,
+    "nivel": 1,
+    "estudio": true
+   },
+   {
     "origen": "c083-1.webp",
     "base": "/productos/c083-1",
     "ancho": 800,
@@ -12864,6 +12880,14 @@
   "esKit": false,
   "descripcion": "",
   "fotos": [
+   {
+    "origen": "estudio",
+    "base": "/productos/c086-estudio",
+    "ancho": 800,
+    "alto": 1000,
+    "nivel": 1,
+    "estudio": true
+   },
    {
     "origen": "c086-1.webp",
     "base": "/productos/c086-1",
@@ -12934,6 +12958,14 @@
   "descripcion": "",
   "fotos": [
    {
+    "origen": "estudio",
+    "base": "/productos/c089-estudio",
+    "ancho": 800,
+    "alto": 1000,
+    "nivel": 1,
+    "estudio": true
+   },
+   {
     "origen": "c089-1.webp",
     "base": "/productos/c089-1",
     "ancho": 800,
@@ -12980,6 +13012,14 @@
   "descripcion": "",
   "fotos": [
    {
+    "origen": "estudio",
+    "base": "/productos/c091-estudio",
+    "ancho": 800,
+    "alto": 1000,
+    "nivel": 1,
+    "estudio": true
+   },
+   {
     "origen": "c091-1.webp",
     "base": "/productos/c091-1",
     "ancho": 800,
@@ -13010,6 +13050,14 @@
   "descripcion": "A base de aloe Vera 120 ML.",
   "fotos": [
    {
+    "origen": "estudio",
+    "base": "/productos/c092-estudio",
+    "ancho": 800,
+    "alto": 1000,
+    "nivel": 1,
+    "estudio": true
+   },
+   {
     "origen": "c092-1.webp",
     "base": "/productos/c092-1",
     "ancho": 800,
@@ -13032,6 +13080,14 @@
   "esKit": false,
   "descripcion": "",
   "fotos": [
+   {
+    "origen": "estudio",
+    "base": "/productos/c093-estudio",
+    "ancho": 800,
+    "alto": 1000,
+    "nivel": 1,
+    "estudio": true
+   },
    {
     "origen": "c093-1.webp",
     "base": "/productos/c093-1",
@@ -13062,6 +13118,14 @@
   "esKit": false,
   "descripcion": "",
   "fotos": [
+   {
+    "origen": "estudio",
+    "base": "/productos/c094-estudio",
+    "ancho": 800,
+    "alto": 1000,
+    "nivel": 1,
+    "estudio": true
+   },
    {
     "origen": "c094-1.webp",
     "base": "/productos/c094-1",
@@ -13109,6 +13173,14 @@
   "descripcion": "",
   "fotos": [
    {
+    "origen": "estudio",
+    "base": "/productos/c096-estudio",
+    "ancho": 800,
+    "alto": 1000,
+    "nivel": 1,
+    "estudio": true
+   },
+   {
     "origen": "c096-1.webp",
     "base": "/productos/c096-1",
     "ancho": 800,
@@ -13154,6 +13226,14 @@
   "esKit": true,
   "descripcion": "Hidratación x 24H – control grasa.",
   "fotos": [
+   {
+    "origen": "estudio",
+    "base": "/productos/c098-estudio",
+    "ancho": 800,
+    "alto": 1000,
+    "nivel": 1,
+    "estudio": true
+   },
    {
     "origen": "c098-1.webp",
     "base": "/productos/c098-1",
@@ -13224,6 +13304,14 @@
   "descripcion": "",
   "fotos": [
    {
+    "origen": "estudio",
+    "base": "/productos/c101-estudio",
+    "ancho": 800,
+    "alto": 1000,
+    "nivel": 1,
+    "estudio": true
+   },
+   {
     "origen": "c101-1.webp",
     "base": "/productos/c101-1",
     "ancho": 800,
@@ -13246,6 +13334,14 @@
   "esKit": false,
   "descripcion": "Ayuda a eliminar el exceso de grasa, minimiza el tamaño de los poros y restaura los niveles naturales de pH, esto ayuda a preparar la piel para recibir la hidratación.",
   "fotos": [
+   {
+    "origen": "estudio",
+    "base": "/productos/c102-estudio",
+    "ancho": 800,
+    "alto": 1000,
+    "nivel": 1,
+    "estudio": true
+   },
    {
     "origen": "c102-1.webp",
     "base": "/productos/c102-1",

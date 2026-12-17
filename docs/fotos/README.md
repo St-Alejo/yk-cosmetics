@@ -654,3 +654,48 @@ de la tanda Codex llegó al tope de uso de la cuenta y se retomó cuando se libe
 
 Conteo al cerrar la tanda 17: 353 aprobadas, 108 directas, 20 descartadas y 172 pendientes de 653,
 que salen en 7 tandas.
+
+## Tanda 18 · prioridad 3 (cuidado de la piel: sérums, contornos de ojos, espumas y cremas)
+
+Hoja: [tanda-18.jpg](tanda-18.jpg), contra la foto original completa.
+
+Toda con Codex, cada candidata leída ampliada contra la original, con las piezas contadas. Codex
+volvió a llegar al tope de uso de imágenes con los reintentos: el de C097 no se pudo generar y esa
+referencia sigue pendiente, con la parada anotada en el plan.
+
+- **12 aprobadas**, 11 a la primera y 1 con el único reintento:
+  - C083: la primera inventó la línea china del roll-on, que la original no deja leer; en el
+    reintento queda lisa.
+- Piezas contadas contra la original: C079 (frasco y caja), C083 (caja, roll-on y tapa), C086 (caja,
+  rodillo y tapa), C089 (caja, tubo y tapa), C091 (1 frasco), C092 (caja, frasco y tapa), C093 (caja
+  y frasco), C094 (frasco y tapa), C096 (frasco y tapa), C098 (tarro y caja), C101 (tarro y caja) y
+  C102 (caja y frasco).
+- Las erratas del envase se respetan: «glossyd» en C086. El chino de C102 sale tal cual. El conejito de C096 conserva rasgos y pose. Lo que la
+  original no deja leer se quita: la etiqueta rosa de C091. En C089 se quita la crema que salía de
+  la boquilla; en C086 la tapa, que en la original está acostada, queda de pie. El tarro dibujado en
+  la caja de C098 lleva el texto del tarro real, que en la original apenas se ve.
+- **3 descartadas**, se queda la real:
+  - C082: la primera cambió 皙润 por 保湿 y la línea «细致眼周 弹润嫩滑»; el reintento corrige las
+    dos, pero vuelve a llenar la columna de letra menuda del costado con un texto distinto del de la
+    caja en vez de dejarla lisa.
+  - C087: la primera cambió la línea china del tubo y la línea vertical de la caja; el reintento
+    corrige el tubo, pero la línea vertical sale con caracteres que no existen.
+  - C100: la primera escribió «Weler Tender» en el tubo; el reintento empeora: «Jlao Enbollitsh» y
+    «Weier Tender».
+- **1 pendiente**: C097. La primera cambió 滢 por 莹, 护 por 拍 y enredó la línea de abajo de la
+  caja; el reintento no se pudo generar porque Codex llegó al tope. Sigue con su foto real hasta que
+  se haga.
+- **9 directas**, se queda la real:
+  - C078: la caja acostada del fondo, con el frasco encima, sale cortada por el borde derecho.
+  - C080: la foto mide 529×529.
+  - C081: la foto mide 514×514.
+  - C084: la foto mide 310×477.
+  - C085: la caja sale cortada por el borde izquierdo, con la marca «wonder» partida.
+  - C088: la foto mide 274×501.
+  - C090: en la mano, con los dedos sobre el tubo.
+  - C095: es un montaje publicitario con íconos, textos y espuma.
+  - C099: en la mano, con los dedos sobre los tubos.
+- Ninguna cambió el color del envase ni añadió tapas, cajas o caras que la original no muestra.
+
+Conteo al cerrar la tanda 18: 365 aprobadas, 117 directas, 23 descartadas y 148 pendientes de 653,
+que salen en 6 tandas.
