@@ -305,3 +305,40 @@ contra la real: número de sombras, colores, acabados (mate, satinado, glitter) 
 
 Conteo al cerrar la tanda 9: 222 aprobadas, 48 directas, 11 descartadas y 372 pendientes de 653, que
 salen en 15 tandas.
+
+## Tanda 10 · prioridad 3 (ojos: pestañas, pegantes, primers y cejas)
+
+Hoja: [tanda-10.jpg](tanda-10.jpg).
+
+Toda con Codex. Son empaques llenos de letra menuda, así que cada candidata se leyó ampliada contra
+la real, línea por línea, además de contar piezas.
+
+- **20 aprobadas**, 17 a la primera y 3 con el único reintento:
+  - P044: la primera cambió «INFINITE CHARM / VOLUME MASCARA» por «ULTIMATE CHARM / THICKENING
+    MASCARA» y añadió un corazón tras «eyes».
+  - P051: la primera inventó «BOURJOIS BEAUTY», «You're the lovely god» y «POLLIÉE»; ahora lleva
+    «BOUTIQUE SERIES», «Let Your Eyes Have God» y «POLILIKE», y la línea de caracteres asiáticos, que
+    no se lee, queda lisa.
+  - P064: la primera inventó los dígitos del código de barras; ahora la etiqueta trae solo las barras,
+    «DARK BROWN» y la muestra.
+- Piezas contadas contra la real: P046 (4), P047 (2 tarjetas), P049 (tarjeta y protector), P050
+  (1 pinza), P051 (3 aplicadores), P052 (2 cajas y 2 delineadores), P054 (caja y bandeja con un par),
+  P055 (3 pares), P056 (5 pares: 24, 30, D18, M31 y 232), P058 (1 par), P060 y P061 (caja y tubo),
+  P063 (torre de 6 y 6 frascos abiertos con la tapa suelta), P064 (2 frascos y caja), P065 (2 frascos,
+  2 pinceles y caja), P069 (estuche, tubo y lápiz), P070 (6 pestañinas al frente) y P072 (4 polvos,
+  plantilla, pinza y cepillo doble).
+- Las caras impresas de P051, P054 y P065 conservan pose, peinado y maquillaje. En P052 las tapitas de
+  los delineadores, sueltas en la real, no salen. En P072 se quitó el «# 2» que la foto lleva encima.
+- **2 descartadas**, se queda la real:
+  - P066: la caja sale bien, pero el delineador no: la primera escribió «WAYEERPOOOF» y «EYELNER», y el
+    reintento deformó la R de «EYELINER».
+  - P067: la línea pequeña del tubo salió «MACCIARA» y luego «MASOꓤRA», donde la caja dice
+    «WATERPROOF MASCARA».
+- **3 directas**, se queda la real:
+  - P038: recorte que corta los dos lápices por el borde.
+  - P040: recorte en la mano que corta los lápices y la caja.
+  - P048: la foto mide 473 px y no deja leer el texto.
+- Ninguna cambió el color del envase ni añadió tapas, cajas o caras que la real no muestra.
+
+Conteo al cerrar la tanda 10: 242 aprobadas, 51 directas, 13 descartadas y 347 pendientes de 653,
+que salen en 14 tandas.

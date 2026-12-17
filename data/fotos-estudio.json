@@ -699,9 +699,17 @@
   "estado": "aprobada",
   "nota": "ChatGPT: el lápiz y el de tapa azul con tajalápiz, con la franja turquesa; ya no sale cortado."
  },
+ "P038": {
+  "estado": "directa",
+  "nota": "La foto es un recorte de cerca: corta los dos lápices por el borde izquierdo y deja a medias la letra azul del cuerpo; habría que inventar el resto del lápiz. Se queda la real."
+ },
  "P039": {
   "estado": "aprobada",
   "nota": "ChatGPT: los dos lápices OTTO de MEW de pie con su punta biselada y su cepillo; «WATERPROOF», «OTTO 久», «EYELINER» y «Precision liquid eye liner» como en los lápices iguales de la caja; sin la mano ni el exhibidor."
+ },
+ "P040": {
+  "estado": "directa",
+  "nota": "Recorte en la mano que corta los dos lápices y la caja por arriba y por abajo, con «Luminous LOOK» a medias; habría que inventar la mitad del empaque. Se queda la real."
  },
  "P041": {
   "estado": "aprobada",
@@ -715,29 +723,121 @@
   "estado": "aprobada",
   "nota": "ChatGPT con reintento: máscara «MASCARA 3D CURLING» y delineador «EYELINER 3D CURL NO:E-214» de oro rosa, de pie; el primero decía «1 CURL HIGH PRECISION» en el delineador."
  },
+ "P044": {
+  "estado": "aprobada",
+  "nota": "Codex, reintento: la primera cambió las dos líneas pequeñas por «ULTIMATE CHARM THICKENING MASCARA» y añadió un corazón tras «eyes». Ahora el tubo rosado lleva «Kiss Bèauty», la niña dibujada, «Cute Big eyes», «INFINITE CHARM / VOLUME MASCARA» y «Net wet: 10 ml», y la varita negra está de pie en su tapa rosada con estrellas blancas. Un tubo, una varita."
+ },
  "P045": {
   "estado": "aprobada",
   "nota": "ChatGPT: las tres máscaras karité® «LONG extreme» de pie, con la ventana del cepillo, «mascara» en vertical y el sol de la marca; sin la mano."
+ },
+ "P046": {
+  "estado": "aprobada",
+  "nota": "Codex: las cuatro piezas del kit, en fila: el microaplicador rosado de punta blanca, las pinzas metálicas, el tubo blanco «eye eyelash adhesive» con su tapa y soporte redondo blancos, «WATERPROOF», «NET WT. 1/4 OZ» y la banda azul «CLEAR-WHITE», y el cepillito rosado de mango coral. Cuatro piezas; sin la mesa ni la perla."
+ },
+ "P047": {
+  "estado": "aprobada",
+  "nota": "Codex: las dos tarjetas «eye eyelash adhesive», la blanca y verde con el tubo «TRANSPARENT» y la rosada con el tubo «CLEAR-WHITE», cada una con su palito aplicador, la foto impresa del ojo, «WORLD'S LARGEST SELLER», «WATERPROOF», «blends with black or brown lashes» y «7 g NET WT. 1/4 OZ». Dos tarjetas; sin la mano."
+ },
+ "P048": {
+  "estado": "directa",
+  "nota": "La foto mide 473 x 354 px: la exhibidora «ROMANTIC RAIN» y el delineador se ven demasiado pequeños para copiar su texto sin inventarlo. Se queda la real."
+ },
+ "P049": {
+  "estado": "aprobada",
+  "nota": "Codex: la tarjeta rosada Trendy «PROTECTOR DE PESTAÑINA», «BY CAMILA ORREGO», con su colgador y las flores rosadas, azules y blancas, y encima el protector triangular rosado translúcido con sus dos peines. Una tarjeta, un protector; sin la mano ni la segunda tarjeta del fondo."
+ },
+ "P050": {
+  "estado": "aprobada",
+  "nota": "Codex: la pinza curva rosada en su empaque transparente con colgador, sobre la tarjeta negra con marco fucsia y la marca «OLILIKE ®» con su logo. Una tarjeta, una pinza; sin la pared."
+ },
+ "P051": {
+  "estado": "aprobada",
+  "nota": "Codex, reintento: la primera inventó «BOURJOIS BEAUTY», «You're the lovely god» y «POLLIÉE». Ahora la tarjeta negra lleva «EYELASH», «B TOOL BEAUTY», «LONG-LONG PURE SWEET», «BOUTIQUE SERIES», «GLAMOUR EVEN MORE» y «Let Your Eyes Have God»; la línea de caracteres asiáticos, ilegible, queda lisa; la caja verde dice «POLILIKE ®». La foto impresa de la mujer rubia conserva pose, mano bajo la mejilla, pelo y maquillaje. Tres aplicadores (fucsia, rosado claro y naranja)."
+ },
+ "P052": {
+  "estado": "aprobada",
+  "nota": "Codex: las dos cajas Kiss Bèauty «MAGIC LASH LINER», la rosada «BLACK» y la amarilla «CLEAR», con las pestañas dibujadas y «ADHESIVE LINER FOR ANY STRIP LASHES», y delante de cada una su delineador destapado con el mismo texto. Dos cajas y dos delineadores; las tapitas que en la real están sueltas sobre el bloque no salen. Sin los bloques lila."
  },
  "P053": {
   "estado": "aprobada",
   "nota": "ChatGPT: la bandeja transparente con las tres filas de pestañas por mechones, entera; sin la caja de atrás ni la mano."
  },
+ "P054": {
+  "estado": "aprobada",
+  "nota": "Codex: la caja rosada 5D con su ventana y una tira dentro, la foto impresa de la mujer morena sonriendo (misma pose, peinado y sonrisa), «5D EYELASH», «PESTAÑAS», «EYELASH», la etiqueta «5D 24» y los garabatos blancos; delante, la bandeja transparente con el par de tiras. Sin la mesa."
+ },
+ "P055": {
+  "estado": "aprobada",
+  "nota": "Codex: la tarjeta lila Mollyluna «Beautiful Eyelashes», «TO TAILOR THE HIGH QUALITY EYELASHES», «EYELASH», «6D», «3 PAIRS», «Beauty Accessories» y la ilustración de la mujer pelirroja, con la bandeja de 3 pares en 3 filas. Tres pares; sin el mármol."
+ },
+ "P056": {
+  "estado": "aprobada",
+  "nota": "Codex: la tarjeta naranja con naranjas, kiwis y sandía, «6D», «EYELASH» y «5 PAIRS», y la bandeja con 5 pares marcados 24, 30, D18, M31 y 232 en el mismo orden. Cinco pares; sin la mesa."
+ },
  "P057": {
   "estado": "aprobada",
   "nota": "ChatGPT: el estuche transparente con la tarjeta de brillo plateado y el par de pestañas con el número 137; sin las cajas de atrás."
+ },
+ "P058": {
+  "estado": "aprobada",
+  "nota": "Codex: la bandeja blanca con las dos tiras en su sitio, una arriba a la derecha y otra abajo a la izquierda, y el sello redondo «EYELASH 073». Un par; sin la mano ni la caja ISA del fondo."
  },
  "P059": {
   "estado": "aprobada",
   "nota": "ChatGPT: exhibidor USHAS «Eye Prime» con los seis tubos al frente, «URBANDECAY EYESHADOW PRIMER PORTION ORIGINAL» e «ITEM NO.:FS326 QTY:24PCS» como en la real; la parte cortada de arriba queda sin texto."
  },
+ "P060": {
+  "estado": "aprobada",
+  "nota": "Codex: la caja Kiss Bèauty «PRIME+ STUDIO» blanca y gris con su ventana, «EYESHADOW PRIMER» y «with black day», y al lado el tubo blanco de tapa negra con «PRIME+ STUDIO EYESHADOW PRIMER», «with black day» y «Net wt:12 ml». Una caja, un tubo."
+ },
+ "P061": {
+  "estado": "aprobada",
+  "nota": "Codex: la caja karité beige con su ventana, el ojo cerrado dibujado, la franja dorada «EYESHADOW PRIMER», «LIGHTWEIGHT, INVISIBLE FINISH. WORKS ALL SKIN TONES.» y «Net wt:12 ml», y al lado el tubo blanco de tapa negra con el mismo dibujo y texto. Una caja, un tubo."
+ },
  "P062": {
   "estado": "aprobada",
   "nota": "ChatGPT con reintento: delineador blanco con el logo «White»; el reintento quitó la línea pequeña que en la real no se lee."
  },
+ "P063": {
+  "estado": "aprobada",
+  "nota": "Codex: la torre de 6 frascos apilados (amarillo, verde, naranja, rosado, azul y morado de arriba abajo) y delante 6 frascos abiertos de pigmento neón (morado, azul, rosado, naranja, verde y amarillo), con la tapa transparente vacía a la derecha. Sin la canasta dorada, la tarjeta con la cara ni la mesa."
+ },
+ "P064": {
+  "estado": "aprobada",
+  "nota": "Codex, reintento: la primera inventó los dígitos del código de barras. Ahora la etiqueta lleva solo las barras, «DARK BROWN» y la muestra café. Caja negra con «ANASTASIA Beverly Hills», «DIPBROW® POMADE», «POMADE A SOURCILS» y «NET WT. 4.0»; el frasco cerrado, el abierto con la pomada café y la tapa negra detrás. Dos frascos, una caja."
+ },
+ "P065": {
+  "estado": "aprobada",
+  "nota": "Codex: la caja negra F.I.T myi «IMAN OF NOBLE», «Long-wear Gel Eyeliner» y «2IN1», con sus tres fotos de caras de mujer en la misma pose; delante, el frasco abierto de gel negro y el de gel café, y los dos pincelitos sesgados (uno de cerdas negras y otro de cerdas cafés). Dos frascos, dos pinceles, una caja."
+ },
+ "P066": {
+  "estado": "descartada",
+  "nota": "Codex, dos intentos: la caja sale bien, pero el texto del delineador no. La primera escribió «WAYEERPOOOF» y «LIQUID EYELNER PENCIL»; el reintento dejó «Kiss Beauty», «charm» y «SUPER BLACK» bien, pero deformó la R de «EYELINER». Se queda la real."
+ },
+ "P067": {
+  "estado": "descartada",
+  "nota": "Codex, dos intentos: la caja sale bien, pero la línea pequeña del tubo no. La primera escribió «WATERPROOF MACCIARA» y el reintento «WATERPROOF MASOꓤRA», donde la caja dice «WATERPROOF MASCARA». Se queda la real."
+ },
+ "P068": {
+  "estado": "aprobada",
+  "nota": "Codex: solo el lápiz retráctil negro Kleancolor con su punta fina, el anillo plateado y «KLEANCOLOR WATERPROOF RETRACTABLE LIP/EYELINER»; el extremo que la foto corta se cierra liso en negro. Sin el brazo, los dedos ni los trazos."
+ },
+ "P069": {
+  "estado": "aprobada",
+  "nota": "Codex: el estuche plateado Miis cosmetics «Glow» abierto, con la tapa de pie detrás, el inserto negro con sus ranuras, las hojitas y «Miis cosmetics» impresos, el tubo cuadrado blanco de pestañina delante y el lápiz plateado al lado. Un estuche, un tubo, un lápiz."
+ },
+ "P070": {
+  "estado": "aprobada",
+  "nota": "Codex: la exhibidora Kiss Bèauty «Essence Collagen 2 IN 1 MASCARA» con la cabecera dorada y el ojo impreso; la bandeja con «DOUBLE EFFECT MASCARA», las tres fotos de pasos, «Kiss Bèauty» e «ITEM NO.56783-03CN»; dentro, la primera fila de 6 pestañinas (3 beige «Essence Collagen» y 3 verdes «ALOE VERA») y la segunda fila detrás. Sin la pared."
+ },
  "P071": {
   "estado": "aprobada",
   "nota": "ChatGPT con reintento: tubo Ruby Rose «EYE STYLER» abierto con la máscara de collar en zigzag y el delineador de tapa azul; el reintento corrigió «LENGTH& VOLUME» (decía «CURVING») y quitó la tapa duplicada."
+ },
+ "P072": {
+  "estado": "aprobada",
+  "nota": "Codex: el kit de cejas M&K abierto con su tapa de espejo (la parte que la foto corta se completa como espejo liso), «Ilumina tu belleza», 4 polvos redondos (café oscuro, caramelo, gris café oscuro y tornasol), la plantilla transparente, la pinza plateada y el cepillo doble en sus ranuras, y «M&K COSMETICS» en la esquina. Sin la mano, la mesa ni el «# 2» que lleva la foto encima."
  },
  "P077": {
   "estado": "aprobada",

@@ -3548,6 +3548,14 @@
   ],
   "fotos": [
    {
+    "origen": "estudio",
+    "base": "/productos/p044-estudio",
+    "ancho": 800,
+    "alto": 1000,
+    "nivel": 1,
+    "estudio": true
+   },
+   {
     "origen": "p044-1.webp",
     "base": "/productos/p044-1",
     "ancho": 800,
@@ -3609,6 +3617,14 @@
   "descripcion": "",
   "fotos": [
    {
+    "origen": "estudio",
+    "base": "/productos/p046-estudio",
+    "ancho": 800,
+    "alto": 1000,
+    "nivel": 1,
+    "estudio": true
+   },
+   {
     "origen": "p046-1.webp",
     "base": "/productos/p046-1",
     "ancho": 800,
@@ -3638,6 +3654,14 @@
   "esKit": false,
   "descripcion": "",
   "fotos": [
+   {
+    "origen": "estudio",
+    "base": "/productos/p047-estudio",
+    "ancho": 800,
+    "alto": 1000,
+    "nivel": 1,
+    "estudio": true
+   },
    {
     "origen": "p047-1.webp",
     "base": "/productos/p047-1",
@@ -3685,6 +3709,14 @@
   "descripcion": "",
   "fotos": [
    {
+    "origen": "estudio",
+    "base": "/productos/p049-estudio",
+    "ancho": 800,
+    "alto": 1000,
+    "nivel": 1,
+    "estudio": true
+   },
+   {
     "origen": "p049-1.webp",
     "base": "/productos/p049-1",
     "ancho": 800,
@@ -3715,6 +3747,14 @@
   "descripcion": "",
   "fotos": [
    {
+    "origen": "estudio",
+    "base": "/productos/p050-estudio",
+    "ancho": 800,
+    "alto": 1000,
+    "nivel": 1,
+    "estudio": true
+   },
+   {
     "origen": "p050-1.webp",
     "base": "/productos/p050-1",
     "ancho": 800,
@@ -3737,6 +3777,14 @@
   "esKit": false,
   "descripcion": "",
   "fotos": [
+   {
+    "origen": "estudio",
+    "base": "/productos/p051-estudio",
+    "ancho": 800,
+    "alto": 1000,
+    "nivel": 1,
+    "estudio": true
+   },
    {
     "origen": "p051-1.webp",
     "base": "/productos/p051-1",
@@ -3764,6 +3812,14 @@
    "Transparente"
   ],
   "fotos": [
+   {
+    "origen": "estudio",
+    "base": "/productos/p052-estudio",
+    "ancho": 800,
+    "alto": 1000,
+    "nivel": 1,
+    "estudio": true
+   },
    {
     "origen": "p052-1.webp",
     "base": "/productos/p052-1",
@@ -3826,6 +3882,14 @@
   "descripcion": "",
   "fotos": [
    {
+    "origen": "estudio",
+    "base": "/productos/p054-estudio",
+    "ancho": 800,
+    "alto": 1000,
+    "nivel": 1,
+    "estudio": true
+   },
+   {
     "origen": "p054-1.webp",
     "base": "/productos/p054-1",
     "ancho": 800,
@@ -3849,6 +3913,14 @@
   "descripcion": "",
   "fotos": [
    {
+    "origen": "estudio",
+    "base": "/productos/p055-estudio",
+    "ancho": 800,
+    "alto": 1000,
+    "nivel": 1,
+    "estudio": true
+   },
+   {
     "origen": "p055-1.webp",
     "base": "/productos/p055-1",
     "ancho": 800,
@@ -3871,6 +3943,14 @@
   "esKit": true,
   "descripcion": "",
   "fotos": [
+   {
+    "origen": "estudio",
+    "base": "/productos/p056-estudio",
+    "ancho": 800,
+    "alto": 1000,
+    "nivel": 1,
+    "estudio": true
+   },
    {
     "origen": "p056-1.webp",
     "base": "/productos/p056-1",
@@ -3933,6 +4013,14 @@
   "descripcion": "",
   "fotos": [
    {
+    "origen": "estudio",
+    "base": "/productos/p058-estudio",
+    "ancho": 800,
+    "alto": 1000,
+    "nivel": 1,
+    "estudio": true
+   },
+   {
     "origen": "p058-1.webp",
     "base": "/productos/p058-1",
     "ancho": 800,
@@ -3994,6 +4082,14 @@
   "descripcion": "",
   "fotos": [
    {
+    "origen": "estudio",
+    "base": "/productos/p060-estudio",
+    "ancho": 800,
+    "alto": 1000,
+    "nivel": 1,
+    "estudio": true
+   },
+   {
     "origen": "p060-1.webp",
     "base": "/productos/p060-1",
     "ancho": 800,
@@ -4016,6 +4112,14 @@
   "esKit": false,
   "descripcion": "",
   "fotos": [
+   {
+    "origen": "estudio",
+    "base": "/productos/p061-estudio",
+    "ancho": 800,
+    "alto": 1000,
+    "nivel": 1,
+    "estudio": true
+   },
    {
     "origen": "p061-1.webp",
     "base": "/productos/p061-1",
@@ -4071,6 +4175,14 @@
   "descripcion": "",
   "fotos": [
    {
+    "origen": "estudio",
+    "base": "/productos/p063-estudio",
+    "ancho": 800,
+    "alto": 1000,
+    "nivel": 1,
+    "estudio": true
+   },
+   {
     "origen": "p063-1.webp",
     "base": "/productos/p063-1",
     "ancho": 800,
@@ -4094,6 +4206,14 @@
   "descripcion": "",
   "fotos": [
    {
+    "origen": "estudio",
+    "base": "/productos/p064-estudio",
+    "ancho": 800,
+    "alto": 1000,
+    "nivel": 1,
+    "estudio": true
+   },
+   {
     "origen": "p064-1.webp",
     "base": "/productos/p064-1",
     "ancho": 800,
@@ -4116,6 +4236,14 @@
   "esKit": false,
   "descripcion": "",
   "fotos": [
+   {
+    "origen": "estudio",
+    "base": "/productos/p065-estudio",
+    "ancho": 800,
+    "alto": 1000,
+    "nivel": 1,
+    "estudio": true
+   },
    {
     "origen": "p065-1.webp",
     "base": "/productos/p065-1",
@@ -4200,6 +4328,14 @@
   "descripcion": "",
   "fotos": [
    {
+    "origen": "estudio",
+    "base": "/productos/p068-estudio",
+    "ancho": 800,
+    "alto": 1000,
+    "nivel": 1,
+    "estudio": true
+   },
+   {
     "origen": "p068-1.webp",
     "base": "/productos/p068-1",
     "ancho": 800,
@@ -4230,6 +4366,14 @@
   "descripcion": "Pestañina y delineador color negro.",
   "fotos": [
    {
+    "origen": "estudio",
+    "base": "/productos/p069-estudio",
+    "ancho": 800,
+    "alto": 1000,
+    "nivel": 1,
+    "estudio": true
+   },
+   {
     "origen": "p069-1.webp",
     "base": "/productos/p069-1",
     "ancho": 800,
@@ -4259,6 +4403,14 @@
   "esKit": false,
   "descripcion": "",
   "fotos": [
+   {
+    "origen": "estudio",
+    "base": "/productos/p070-estudio",
+    "ancho": 800,
+    "alto": 1000,
+    "nivel": 1,
+    "estudio": true
+   },
    {
     "origen": "p070-1.webp",
     "base": "/productos/p070-1",
@@ -4327,6 +4479,14 @@
   "esKit": true,
   "descripcion": "",
   "fotos": [
+   {
+    "origen": "estudio",
+    "base": "/productos/p072-estudio",
+    "ancho": 800,
+    "alto": 1000,
+    "nivel": 1,
+    "estudio": true
+   },
    {
     "origen": "p072-1.webp",
     "base": "/productos/p072-1",
