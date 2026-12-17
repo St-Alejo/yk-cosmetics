@@ -137,5 +137,42 @@ publicitario.
     vez de «1.2g+1.2g». Se queda la real.
 - **11 directas:** P011, P012, P014, P017, P018, P019, P024, P028, P031, P032 y P034.
 
-Conteo total en `data/fotos-plan.json`: 131 aprobadas, 44 directas, 6 descartadas y 472 pendientes de
-653, que salen en 19 tandas.
+Conteo al cerrar la tanda 5: 131 aprobadas, 44 directas, 6 descartadas y 472 pendientes de 653.
+
+## Tanda 6 · prioridad 2 (rostro y cuidado de la piel)
+
+Hoja: [tanda-06.jpg](tanda-06.jpg).
+
+Esta es la tanda 1 del plan regenerado, la que la tanda 5 se saltó: vuelve a la prioridad 2, desde R023.
+Las 25 eran de nivel 2, con mano, accesorios de fondo, recorte o montaje publicitario, así que ninguna
+pasa como directa.
+
+- **25 aprobadas:** R023, R032, R040, R043, R050, R064, R069, R071, C009, C010, C011, C015, C016, C017,
+  C028, C033, C034, C039, C061, C063, C068, C071, C109, C130 y C137. Trece necesitaron el único
+  reintento:
+  - R032: cambió los letreros de las tres caras del exhibidor. Ahora dicen «Suitable for whitening
+    skin», «Suitable for Natural Concealer» y «Suitable For Dark Skin», como en la real.
+  - R040: puso «#314» en el cuarto tubo, cuyo número no se lee en la real. Ahora queda liso.
+  - R043: escribió «professional» y una línea «oil minimizing makeup primer». Ahora dice «fessional»,
+    que es lo que deja ver la real bajo PORE, y la línea ya no está.
+  - R069: dibujó un rectángulo dentro de la tapa. Ahora la tapa queda lisa, como en la real.
+  - C009: rellenó el círculo oscuro de los sobres con caracteres que en la real no se leen. Ahora queda
+    liso.
+  - C010: escribió las viñetas, el párrafo y el peso de los sobres, que en la real no se leen. Ahora solo
+    quedan «Collagen Crystal Eye Mask» y «CRYSTAL COLLAGEN MASK».
+  - C015: añadió «FIRMS, REJUVENATES…» y «ACTIVATES YOUTHFUL» al sobre rosado. Ahora ya no están.
+  - C016: escribió tres líneas pequeñas en la etiqueta de la canasta. Ahora solo quedan el logo DANJIA y
+    «Fruit MASK», que es lo que se lee en la real.
+  - C017: escribió líneas pequeñas bajo cada sabor, que en la real no se leen. Ahora quedan lisas.
+  - C028: escribió «Elasticity Serum» en el lateral de la caja y la etiqueta del frasco de la ventana.
+    Ahora los dos quedan lisos.
+  - C039: completó la caja con «CELL ENERGY» y «TIGHTEN SKIN SERUM», que en la real queda tapada. Ahora
+    la caja solo dice «Kiss Bèauty» y «CAPTURE TOTALE».
+  - C068: escribió caracteres en la franja azul de la caja, cuya línea está cortada en la real. Ahora la
+    franja queda lisa.
+  - C137: escribió dos líneas bajo la naranja de la caja, que en la real no se leen. Ahora quedan lisas.
+- En los montajes publicitarios (C011, C034) solo se dejó el producto, sin las narices ni la modelo.
+- Ninguna descartada ni directa.
+
+Conteo total en `data/fotos-plan.json`: 156 aprobadas, 44 directas, 6 descartadas y 447 pendientes de
+653, que salen en 18 tandas.

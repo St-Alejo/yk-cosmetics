@@ -7974,6 +7974,14 @@
   "descripcion": "",
   "fotos": [
    {
+    "origen": "estudio",
+    "base": "/productos/r023-estudio",
+    "ancho": 800,
+    "alto": 1000,
+    "nivel": 1,
+    "estudio": true
+   },
+   {
     "origen": "r023-1.webp",
     "base": "/productos/r023-1",
     "ancho": 800,
@@ -8209,6 +8217,14 @@
   "descripcion": "",
   "fotos": [
    {
+    "origen": "estudio",
+    "base": "/productos/r032-estudio",
+    "ancho": 800,
+    "alto": 1000,
+    "nivel": 1,
+    "estudio": true
+   },
+   {
     "origen": "r032-1.webp",
     "base": "/productos/r032-1",
     "ancho": 800,
@@ -8434,6 +8450,14 @@
   ],
   "fotos": [
    {
+    "origen": "estudio",
+    "base": "/productos/r040-estudio",
+    "ancho": 800,
+    "alto": 1000,
+    "nivel": 1,
+    "estudio": true
+   },
+   {
     "origen": "r040-1.webp",
     "base": "/productos/r040-1",
     "ancho": 800,
@@ -8502,6 +8526,14 @@
   "esKit": false,
   "descripcion": "",
   "fotos": [
+   {
+    "origen": "estudio",
+    "base": "/productos/r043-estudio",
+    "ancho": 800,
+    "alto": 1000,
+    "nivel": 1,
+    "estudio": true
+   },
    {
     "origen": "r043-1.webp",
     "base": "/productos/r043-1",
@@ -8706,6 +8738,14 @@
   "esKit": false,
   "descripcion": "",
   "fotos": [
+   {
+    "origen": "estudio",
+    "base": "/productos/r050-estudio",
+    "ancho": 800,
+    "alto": 1000,
+    "nivel": 1,
+    "estudio": true
+   },
    {
     "origen": "r050-1.webp",
     "base": "/productos/r050-1",
@@ -9071,6 +9111,14 @@
   "descripcion": "",
   "fotos": [
    {
+    "origen": "estudio",
+    "base": "/productos/r064-estudio",
+    "ancho": 800,
+    "alto": 1000,
+    "nivel": 1,
+    "estudio": true
+   },
+   {
     "origen": "r064-1.webp",
     "base": "/productos/r064-1",
     "ancho": 800,
@@ -9226,6 +9274,14 @@
   "descripcion": "",
   "fotos": [
    {
+    "origen": "estudio",
+    "base": "/productos/r069-estudio",
+    "ancho": 800,
+    "alto": 1000,
+    "nivel": 1,
+    "estudio": true
+   },
+   {
     "origen": "r069-1.webp",
     "base": "/productos/r069-1",
     "ancho": 800,
@@ -9278,6 +9334,14 @@
   "esKit": false,
   "descripcion": "",
   "fotos": [
+   {
+    "origen": "estudio",
+    "base": "/productos/r071-estudio",
+    "ancho": 800,
+    "alto": 1000,
+    "nivel": 1,
+    "estudio": true
+   },
    {
     "origen": "r071-1.webp",
     "base": "/productos/r071-1",
@@ -9638,6 +9702,14 @@
   "descripcion": "",
   "fotos": [
    {
+    "origen": "estudio",
+    "base": "/productos/c009-estudio",
+    "ancho": 800,
+    "alto": 1000,
+    "nivel": 1,
+    "estudio": true
+   },
+   {
     "origen": "c009-1.webp",
     "base": "/productos/c009-1",
     "ancho": 800,
@@ -9668,6 +9740,14 @@
   "descripcion": "",
   "fotos": [
    {
+    "origen": "estudio",
+    "base": "/productos/c010-estudio",
+    "ancho": 800,
+    "alto": 1000,
+    "nivel": 1,
+    "estudio": true
+   },
+   {
     "origen": "c010-1.webp",
     "base": "/productos/c010-1",
     "ancho": 800,
@@ -9690,6 +9770,14 @@
   "esKit": false,
   "descripcion": "",
   "fotos": [
+   {
+    "origen": "estudio",
+    "base": "/productos/c011-estudio",
+    "ancho": 800,
+    "alto": 1000,
+    "nivel": 1,
+    "estudio": true
+   },
    {
     "origen": "c011-1.webp",
     "base": "/productos/c011-1",
@@ -9808,6 +9896,14 @@
   ],
   "fotos": [
    {
+    "origen": "estudio",
+    "base": "/productos/c015-estudio",
+    "ancho": 800,
+    "alto": 1000,
+    "nivel": 1,
+    "estudio": true
+   },
+   {
     "origen": "c015-1.webp",
     "base": "/productos/c015-1",
     "ancho": 800,
@@ -9831,6 +9927,14 @@
   "descripcion": "",
   "fotos": [
    {
+    "origen": "estudio",
+    "base": "/productos/c016-estudio",
+    "ancho": 800,
+    "alto": 1000,
+    "nivel": 1,
+    "estudio": true
+   },
+   {
     "origen": "c016-1.webp",
     "base": "/productos/c016-1",
     "ancho": 800,
@@ -9853,6 +9957,14 @@
   "esKit": true,
   "descripcion": "",
   "fotos": [
+   {
+    "origen": "estudio",
+    "base": "/productos/c017-estudio",
+    "ancho": 800,
+    "alto": 1000,
+    "nivel": 1,
+    "estudio": true
+   },
    {
     "origen": "c017-1.webp",
     "base": "/productos/c017-1",
@@ -10149,6 +10261,14 @@
   "descripcion": "",
   "fotos": [
    {
+    "origen": "estudio",
+    "base": "/productos/c028-estudio",
+    "ancho": 800,
+    "alto": 1000,
+    "nivel": 1,
+    "estudio": true
+   },
+   {
     "origen": "c028-1.webp",
     "base": "/productos/c028-1",
     "ancho": 800,
@@ -10272,6 +10392,14 @@
   "descripcion": "",
   "fotos": [
    {
+    "origen": "estudio",
+    "base": "/productos/c033-estudio",
+    "ancho": 800,
+    "alto": 1000,
+    "nivel": 1,
+    "estudio": true
+   },
+   {
     "origen": "c033-1.webp",
     "base": "/productos/c033-1",
     "ancho": 800,
@@ -10294,6 +10422,14 @@
   "esKit": false,
   "descripcion": "",
   "fotos": [
+   {
+    "origen": "estudio",
+    "base": "/productos/c034-estudio",
+    "ancho": 800,
+    "alto": 1000,
+    "nivel": 1,
+    "estudio": true
+   },
    {
     "origen": "c034-1.webp",
     "base": "/productos/c034-1",
@@ -10416,6 +10552,14 @@
   "esKit": false,
   "descripcion": "Sérum antiedad, cuyo poder y eficacia nunca dejarán de sorprenderle, reafirma y da luminosidad a la piel.",
   "fotos": [
+   {
+    "origen": "estudio",
+    "base": "/productos/c039-estudio",
+    "ancho": 800,
+    "alto": 1000,
+    "nivel": 1,
+    "estudio": true
+   },
    {
     "origen": "c039-1.webp",
     "base": "/productos/c039-1",
@@ -10939,6 +11083,14 @@
   "descripcion": "Suave emulsión que retira el maquillaje sin irritar la piel ni los ojos.",
   "fotos": [
    {
+    "origen": "estudio",
+    "base": "/productos/c061-estudio",
+    "ancho": 800,
+    "alto": 1000,
+    "nivel": 1,
+    "estudio": true
+   },
+   {
     "origen": "c061-1.webp",
     "base": "/productos/c061-1",
     "ancho": 800,
@@ -10984,6 +11136,14 @@
   "esKit": false,
   "descripcion": "",
   "fotos": [
+   {
+    "origen": "estudio",
+    "base": "/productos/c063-estudio",
+    "ancho": 800,
+    "alto": 1000,
+    "nivel": 1,
+    "estudio": true
+   },
    {
     "origen": "c063-1.webp",
     "base": "/productos/c063-1",
@@ -11100,6 +11260,14 @@
   "descripcion": "Mantiene la piel joven y hermosa, contiene esencia de arándano y nutrientes que pueden mantener la piel con capacidad de reparación, dejando la piel mas firme, suave y brillante.",
   "fotos": [
    {
+    "origen": "estudio",
+    "base": "/productos/c068-estudio",
+    "ancho": 800,
+    "alto": 1000,
+    "nivel": 1,
+    "estudio": true
+   },
+   {
     "origen": "c068-1.webp",
     "base": "/productos/c068-1",
     "ancho": 800,
@@ -11168,6 +11336,14 @@
   "esKit": false,
   "descripcion": "Dúo perfecto para mantener la hidratación adecuada de la piel, Crema: Hidrata – Suero: Repara A base de Colágeno o esencia de Rosas.",
   "fotos": [
+   {
+    "origen": "estudio",
+    "base": "/productos/c071-estudio",
+    "ancho": 800,
+    "alto": 1000,
+    "nivel": 1,
+    "estudio": true
+   },
    {
     "origen": "c071-1.webp",
     "base": "/productos/c071-1",
@@ -12064,6 +12240,14 @@
   "descripcion": "",
   "fotos": [
    {
+    "origen": "estudio",
+    "base": "/productos/c109-estudio",
+    "ancho": 800,
+    "alto": 1000,
+    "nivel": 1,
+    "estudio": true
+   },
+   {
     "origen": "c109-1.webp",
     "base": "/productos/c109-1",
     "ancho": 800,
@@ -12574,6 +12758,14 @@
   "descripcion": "Broncea, cuida, protege y humecta tu piel. Con filtro solar, Vitamina E, Aceite de Zanahoria, Coco, Almendras y Canela.",
   "fotos": [
    {
+    "origen": "estudio",
+    "base": "/productos/c130-estudio",
+    "ancho": 800,
+    "alto": 1000,
+    "nivel": 1,
+    "estudio": true
+   },
+   {
     "origen": "c130-1.webp",
     "base": "/productos/c130-1",
     "ancho": 800,
@@ -12734,6 +12926,14 @@
   "esKit": false,
   "descripcion": "",
   "fotos": [
+   {
+    "origen": "estudio",
+    "base": "/productos/c137-estudio",
+    "ancho": 800,
+    "alto": 1000,
+    "nivel": 1,
+    "estudio": true
+   },
    {
     "origen": "c137-1.webp",
     "base": "/productos/c137-1",

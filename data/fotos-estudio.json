@@ -111,9 +111,49 @@
   "estado": "directa",
   "nota": "La del catálogo ya está bien (nivel 1, nítida, completa y de frente): no se regenera."
  },
+ "C009": {
+  "estado": "aprobada",
+  "nota": "ChatGPT con reintento: dos sobres rosados PILATEN «普拉缇娜» con la niña y un parche de labios al frente; sin las flores. El reintento dejó liso el círculo oscuro de cada sobre, cuyos caracteres no se leen en la real."
+ },
+ "C010": {
+  "estado": "aprobada",
+  "nota": "ChatGPT con reintento: sobres dorados «Collagen Crystal Eye Mask» con «CRYSTAL COLLAGEN MASK» y un par de parches al frente; sin la mano. El reintento quitó las viñetas, el párrafo y la línea del peso, que no se leen en la real."
+ },
+ "C011": {
+  "estado": "aprobada",
+  "nota": "ChatGPT: empaque Paulis makeup de tres pasos para la nariz (1 STEP, 2 STEP, 3 STEP, «Remove black heads 3-step kit» y «草莓鼻 Byebye!») como en la real; sin las tres fotos de narices del montaje."
+ },
+ "C015": {
+  "estado": "aprobada",
+  "nota": "ChatGPT con reintento: los tres sobres DANJIA en abanico (azul, negro «Premium Class» y rosado del caracol) con sus mariposas; sin la mano. El reintento quitó las líneas «FIRMS, REJUVENATES…» y «ACTIVATES YOUTHFUL» del sobre rosado, que la real no muestra."
+ },
+ "C016": {
+  "estado": "aprobada",
+  "nota": "ChatGPT con reintento: los tres sobres de fruta en abanico (Pomegranate, Fresh Avocado, Fresh Strawberry) con sus canastas; sin la mano. El reintento dejó en la etiqueta solo el logo DANJIA y «Fruit MASK», que es lo que se lee en la real."
+ },
+ "C017": {
+  "estado": "aprobada",
+  "nota": "ChatGPT con reintento: kit Kiss Beauty «Fruit» con los cuatro vasitos en el mismo orden (Sweet Peach, Straw Berry, Blue Berry, Fresh Avocado) sobre su caja. El reintento quitó las líneas pequeñas bajo cada sabor, que no se leen en la real."
+ },
+ "C028": {
+  "estado": "aprobada",
+  "nota": "ChatGPT con reintento: frasco karité «Rose Elasticity Serum» de pie frente a su caja rosada con «karité» y «Rose»; sin la mano ni la canasta. El reintento quitó «Elasticity Serum» del lateral de la caja y la etiqueta del frasco de la ventana, que no se leen en la real."
+ },
  "C029": {
   "estado": "aprobada",
   "nota": "Empaque, textos principales y número de piezas iguales al original."
+ },
+ "C033": {
+  "estado": "aprobada",
+  "nota": "ChatGPT: dos bolsitas karité «ROSE SERUM ESSENCE» con la muchacha y las rosas, «multi-phase moisturizing and soothing formula» e «ITEM NO.68340-47» como en la real; sin las perlas."
+ },
+ "C034": {
+  "estado": "aprobada",
+  "nota": "ChatGPT: caja y gotero BIOAQUA «Sea Fennel hyaluronic acid · SEA FENNEL ANTI-WRINKLE ESSENCE» con sus textos y «30ml/1FL.OZ» como en la real; sin la modelo ni las flechas del montaje."
+ },
+ "C039": {
+  "estado": "aprobada",
+  "nota": "ChatGPT con reintento: frasco Kiss Bèauty «CAPTURE TOTALE CELL ENERGY · TIGHTEN SKIN SERUM» con tapa plateada frente a su caja; sin la mano. El reintento dejó en la caja solo «Kiss Bèauty» y «CAPTURE TOTALE», porque la parte baja de la caja no se ve en la real."
  },
  "C044": {
   "estado": "aprobada",
@@ -122,6 +162,34 @@
  "C053": {
   "estado": "aprobada",
   "nota": "Empaque, textos principales y número de piezas iguales al original."
+ },
+ "C061": {
+  "estado": "aprobada",
+  "nota": "ChatGPT: tubo celeste DOLCE BELLA «DESMAQUILLADOR Proteína de Leche Hidrolizada · con extracto de manzanilla y extracto de algas · 70g» de pie sobre su tapa negra; sin la paja ni las flores."
+ },
+ "C063": {
+  "estado": "aprobada",
+  "nota": "ChatGPT: los dos tubos karité «Skin REPAIR Dead Skin Remover» (Banana Essence y Green Tea Essence, «Net Wt:100 ml») de pie; sin la mano ni las flores."
+ },
+ "C068": {
+  "estado": "aprobada",
+  "nota": "ChatGPT con reintento: frasco azul «Blueberry Essence Cream 蓝莓滋润·精华霜» con tapa plateada junto a su caja blanca de los arándanos; sin la mano. El reintento dejó lisa la franja azul de la caja, cuya línea está cortada en la real."
+ },
+ "C071": {
+  "estado": "aprobada",
+  "nota": "ChatGPT: frasco de dos cámaras «ESSENCE SERUM 24k» con la etiqueta «Kiss Bèauty EMULSION» frente a su caja «EMULSION 2in1 ESSENCE SERUM 24k», como en la real; sin las plantas."
+ },
+ "C109": {
+  "estado": "aprobada",
+  "nota": "ChatGPT: frasco transparente BIOAQUA «Amino Acid Makeup Remover» con tapa negra, sus líneas en chino, el ícono de la gota y «净含量:50ml» como en la real; sin la mano."
+ },
+ "C130": {
+  "estado": "aprobada",
+  "nota": "ChatGPT: los dos frascos ATHOS «Aceite BRONCEADOR Tanning oil» con tapa dorada (el pequeño a la izquierda), con sus etiquetas como en la real; sin el tercer frasco ni el carrito."
+ },
+ "C137": {
+  "estado": "aprobada",
+  "nota": "ChatGPT con reintento: frasco BIOAQUA «VITAMIN C 维生素C保湿精华霜» con tapa dorada rosada junto a su caja naranja «BIOAQUA VITAMIN C»; sin la mano ni la caja alta de atrás. El reintento quitó de la caja las dos líneas bajo la naranja, que no se leen en la real."
  },
  "C147": {
   "estado": "aprobada",
@@ -547,6 +615,22 @@
   "estado": "aprobada",
   "nota": "Los tres tonos coinciden con el original."
  },
+ "R023": {
+  "estado": "aprobada",
+  "nota": "ChatGPT: los dos correctores en forma de helado «I ♥ U Beauty MATTE +PORELESS» y la caja rosada de la niña «CONCEALER» entre ellos, como en la real; sin la bandeja de espejo."
+ },
+ "R032": {
+  "estado": "aprobada",
+  "nota": "ChatGPT con reintento: exhibidor s.f.r color «MATTE POWDER» con las polveras en sus filas y la tira «PRESSED POWDER NO.:7885». El reintento devolvió los letreros de las tres caras («Suitable for whitening skin», «Suitable for Natural Concealer», «Suitable For Dark Skin»), que había cambiado."
+ },
+ "R040": {
+  "estado": "aprobada",
+  "nota": "ChatGPT con reintento: los cuatro correctores s.f.r color «Concealer HD.high-definition» en el mismo orden y color, con sus ositos y el conejo. El reintento quitó el «#314» del cuarto tubo, cuyo número no se lee en la real."
+ },
+ "R043": {
+  "estado": "aprobada",
+  "nota": "ChatGPT con reintento: los tres tubos (turquesa, rosado y naranja) con sus ilustraciones. El reintento quitó la línea «oil minimizing makeup primer», que no se lee en la real, y cambió «professional» por «fessional», que es lo que deja ver la real bajo PORE."
+ },
  "R044": {
   "estado": "aprobada",
   "nota": "Empaque, textos principales y número de piezas iguales al original."
@@ -555,9 +639,25 @@
   "estado": "directa",
   "nota": "La del catálogo ya está bien (nivel 1, nítida, completa y de frente): no se regenera."
  },
+ "R050": {
+  "estado": "aprobada",
+  "nota": "ChatGPT: base Ushas en tubo negro con la tapa de filigrana plateada y la ventana ovalada, entera y de pie; sin la mano ni las de atrás."
+ },
  "R056": {
   "estado": "directa",
   "nota": "La del catálogo ya está bien (nivel 1, nítida, completa y de frente): no se regenera."
+ },
+ "R064": {
+  "estado": "aprobada",
+  "nota": "ChatGPT: los cuatro frascos karité «SKIN EVOLUTION MAKE UP FOUNDATION FULL COVER» con el cuello lila «Vegan» y «FULL COVER» como en la real; sin las cajas de atrás."
+ },
+ "R069": {
+  "estado": "aprobada",
+  "nota": "ChatGPT con reintento: paleta de contorno cobre abierta con los seis polvos en el mismo orden y sus nombres (DOUBLE PIE, COPACABANA, BOLD, COFFEE, PYRAMID, LIGHT SAND). El reintento quitó un rectángulo que había dibujado dentro de la tapa."
+ },
+ "R071": {
+  "estado": "aprobada",
+  "nota": "ChatGPT: una caja «MATTE mousse FOUNDATION» y el frasco abierto con su tapa naranja «Engol collections MATTE mousse FOUNDATION NICE», como en la real; sin las flores ni las demás cajas."
  },
  "S001": {
   "estado": "aprobada",
