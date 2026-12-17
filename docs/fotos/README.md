@@ -484,3 +484,43 @@ Toda con Codex, cada candidata leída ampliada contra la original, con las pieza
 
 Conteo al cerrar la tanda 13: 297 aprobadas, 69 directas, 15 descartadas y 272 pendientes de 653,
 que salen en 11 tandas.
+
+## Tanda 14 · prioridad 3 (rostro: rubores, correctores y polvos)
+
+Hoja: [tanda-14.jpg](tanda-14.jpg), contra la foto original completa.
+
+Toda con Codex, cada candidata leída ampliada contra la original, con las piezas contadas.
+
+- **16 aprobadas**, 14 a la primera y 2 con el único reintento:
+  - R014: la primera puso filas de tubos detrás de la primera, que la foto no muestra, y deformó la
+    línea menuda de los tubos; ahora sale una sola fila de seis tubos en los mismos tonos y orden (el
+    cuarto más naranja) y esa línea, que la original no deja leer, se quita.
+  - R029: la primera escribió «LOOSE POWDER» en los corazones de las tapas, donde la original tiene
+    una línea que no se lee; ahora llevan solo «Rimocoo» y los muñequitos.
+- Piezas contadas contra la original: R013 (2 paletas, 5 rubores cada una), R014 (exhibidora con 6
+  tubos), R019 (caja y frasco), R025 (4 tubos), R026 (2 frascos cerrados, 1 abierto y 1 tapa), R027
+  (3 frascos, 1 borla y 1 tapa), R028 (2 polveras), R029 (2 frascos y 1 tapa), R031 (caja y frasco),
+  R033 (1 polvera), R034 (2 frascos y 1 tapa con espejo), R035 (1 frasco y 1 tapa), R037 (2 frascos y
+  1 tapa), R039 (frasco y caja), R041 (5 correctores) y R042 (paleta y caja).
+- Las erratas del envase se respetan: «plovo de hadas» en R037 y «CONCELER» en R039. La mujer de la
+  cabecera de R014 y los osos de R026 conservan pose y rasgos. En R026 se quita la borla cortada por el
+  borde; en R042, la esquina de la caja que el batidor tapa sale completa con sus donas dibujadas. Los
+  códigos de barras de R041 quedan como barras lisas y sus etiquetas de ingredientes, que no se leen,
+  en blanco.
+- **1 descartada**, se queda la real:
+  - R017: la primera inventó un sello «Beauty» con estrellas y un número de referencia que la foto no
+    deja leer; la segunda los quita, pero borra el «Lasting» que la original sí muestra en el corrector
+    del frente.
+- **8 directas**, se queda la real:
+  - R011: la foto mide 600×563 y las dos polveras de arriba salen cortadas por el borde.
+  - R015: en la mano, con los dedos sobre la paleta y una segunda paleta cortada abajo.
+  - R020: en la mano, con la exhibidora del fondo borrosa y cortada.
+  - R021: en la mano, con la paleta cortada por la derecha y otra cortada abajo.
+  - R024: en la mano, con los dedos sobre el tubo y la caja del fondo cortada.
+  - R030: en la mano y de cerca; la polvera sale cortada por los bordes.
+  - R036: en la mano, con el frasco cortado por arriba y otro borroso detrás.
+  - R038: en la mano, con los dedos sobre el tubo y las cajas del fondo cortadas.
+- Ninguna cambió el color del envase ni añadió tapas, cajas o caras que la original no muestra.
+
+Conteo al cerrar la tanda 14: 313 aprobadas, 77 directas, 16 descartadas y 247 pendientes de 653,
+que salen en 10 tandas.

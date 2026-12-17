@@ -1207,17 +1207,49 @@
   "estado": "directa",
   "nota": "En la mano: los dedos tapan el borde del estuche abierto y su tapa; las caritas dibujadas son fáciles de redibujar mal."
  },
+ "R011": {
+  "estado": "directa",
+  "nota": "La foto mide 600×563 y las dos polveras de arriba salen cortadas por el borde."
+ },
  "R012": {
   "estado": "aprobada",
   "nota": "ChatGPT con reintento: rubor rosado abierto con la tapa transparente levantada y el relieve de sol en la pastilla; el reintento quitó la palabra «Rubor» que inventó en la tapa, cuyo letrero en la real está cortado, y dejó solo la línea rosada."
+ },
+ "R013": {
+  "estado": "aprobada",
+  "nota": "Codex: las dos paletas Paulis redondas, blancas con aro dorado, sin la mesa ni la orquídea, cada una con sus cinco rubores horneados jaspeados en los mismos colores y lugares (la de arriba en rosas, frambuesa y lila; la de abajo con dorado, malva, frambuesa y rosa) y en la tapa el corazón dorado, «Paulis» con su corona, «Makeup», «VELVET COLOR» y «BLUSH PALETTE». Dos paletas, cinco rubores cada una."
+ },
+ "R014": {
+  "estado": "aprobada",
+  "nota": "Codex, segundo intento: la exhibidora Miss Corina de rubor líquido sin la pared ni la mesa: la cabecera impresa con la mujer del rubor rosado en la mejilla (misma pose), «LIQUID BLUSHER», «waterproof», «Miss Corina», el sello «BLUSH Bomb» y «Light and delicate, bright and moist.», y una sola fila de seis tubos coral en los mismos tonos y orden (el cuarto más naranja), cada uno con «Miss Corina», las estrellas, el «BLUSH Bomb» de cómic y «Net Wt: 15ml». Al frente de la caja, el sello con «COLOR DROPS FOR CHEEKS» y «FARD», «Miss Corina» y «NO.J3013». El primer intento añadió filas de tubos detrás, que la foto no muestra, y deformó la línea menuda de los tubos, que ahora no sale. Una exhibidora con seis tubos."
+ },
+ "R015": {
+  "estado": "directa",
+  "nota": "En la mano, con los dedos sobre la paleta y una segunda paleta cortada abajo."
  },
  "R016": {
   "estado": "aprobada",
   "nota": "ChatGPT: rubor en barra Paulis Makeup «BLUSH Cheek Heat MULTI-USE STICK» con «NET WT.: 7.6g / 0.26 oz» y tapa transparente; sin la mano, los demás ni las perlas."
  },
+ "R017": {
+  "estado": "descartada",
+  "nota": "El primer intento inventó un sello «Beauty» con estrellas y un número de referencia que la foto no deja leer; el segundo los quita pero borra «Lasting» del corrector del frente, que la original sí muestra. Se queda la foto real."
+ },
  "R018": {
   "estado": "directa",
   "nota": "La del catálogo ya está bien (nivel 1, nítida, completa y de frente): no se regenera."
+ },
+ "R019": {
+  "estado": "aprobada",
+  "nota": "Codex: la caja verde oscuro de Kiss Beauty con «Kiss Bèauty®», «FIT BB!», el dibujo del frasco sobre la muestra de color piel, «PRO CONCEALER», «MATTE +PORELESS», las flechas y «All Skin Types», y al lado el frasco con la tapa negra alta, el hombro negro con «FIT BB!», «PRO CONCEALER», «Kiss Bèauty®» y las flechas, y la base de vidrio con el corrector claro. Una caja y un frasco."
+ },
+ "R020": {
+  "estado": "directa",
+  "nota": "En la mano, con la exhibidora del fondo borrosa y cortada."
+ },
+ "R021": {
+  "estado": "directa",
+  "nota": "En la mano, con la paleta cortada por la derecha y otra cortada abajo."
  },
  "R022": {
   "estado": "aprobada",
@@ -1227,13 +1259,81 @@
   "estado": "aprobada",
   "nota": "ChatGPT: los dos correctores en forma de helado «I ♥ U Beauty MATTE +PORELESS» y la caja rosada de la niña «CONCEALER» entre ellos, como en la real; sin la bandeja de espejo."
  },
+ "R024": {
+  "estado": "directa",
+  "nota": "En la mano, con los dedos sobre el tubo y la caja del fondo cortada por el borde."
+ },
+ "R025": {
+  "estado": "aprobada",
+  "nota": "Codex: los cuatro correctores Fit Me! de Maccallure de pie sobre la tapa blanca, tubos morados con la franja color piel, cada uno con «MACCALLURE®», «COVER», «CONCEALER», «LIGHT», el «FIT me!» holográfico, «FLAWLESS MAKEUP MORE NATURAL», «CC+», «MATTE» y «15ml/0.53 fl.oz». Cuatro tubos."
+ },
+ "R026": {
+  "estado": "aprobada",
+  "nota": "Codex: el set de polvos sueltos S.f.r color sin la mesa, la canasta dorada ni la borla cortada por el borde: atrás los dos frascos cerrados con la tapa del oso café y la del oso rosado, al frente el frasco abierto con el polvo beige y su tapa del oso con la fresa, cada tapa con «S.f.r color», «LOOSE POWDER» y «10 g / Net Wt.0.35 oz.»; los osos dibujados conservan cara y pose. Dos frascos cerrados, uno abierto y una tapa."
+ },
+ "R027": {
+  "estado": "aprobada",
+  "nota": "Codex: el set de polvos sueltos MyK sin la mesa: los tres frascos transparentes abiertos con el polvo claro, el canela y el medio, la borla redonda con la cinta «MyK» y la tapa negra con «MyK® COSMETICS», «MATTE TOUCH», «LOOSE POWDER», «POLVO SUELTO TRANSLUCIDO», «CON FILTRO SOLAR», «NEUTRALIZA EL BRILLO» y «8 g/0.282 Oz». Tres frascos, una borla y una tapa."
+ },
+ "R028": {
+  "estado": "aprobada",
+  "nota": "Codex: las dos polveras Karité Cat sin la mesa: la cuadrada rosada abierta con la tapa redonda levantada y el polvo blanco con «karité®», «Cat» y «finishing powder» en relieve, y al lado la cerrada con la etiqueta rosada de puntos, «karité®», el «Cat» grande, la gatita blanca con el corazón y «finishing powder». Dos polveras."
+ },
+ "R029": {
+  "estado": "aprobada",
+  "nota": "Codex, segundo intento: los polvos sueltos Rimocoo sin la mesa: el frasco cerrado a la izquierda con la tapa transparente, la borla blanca adentro, «Rimocoo®» en dorado, la franja morada y la base blanca, el frasco abierto inclinado en el medio con la esponja blanca y los anillos morados, y la tapa transparente suelta a la derecha. Los corazones morados de las tapas llevan solo «Rimocoo» y los muñequitos amarillo y rosado: el primer intento les escribió «LOOSE POWDER» donde la original tiene una línea que no se lee. Dos frascos y una tapa."
+ },
+ "R030": {
+  "estado": "directa",
+  "nota": "En la mano y de cerca; la polvera sale cortada por los bordes."
+ },
+ "R031": {
+  "estado": "aprobada",
+  "nota": "Codex: la caja negra y rosada de Elaya con «ELAYA», «BELLEZA» y «POLVO SUELTO. TRASLUCIDO» en el círculo, y delante el frasco con la parte transparente arriba y la tapa negra con el aro rosado, «ELAYA», «BELLEZA» y «POLVO SUELTO. TRASLUCIDO». El «POLVO» de la tapa sale del mismo rosado que «SUELTO.», donde la original lo deja un poco más claro. Una caja y un frasco."
+ },
  "R032": {
   "estado": "aprobada",
   "nota": "ChatGPT con reintento: exhibidor s.f.r color «MATTE POWDER» con las polveras en sus filas y la tira «PRESSED POWDER NO.:7885». El reintento devolvió los letreros de las tres caras («Suitable for whitening skin», «Suitable for Natural Concealer», «Suitable For Dark Skin»), que había cambiado."
  },
+ "R033": {
+  "estado": "aprobada",
+  "nota": "Codex: la polvera Engol Forever Matte vista desde arriba, entera, sin la mesa, las perlas ni las cuentas de cristal: redonda, rosa pálido con la tapa esmerilada, el logo alado «Engol® collections», «FOREVER», el «Matte» grande color durazno y «TRANSLUCENT POWDER» en arco. Una polvera."
+ },
+ "R034": {
+  "estado": "aprobada",
+  "nota": "Codex: los polvos sueltos Karité Shining sin la mesa, la perla ni las cuentas de cristal: el frasco de la izquierda con el cuello rosado y la borla blanca encima, el del medio con su cúpula transparente sobre la borla y la tapa redonda transparente con el espejo a la derecha; cada frasco con «karité®», «LASTING», «SHINING» y «LOOSE POWDER». Dos frascos y una tapa con espejo."
+ },
+ "R035": {
+  "estado": "aprobada",
+  "nota": "Codex: el polvo de hada Maybelucky sin la mesa: el frasco transparente con el polvo blanco brillante, el cuello fucsia y la esponja blanca en punta, con «MAYBELUCKY», el corazón con alas, «MAGIC», «COLOUR SHINER», las estrellitas y «Net wt:10G», y al lado la tapa rosada transparente con el corazón arriba. Un frasco y una tapa."
+ },
+ "R036": {
+  "estado": "directa",
+  "nota": "En la mano, con el frasco cortado por arriba y otro borroso detrás."
+ },
+ "R037": {
+  "estado": "aprobada",
+  "nota": "Codex: el polvo de hadas Rimocoo sin la mesa: el frasco abierto a la izquierda con el cuello rosado y la esponja blanca en punta, el cerrado en el medio con su tapa rosada alta y la tapa corta de pie a la derecha; en los dos frascos el hada rosada, «Rimocoo®», «plovo de hadas» tal como viene impreso (con la errata) y «Mag's Colour Shiner». La línea de abajo, cortada en la original, no sale. Dos frascos y una tapa."
+ },
+ "R038": {
+  "estado": "directa",
+  "nota": "En la mano, con los dedos sobre el tubo y las cajas del fondo cortadas."
+ },
+ "R039": {
+  "estado": "aprobada",
+  "nota": "Codex: el Perfector de Kiss Beauty y su caja sin la mesa, las perlas ni las cuentas: el frasco esmerilado con la tapa morada de rombos dorados, «Kiss Bèauty®», «INVISIBLE PORES», la franja dorada «PERFECTOR», «4-IN-1», «GLOW MAKEUP» y «PRIMER • CONCELER • HIGHLIGHTER • BB CREAM» (con la errata del envase), y la caja morada con la ventana que deja ver el frasco, «SUPER COVER», «INVISIBLE PORES», «PERFECTOR», «4-IN-1 GLOW MAKEUP», «CONCEALER» y «Kiss Bèauty®». Un frasco y una caja."
+ },
  "R040": {
   "estado": "aprobada",
   "nota": "ChatGPT con reintento: los cuatro correctores s.f.r color «Concealer HD.high-definition» en el mismo orden y color, con sus ositos y el conejo. El reintento quitó el «#314» del cuarto tubo, cuyo número no se lee en la real."
+ },
+ "R041": {
+  "estado": "aprobada",
+  "nota": "Codex: los cinco correctores dobles Miss Corina de pie en fila, sin la mesa ni las perlas: la barra abierta en tubo plateado en los mismos tonos (amarillo pálido, amarillo, beige claro, canela y canela oscuro), la franja negra con «SL 1948», «Miss Corina» y «Double Cover» donde la original los muestra, y abajo el corrector líquido del mismo tono con «CONCEALER». Los códigos de barras quedan como barras lisas y las etiquetas de ingredientes, que no se leen, en blanco. Cinco correctores."
+ },
+ "R042": {
+  "estado": "aprobada",
+  "nota": "Codex: la paleta Cupcake Countour y su caja sin la mesa, la caja de rayas, la base de madera ni el batidor: la paleta redonda rosada con tres colores (rubor coral, bronceador e iluminador champaña) y la tapa transparente abierta con «Cupcake Countour» en relieve, que se lee al revés como en la original, y al lado la caja celeste con los dibujos de pasteles, «Cupcake Countour» y la ventana. La esquina de abajo a la derecha de la caja, que el batidor tapa en la original, sale completa con sus donas dibujadas. Una paleta y una caja."
  },
  "R043": {
   "estado": "aprobada",
