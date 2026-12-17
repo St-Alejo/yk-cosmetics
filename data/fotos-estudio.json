@@ -307,29 +307,117 @@
   "estado": "directa",
   "nota": "La del catálogo ya está bien (nivel 1, nítida, completa y de frente): no se regenera."
  },
+ "P009": {
+  "estado": "aprobada",
+  "nota": "ChatGPT: pestañina en gel karité® rosada con tapa transparente, «Born With MASCARA GEL Good Lash» como en la real; sin la mano ni las de atrás."
+ },
  "P010": {
   "estado": "aprobada",
   "nota": "ChatGPT, un reintento para corregir la marca (CHANLANYA) y WATERPROOF; recortada con birefnet porque la edición llegó con el damero pintado. Dos tubos en el mismo orden."
+ },
+ "P011": {
+  "estado": "directa",
+  "nota": "La del catálogo ya está bien (nivel 1, nítida, completa y de frente): no se regenera."
+ },
+ "P012": {
+  "estado": "directa",
+  "nota": "La del catálogo ya está bien (nivel 1, nítida, completa y de frente): no se regenera."
  },
  "P013": {
   "estado": "aprobada",
   "nota": "ChatGPT con reintento: los dos blísteres M&K «EYES sensational eyeliner» (rosa y negro, 01 VERY BLACK, WATERPROOF 3566); el reintento quitó la línea de contenido neto, que en la real está tapada por el dedo."
  },
+ "P014": {
+  "estado": "directa",
+  "nota": "La del catálogo ya está bien (nivel 1, nítida, completa y de frente): no se regenera."
+ },
+ "P015": {
+  "estado": "aprobada",
+  "nota": "ChatGPT con reintento: pestañina negra con la X azul, «XXL HIGH DEFINION» como en la real y el cepillo azul al lado; el reintento corrigió «HIGH DENITION» y quitó una línea pequeña inventada."
+ },
+ "P016": {
+  "estado": "aprobada",
+  "nota": "ChatGPT con reintento: marcador blanco de cejas con punta de cuatro puntas y su tapa café; el reintento dejó liso el cuerpo, donde había puesto un «36H» al revés."
+ },
+ "P017": {
+  "estado": "directa",
+  "nota": "La del catálogo ya está bien (nivel 1, nítida, completa y de frente): no se regenera."
+ },
+ "P018": {
+  "estado": "directa",
+  "nota": "La del catálogo ya está bien (nivel 1, nítida, completa y de frente): no se regenera."
+ },
+ "P019": {
+  "estado": "directa",
+  "nota": "La del catálogo ya está bien (nivel 1, nítida, completa y de frente): no se regenera."
+ },
+ "P020": {
+  "estado": "aprobada",
+  "nota": "ChatGPT: marcador negro «BROW EXTENSIONS» con su punta café y la etiqueta de código; sin la mano ni las rayas de prueba."
+ },
+ "P021": {
+  "estado": "aprobada",
+  "nota": "ChatGPT: delineador líquido negro ELAYA BELLEZA «DELINEADOR LARGA DURACIÓN 12 HORAS NEGRO 4g» como en la real; sin la mano."
+ },
+ "P022": {
+  "estado": "aprobada",
+  "nota": "ChatGPT: delineador líquido negro ELAYA BELLEZA «DELINEADOR LARGA DURACIÓN 12 HORAS NEGRO 4g» con su tapa cónica, como en la real; sin la mano."
+ },
  "P023": {
   "estado": "descartada",
   "nota": "ChatGPT escribió «MAN OF NOBLE» y una línea de letra pequeña que en la real no se lee; el reintento corrigió «IMAN OF NOBLE®» pero dejó esa línea inventada; se queda la foto real."
+ },
+ "P024": {
+  "estado": "directa",
+  "nota": "La del catálogo ya está bien (nivel 1, nítida, completa y de frente): no se regenera."
  },
  "P025": {
   "estado": "aprobada",
   "nota": "ChatGPT: los dos frascos karité® «Super Black eyeliner» (uno cerrado y otro abierto) y la tapa con su pincel de pie; sin la mano ni la mesa."
  },
+ "P026": {
+  "estado": "aprobada",
+  "nota": "ChatGPT con reintento: caja rosada YANQINA «36H» de 12 unidades con sus textos en japonés y los dos delineadores, uno abierto; sin la marca de agua de la tienda. El reintento devolvió el «0.1mm» y la segunda línea del corazón («顔料ライナー»)."
+ },
  "P027": {
   "estado": "aprobada",
   "nota": "ChatGPT: frasco rosa karité® «EYEliner SUPER BLACK» con el gato y la tapa con su pincel de pie al lado; sin el reflejo ni la bandeja."
  },
+ "P028": {
+  "estado": "directa",
+  "nota": "La del catálogo ya está bien (nivel 1, nítida, completa y de frente): no se regenera."
+ },
+ "P029": {
+  "estado": "aprobada",
+  "nota": "ChatGPT con reintento: exhibidor USHAS «Shine LIQUID EYELINER» con los frascos de escarcha en los mismos colores y uno abierto al frente. El reintento puso «EL644» en la base y en las etiquetas, como la real, y dejó lisos los aros de las medallas."
+ },
+ "P030": {
+  "estado": "descartada",
+  "nota": "El reintento quitó las viñetas y el número de modelo inventados y puso la pluma doble, pero el globo de la pluma dice «升級 New» donde la real dice «自然のメイク», y el peso quedó «1.2g» en vez de «1.2g+1.2g». Se queda la real."
+ },
+ "P031": {
+  "estado": "directa",
+  "nota": "La del catálogo ya está bien (nivel 1, nítida, completa y de frente): no se regenera."
+ },
+ "P032": {
+  "estado": "directa",
+  "nota": "La del catálogo ya está bien (nivel 1, nítida, completa y de frente): no se regenera."
+ },
+ "P033": {
+  "estado": "aprobada",
+  "nota": "ChatGPT: pestañina gris verdosa «CURY WATERPROOF MASCARA volume& curling Net wt:15 ml» con la corona y las estrellas, abierta con su cepillo al lado; sin la mano ni los tubos azul y rosado de atrás."
+ },
+ "P034": {
+  "estado": "directa",
+  "nota": "La del catálogo ya está bien (nivel 1, nítida, completa y de frente): no se regenera."
+ },
  "P035": {
   "estado": "aprobada",
   "nota": "Empaque, textos principales y número de piezas iguales al original."
+ },
+ "P036": {
+  "estado": "aprobada",
+  "nota": "ChatGPT: tres lápices negros «BROW&LINER PENCIL» de IMAN OF NOBLE con sus puntas (delineador negro, ceja café y ceja gris) como en la real; sin la mano ni las cajas de atrás."
  },
  "P037": {
   "estado": "aprobada",
@@ -583,6 +671,10 @@
   "estado": "aprobada",
   "nota": "ChatGPT: paleta lila con espejo y 18 sombras (6 filas de 3) en el mismo orden, «18 COLOR EYESHADOW PALETTE» en el lomo; sin la mano ni la caja ilustrada."
  },
+ "S052": {
+  "estado": "aprobada",
+  "nota": "ChatGPT: paleta crema abierta con las ocho sombras en el mismo orden (mates, brillo y escarcha) y la tapa transparente levantada con el letrero tal como se ve en la real; sin la mano."
+ },
  "S053": {
   "estado": "aprobada",
   "nota": "ChatGPT con reintento: la primera escribió «YOLIN&COCO»; el reintento pone «KEUIN&COCO®» con la misma letra estilizada de la real. 9 sombras en el mismo orden, tapa amarilla con la estrella rosa; sin la mano ni la caja ilustrada."
@@ -594,6 +686,14 @@
  "S055": {
   "estado": "aprobada",
   "nota": "ChatGPT con reintento: la primera escribió «YASMINE» y «DAFFOOIL» y dibujó un moño y un zapato en la parte de la tapa que la real no muestra; el reintento deja JASMINE y DAFFODIL y quita esos dibujos. 9 sombras con GERBERA, CAMELIA, ANTICONE, LAVENDER, DAFFODIL y JASMINE en su sitio."
+ },
+ "S056": {
+  "estado": "aprobada",
+  "nota": "ChatGPT con reintento: paleta «9 COLOR FASHION EYESHADOW» abierta con las nueve sombras en el mismo orden y los dos «Love» de la tapa; el reintento dejó liso el corazón, donde había pintado un paisaje que en la real queda fuera de cuadro."
+ },
+ "S057": {
+  "estado": "aprobada",
+  "nota": "ChatGPT con reintento: paleta crema abierta con las nueve sombras en el mismo orden y la tapa transparente; el reintento quitó el letrero «Wocallure» de la tapa y el «#1» que la real trae sobrepuesto."
  },
  "S058": {
   "estado": "descartada",

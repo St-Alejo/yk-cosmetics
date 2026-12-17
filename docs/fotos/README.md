@@ -104,5 +104,38 @@ compararon con zoom contra la real.
 - **0 descartadas.**
 - **0 directas.**
 
-Conteo total en `data/fotos-plan.json`: 118 aprobadas, 33 directas, 5 descartadas y 497 pendientes de
-653, que salen en 20 tandas.
+Conteo al cerrar la tanda 4: 118 aprobadas, 33 directas, 5 descartadas y 497 pendientes de 653.
+
+## Tanda 5 · prioridad 3 (sombras, pestañinas, delineadores y cejas)
+
+Hoja: [tanda-05.jpg](tanda-05.jpg).
+
+Esta tanda salió de la quinta tanda del plan y no de la primera: `scripts/plan_fotos.py` vuelve a numerar
+la cola cada vez que se cierra una tanda, así que la siguiente siempre es la tanda 1. Por eso se
+adelantaron 25 de prioridad 3 y quedan 77 de prioridad 2 pendientes, que salen en la tanda 6 (desde
+R023). No se pierde trabajo, solo cambió el orden.
+
+Las 25 eran de nivel 1. Once ya estaban nítidas, completas y de frente, así que pasan como directas y no
+se regeneran. Las otras catorce tenían mano, recorte, marca de agua o poca resolución, o eran un montaje
+publicitario.
+
+- **13 aprobadas:** S052, S056, S057, P009, P015, P016, P020, P021, P022, P026, P029, P033 y P036. Seis
+  necesitaron el único reintento:
+  - S056: pintó un paisaje dentro del corazón de la tapa, que en la real queda fuera de cuadro. Ahora el
+    corazón queda liso.
+  - S057: escribió «Wocallure» en la tapa transparente. Ahora la tapa queda lisa, y tampoco lleva el «#1»
+    que la real trae sobrepuesto.
+  - P015: escribió «HIGH DENITION» y una línea pequeña que en la real no se lee. Ahora dice
+    «HIGH DEFINION», como la real.
+  - P016: puso un «36H» al revés en el cuerpo del marcador, que en la real se ve liso. Ahora queda liso.
+  - P026: cambió «0.1mm» por «01mm» y la segunda línea del corazón. Ahora las dos están como en la real.
+  - P029: escribió «L644» en la base y «Shine LIQUID EYELINER» en las etiquetas. Ahora dice «EL644», como
+    la real, y los aros de las medallas quedan lisos.
+- **1 descartada:**
+  - P030: el reintento quitó las viñetas y el número de modelo inventados y puso la pluma de dos puntas,
+    pero el globo de la pluma dice «升級 New» donde la real dice «自然のメイク», y el peso quedó «1.2g» en
+    vez de «1.2g+1.2g». Se queda la real.
+- **11 directas:** P011, P012, P014, P017, P018, P019, P024, P028, P031, P032 y P034.
+
+Conteo total en `data/fotos-plan.json`: 131 aprobadas, 44 directas, 6 descartadas y 472 pendientes de
+653, que salen en 19 tandas.
