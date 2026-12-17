@@ -15,6 +15,8 @@ import { Secuencia } from "@/lib/secuencia";
  *
  * - Sin JS, en el celular, en tabletas en vertical, con «reducir movimiento» o con ahorro de datos:
  *   tres fotos quietas del mismo labial (cerrado, destapado, bala afuera), cada una con su frase.
+ *   Bajo 1024 px el campo es hueso y las fotos quedan como baldosas rosas: si fuera rosa, se leería
+ *   como el mismo bloque del titular, que casi siempre está en rosa.
  * - En pantallas anchas: el escenario queda fijo mientras se bajan dos pantallas; el lienzo ocupa la
  *   columna derecha (el texto nunca queda encima de la imagen) y el scroll elige el fotograma (72),
  *   la frase activa y, al final, el beso del logo se estampa donde el labial tocó el lente. No se
@@ -158,7 +160,7 @@ export function EscenaBeso({ referencias, minimo }: Props) {
       ref={raiz}
       aria-labelledby="titulo-beso"
       data-viva={viva ? "" : undefined}
-      className="beso mt-24 bg-rosa sm:mt-32"
+      className="beso mt-24 bg-hueso sm:mt-32 lg:bg-rosa"
     >
       <div ref={pista} className="beso-pista">
         <div className="beso-escenario">

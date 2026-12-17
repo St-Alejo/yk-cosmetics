@@ -63,7 +63,7 @@ export default function PaginaKits() {
             ["#para-vender", "Para vender"],
             ["#del-catalogo", `Del catálogo (${delCatalogo.length})`],
           ].map(([href, texto]) => (
-            <a key={href} href={href} className="inline-flex min-h-11 items-center bg-fondo-hondo px-4 font-semibold transition-colors hover:bg-rosa">
+            <a key={href} href={href} className="inline-flex min-h-11 items-center bg-fondo px-4 font-semibold transition-colors hover:bg-rosa lg:bg-fondo-hondo">
               {texto}
             </a>
           ))}

@@ -175,7 +175,9 @@ export function EscenaCosmetiquera({ children, kit }: Props) {
   );
 
   return (
-    <div ref={raiz} className="cosme bg-rosa-claro" data-viva={viva ? "" : undefined}>
+    // Bajo 1024 px, hueso: la foto de la cosmetiquera trae su propio rosa claro y queda como baldosa,
+    // aparte del título (en rosa claro se leían como un solo bloque).
+    <div ref={raiz} className="cosme bg-hueso lg:bg-rosa-claro" data-viva={viva ? "" : undefined}>
       <div ref={pista} className="cosme-pista">
         <div className="cosme-escenario">
           <div className="marco cosme-rejilla">
