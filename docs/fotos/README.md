@@ -203,5 +203,27 @@ Desde la tanda 7 se revisa también que ChatGPT no cambie el color del envase ni
 caras que la real no muestra, y se cuentan las piezas (sombras por paleta, unidades por set) en la
 nota de cada foto.
 
-Conteo total en `data/fotos-plan.json`: 153 aprobadas, 44 directas, 9 descartadas y 447 pendientes de
+Conteo tras las correcciones: 153 aprobadas, 44 directas, 9 descartadas y 447 pendientes de 653.
+
+## Tanda 7 · prioridad 2 (cuidado de la piel y brochas), parcial
+
+Hoja: [tanda-07.jpg](tanda-07.jpg).
+
+ChatGPT llegó al tope diario de imágenes del plan de Steven después de las tres primeras, así que la
+tanda quedó en 3 de 25. El punto de parada está en `data/fotos-plan.json`.
+
+- **3 aprobadas**, todas de nivel 2 (montajes publicitarios de la marca Onix), donde solo se dejó el
+  frasco, sin la franja de color ni el texto de la pieza:
+  - C141: salió bien a la primera. Frasco blanco con la etiqueta fucsia; se lee igual que en la real.
+  - C142: usó el único reintento. La primera escribió entera la lista de ingredientes, que en la real no
+    se lee, y con errores («INGRENAMIDE», «GLYCOILIC»). Ahora esa franja queda lisa.
+  - C143: usó el único reintento. La primera completó con «a la piel.» una línea que en la real queda
+    cortada. Ahora queda en blanco.
+  - Cada una es una sola unidad, del mismo color que en la real.
+- **Sin terminar:** B009 y B012 tienen ya la primera candidata, pero les falta el reintento. B009
+  conserva las dos brochas y sus colores, aunque los mangos quedaron cortados en el borde. B012
+  conserva las 6 brochas en su orden, pero quedó la mano. B014 no alcanzó a generarse. Las tres
+  encabezan la siguiente tanda.
+
+Conteo total en `data/fotos-plan.json`: 156 aprobadas, 44 directas, 9 descartadas y 444 pendientes de
 653, que salen en 18 tandas.

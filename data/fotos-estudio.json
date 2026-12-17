@@ -191,6 +191,18 @@
   "estado": "aprobada",
   "nota": "ChatGPT con reintento: frasco BIOAQUA «VITAMIN C 维生素C保湿精华霜» con tapa dorada rosada junto a su caja naranja «BIOAQUA VITAMIN C»; sin la mano ni la caja alta de atrás. El reintento quitó de la caja las dos líneas bajo la naranja, que no se leen en la real."
  },
+ "C141": {
+  "estado": "aprobada",
+  "nota": "ChatGPT: solo el frasco blanco con la etiqueta fucsia, sin la franja lila ni el texto de la pieza publicitaria. Se lee igual que en la real: ONIX, Bloqueador solar facial, Factor 85FPS, 60g y Base cremosa en la franja rosa. Una unidad."
+ },
+ "C142": {
+  "estado": "aprobada",
+  "nota": "ChatGPT, un reintento: la primera escribió entera la lista de ingredientes, que en la real no se lee, y con errores («INGRENAMIDE», «GLYCOILIC»); la segunda deja esa franja lisa. Frasco ámbar con gotero negro, Despigmentante facial, ONIX y 30ml como en la real. Una unidad."
+ },
+ "C143": {
+  "estado": "aprobada",
+  "nota": "ChatGPT, un reintento: la primera completó con «a la piel.» una línea que en la real queda cortada; la segunda la deja en blanco. Frasco blanco con etiqueta rosa, ONIX, Hidratante facial, 50g y la franja «Ideal para todo tipo de piel / Libre de fragancia y parabenos» como en la real; las líneas pequeñas quedan cortadas en el borde igual que en la real. Una unidad."
+ },
  "C147": {
   "estado": "aprobada",
   "nota": "Empaque, textos principales y número de piezas iguales al original."

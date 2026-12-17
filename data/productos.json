@@ -13017,6 +13017,14 @@
   "descripcion": "",
   "fotos": [
    {
+    "origen": "estudio",
+    "base": "/productos/c141-estudio",
+    "ancho": 800,
+    "alto": 1000,
+    "nivel": 1,
+    "estudio": true
+   },
+   {
     "origen": "c141-1.webp",
     "base": "/productos/c141-1",
     "ancho": 800,
@@ -13040,6 +13048,14 @@
   "descripcion": "Aplica solo en la noche, en la zona deseada que este limpia y seca con un pomo de algodón Al día siguiente enjuaga y lava como de costumbre, No olvides aplicar crema hidratante y protector solar.",
   "fotos": [
    {
+    "origen": "estudio",
+    "base": "/productos/c142-estudio",
+    "ancho": 800,
+    "alto": 1000,
+    "nivel": 1,
+    "estudio": true
+   },
+   {
     "origen": "c142-1.webp",
     "base": "/productos/c142-1",
     "ancho": 800,
@@ -13062,6 +13078,14 @@
   "esKit": false,
   "descripcion": "",
   "fotos": [
+   {
+    "origen": "estudio",
+    "base": "/productos/c143-estudio",
+    "ancho": 800,
+    "alto": 1000,
+    "nivel": 1,
+    "estudio": true
+   },
    {
     "origen": "c143-1.webp",
     "base": "/productos/c143-1",
