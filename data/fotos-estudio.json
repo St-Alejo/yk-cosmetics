@@ -323,6 +323,10 @@
   "estado": "directa",
   "nota": "Ya está limpia: el sobre entero, plano y de frente sobre blanco."
  },
+ "C014": {
+  "estado": "aprobada",
+  "nota": "Codex: las dos mascarillas de ojos y labios Bioaqua planas y de frente sin la mesa de mármol: dos sobres rosados, el de la derecha montado sobre el borde del otro como en la original, cada uno con la ventana de los dos parches verde oliva para los ojos y el parche transparente para los labios, los labios rojos, los corazones, los ojos, las cerezas y las algas, «BIOAQUA», «MOISTURIZING EYE AND LIP MASK» y «水润嫩护眼唇膜» copiados tal cual. Dos sobres."
+ },
  "C015": {
   "estado": "aprobada",
   "nota": "ChatGPT con reintento: los tres sobres DANJIA en abanico (azul, negro «Premium Class» y rosado del caracol) con sus mariposas; sin la mano. El reintento quitó las líneas «FIRMS, REJUVENATES…» y «ACTIVATES YOUTHFUL» del sobre rosado, que la real no muestra."
@@ -335,6 +339,46 @@
   "estado": "aprobada",
   "nota": "ChatGPT con reintento: kit Kiss Beauty «Fruit» con los cuatro vasitos en el mismo orden (Sweet Peach, Straw Berry, Blue Berry, Fresh Avocado) sobre su caja. El reintento quitó las líneas pequeñas bajo cada sabor, que no se leen en la real."
  },
+ "C018": {
+  "estado": "aprobada",
+  "nota": "Codex: la mascarilla Coconut Mask de Karité y su caja sin la mesa, las perlas ni las cuentas: delante el tubo crema con la base café, «karité®» tornasol, «COCONUT MASK», «\"NATURAL ESSENCE\"», los cocos, «For all type skin», la mujer con la mascarilla blanca y los cocos sobre los ojos, «Deeply Moisturizes Skin» y «Net Wt:120 ml»; detrás la caja dorada con el mismo diseño y la misma mujer. La cara de la mujer se conserva como en la original. Un tubo y una caja."
+ },
+ "C019": {
+  "estado": "directa",
+  "nota": "La foto mide 703×560, el frasco sale cortado por el borde y lleva encima el sello «Cositas Deliciosas»."
+ },
+ "C020": {
+  "estado": "aprobada",
+  "nota": "Codex: la mascarilla Black Mask de Kiss Beauty con su caja sin la mesa ni la pared: a la izquierda la caja gris de puntos y a la derecha el tubo negro, cada uno con «Kiss Bèauty®» en la placa verde, la cara con mascarilla negra en el corazón verde, la nube con «BLACK MASK», «Chacocal» tal como viene impreso, «Cleaner/Refreshing/Milder» y «Natural Essence», la mujer de cómic pelirroja con el moño rosado, «IDEAL FOR USE ON SENSITIVE SKIN» y «Net wt: 120 ml». La mujer de cómic conserva cara y pose. Una caja y un tubo."
+ },
+ "C021": {
+  "estado": "directa",
+  "nota": "Borrosa, con un marco rojo y la caja del fondo cortada por el borde."
+ },
+ "C022": {
+  "estado": "aprobada",
+  "nota": "Codex: la mascarilla 24K Gold de Karité y su caja sin la mesa, las perlas ni las cuentas: a la izquierda la caja dorada escarchada con «karité®», «24K GOLD», la gota dorada, «FLICKER», «GLITTER MASK», «DEAD SKIN REMOVAL», «MOISTURING» tal como viene impreso, los lingotes y «Net Wt: 80 ml»; a la derecha el tubo dorado escarchado sobre su tapa negra con el mismo texto, los lingotes y «Net Wt: 80 ml». Los grabados menudos de los lingotes, que no se leen, quedan lisos. Una caja y un tubo."
+ },
+ "C023": {
+  "estado": "directa",
+  "nota": "La foto mide 507×559 y los tubos van dentro de una canasta de alambre."
+ },
+ "C024": {
+  "estado": "descartada",
+  "nota": "Las dos candidatas dañan el sello redondo: la primera deforma el primer carácter y cambia el último de «芦荟精华»; el reintento voltea las letras de «ALOE» y vuelve a deformar el primer carácter. Se queda la foto real."
+ },
+ "C025": {
+  "estado": "aprobada",
+  "nota": "Codex: los parches de ojos 24K Gold Foil de Iman of Noble sin la mesa, las perlas ni las cuentas: a la izquierda el tarro blanco abierto con los parches dorados, detrás la caja dorada con «Eye Mask» en cursiva y la etiqueta redonda del panda, a la derecha la tapa blanca de canto con la misma etiqueta, «IMAN OF NOBLE®», «NOURISH AND MOISTURIZE SKIN EYE MASK» y «24K GOLD FOIL», y delante la espátula transparente, que en la original se asoma cortada por el borde y aquí sale entera. La línea menuda bajo «Eye Mask», que no se lee, queda lisa; el panda conserva el dibujo. Un tarro abierto, una tapa, una caja y una espátula."
+ },
+ "C026": {
+  "estado": "directa",
+  "nota": "En la mano, con los dedos sobre el frasco y la caja del fondo cortada."
+ },
+ "C027": {
+  "estado": "aprobada",
+  "nota": "Codex: el Power Serum Aloe Vera de Karité y su caja sin la mesa ni la pared: a la izquierda la caja verde y plateada con «karité®», «POWER SERUM», «ALOE VERA», «•Moisturizing & Nourishing •Firming Skin», «For all skin types», el perfil de la cara en el círculo, el aloe en las gotas, la cápsula «ALOE VERA SERUM» y «Net wt:35 ml»; a la derecha el frasco transparente con el sérum verde, la tapa plateada y la etiqueta plateada con el mismo texto, el aloe y la cápsula. Una caja y un frasco."
+ },
  "C028": {
   "estado": "aprobada",
   "nota": "ChatGPT con reintento: frasco karité «Rose Elasticity Serum» de pie frente a su caja rosada con «karité» y «Rose»; sin la mano ni la canasta. El reintento quitó «Elasticity Serum» del lateral de la caja y la etiqueta del frasco de la ventana, que no se leen en la real."
@@ -342,6 +386,18 @@
  "C029": {
   "estado": "aprobada",
   "nota": "Empaque, textos principales y número de piezas iguales al original."
+ },
+ "C030": {
+  "estado": "directa",
+  "nota": "En la mano, con la caja del fondo cortada por el borde."
+ },
+ "C031": {
+  "estado": "directa",
+  "nota": "La foto mide 370×393 y es un montaje sobre fondo de color."
+ },
+ "C032": {
+  "estado": "aprobada",
+  "nota": "Codex: el sérum Hyaluronic Acid de Karité y su caja sin la mesa ni la pared: a la izquierda la caja celeste con «karité®» dorado, la ventana con la ampolla azul, las moléculas, las gotas y el gotero, «HYALURONIC ACID» en vertical y «Nourishing Serum»; a la derecha la ampolla azul con la base blanca y la punta transparente, con «karité» y «HYALURONIC ACID» al revés como en la original. La primera inventó letras en la línea menuda entre «karité» y «ACID», que la original no deja leer; en el reintento esa franja queda lisa. Una caja y una ampolla."
  },
  "C033": {
   "estado": "aprobada",
@@ -351,13 +407,57 @@
   "estado": "aprobada",
   "nota": "ChatGPT: caja y gotero BIOAQUA «Sea Fennel hyaluronic acid · SEA FENNEL ANTI-WRINKLE ESSENCE» con sus textos y «30ml/1FL.OZ» como en la real; sin la modelo ni las flechas del montaje."
  },
+ "C035": {
+  "estado": "directa",
+  "nota": "En la mano, con los dedos sobre el frasco y la caja cortada por el borde."
+ },
+ "C036": {
+  "estado": "aprobada",
+  "nota": "Codex: el sérum Hyaluronic Acid de Bioaqua y su caja sin la mesa ni la pared: a la izquierda la caja blanca con la pestaña azul «Hyaluronic Acid», «H A» con la gota azul entre las letras, «BIOAQUA», «水漾晶莹玻尿酸原液», «Aqua Crystal Hyaluronic Acid Stoste» y «3. 3fl. oz (100ml)»; a la derecha el frasco esmerilado con el gotero blanco y la etiqueta con «Hyaluronic Acid» (la «o» como gota azul), «水漾晶莹玻尿酸原液», el dibujo de la molécula entre corchetes, «BIOAQUA», las flechas redondas y «3. 3fl. oz (100ml)». El chino sale tal cual. Una caja y un frasco."
+ },
+ "C037": {
+  "estado": "aprobada",
+  "nota": "Codex: el Power Serum Collagen de Karité y su caja sin la mesa ni la pared: delante el frasco transparente con el sérum celeste, la tapa plateada y la etiqueta plateada con «karité®», «POWER SERUM», «COLLAGEN», «•Enhanced Flexibility •Resist Oxidation», «For all skin types» y la ampolleta dibujada; detrás la caja plateada y azul con el mismo texto, el perfil de la cara en el círculo, las moléculas, la ampolleta y «Net wt:35 ml». La palabra menuda de las ampolletas dibujadas, que no se lee, queda lisa. Un frasco y una caja."
+ },
+ "C038": {
+  "estado": "directa",
+  "nota": "Ya está limpia: la caja y el frasco enteros sobre blanco."
+ },
  "C039": {
   "estado": "aprobada",
   "nota": "ChatGPT con reintento: frasco Kiss Bèauty «CAPTURE TOTALE CELL ENERGY · TIGHTEN SKIN SERUM» con tapa plateada frente a su caja; sin la mano. El reintento dejó en la caja solo «Kiss Bèauty» y «CAPTURE TOTALE», porque la parte baja de la caja no se ve en la real."
  },
+ "C040": {
+  "estado": "aprobada",
+  "nota": "Codex: el Suero Facial Hidro de Kiss Beauty y su caja sin la mesa ni la pared: a la izquierda la caja negra con las bandas blancas y grises, «SUERO FACIAL HIDRO», «Kiss Bèauty®», «VITAMINA C», «EXTRACTOS DE HAMAMELIS, ALOE VERA Y CALENDULA», «ANTIOXIDANTE FORMULADO CON VITMINA C Y E» tal como viene impreso y «Cont: 30ml»; a la derecha el frasco de vidrio ámbar con el gotero negro, el aro plateado y la etiqueta blanca con el mismo texto. Una caja y un frasco."
+ },
+ "C041": {
+  "estado": "directa",
+  "nota": "La foto mide 501×652."
+ },
+ "C042": {
+  "estado": "directa",
+  "nota": "La foto mide 318×379."
+ },
+ "C043": {
+  "estado": "directa",
+  "nota": "La foto mide 485×765 y la caja sale cortada por el borde."
+ },
  "C044": {
   "estado": "aprobada",
   "nota": "Empaque, textos principales y número de piezas iguales al original."
+ },
+ "C045": {
+  "estado": "directa",
+  "nota": "La foto mide 370×438 y es un montaje con cerezas."
+ },
+ "C046": {
+  "estado": "aprobada",
+  "nota": "Codex: el limpiador Rice Raw Pulp de Bioaqua sin la mesa de mármol, el arroz suelto ni el espejo redondo: el tubo blanco de pie, boca abajo, en su platito transparente de arroz como en la original, con «BIOAQUA», el emblema naranja del arroz, el arroz en la cuchara naranja, «Rice Raw Pulp», la banda naranja «CLEANSER», «ADDED RICE EXTRACT», «Deep cleansing skin», «Soothes and repairs the skin», «Moist and delicate» y «Net:100g». La primera escribió «reparis»; el reintento lo corrige. El platito y el arroz tapan la punta del tubo y no se dibuja tapa. Un tubo en su platito."
+ },
+ "C047": {
+  "estado": "directa",
+  "nota": "En la mano, con los dedos sobre el tubo y la caja cortada por el borde."
  },
  "C053": {
   "estado": "aprobada",

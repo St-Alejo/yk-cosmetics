@@ -10837,6 +10837,14 @@
   "descripcion": "",
   "fotos": [
    {
+    "origen": "estudio",
+    "base": "/productos/c014-estudio",
+    "ancho": 800,
+    "alto": 1000,
+    "nivel": 1,
+    "estudio": true
+   },
+   {
     "origen": "c014-1.webp",
     "base": "/productos/c014-1",
     "ancho": 800,
@@ -10964,6 +10972,14 @@
   "descripcion": "4 mascarillas: 3 textura arcilla y 1 textura en gel refrescante. Aroma delicioso.",
   "fotos": [
    {
+    "origen": "estudio",
+    "base": "/productos/c018-estudio",
+    "ancho": 800,
+    "alto": 1000,
+    "nivel": 1,
+    "estudio": true
+   },
+   {
     "origen": "c018-1.webp",
     "base": "/productos/c018-1",
     "ancho": 800,
@@ -11010,6 +11026,14 @@
   "descripcion": "",
   "fotos": [
    {
+    "origen": "estudio",
+    "base": "/productos/c020-estudio",
+    "ancho": 800,
+    "alto": 1000,
+    "nivel": 1,
+    "estudio": true
+   },
+   {
     "origen": "c020-1.webp",
     "base": "/productos/c020-1",
     "ancho": 800,
@@ -11055,6 +11079,14 @@
   "esKit": false,
   "descripcion": "",
   "fotos": [
+   {
+    "origen": "estudio",
+    "base": "/productos/c022-estudio",
+    "ancho": 800,
+    "alto": 1000,
+    "nivel": 1,
+    "estudio": true
+   },
    {
     "origen": "c022-1.webp",
     "base": "/productos/c022-1",
@@ -11132,6 +11164,14 @@
   ],
   "fotos": [
    {
+    "origen": "estudio",
+    "base": "/productos/c025-estudio",
+    "ancho": 800,
+    "alto": 1000,
+    "nivel": 1,
+    "estudio": true
+   },
+   {
     "origen": "c025-1.webp",
     "base": "/productos/c025-1",
     "ancho": 800,
@@ -11205,6 +11245,14 @@
   "esKit": false,
   "descripcion": "",
   "fotos": [
+   {
+    "origen": "estudio",
+    "base": "/productos/c027-estudio",
+    "ancho": 800,
+    "alto": 1000,
+    "nivel": 1,
+    "estudio": true
+   },
    {
     "origen": "c027-1.webp",
     "base": "/productos/c027-1",
@@ -11337,6 +11385,14 @@
   "descripcion": "",
   "fotos": [
    {
+    "origen": "estudio",
+    "base": "/productos/c032-estudio",
+    "ancho": 800,
+    "alto": 1000,
+    "nivel": 1,
+    "estudio": true
+   },
+   {
     "origen": "c032-1.webp",
     "base": "/productos/c032-1",
     "ancho": 800,
@@ -11452,6 +11508,14 @@
   "descripcion": "Perfecto para una piel más joven y flexible. Contiene además extracto de pepino y aloe vera.",
   "fotos": [
    {
+    "origen": "estudio",
+    "base": "/productos/c036-estudio",
+    "ancho": 800,
+    "alto": 1000,
+    "nivel": 1,
+    "estudio": true
+   },
+   {
     "origen": "c036-1.webp",
     "base": "/productos/c036-1",
     "ancho": 800,
@@ -11474,6 +11538,14 @@
   "esKit": false,
   "descripcion": "",
   "fotos": [
+   {
+    "origen": "estudio",
+    "base": "/productos/c037-estudio",
+    "ancho": 800,
+    "alto": 1000,
+    "nivel": 1,
+    "estudio": true
+   },
    {
     "origen": "c037-1.webp",
     "base": "/productos/c037-1",
@@ -11551,6 +11623,14 @@
   "esKit": false,
   "descripcion": "",
   "fotos": [
+   {
+    "origen": "estudio",
+    "base": "/productos/c040-estudio",
+    "ancho": 800,
+    "alto": 1000,
+    "nivel": 1,
+    "estudio": true
+   },
    {
     "origen": "c040-1.webp",
     "base": "/productos/c040-1",
@@ -11697,6 +11777,14 @@
   "esKit": false,
   "descripcion": "",
   "fotos": [
+   {
+    "origen": "estudio",
+    "base": "/productos/c046-estudio",
+    "ancho": 800,
+    "alto": 1000,
+    "nivel": 1,
+    "estudio": true
+   },
    {
     "origen": "c046-1.webp",
     "base": "/productos/c046-1",

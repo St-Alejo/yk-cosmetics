@@ -562,3 +562,47 @@ Toda con Codex, cada candidata leída ampliada contra la original, con las pieza
 
 Conteo al cerrar la tanda 15: 327 aprobadas, 87 directas, 17 descartadas y 222 pendientes de 653,
 que salen en 9 tandas.
+
+## Tanda 16 · prioridad 3 (cuidado de la piel: mascarillas, sérums y limpiadores)
+
+Hoja: [tanda-16.jpg](tanda-16.jpg), contra la foto original completa.
+
+Toda con Codex, cada candidata leída ampliada contra la original, con las piezas contadas.
+
+- **11 aprobadas**, 9 a la primera y 2 con el único reintento:
+  - C032: la primera llenó de letras inventadas la línea menuda entre «karité» y «ACID» de la
+    ampolla, que la original no deja leer; ahora esa franja queda lisa.
+  - C046: la primera escribió «reparis»; ahora dice «Soothes and repairs the skin» como el tubo.
+- Piezas contadas contra la original: C014 (2 sobres), C018 (tubo y caja), C020 (caja y tubo), C022
+  (caja y tubo), C025 (tarro abierto, tapa, caja y espátula), C027 (caja y frasco), C032 (caja y
+  ampolla), C036 (caja y frasco), C037 (frasco y caja), C040 (caja y frasco) y C046 (1 tubo en su
+  platito de arroz).
+- Las erratas del envase se respetan: «Chacocal» en C020, «MOISTURING» en C022 y «VITMINA» en C040.
+  El chino de C014 y C036 sale tal cual. La mujer de C018, la mujer de cómic de C020 y el panda de
+  C025 conservan rasgos y pose. Lo que la original no deja leer se quita: los grabados de los
+  lingotes de C022, la línea bajo «Eye Mask» en C025 y la palabra de las ampolletas dibujadas en
+  C037. En C025 la espátula transparente, que la original muestra cortada por el borde, sale
+  entera; en C046 se quitan el espejo y el arroz suelto, y el platito con el arroz se queda porque
+  tapa la punta del tubo.
+- **1 descartada**, se queda la real:
+  - C024: la primera deformó el primer carácter y cambió el último del sello «芦荟精华»; el
+    reintento voltea las letras de «ALOE» y vuelve a deformar el primer carácter.
+- **13 directas**, se queda la real:
+  - C019: la foto mide 703×560, el frasco sale cortado por el borde y lleva encima el sello
+    «Cositas Deliciosas».
+  - C021: borrosa, con un marco rojo y la caja del fondo cortada por el borde.
+  - C023: la foto mide 507×559 y los tubos van dentro de una canasta de alambre.
+  - C026: en la mano, con los dedos sobre el frasco y la caja del fondo cortada.
+  - C030: en la mano, con la caja del fondo cortada por el borde.
+  - C031: la foto mide 370×393 y es un montaje sobre fondo de color.
+  - C035: en la mano, con los dedos sobre el frasco y la caja cortada por el borde.
+  - C038: ya está limpia: la caja y el frasco enteros sobre blanco.
+  - C041: la foto mide 501×652.
+  - C042: la foto mide 318×379.
+  - C043: la foto mide 485×765 y la caja sale cortada por el borde.
+  - C045: la foto mide 370×438 y es un montaje con cerezas.
+  - C047: en la mano, con los dedos sobre el tubo y la caja cortada por el borde.
+- Ninguna cambió el color del envase ni añadió tapas, cajas o caras que la original no muestra.
+
+Conteo al cerrar la tanda 16: 338 aprobadas, 100 directas, 18 descartadas y 197 pendientes de 653,
+que salen en 8 tandas.
