@@ -1797,14 +1797,6 @@
   "descripcion": "",
   "fotos": [
    {
-    "origen": "estudio",
-    "base": "/productos/s052-estudio",
-    "ancho": 800,
-    "alto": 1000,
-    "nivel": 1,
-    "estudio": true
-   },
-   {
     "origen": "s052-1.webp",
     "base": "/productos/s052-1",
     "ancho": 800,
@@ -2325,14 +2317,6 @@
   "esKit": false,
   "descripcion": "",
   "fotos": [
-   {
-    "origen": "estudio",
-    "base": "/productos/p009-estudio",
-    "ancho": 800,
-    "alto": 1000,
-    "nivel": 1,
-    "estudio": true
-   },
    {
     "origen": "p009-1.webp",
     "base": "/productos/p009-1",
@@ -11082,14 +11066,6 @@
   "esKit": false,
   "descripcion": "Suave emulsión que retira el maquillaje sin irritar la piel ni los ojos.",
   "fotos": [
-   {
-    "origen": "estudio",
-    "base": "/productos/c061-estudio",
-    "ancho": 800,
-    "alto": 1000,
-    "nivel": 1,
-    "estudio": true
-   },
    {
     "origen": "c061-1.webp",
     "base": "/productos/c061-1",

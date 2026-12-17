@@ -3,10 +3,15 @@
  "nota": "Generado por scripts/plan_fotos.py. Estados: pendiente, aprobada (estudio montada), descartada (se queda la real), directa (la del catálogo ya está bien, sin regenerar).",
  "prompt": "Recreate this exact product as a professional e-commerce studio packshot. Keep the packaging, shape, colors, proportions and every printed word exactly as in the photo; do not invent, translate or redraw text. Remove hands, table, cloth and props. Front three-quarter view, product upright and whole in frame, transparent background, soft contact shadow only. /STUDIO /SOFTLIGHTING /ULTRAREALISTIC /4K — no extra objects, no watermark, no added logos.",
  "prompt_kit": "Keep all {n} items, same arrangement order.",
- "parada": null,
+ "parada": {
+  "fecha": "2026-12-16",
+  "motivo": "Claude in Chrome desconectado tras el reinicio de la app: sin ChatGPT no se puede generar. No es sesión, CAPTCHA ni tope.",
+  "siguiente": "tanda 1 del plan (C141, C142, C143, B009…)",
+  "pendiente": "Reintentos que quedaron sin hacer: ninguno (S052 se descartó)."
+ },
  "cuenta": {
-  "aprobada": 156,
-  "descartada": 6,
+  "aprobada": 153,
+  "descartada": 9,
   "directa": 44,
   "pendiente": 447
  },
@@ -2181,7 +2186,7 @@
    "foto": "r064-1.webp",
    "kit": false,
    "estado": "aprobada",
-   "nota": "ChatGPT: los cuatro frascos karité «SKIN EVOLUTION MAKE UP FOUNDATION FULL COVER» con el cuello lila «Vegan» y «FULL COVER» como en la real; sin las cajas de atrás."
+   "nota": "ChatGPT: los cuatro frascos karité «SKIN EVOLUTION MAKE UP FOUNDATION FULL COVER» con el cuello lila «Vegan» y «FULL COVER» como en la real; sin las cajas de atrás. Piezas: 4 frascos en la real y 4 en la de estudio (la referencia se vende por unidad; los cuatro son la vitrina de la foto). Tono del líquido: igual al de la real una vez medido contra la banda lila (luz 1,01 frente a 1,08, tono 34° frente a 30°); la de estudio solo tiene más luz."
   },
   {
    "ref": "R069",
@@ -2336,8 +2341,8 @@
    "nivel": 2,
    "foto": "c061-1.webp",
    "kit": false,
-   "estado": "aprobada",
-   "nota": "ChatGPT: tubo celeste DOLCE BELLA «DESMAQUILLADOR Proteína de Leche Hidrolizada · con extracto de manzanilla y extracto de algas · 70g» de pie sobre su tapa negra; sin la paja ni las flores."
+   "estado": "descartada",
+   "nota": "El texto quedó igual, pero ChatGPT volvió azul claro un tubo que en la real es blanco azulado (saturación 0,04 a 0,15 en la real, 0,18 a 0,21 en la de estudio). La foto de la marca en una tienda confirma el tubo blanco (almacenesmultishop.com, diseño más nuevo). Se queda la real."
   },
   {
    "ref": "C063",
@@ -3320,8 +3325,8 @@
    "nivel": 1,
    "foto": "s052-1.webp",
    "kit": false,
-   "estado": "aprobada",
-   "nota": "ChatGPT: paleta crema abierta con las ocho sombras en el mismo orden (mates, brillo y escarcha) y la tapa transparente levantada con el letrero tal como se ve en la real; sin la mano."
+   "estado": "descartada",
+   "nota": "Las ocho sombras quedaron en el mismo orden, pero ChatGPT escribió un letrero grande y nítido («DREUVV») en la tapa transparente, donde la real apenas deja adivinar las letras tras el reflejo. Era texto que la real no deja leer y no hubo cómo hacer el reintento (Claude in Chrome desconectado tras el reinicio de la app). Se queda la real."
   },
   {
    "ref": "S056",
@@ -3356,8 +3361,8 @@
    "nivel": 1,
    "foto": "p009-1.webp",
    "kit": false,
-   "estado": "aprobada",
-   "nota": "ChatGPT: pestañina en gel karité® rosada con tapa transparente, «Born With MASCARA GEL Good Lash» como en la real; sin la mano ni las de atrás."
+   "estado": "descartada",
+   "nota": "El texto quedó igual, pero el envase cambió de color: en la real el cuerpo y la tapa son de un rosa empolvado cálido, casi oro rosa (tono 5°, valor 0,81), y ChatGPT lo pasó a rosa pastel frío y más claro (356°, 0,95). Se queda la real."
   },
   {
    "ref": "P011",

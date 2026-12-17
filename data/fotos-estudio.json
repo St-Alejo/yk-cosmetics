@@ -164,8 +164,8 @@
   "nota": "Empaque, textos principales y número de piezas iguales al original."
  },
  "C061": {
-  "estado": "aprobada",
-  "nota": "ChatGPT: tubo celeste DOLCE BELLA «DESMAQUILLADOR Proteína de Leche Hidrolizada · con extracto de manzanilla y extracto de algas · 70g» de pie sobre su tapa negra; sin la paja ni las flores."
+  "estado": "descartada",
+  "nota": "El texto quedó igual, pero ChatGPT volvió azul claro un tubo que en la real es blanco azulado (saturación 0,04 a 0,15 en la real, 0,18 a 0,21 en la de estudio). La foto de la marca en una tienda confirma el tubo blanco (almacenesmultishop.com, diseño más nuevo). Se queda la real."
  },
  "C063": {
   "estado": "aprobada",
@@ -376,8 +376,8 @@
   "nota": "La del catálogo ya está bien (nivel 1, nítida, completa y de frente): no se regenera."
  },
  "P009": {
-  "estado": "aprobada",
-  "nota": "ChatGPT: pestañina en gel karité® rosada con tapa transparente, «Born With MASCARA GEL Good Lash» como en la real; sin la mano ni las de atrás."
+  "estado": "descartada",
+  "nota": "El texto quedó igual, pero el envase cambió de color: en la real el cuerpo y la tapa son de un rosa empolvado cálido, casi oro rosa (tono 5°, valor 0,81), y ChatGPT lo pasó a rosa pastel frío y más claro (356°, 0,95). Se queda la real."
  },
  "P010": {
   "estado": "aprobada",
@@ -649,7 +649,7 @@
  },
  "R064": {
   "estado": "aprobada",
-  "nota": "ChatGPT: los cuatro frascos karité «SKIN EVOLUTION MAKE UP FOUNDATION FULL COVER» con el cuello lila «Vegan» y «FULL COVER» como en la real; sin las cajas de atrás."
+  "nota": "ChatGPT: los cuatro frascos karité «SKIN EVOLUTION MAKE UP FOUNDATION FULL COVER» con el cuello lila «Vegan» y «FULL COVER» como en la real; sin las cajas de atrás. Piezas: 4 frascos en la real y 4 en la de estudio (la referencia se vende por unidad; los cuatro son la vitrina de la foto). Tono del líquido: igual al de la real una vez medido contra la banda lila (luz 1,01 frente a 1,08, tono 34° frente a 30°); la de estudio solo tiene más luz."
  },
  "R069": {
   "estado": "aprobada",
@@ -772,8 +772,8 @@
   "nota": "ChatGPT: paleta lila con espejo y 18 sombras (6 filas de 3) en el mismo orden, «18 COLOR EYESHADOW PALETTE» en el lomo; sin la mano ni la caja ilustrada."
  },
  "S052": {
-  "estado": "aprobada",
-  "nota": "ChatGPT: paleta crema abierta con las ocho sombras en el mismo orden (mates, brillo y escarcha) y la tapa transparente levantada con el letrero tal como se ve en la real; sin la mano."
+  "estado": "descartada",
+  "nota": "Las ocho sombras quedaron en el mismo orden, pero ChatGPT escribió un letrero grande y nítido («DREUVV») en la tapa transparente, donde la real apenas deja adivinar las letras tras el reflejo. Era texto que la real no deja leer y no hubo cómo hacer el reintento (Claude in Chrome desconectado tras el reinicio de la app). Se queda la real."
  },
  "S053": {
   "estado": "aprobada",

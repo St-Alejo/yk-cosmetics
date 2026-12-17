@@ -119,7 +119,8 @@ Las 25 eran de nivel 1. Once ya estaban nítidas, completas y de frente, así qu
 se regeneran. Las otras catorce tenían mano, recorte, marca de agua o poca resolución, o eran un montaje
 publicitario.
 
-- **13 aprobadas:** S052, S056, S057, P009, P015, P016, P020, P021, P022, P026, P029, P033 y P036. Seis
+- **13 aprobadas** (S052 y P009 se descartaron después; ver «Correcciones» más abajo): S052, S056, S057,
+  P009, P015, P016, P020, P021, P022, P026, P029, P033 y P036. Seis
   necesitaron el único reintento:
   - S056: pintó un paisaje dentro del corazón de la tapa, que en la real queda fuera de cuadro. Ahora el
     corazón queda liso.
@@ -147,7 +148,7 @@ Esta es la tanda 1 del plan regenerado, la que la tanda 5 se saltó: vuelve a la
 Las 25 eran de nivel 2, con mano, accesorios de fondo, recorte o montaje publicitario, así que ninguna
 pasa como directa.
 
-- **25 aprobadas:** R023, R032, R040, R043, R050, R064, R069, R071, C009, C010, C011, C015, C016, C017,
+- **25 aprobadas** (C061 se descartó después; ver «Correcciones» más abajo): R023, R032, R040, R043, R050, R064, R069, R071, C009, C010, C011, C015, C016, C017,
   C028, C033, C034, C039, C061, C063, C068, C071, C109, C130 y C137. Trece necesitaron el único
   reintento:
   - R032: cambió los letreros de las tres caras del exhibidor. Ahora dicen «Suitable for whitening
@@ -174,5 +175,33 @@ pasa como directa.
 - En los montajes publicitarios (C011, C034) solo se dejó el producto, sin las narices ni la modelo.
 - Ninguna descartada ni directa.
 
-Conteo total en `data/fotos-plan.json`: 156 aprobadas, 44 directas, 6 descartadas y 447 pendientes de
+Conteo al cerrar la tanda 6: 156 aprobadas, 44 directas, 6 descartadas y 447 pendientes de 653.
+
+## Correcciones de la revisión de las tandas 5 y 6
+
+Al revisar a tamaño completo salieron tres fotos que no cumplían las reglas. Pasan a descartadas y
+vuelve la foto real:
+
+- P009 (pestañina Karité, tanda 5): el texto quedó igual, pero el envase cambió de color. En la real el
+  cuerpo y la tapa son de un rosa empolvado cálido, casi oro rosa, y la de estudio salió rosa pastel,
+  más frío y más claro. Medido en la tapa: tono 5° y valor 0,81 en la real, 356° y 0,95 en la de
+  estudio.
+- S052 (sombra Dream More, tanda 5): las ocho sombras estaban en su orden, pero la tapa transparente
+  trae un letrero grande y nítido que en la real casi no se ve tras el reflejo. Es texto que la real no
+  deja leer, y el reintento no se pudo hacer: Claude in Chrome quedó desconectado tras el reinicio de
+  la app.
+- C061 (desmaquillador de leche hidrolizada, tanda 6): ChatGPT volvió azul claro un tubo que en la real
+  es blanco azulado (saturación de 0,04 a 0,15 en la real y de 0,18 a 0,21 en la de estudio). La foto
+  de la marca en una tienda, de un diseño más nuevo, confirma el tubo blanco.
+
+R064 (base Karité, tanda 6) se revisó y sigue aprobada. Tiene cuatro frascos en la real y cuatro en la
+de estudio; la referencia se vende por unidad y los cuatro son la vitrina de la foto. Medido contra la
+banda lila del cuello, el líquido tiene el mismo tono en las dos (luz 1,01 y 1,08, tono 34° y 30°): la
+de estudio solo tiene más luz.
+
+Desde la tanda 7 se revisa también que ChatGPT no cambie el color del envase ni añada tapas, cajas o
+caras que la real no muestra, y se cuentan las piezas (sombras por paleta, unidades por set) en la
+nota de cada foto.
+
+Conteo total en `data/fotos-plan.json`: 153 aprobadas, 44 directas, 9 descartadas y 447 pendientes de
 653, que salen en 18 tandas.
