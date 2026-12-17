@@ -237,3 +237,35 @@ las mismas reglas y la misma revisión contra la real. Las 22 restantes salieron
 
 Conteo al cerrar la tanda 7: 178 aprobadas, 44 directas, 9 descartadas y 422 pendientes de 653, que
 salen en 17 tandas.
+
+## Tanda 8 · prioridad 2 (accesorios)
+
+Hoja: [tanda-08.jpg](tanda-08.jpg).
+
+Toda con Codex, porque ChatGPT seguía en su tope diario; mismo prompt, mismas reglas y misma revisión
+contra la real.
+
+- **24 aprobadas**, 19 a la primera y 5 con el único reintento:
+  - A037: la primera puso corazones y un agujero en la parte del mango que en la real queda tapada;
+    ahora el mango es liso.
+  - A070: a la primera le faltaba el dije lila pequeño de la tercera pinza; ahora están los 17 dijes
+    en sus sitios (4, 5, 4 y 4).
+  - A077: la primera escribió «THE BEST HAIRBUSH» en el sello del mango, que en la real no se lee;
+    ahora el sello lleva solo el sol y las olas.
+  - A082: la primera reacomodó las dos líneas pequeñas que en la real tapan las herramientas; ahora
+    esa zona queda lisa.
+  - A085: la primera cambió el modelo a «NHC-5540» y escribió letra menuda que en la real no se lee;
+    ahora dice NHC-5300 y solo lo legible (Fast Heating, Wall Hanger, Diameter 19mm).
+- Piezas contadas contra la real: A040 (2 cepillos en su soporte), A049 (4 piezas en la caja), A050
+  (8 herramientas), A052 (2 limas), A059 (5 borlas en la bolsa y 1 fuera), A072 (5 balacas), A077
+  (2), A079 y A080 (2 cortaúñas cada uno), A081 (3), A082 (2 herramientas), A085 (rizadora y caja) y
+  A092 (2 balacas). En A054 la foto real es de 302 px y no deja contar los aplicadores con exactitud
+  (entre 10 y 12 por fila); la de estudio muestra 11.
+- Cajas y empaques solo donde la real los muestra (A045, A049, A054, A059, A082, A085), con lo impreso
+  igual. A079 queda sin la cadenita de bolitas que cuelga en la foto.
+- **1 directa:** A104, el pijama puesto en la modelo. Para sacarlo sin ella habría que inventar la
+  forma de la prenda, así que se queda la foto real.
+- Ninguna cambió el color del envase ni añadió tapas, cajas o caras que la real no muestra.
+
+Conteo al cerrar la tanda 8: 202 aprobadas, 45 directas, 9 descartadas y 397 pendientes de 653, que
+salen en 16 tandas.
