@@ -342,3 +342,25 @@ la real, línea por línea, además de contar piezas.
 
 Conteo al cerrar la tanda 10: 242 aprobadas, 51 directas, 13 descartadas y 347 pendientes de 653,
 que salen en 14 tandas.
+
+## Verificación de las tandas 9 y 10 (tapas, cajas y espejos)
+
+Hoja: [verificacion-t09-t10.jpg](verificacion-t09-t10.jpg), con la foto original completa, el recorte
+sin fondo que usa el sitio y la de estudio.
+
+Al revisar las hojas se marcaron seis fotos de estudio que parecían agregar piezas. La columna «real»
+de esas hojas era el recorte sin fondo del sitio, y ese recorte borró partes que sí están en la foto
+original. Comprobadas a tamaño completo, las seis se sostienen y se quedan:
+
+- S013: la tapa transparente con «ROSE QUARTZ» está abierta arriba en la foto original.
+- S015: la tapa transparente «Dreamer» y la caja «La Calebra Dreamer» están las dos; el estudio solo
+  deja fuera la lata plateada del fondo.
+- S017: la tapa transparente con las flores impresas y la etiqueta «BIGGERBOWIE» está abierta arriba.
+- P063: torre de 6 frascos y 6 frascos abiertos con la tapa suelta en las dos, con los mismos seis
+  colores. La tarjeta con la cara de la modelo y el collage es un impreso de exhibición y la canasta
+  dorada es utilería: lo que se vende son los frascos.
+- P069: el estuche plateado «Glow» abierto, con su tapa, ocupa media foto original.
+- P072: la tapa con espejo está abierta arriba a la izquierda, reflejando los polvos.
+
+Desde ahora las hojas de contacto comparan contra la foto original completa; las de las tandas 9 y 10
+se regeneraron así.
