@@ -524,3 +524,41 @@ Toda con Codex, cada candidata leída ampliada contra la original, con las pieza
 
 Conteo al cerrar la tanda 14: 313 aprobadas, 77 directas, 16 descartadas y 247 pendientes de 653,
 que salen en 10 tandas.
+
+## Tanda 15 · prioridad 3 (rostro: bases, primers, iluminadores y contornos)
+
+Hoja: [tanda-15.jpg](tanda-15.jpg), contra la foto original completa.
+
+Toda con Codex, cada candidata leída ampliada contra la original, con las piezas contadas.
+
+- **14 aprobadas**, todas a la primera.
+- Piezas contadas contra la original: R046 (caja y frasco), R051 (caja y frasco), R052 (3 frascos),
+  R053 (2 frascos y 1 tapa con aplicador), R055 (estuche y caja), R058 (frasco y caja), R060 (frasco
+  y caja), R061 (caja y frasco), R062 (caja y frasco), R063 (2 polveras), R068 (6 barras con sus 6
+  dijes), R072 (2 tarros, 1 tapa con borla, 1 caja y la tarjeta de corazón), R073 (3 tubos) y C012
+  (1 sobre).
+- Lo impreso se respeta como viene: «La Catelrra» en R055 y la «BB» de R052 con la segunda B al
+  revés. La niña de la caja de R058 y la mujer de la caja de R072 conservan pose y rasgos. Lo que la
+  original no deja leer se quita en vez de inventarse: la línea del peso en el frasco de R058, la
+  impresión trasera que se transparenta al revés en R052 y R060, la etiquetita del costado en R053,
+  el borde cortado de la tapa abierta en R063 y las etiquetas de ingredientes de R073, que quedan
+  blancas. En R068 la esponjita de la punta de abajo, que la original muestra en la primera y la
+  tercera barra y en las demás apenas se adivina, sale en las seis.
+- **1 descartada**, se queda la real:
+  - R057: la primera escribió «Color Castlor» en la marca cursiva de los seis tubos; el reintento
+    escribe «Color Castler» o «Castilex» según el tubo, en lugar de «Color Castle».
+- **10 directas**, se queda la real:
+  - R045: en la mano, con los dedos sobre el frasco y dos frascos cortados detrás.
+  - R048: en la mano, con la caja del fondo cortada por el borde.
+  - R049: en la mano, con las cajas del fondo cortadas por el borde.
+  - R054: en la mano, con los dedos sobre la polvera y otra cortada detrás.
+  - R059: en la mano, con la exhibidora del fondo cortada por el borde.
+  - R065: en la mano, con los dedos sobre la polvera y la caja del fondo cortada.
+  - R066: en la mano, con el cartel del fondo cortado por el borde.
+  - R067: en la mano, con la paleta cortada por la izquierda y otra caja cortada detrás.
+  - R070: la foto mide 265×330 y el tubo está en la mano.
+  - C013: ya está limpia: el sobre entero, plano y de frente sobre blanco.
+- Ninguna cambió el color del envase ni añadió tapas, cajas o caras que la original no muestra.
+
+Conteo al cerrar la tanda 15: 327 aprobadas, 87 directas, 17 descartadas y 222 pendientes de 653,
+que salen en 9 tandas.

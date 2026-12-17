@@ -315,6 +315,14 @@
   "estado": "aprobada",
   "nota": "ChatGPT: empaque Paulis makeup de tres pasos para la nariz (1 STEP, 2 STEP, 3 STEP, «Remove black heads 3-step kit» y «草莓鼻 Byebye!») como en la real; sin las tres fotos de narices del montaje."
  },
+ "C012": {
+  "estado": "aprobada",
+  "nota": "Codex: la mascarilla Rose Vitamin C de Kiss Beauty plana y de frente sin la mesa, las perlas ni las cuentas: el sobre crema con las rosas y los pétalos, el panel rosado con el dibujo de la cara con mascarilla, «Kiss Bèauty®», «Rose vitamin mask», «FOR ALL TYPE SKIN», «VITAMIN C», «Vitamin Mask To Restore Dull And Rough Skin With Brightening Energy, Delivering Luminosity And Softness.» y los tres íconos «Brighten skin colour», «Repair Nourish» y «Water And Oil Balance». Un sobre."
+ },
+ "C013": {
+  "estado": "directa",
+  "nota": "Ya está limpia: el sobre entero, plano y de frente sobre blanco."
+ },
  "C015": {
   "estado": "aprobada",
   "nota": "ChatGPT con reintento: los tres sobres DANJIA en abanico (azul, negro «Premium Class» y rosado del caracol) con sus mariposas; sin la mano. El reintento quitó las líneas «FIRMS, REJUVENATES…» y «ACTIVATES YOUTHFUL» del sobre rosado, que la real no muestra."
@@ -1343,29 +1351,121 @@
   "estado": "aprobada",
   "nota": "Empaque, textos principales y número de piezas iguales al original."
  },
+ "R045": {
+  "estado": "directa",
+  "nota": "En la mano, con los dedos sobre el frasco y dos frascos cortados detrás."
+ },
+ "R046": {
+  "estado": "aprobada",
+  "nota": "Codex: la base Miss Rôse y su caja sin la mesa ni la pared: la caja negra de bordes plateados con «MISS RÔSE®», «FOUNDATION», «For all skin types», «strong cover :oil free» y «Net Wt.: 30mL», y delante el frasco esmerilado con la base beige pálida, la tapa negra y el aro plateado, «MISS RÔSE®», «PROFESSIONAL MAKE-UP», «strong cover :oil free», «For all skin types» y «Net Wt.: 30 mL». Una caja y un frasco."
+ },
  "R047": {
   "estado": "directa",
   "nota": "La del catálogo ya está bien (nivel 1, nítida, completa y de frente): no se regenera."
+ },
+ "R048": {
+  "estado": "directa",
+  "nota": "En la mano, con la caja del fondo cortada por el borde."
+ },
+ "R049": {
+  "estado": "directa",
+  "nota": "En la mano, con las cajas del fondo cortadas por el borde."
  },
  "R050": {
   "estado": "aprobada",
   "nota": "ChatGPT: base Ushas en tubo negro con la tapa de filigrana plateada y la ventana ovalada, entera y de pie; sin la mano ni las de atrás."
  },
+ "R051": {
+  "estado": "aprobada",
+  "nota": "Codex: la base Snail de Kiss Beauty y su caja sin la mesa ni la pared: la caja oro rosa con el remolino y el caracol sobre los lingotes, «Kiss Bèauty®», «Snail» dorado, «24K GOLD», «REPAIRING LIQUID FOUNDATION» y «Net wt:60 ml», y el frasco esmerilado con la tapa alta oro rosa rematada en la coronita, «Kiss Bèauty®», «Snail» coral, «24K GOLD», el caracol sobre el lingote, «REPAIRING LIQUID FOUNDATION» y «Net wt:60 ml». Una caja y un frasco."
+ },
+ "R052": {
+  "estado": "aprobada",
+  "nota": "Codex: las tres bases BB de Iman of Noble de pie en fila sin la mesa ni la pared: frascos de vidrio con la tapa transparente sobre la bomba negra, en tres tonos de claro a medio como en la original, cada uno con «IMAN OF NOBLE®», la «BB» negra con la segunda B al revés como viene impresa, «FOUNDATION», «INSTANT SKIN PERFECTING CREAM» y «NET:40ml». La impresión trasera que se transparenta al revés no sale. Tres frascos."
+ },
+ "R053": {
+  "estado": "aprobada",
+  "nota": "Codex: el rubor líquido Moccallure Color Bloom sin la mesa, la perla ni las cuentas: a la izquierda el frasco hexagonal cerrado con la tapa rosada y la banda dorada, en el medio el frasco abierto con su cuello y a la derecha la tapa rosada de pie con la esponja aplicadora cubierta de rubor café; los dos frascos esmerilados con el rubor café adentro y «Moccallure» y «Color Bloom Liquid Blush» en vertical. La etiquetita del costado del frasco del medio, que no se lee, queda lisa. Dos frascos y una tapa con aplicador."
+ },
+ "R054": {
+  "estado": "directa",
+  "nota": "En la mano, con los dedos sobre la polvera y otra cortada detrás."
+ },
+ "R055": {
+  "estado": "aprobada",
+  "nota": "Codex: el iluminador La Catelrra y su caja sin la mesa ni la pared: a la izquierda el estuche cuadrado café transparente con el aro dorado, el iluminador champaña con el oso en relieve, «La Catelrra» y la greca alrededor, «MEGA GLOW HIGHLIGHTER ENLUMINEUR» y «CHOOSE YOUR GLOW» en el aro; a la derecha la caja rosa pálido con «La Catelrra®», la ventana con el mismo iluminador, «MEGA GLOW HIGHLIGHTER ENLUMINEUR», «CHOOSE YOUR GLOW», el osito dibujado y «HIGHLIGHTER PALETTE». Un estuche y una caja."
+ },
  "R056": {
   "estado": "directa",
   "nota": "La del catálogo ya está bien (nivel 1, nítida, completa y de frente): no se regenera."
+ },
+ "R057": {
+  "estado": "descartada",
+  "nota": "Las dos candidatas cambian la marca en letra cursiva: la c1 escribe «Color Castlor» y el reintento «Color Castler» o «Castilex» según el tubo, en lugar de «Color Castle». Se queda la foto real."
+ },
+ "R058": {
+  "estado": "aprobada",
+  "nota": "Codex: el primer Snail de Karité y su caja sin la mesa ni la pared: el frasco transparente con la tapa rosada, el gel claro, «karité», «SNAIL» delineado en rosa, «PRIMER», la hoja rosada, el caracol dorado y «PURE LIGHT PRIMER»; la línea del peso, que la original no deja leer, no sale. Al lado la caja rosada con «karité®», el caracol, «SNAIL PRIMER», «SMOOTHES & OIL-FREE», los corazones, «PURE LIGHT PRIMER» y la niña de pelo rosado con el caracol, que conserva cara y pose. Un frasco y una caja."
+ },
+ "R059": {
+  "estado": "directa",
+  "nota": "En la mano, con la exhibidora del fondo cortada por el borde."
+ },
+ "R060": {
+  "estado": "aprobada",
+  "nota": "Codex: el primer en spray Rose de Kiss Beauty y su caja sin la mesa ni las cuentas: el frasco rosado transparente con la tapa transparente sobre la bomba rosada, «Kiss Bèauty®», «MAKE UP», «PRIMER SPRAY», la rosa delineada, el recuadro negro «Rose», «SKIN-MOISTURIZING», «OIL CONTROL», «ANTIOXIDANT» y «Net Wt:100 ml», sin la impresión trasera que se transparenta al revés; al lado la caja rosada con las rosas y los pétalos, «Kiss Bèauty®», «MAKE UP», «PRIMER SPRAY», «Rose», «SKIN-MOISTURIZING», «OIL CONTROL», «ANTIOXIDANT» y «Net Wt:100 ml». Un frasco y una caja."
+ },
+ "R061": {
+  "estado": "aprobada",
+  "nota": "Codex: el primer Hyaluronic Acid de Karité y su caja sin la mesa, la pared ni las cuentas: la caja alta azul y plateada con las burbujas y las moléculas, «karité® PROFESSIONAL», el panel azul «PRIMER HYALURONIC ACID HYDRATING FIRMING» y «Net Wt:50 ml», y delante el frasco transparente con la tapa blanca, «karité® PROFESSIONAL», el panel azul «PRIMER HYALURONIC ACID HYDRATING FIRMING» y las moléculas. Una caja y un frasco."
+ },
+ "R062": {
+  "estado": "aprobada",
+  "nota": "Codex: el Cheek de Yabaolian y su caja sin la mesa ni la pared: la caja rosa pálido con «YABAoLIAN®», «Truth Love», la pincelada de base canela, la ventana con el frasco canela, «YABAoLIAN®», «Truth Love» y el lazo blanco, «CHEEK» y «NET:15ML»; al lado el frasco hexagonal color taupe claro con la tapa alta crema, «YABAoLIAN®», «Truth Love», el lazo blanco, «CHEEK» y «NET:15ML». Una caja y un frasco."
+ },
+ "R063": {
+  "estado": "aprobada",
+  "nota": "Codex: los dos bronceadores Ushas City of Neon sin la mesa: a la izquierda la polvera negra cerrada con la tapa transparente, la calavera morada, verde y negra sobre el polvo bronce, «USHAS®», «City of Neon» y «CONTOUR&BRONZER»; a la derecha la polvera abierta con el polvo bronce en relieve de calavera y ramas, y detrás su tapa transparente con las ramas, la ventana negra y «USHAS®» al revés como en la original. El borde de arriba de esa tapa, cortado en la original, sale liso, sin la palabra cortada. Dos polveras."
  },
  "R064": {
   "estado": "aprobada",
   "nota": "ChatGPT: los cuatro frascos karité «SKIN EVOLUTION MAKE UP FOUNDATION FULL COVER» con el cuello lila «Vegan» y «FULL COVER» como en la real; sin las cajas de atrás. Piezas: 4 frascos en la real y 4 en la de estudio (la referencia se vende por unidad; los cuatro son la vitrina de la foto). Tono del líquido: igual al de la real una vez medido contra la banda lila (luz 1,01 frente a 1,08, tono 34° frente a 30°); la de estudio solo tiene más luz."
  },
+ "R065": {
+  "estado": "directa",
+  "nota": "En la mano, con los dedos sobre la polvera y la caja del fondo cortada."
+ },
+ "R066": {
+  "estado": "directa",
+  "nota": "En la mano, con el cartel del fondo cortado por el borde."
+ },
+ "R067": {
+  "estado": "directa",
+  "nota": "En la mano, con la paleta cortada por la izquierda y otra caja cortada detrás."
+ },
+ "R068": {
+  "estado": "aprobada",
+  "nota": "Codex: las seis barras de contorno e iluminador sin la mesa ni la pared: tapas transparentes sobre las puntas cafés, barras en los mismos colores y orden (celeste, coral, verde menta, lila, durazno y naranja), cada una con su dije de goma en el mismo lugar: el vaso azul con el corazón y el pitillo, el biberón blanco con el moño amarillo, el tarro rosado con «milk», las papas con la cara sonriente, la hamburguesa y el vaso rosado con la cara, la flor y el pitillo. La esponjita de la punta de abajo, que en la original se ve en la primera y la tercera y en las demás apenas se adivina, sale en las seis. Seis barras."
+ },
  "R069": {
   "estado": "aprobada",
   "nota": "ChatGPT con reintento: paleta de contorno cobre abierta con los seis polvos en el mismo orden y sus nombres (DOUBLE PIE, COPACABANA, BOLD, COFFEE, PYRAMID, LIGHT SAND). El reintento quitó un rectángulo que había dibujado dentro de la tapa."
  },
+ "R070": {
+  "estado": "directa",
+  "nota": "La foto mide 265×330 y el tubo está en la mano."
+ },
  "R071": {
   "estado": "aprobada",
   "nota": "ChatGPT: una caja «MATTE mousse FOUNDATION» y el frasco abierto con su tapa naranja «Engol collections MATTE mousse FOUNDATION NICE», como en la real; sin las flores ni las demás cajas."
+ },
+ "R072": {
+  "estado": "aprobada",
+  "nota": "Codex: el iluminador Mecow Kuromi sin la mesa ni la pared: a la izquierda el tarro abierto con el espejo en la tapa y el polvo bronce, en el medio la tapa caída con la borla blanca, detrás la caja cuadrada con «MECOW®», «04», «Kuromi», el personaje, la foto de la mujer en la estrella, los corazones de píxeles y «HIGHLIGHT», con la tarjeta de corazón del personaje encima, y a la derecha el tarro cerrado con la cinta crema; los dos tarros con «MECOW®», «Kuromi» y «HIGHLIGHT». La cara de la mujer de la caja se conserva como en la original. Dos tarros, una tapa con borla, una caja y la tarjeta de corazón."
+ },
+ "R073": {
+  "estado": "aprobada",
+  "nota": "Codex: los tres primers Karité Face Edition de pie sin la mesa ni las flores: tubos en durazno, lila y verde con el mismo orden de la original, cada uno con «karité®» y «FACE EDITION» en vertical en el color del tubo. Las etiquetas de ingredientes de las tapas, que la original no deja leer, quedan blancas y lisas. Tres tubos."
  },
  "S001": {
   "estado": "aprobada",
