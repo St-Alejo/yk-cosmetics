@@ -80,5 +80,29 @@ paletas se comprobaron las sombras fila por fila y los nombres impresos con zoom
 ChatGPT comparte entre pestañas el borrador sin enviar de la página de chat nuevo. Antes de pegar cada
 prompt se borra el cuadro de texto, para que no se mezclen dos referencias.
 
-Conteo total en `data/fotos-plan.json`: 93 aprobadas, 33 directas, 5 descartadas y 522 pendientes de
-653, que salen en 21 tandas.
+Conteo al cerrar la tanda 3: 93 aprobadas, 33 directas, 5 descartadas y 522 pendientes de 653.
+
+## Tanda 4 · prioridad 2 (ojos, cejas, labios y rubores)
+
+Hoja: [tanda-04.jpg](tanda-04.jpg).
+
+Las 25 eran de nivel 2 (mano, mesa, exhibidor u otras unidades detrás), así que ninguna pasó como
+directa. En las fotos con varias unidades se dejó solo la que sostiene la mano. Los textos pequeños se
+compararon con zoom contra la real.
+
+- **25 aprobadas:** P053, P057, P059, P062, P071, P077, P079, P080, P086, P094, P095, L013, L017, L025,
+  L035, L039, L044, L050, L051, L060, L074, L078, L081, R012 y R016. Cinco necesitaron el único reintento:
+  - P062: añadió «LIQUID EYELINER» bajo el logo «White», y en la real esa línea no se lee. Ahora queda
+    solo el logo.
+  - P071: escribió «CURVING VOLUME» y le puso tapa al tubo abierto. Ahora dice «LENGTH& VOLUME», como la
+    real, y el tubo queda abierto con la máscara al lado.
+  - P086: copió la lista de ingredientes del lápiz y dejó fuera la tapa con tajalápiz. Ahora el tramo
+    café queda liso y están las dos tapas.
+  - P095: llenó de letra menuda las etiquetas blancas de las tapas. Ahora quedan lisas.
+  - R012: puso «Rubor» en la tapa, cuyo letrero en la real está cortado. Ahora solo queda la línea
+    rosada.
+- **0 descartadas.**
+- **0 directas.**
+
+Conteo total en `data/fotos-plan.json`: 118 aprobadas, 33 directas, 5 descartadas y 497 pendientes de
+653, que salen en 20 tandas.

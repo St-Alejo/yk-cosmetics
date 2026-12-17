@@ -179,6 +179,14 @@
   "estado": "aprobada",
   "nota": "Empaque, textos principales y número de piezas iguales al original."
  },
+ "L013": {
+  "estado": "aprobada",
+  "nota": "ChatGPT: el labial rosado abierto con «OH!» y su tapa transparente con «FLE®», «Tint», «リップ» y la fresa; sin la mano ni los demás labiales."
+ },
+ "L017": {
+  "estado": "aprobada",
+  "nota": "ChatGPT: brillo transparente con escarcha rosada y tapa rosa claro, «BRILLO. MAGICO» y «ELAVA BELLEZA» como en la real; sin la mano."
+ },
  "L018": {
   "estado": "directa",
   "nota": "La del catálogo ya está bien (nivel 1, nítida, completa y de frente): no se regenera."
@@ -187,6 +195,22 @@
   "estado": "directa",
   "nota": "La del catálogo ya está bien (nivel 1, nítida, completa y de frente): no se regenera."
  },
+ "L025": {
+  "estado": "aprobada",
+  "nota": "ChatGPT: aceite de labios en forma de bombillo con líquido rosado y escamas doradas, tapón rosado y su base transparente; sin la mano ni los de atrás."
+ },
+ "L035": {
+  "estado": "aprobada",
+  "nota": "ChatGPT: las dos tarjetas Miis® de helado, rosada y azul, con sus bálsamos en forma de cono y las caritas como en la real; sin la mano."
+ },
+ "L039": {
+  "estado": "aprobada",
+  "nota": "ChatGPT: labial rosado abierto y su tubo con «LASTING LIP COL PLU VOL» como se alcanza a leer en la real; sin las flores."
+ },
+ "L044": {
+  "estado": "aprobada",
+  "nota": "ChatGPT: tinte en frasco naranja con tapa transparente, líquido rojo y el gancho con su cadena de bolitas; sin la mano ni los demás."
+ },
  "L045": {
   "estado": "aprobada",
   "nota": "Empaque, textos principales y número de piezas iguales al original."
@@ -194,6 +218,30 @@
  "L046": {
   "estado": "aprobada",
   "nota": "Empaque, textos principales y número de piezas iguales al original."
+ },
+ "L050": {
+  "estado": "aprobada",
+  "nota": "ChatGPT: brillo en tubo cuadrado transparente con la tapa de personaje verde y su flor rosada; sin la mano ni los demás."
+ },
+ "L051": {
+  "estado": "aprobada",
+  "nota": "ChatGPT: tinte en forma de caramelo rojo con «Color water candy tint» y «Soft Persimmon» como en la real; sin la mano ni los demás."
+ },
+ "L060": {
+  "estado": "aprobada",
+  "nota": "ChatGPT: exhibidor CHANLEEVI® «Waterproof LIPGLOSS» con los labios y el hada, la fila de brillos con sus tarjetas de hadas e «ITEM NO.:6159»; sin las perlas sueltas."
+ },
+ "L074": {
+  "estado": "aprobada",
+  "nota": "ChatGPT: brillo en frasco cuadrado con escarcha coral, tapa negra con aro dorado y el logo «MocAllure» vertical como en la real; sin la mano."
+ },
+ "L078": {
+  "estado": "aprobada",
+  "nota": "ChatGPT: brillo llavero con el perrito blanco de orejas negras y moño rosado, el gancho azul y el tubo morado con escarcha y su personaje; sin la mano ni los demás."
+ },
+ "L081": {
+  "estado": "aprobada",
+  "nota": "ChatGPT: brillo en tubo transparente con tapa oro rosa y las letras «SKY HIGH» como en la real; sin la mano ni los demás."
  },
  "N001": {
   "estado": "directa",
@@ -307,13 +355,57 @@
   "estado": "aprobada",
   "nota": "ChatGPT: las tres máscaras karité® «LONG extreme» de pie, con la ventana del cepillo, «mascara» en vertical y el sol de la marca; sin la mano."
  },
+ "P053": {
+  "estado": "aprobada",
+  "nota": "ChatGPT: la bandeja transparente con las tres filas de pestañas por mechones, entera; sin la caja de atrás ni la mano."
+ },
+ "P057": {
+  "estado": "aprobada",
+  "nota": "ChatGPT: el estuche transparente con la tarjeta de brillo plateado y el par de pestañas con el número 137; sin las cajas de atrás."
+ },
+ "P059": {
+  "estado": "aprobada",
+  "nota": "ChatGPT: exhibidor USHAS «Eye Prime» con los seis tubos al frente, «URBANDECAY EYESHADOW PRIMER PORTION ORIGINAL» e «ITEM NO.:FS326 QTY:24PCS» como en la real; la parte cortada de arriba queda sin texto."
+ },
+ "P062": {
+  "estado": "aprobada",
+  "nota": "ChatGPT con reintento: delineador blanco con el logo «White»; el reintento quitó la línea pequeña que en la real no se lee."
+ },
+ "P071": {
+  "estado": "aprobada",
+  "nota": "ChatGPT con reintento: tubo Ruby Rose «EYE STYLER» abierto con la máscara de collar en zigzag y el delineador de tapa azul; el reintento corrigió «LENGTH& VOLUME» (decía «CURVING») y quitó la tapa duplicada."
+ },
+ "P077": {
+  "estado": "aprobada",
+  "nota": "ChatGPT: caja CAKAILA «8Pcs Set» con los ocho delineadores en el mismo orden de colores, «NEW! NOUVEAU» y «LIQUID EYELINER»; sin la mesa."
+ },
  "P078": {
   "estado": "aprobada",
   "nota": "Empaque, textos principales y número de piezas iguales al original."
  },
+ "P079": {
+  "estado": "aprobada",
+  "nota": "ChatGPT: tres lápices negros «EYEBROW PENCIL» con el logo FIT en turquesa y sus tres tapas de cepillo café; sin la mano ni el exhibidor."
+ },
+ "P080": {
+  "estado": "aprobada",
+  "nota": "ChatGPT: paleta karité® «MATTE TATTOO BROW POWDER & CREAM» abierta con las seis sombras de ceja y su pincel doble, y la cerrada debajo con «Natural Long Lasting Waterproof»."
+ },
+ "P086": {
+  "estado": "aprobada",
+  "nota": "ChatGPT con reintento: lápiz doble F R S® negro y café con sus anillos dorados, la tapa con cepillo y la tapa con tajalápiz; el reintento quitó la lista de ingredientes que en la real no se lee y añadió la segunda tapa."
+ },
  "P089": {
   "estado": "directa",
   "nota": "La del catálogo ya está bien (nivel 1, nítida, completa y de frente): no se regenera."
+ },
+ "P094": {
+  "estado": "aprobada",
+  "nota": "ChatGPT: lata morada «Flower Rococo» con su ilustración, corazones y «Brow styling soap», y el cepillo negro al lado; sin la caja de atrás."
+ },
+ "P095": {
+  "estado": "aprobada",
+  "nota": "ChatGPT con reintento: frascos de delineador IMAN OF NOBLE® con la corona y «WATERPROOF», uno abierto con su pincel al lado; el reintento dejó lisas las etiquetas blancas, cuya letra menuda no se lee en la real."
  },
  "R001": {
   "estado": "directa",
@@ -350,6 +442,14 @@
  "R009": {
   "estado": "aprobada",
   "nota": "Empaque, textos principales y número de piezas iguales al original."
+ },
+ "R012": {
+  "estado": "aprobada",
+  "nota": "ChatGPT con reintento: rubor rosado abierto con la tapa transparente levantada y el relieve de sol en la pastilla; el reintento quitó la palabra «Rubor» que inventó en la tapa, cuyo letrero en la real está cortado, y dejó solo la línea rosada."
+ },
+ "R016": {
+  "estado": "aprobada",
+  "nota": "ChatGPT: rubor en barra Paulis Makeup «BLUSH Cheek Heat MULTI-USE STICK» con «NET WT.: 7.6g / 0.26 oz» y tapa transparente; sin la mano, los demás ni las perlas."
  },
  "R018": {
   "estado": "directa",
