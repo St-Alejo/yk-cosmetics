@@ -798,13 +798,66 @@
   "nota": "Gemini: las dos botellas de Agua de Rosas Athos de 120 ml salieron con el año revuelto («Devde 1956», «Desdo» y un año ilegible en la primera; «Desde f8σ9» en el reintento) y el sello «Fórmula Mejorada», que en la real se lee, mal escrito («Fermele Majarade»), aunque el reintento lo pidió letra por letra. Se queda la real.",
   "herramienta": "Gemini"
  },
+ "C128": {
+  "estado": "descartada",
+  "nota": "Gemini: el aceite corporal de argán Athos de 250 ml salió con erratas que la real no tiene: en la primera «Desde 10c6», «Arror», «Antioskiante» y «Fármula Mejoraes»; en el reintento, aunque se pidieron letra por letra, «Desde 1556», «Híbrata», «Cabellq», «Antiosidante» y «Fòrmule Mejorads». Se queda la real.",
+  "herramienta": "Gemini"
+ },
+ "C129": {
+  "estado": "descartada",
+  "nota": "Gemini: el aceite corporal de naranja Athos de 250 ml salió con erratas que la real no tiene: en la primera «Desde 1990», «Karitś», «mattajes» y «Fórmule Mejoraor»; el reintento corrige el año, pero escribe «Rebjjante», «masajas», «Aqticelulitis» y «Fórmule Mejorado». Se queda la real.",
+  "herramienta": "Gemini"
+ },
  "C130": {
   "estado": "aprobada",
   "nota": "ChatGPT: los dos frascos ATHOS «Aceite BRONCEADOR Tanning oil» con tapa dorada (el pequeño a la izquierda), con sus etiquetas como en la real; sin el tercer frasco ni el carrito."
  },
+ "C131": {
+  "estado": "descartada",
+  "nota": "Gemini: en la primera, la línea enmarcada de la caja de Pure Gold Hyaluronic Essence decía «珀莱雅», que es otra marca, en vez de «泊泉雅»; el reintento corrige esa línea, pero la de abajo sale «BIOAQUA为注朋商标，无具休含义» en vez de «BIOAQUA为注册商标，无具体含义». Se queda la real.",
+  "herramienta": "Gemini"
+ },
+ "C132": {
+  "estado": "aprobada",
+  "nota": "Gemini, con reintento: en la primera, la línea china pequeña del frasco salía borrosa, con «精» y «华» deformados; en el reintento, con los diez caracteres pedidos uno a uno, se lee «泊泉雅祛痘嫩肤精华液». Esencia Removal of Acne de Bioaqua y su caja, sin la pared ni la mesa: la caja plateada con el «BIOAQUA» azul vertical y los cuatro puntos rojos, «ACNE REMOVAL ESSENCE», «泊泉雅祛痘嫩肤精华液», la franja azul oscuro «REMOVAL OF ACNE祛痘» y la celeste «ACNE REMOVING SKIN REJUVENATING ESSENCE»; el frasco blanco perlado con la virola plateada y el gotero blanco, el «BIOAQUA» vertical, el panel azul «REMOVAL OF ACNE祛痘» con «Acne Removing Skin Rejuvenating Essence», la línea china y «30ml ℮1.05FL.OZ». Una caja y un frasco.",
+  "herramienta": "Gemini"
+ },
+ "C133": {
+  "estado": "descartada",
+  "nota": "Gemini: en la primera corrigió la errata impresa del envase de la crema antiacné de Bioaqua («ACNER EMOVING» salía «ACNE REMOVING»); el reintento la copia bien en la caja, pero en el tubo las letras pequeñas salen trocadas («ACNER EMOVMG», «AONE REMOVING ΛND», «REꓘUVENATING»). Se queda la real.",
+  "herramienta": "Gemini"
+ },
+ "C134": {
+  "estado": "aprobada",
+  "nota": "Gemini: las dos cremas de manos con forma de patita de gato de Images, de pie sobre sus tapas blancas, sin la base de alambre dorado, el espejo redondo, la pared ni la mesa: a la izquierda el tubo durazno y a la derecha el celeste, cada uno con los cuatro dedos y la almohadilla en relieve, «甜心猫咪», «Perfume Hand Cream» e «IMAGES»; la línea china enmarcada de letra menuda queda lisa. Dos tubos.",
+  "herramienta": "Gemini"
+ },
+ "C135": {
+  "estado": "directa",
+  "nota": "Se queda la real: ya es la foto de catálogo sobre blanco, y mide 630×800."
+ },
+ "C136": {
+  "estado": "directa",
+  "nota": "Se queda la real: la foto mide 482×716."
+ },
  "C137": {
   "estado": "aprobada",
   "nota": "ChatGPT con reintento: frasco BIOAQUA «VITAMIN C 维生素C保湿精华霜» con tapa dorada rosada junto a su caja naranja «BIOAQUA VITAMIN C»; sin la mano ni la caja alta de atrás. El reintento quitó de la caja las dos líneas bajo la naranja, que no se leen en la real."
+ },
+ "C138": {
+  "estado": "aprobada",
+  "nota": "Gemini: los tres sérums de Bioaqua en el mismo orden, sin la pared ni la mesa: el naranja con «BIOAQUA», «Serum», «WHITENING ANTIOXIDANT», «MOIST BRIGHTEN SKIN», la «C» blanca grande, «VITAMIN C SERUM» y «Net wt.1oz/30ml»; el morado con «ANTI-WRINKLE TIGHTEN», «TENDER SKIN E LASTIC» (con el espacio, como está impreso), la «R» y «RETINOL SERUM»; y el turquesa con «INTENSIVE HYDRATION», «REPAIR SKIN BARRIER», la «H» y «HYALURONIC ACID SERUM». Cada uno con su gotero del mismo color. Tres frascos.",
+  "herramienta": "Gemini"
+ },
+ "C139": {
+  "estado": "aprobada",
+  "nota": "Gemini: la esencia Rice Raw Pulp de Bioaqua y su caja, sin el carrito de alambre dorado ni el fondo rosa: la caja blanca con «BIOAQUA», el emblema dorado del arroz, la cuchara de madera con arroz y los granos sueltos, «Rice Raw Pulp», la franja dorada «ESSENCE», «RICE HYALURONIC ACID ESSENCE», «Improve fragile skin», «Nourishes the skin, shrinks pores», «Long lasting moisturizing» y «Net:15ml»; el frasco blanco esmerilado con la virola plateada y el gotero blanco, con el mismo impreso. Una caja y un frasco.",
+  "herramienta": "Gemini"
+ },
+ "C140": {
+  "estado": "descartada",
+  "nota": "Gemini: en la primera, la línea vertical del borde de la caja de la mascarilla de labios VEZE, que se pidió lisa, sale escrita y con caracteres deformados; en el reintento ese borde queda liso, pero el panel dice «Lip 'Maak» en vez de «Lip Mask» y «唇» sale como «盾» en «梵贞倍润水嫩唇膜». Se queda la real.",
+  "herramienta": "Gemini"
  },
  "C141": {
   "estado": "aprobada",
@@ -818,9 +871,29 @@
   "estado": "aprobada",
   "nota": "ChatGPT, un reintento: la primera completó con «a la piel.» una línea que en la real queda cortada; la segunda la deja en blanco. Frasco blanco con etiqueta rosa, ONIX, Hidratante facial, 50g y la franja «Ideal para todo tipo de piel / Libre de fragancia y parabenos» como en la real; las líneas pequeñas quedan cortadas en el borde igual que en la real. Una unidad."
  },
+ "C144": {
+  "estado": "aprobada",
+  "nota": "Gemini: el sérum antiedad de Onix de pie, sin la pared de mármol ni el escalón blanco: el frasco de vidrio con el sérum amarillo pálido y el gotero blanco de cuello estriado, la etiqueta blanca con «ONIX» en letras rosadas finas, la franja rosada «SERUM ANTIEDAD», «CON ÁCIDO HIALURÓNICO» entre líneas rosadas y «Para usar 2 veces al día». El párrafo pequeño y la línea roja de abajo dan la vuelta al frasco y no se leen completos en la real: quedan lisos, sin inventar texto. Un frasco.",
+  "herramienta": "Gemini"
+ },
+ "C145": {
+  "estado": "aprobada",
+  "nota": "Gemini: el agua micelar de 500 ml de Secretos Egipcios, de pie, sin la pared de mármol, la mesa ni las cuentas: la botella transparente alta con la tapa blanca abatible y la etiqueta transparente con «Secretos Egipcios®», la línea árabe «أسرار المصرية» entre dos guiones, «AGUA MICELAR» en magenta, «CON COLAGENO», «micellar water with collagen», la franja magenta «Para Todo Tipo de Piel» con «all kinds of skin», las dos listas «1 Desmaquilla 2 Limpia 3 Hidrata» y «1 Removes make up 2 Cleans 3 Moisturize», y «CONT. NETO 500g» más abajo. Una botella.",
+  "herramienta": "Gemini"
+ },
+ "C146": {
+  "estado": "aprobada",
+  "nota": "Gemini: el agua micelar All-in-1 de Mecow y su caja, sin la pared ni la mesa: la caja blanca y celeste con los hexágonos y las burbujas, «MECOW®», «MAKE-UP PRO», la etiqueta azul «NEW», «All-in-1», «Micellar», la franja azul «Cleansing Water», el recuadro «Removes even waterproof make-up + Cleanses + comforts», las cuatro líneas «SUITABLE FOR ALL SKIN TYPES», «CLEAN AND NOURISH SKIN», «APPLICABLE TO THE EYES AND LIPS», «REFRESHING AND NOT IRRITATING» y «100ml/3.38fl.oz.»; el frasco transparente con el líquido aguamarina y la tapa turquesa, con el mismo impreso. Una caja y un frasco.",
+  "herramienta": "Gemini"
+ },
  "C147": {
   "estado": "aprobada",
   "nota": "Empaque, textos principales y número de piezas iguales al original."
+ },
+ "C148": {
+  "estado": "descartada",
+  "nota": "Gemini: en la primera, la línea pequeña del pie de la caja del set Blueberry de Bioaqua sale con caracteres trocados («注朋商标», «会义») y el frasco gotero dice «Crystal Mugcle»; en el reintento el pie queda liso, pero el frasco dice «Cryaal Muscle» en vez de «Crystal Muscle». Se queda la real.",
+  "herramienta": "Gemini"
  },
  "C149": {
   "estado": "aprobada",
@@ -830,9 +903,38 @@
   "estado": "aprobada",
   "nota": "Empaque, textos principales y número de piezas iguales al original."
  },
+ "C151": {
+  "estado": "descartada",
+  "nota": "Gemini: en la primera, los cuatro renglones pequeños del frasco de esencia del set Salicylic Acid de Bioaqua salen trocados; en el reintento, con los renglones escritos uno a uno, el frasco dice «SAUGYLIC ACID», «CEGOLATE OIL SECRETION», «AGRS REMOV» y «NET:25ml» en vez de 35 ml. Se queda la real.",
+  "herramienta": "Gemini"
+ },
+ "C152": {
+  "estado": "descartada",
+  "nota": "Gemini: en la primera, la caja de la esencia del set Sea Fennel de Bioaqua dice «ANTIOXIDANT MSISTURNIZ» y «Ses fennel extrect», y la de la crema «Anti-Wrinkle Noutishing Cream»; en el reintento, con esas palabras deletreadas y el párrafo pedido liso, sale «ANTIOKIDANT», «Sea fenual extrast» y «Anti-Wrmkle Nousishing Cream». Se queda la real.",
+  "herramienta": "Gemini"
+ },
  "C153": {
   "estado": "aprobada",
   "nota": "Empaque, textos principales y número de piezas iguales al original."
+ },
+ "C154": {
+  "estado": "directa",
+  "nota": "Se queda la real: el tubo de contorno de ojos sale cortado por el borde derecho, con «BIOAQ» partido."
+ },
+ "C155": {
+  "estado": "descartada",
+  "nota": "Gemini: en la primera, el frasco del set Niacinome Avocado de Bioaqua dice «净含量:50ml» en vez de 30 ml, y en el tubo y el tarro «Elasticity Moisturizing» y «保湿» salen trocados; en el reintento, con las palabras deletreadas, el frasco dice «Elasticity Motaturtslog», el tarro «Arecado Babade Motalurtsing» y las líneas chinas pequeñas siguen trocadas. Se queda la real.",
+  "herramienta": "Gemini"
+ },
+ "C156": {
+  "estado": "descartada",
+  "nota": "Gemini: en la primera, las líneas pequeñas del set Vitamin C White de Bioaqua salen trocadas (el tónico «HIEN CONCENTNATIEN VE SATBACT» y «18X ANTIOXIDANT», el tarro «BERDTEN FACE CREAM», la caja «NIDH CONCENTRATION»); en el reintento, con las líneas escritas una a una, la caja dice «MOISTURIZING LOOK WATER» y «FIRM ELARTIC AND PLAWLESS», el sérum «BROSNTEN FACE SERUM» con su párrafo trocado y el limpiador «AS ANTIOKIDANT». Se queda la real.",
+  "herramienta": "Gemini"
+ },
+ "C157": {
+  "estado": "descartada",
+  "nota": "Gemini: en la primera, el set Rose Hyaluronic Acid de Bioaqua sale con el limpiador «ANTLOSIDATION», la caja «ANTI-DAIGATION», el frasco «SHRINA PORES» y las líneas del tubo de ojos trocadas; en el reintento, con las palabras deletreadas y el tubo de ojos pedido liso, sale «BEBPCY CLEANS PORES», «ESEENCE», «SHRONA PORES», el tarro con «MOISTIONISING» y «PEOGATAIN LOCK WATER», la caja «ANTI-ANDRATION», y el tubo de ojos sigue con letras inventadas. Se queda la real.",
+  "herramienta": "Gemini"
  },
  "C161": {
   "estado": "aprobada",

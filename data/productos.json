@@ -14172,6 +14172,14 @@
   "descripcion": "",
   "fotos": [
    {
+    "origen": "estudio",
+    "base": "/productos/c132-estudio",
+    "ancho": 800,
+    "alto": 1000,
+    "nivel": 1,
+    "estudio": true
+   },
+   {
     "origen": "c132-1.webp",
     "base": "/productos/c132-1",
     "ancho": 800,
@@ -14217,6 +14225,14 @@
   "esKit": false,
   "descripcion": "",
   "fotos": [
+   {
+    "origen": "estudio",
+    "base": "/productos/c134-estudio",
+    "ancho": 800,
+    "alto": 1000,
+    "nivel": 1,
+    "estudio": true
+   },
    {
     "origen": "c134-1.webp",
     "base": "/productos/c134-1",
@@ -14318,6 +14334,14 @@
   "descripcion": "",
   "fotos": [
    {
+    "origen": "estudio",
+    "base": "/productos/c138-estudio",
+    "ancho": 800,
+    "alto": 1000,
+    "nivel": 1,
+    "estudio": true
+   },
+   {
     "origen": "c138-1.webp",
     "base": "/productos/c138-1",
     "ancho": 800,
@@ -14347,6 +14371,14 @@
   "esKit": false,
   "descripcion": "",
   "fotos": [
+   {
+    "origen": "estudio",
+    "base": "/productos/c139-estudio",
+    "ancho": 800,
+    "alto": 1000,
+    "nivel": 1,
+    "estudio": true
+   },
    {
     "origen": "c139-1.webp",
     "base": "/productos/c139-1",
@@ -14494,6 +14526,14 @@
   "descripcion": "",
   "fotos": [
    {
+    "origen": "estudio",
+    "base": "/productos/c144-estudio",
+    "ancho": 800,
+    "alto": 1000,
+    "nivel": 1,
+    "estudio": true
+   },
+   {
     "origen": "c144-1.webp",
     "base": "/productos/c144-1",
     "ancho": 800,
@@ -14524,6 +14564,14 @@
   "descripcion": "",
   "fotos": [
    {
+    "origen": "estudio",
+    "base": "/productos/c145-estudio",
+    "ancho": 800,
+    "alto": 1000,
+    "nivel": 1,
+    "estudio": true
+   },
+   {
     "origen": "c145-1.webp",
     "base": "/productos/c145-1",
     "ancho": 800,
@@ -14546,6 +14594,14 @@
   "esKit": false,
   "descripcion": "",
   "fotos": [
+   {
+    "origen": "estudio",
+    "base": "/productos/c146-estudio",
+    "ancho": 800,
+    "alto": 1000,
+    "nivel": 1,
+    "estudio": true
+   },
    {
     "origen": "c146-1.webp",
     "base": "/productos/c146-1",

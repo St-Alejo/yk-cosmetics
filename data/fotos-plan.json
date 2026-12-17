@@ -3,12 +3,17 @@
  "nota": "Generado por scripts/plan_fotos.py. Estados: pendiente, aprobada (estudio montada), descartada (se queda la real), directa (la del catálogo ya está bien, sin regenerar).",
  "prompt": "Recreate this exact product as a professional e-commerce studio packshot. Keep the packaging, shape, colors, proportions and every printed word exactly as in the photo; do not invent, translate or redraw text. Remove hands, table, cloth and props. Front three-quarter view, product upright and whole in frame, transparent background, soft contact shadow only. /STUDIO /SOFTLIGHTING /ULTRAREALISTIC /4K — no extra objects, no watermark, no added logos.",
  "prompt_kit": "Keep all {n} items, same arrangement order.",
- "parada": null,
+ "parada": {
+  "fecha": "2026-12-17",
+  "motivo": "Gemini llegó al tope de imágenes de la cuenta de Steven hacia las 17:35: «Límite alcanzado. Restablecimiento: 21:08». Vuelve hacia las 21:08 del 2026-12-17; ChatGPT y Codex siguen con su propio tope hasta las 22:21.",
+  "siguiente": "Tanda 20 del informe: faltan C158 y C159 con su reintento, y C160 y C162 sin empezar. La primera de C158 escribió «SERAM» en vez de «CREAM» en el tarro, «Rice Row Pulp» y «ADDEO MICE EXTRACT», y al quitar el fondo gris claro se perdió la caja blanca con su bandeja (el reintento pide fondo gris medio). La primera de C159 escribió «CUOS OR TIONEIANTE» en el contorno de ojos y «E RIRRANINTE» en el tarro, y trocó las líneas pequeñas del tónico y la loción. Después sigue la tanda 21 del plan.",
+  "pendiente": "C158, C159, C160 y C162 siguen con su foto real; si el reintento de C158 o C159 vuelve a fallar, quedan descartadas."
+ },
  "cuenta": {
-  "aprobada": 377,
-  "descartada": 30,
-  "directa": 123,
-  "pendiente": 123
+  "aprobada": 384,
+  "descartada": 41,
+  "directa": 126,
+  "pendiente": 102
  },
  "prioridades": {
   "1": 99,
@@ -6608,8 +6613,8 @@
    "nivel": 1,
    "foto": "c128-1.webp",
    "kit": false,
-   "estado": "pendiente",
-   "tanda": 1
+   "estado": "descartada",
+   "nota": "Gemini: el aceite corporal de argán Athos de 250 ml salió con erratas que la real no tiene: en la primera «Desde 10c6», «Arror», «Antioskiante» y «Fármula Mejoraes»; en el reintento, aunque se pidieron letra por letra, «Desde 1556», «Híbrata», «Cabellq», «Antiosidante» y «Fòrmule Mejorads». Se queda la real."
   },
   {
    "ref": "C129",
@@ -6620,8 +6625,8 @@
    "nivel": 1,
    "foto": "c129-1.webp",
    "kit": false,
-   "estado": "pendiente",
-   "tanda": 1
+   "estado": "descartada",
+   "nota": "Gemini: el aceite corporal de naranja Athos de 250 ml salió con erratas que la real no tiene: en la primera «Desde 1990», «Karitś», «mattajes» y «Fórmule Mejoraor»; el reintento corrige el año, pero escribe «Rebjjante», «masajas», «Aqticelulitis» y «Fórmule Mejorado». Se queda la real."
   },
   {
    "ref": "C131",
@@ -6632,8 +6637,8 @@
    "nivel": 1,
    "foto": "c131-1.webp",
    "kit": false,
-   "estado": "pendiente",
-   "tanda": 1
+   "estado": "descartada",
+   "nota": "Gemini: en la primera, la línea enmarcada de la caja de Pure Gold Hyaluronic Essence decía «珀莱雅», que es otra marca, en vez de «泊泉雅»; el reintento corrige esa línea, pero la de abajo sale «BIOAQUA为注朋商标，无具休含义» en vez de «BIOAQUA为注册商标，无具体含义». Se queda la real."
   },
   {
    "ref": "C132",
@@ -6644,8 +6649,8 @@
    "nivel": 1,
    "foto": "c132-1.webp",
    "kit": false,
-   "estado": "pendiente",
-   "tanda": 1
+   "estado": "aprobada",
+   "nota": "Gemini, con reintento: en la primera, la línea china pequeña del frasco salía borrosa, con «精» y «华» deformados; en el reintento, con los diez caracteres pedidos uno a uno, se lee «泊泉雅祛痘嫩肤精华液». Esencia Removal of Acne de Bioaqua y su caja, sin la pared ni la mesa: la caja plateada con el «BIOAQUA» azul vertical y los cuatro puntos rojos, «ACNE REMOVAL ESSENCE», «泊泉雅祛痘嫩肤精华液», la franja azul oscuro «REMOVAL OF ACNE祛痘» y la celeste «ACNE REMOVING SKIN REJUVENATING ESSENCE»; el frasco blanco perlado con la virola plateada y el gotero blanco, el «BIOAQUA» vertical, el panel azul «REMOVAL OF ACNE祛痘» con «Acne Removing Skin Rejuvenating Essence», la línea china y «30ml ℮1.05FL.OZ». Una caja y un frasco."
   },
   {
    "ref": "C133",
@@ -6656,8 +6661,8 @@
    "nivel": 1,
    "foto": "c133-1.webp",
    "kit": false,
-   "estado": "pendiente",
-   "tanda": 1
+   "estado": "descartada",
+   "nota": "Gemini: en la primera corrigió la errata impresa del envase de la crema antiacné de Bioaqua («ACNER EMOVING» salía «ACNE REMOVING»); el reintento la copia bien en la caja, pero en el tubo las letras pequeñas salen trocadas («ACNER EMOVMG», «AONE REMOVING ΛND», «REꓘUVENATING»). Se queda la real."
   },
   {
    "ref": "C134",
@@ -6668,8 +6673,8 @@
    "nivel": 1,
    "foto": "c134-1.webp",
    "kit": false,
-   "estado": "pendiente",
-   "tanda": 1
+   "estado": "aprobada",
+   "nota": "Gemini: las dos cremas de manos con forma de patita de gato de Images, de pie sobre sus tapas blancas, sin la base de alambre dorado, el espejo redondo, la pared ni la mesa: a la izquierda el tubo durazno y a la derecha el celeste, cada uno con los cuatro dedos y la almohadilla en relieve, «甜心猫咪», «Perfume Hand Cream» e «IMAGES»; la línea china enmarcada de letra menuda queda lisa. Dos tubos."
   },
   {
    "ref": "C135",
@@ -6680,8 +6685,8 @@
    "nivel": 1,
    "foto": "c135-1.webp",
    "kit": false,
-   "estado": "pendiente",
-   "tanda": 1
+   "estado": "directa",
+   "nota": "Se queda la real: ya es la foto de catálogo sobre blanco, y mide 630×800."
   },
   {
    "ref": "C136",
@@ -6692,8 +6697,8 @@
    "nivel": 1,
    "foto": "c136-1.webp",
    "kit": false,
-   "estado": "pendiente",
-   "tanda": 1
+   "estado": "directa",
+   "nota": "Se queda la real: la foto mide 482×716."
   },
   {
    "ref": "C138",
@@ -6704,8 +6709,8 @@
    "nivel": 1,
    "foto": "c138-1.webp",
    "kit": true,
-   "estado": "pendiente",
-   "tanda": 1
+   "estado": "aprobada",
+   "nota": "Gemini: los tres sérums de Bioaqua en el mismo orden, sin la pared ni la mesa: el naranja con «BIOAQUA», «Serum», «WHITENING ANTIOXIDANT», «MOIST BRIGHTEN SKIN», la «C» blanca grande, «VITAMIN C SERUM» y «Net wt.1oz/30ml»; el morado con «ANTI-WRINKLE TIGHTEN», «TENDER SKIN E LASTIC» (con el espacio, como está impreso), la «R» y «RETINOL SERUM»; y el turquesa con «INTENSIVE HYDRATION», «REPAIR SKIN BARRIER», la «H» y «HYALURONIC ACID SERUM». Cada uno con su gotero del mismo color. Tres frascos."
   },
   {
    "ref": "C139",
@@ -6716,8 +6721,8 @@
    "nivel": 1,
    "foto": "c139-1.webp",
    "kit": false,
-   "estado": "pendiente",
-   "tanda": 1
+   "estado": "aprobada",
+   "nota": "Gemini: la esencia Rice Raw Pulp de Bioaqua y su caja, sin el carrito de alambre dorado ni el fondo rosa: la caja blanca con «BIOAQUA», el emblema dorado del arroz, la cuchara de madera con arroz y los granos sueltos, «Rice Raw Pulp», la franja dorada «ESSENCE», «RICE HYALURONIC ACID ESSENCE», «Improve fragile skin», «Nourishes the skin, shrinks pores», «Long lasting moisturizing» y «Net:15ml»; el frasco blanco esmerilado con la virola plateada y el gotero blanco, con el mismo impreso. Una caja y un frasco."
   },
   {
    "ref": "C140",
@@ -6728,8 +6733,8 @@
    "nivel": 1,
    "foto": "c140-1.webp",
    "kit": false,
-   "estado": "pendiente",
-   "tanda": 1
+   "estado": "descartada",
+   "nota": "Gemini: en la primera, la línea vertical del borde de la caja de la mascarilla de labios VEZE, que se pidió lisa, sale escrita y con caracteres deformados; en el reintento ese borde queda liso, pero el panel dice «Lip 'Maak» en vez de «Lip Mask» y «唇» sale como «盾» en «梵贞倍润水嫩唇膜». Se queda la real."
   },
   {
    "ref": "C144",
@@ -6740,8 +6745,8 @@
    "nivel": 1,
    "foto": "c144-1.webp",
    "kit": false,
-   "estado": "pendiente",
-   "tanda": 1
+   "estado": "aprobada",
+   "nota": "Gemini: el sérum antiedad de Onix de pie, sin la pared de mármol ni el escalón blanco: el frasco de vidrio con el sérum amarillo pálido y el gotero blanco de cuello estriado, la etiqueta blanca con «ONIX» en letras rosadas finas, la franja rosada «SERUM ANTIEDAD», «CON ÁCIDO HIALURÓNICO» entre líneas rosadas y «Para usar 2 veces al día». El párrafo pequeño y la línea roja de abajo dan la vuelta al frasco y no se leen completos en la real: quedan lisos, sin inventar texto. Un frasco."
   },
   {
    "ref": "C145",
@@ -6752,8 +6757,8 @@
    "nivel": 1,
    "foto": "c145-1.webp",
    "kit": false,
-   "estado": "pendiente",
-   "tanda": 1
+   "estado": "aprobada",
+   "nota": "Gemini: el agua micelar de 500 ml de Secretos Egipcios, de pie, sin la pared de mármol, la mesa ni las cuentas: la botella transparente alta con la tapa blanca abatible y la etiqueta transparente con «Secretos Egipcios®», la línea árabe «أسرار المصرية» entre dos guiones, «AGUA MICELAR» en magenta, «CON COLAGENO», «micellar water with collagen», la franja magenta «Para Todo Tipo de Piel» con «all kinds of skin», las dos listas «1 Desmaquilla 2 Limpia 3 Hidrata» y «1 Removes make up 2 Cleans 3 Moisturize», y «CONT. NETO 500g» más abajo. Una botella."
   },
   {
    "ref": "C146",
@@ -6764,8 +6769,8 @@
    "nivel": 1,
    "foto": "c146-1.webp",
    "kit": false,
-   "estado": "pendiente",
-   "tanda": 1
+   "estado": "aprobada",
+   "nota": "Gemini: el agua micelar All-in-1 de Mecow y su caja, sin la pared ni la mesa: la caja blanca y celeste con los hexágonos y las burbujas, «MECOW®», «MAKE-UP PRO», la etiqueta azul «NEW», «All-in-1», «Micellar», la franja azul «Cleansing Water», el recuadro «Removes even waterproof make-up + Cleanses + comforts», las cuatro líneas «SUITABLE FOR ALL SKIN TYPES», «CLEAN AND NOURISH SKIN», «APPLICABLE TO THE EYES AND LIPS», «REFRESHING AND NOT IRRITATING» y «100ml/3.38fl.oz.»; el frasco transparente con el líquido aguamarina y la tapa turquesa, con el mismo impreso. Una caja y un frasco."
   },
   {
    "ref": "C148",
@@ -6776,8 +6781,8 @@
    "nivel": 1,
    "foto": "c148-1.webp",
    "kit": true,
-   "estado": "pendiente",
-   "tanda": 1
+   "estado": "descartada",
+   "nota": "Gemini: en la primera, la línea pequeña del pie de la caja del set Blueberry de Bioaqua sale con caracteres trocados («注朋商标», «会义») y el frasco gotero dice «Crystal Mugcle»; en el reintento el pie queda liso, pero el frasco dice «Cryaal Muscle» en vez de «Crystal Muscle». Se queda la real."
   },
   {
    "ref": "C151",
@@ -6788,8 +6793,8 @@
    "nivel": 1,
    "foto": "c151-1.webp",
    "kit": true,
-   "estado": "pendiente",
-   "tanda": 1
+   "estado": "descartada",
+   "nota": "Gemini: en la primera, los cuatro renglones pequeños del frasco de esencia del set Salicylic Acid de Bioaqua salen trocados; en el reintento, con los renglones escritos uno a uno, el frasco dice «SAUGYLIC ACID», «CEGOLATE OIL SECRETION», «AGRS REMOV» y «NET:25ml» en vez de 35 ml. Se queda la real."
   },
   {
    "ref": "C152",
@@ -6800,8 +6805,8 @@
    "nivel": 1,
    "foto": "c152-1.webp",
    "kit": true,
-   "estado": "pendiente",
-   "tanda": 1
+   "estado": "descartada",
+   "nota": "Gemini: en la primera, la caja de la esencia del set Sea Fennel de Bioaqua dice «ANTIOXIDANT MSISTURNIZ» y «Ses fennel extrect», y la de la crema «Anti-Wrinkle Noutishing Cream»; en el reintento, con esas palabras deletreadas y el párrafo pedido liso, sale «ANTIOKIDANT», «Sea fenual extrast» y «Anti-Wrmkle Nousishing Cream». Se queda la real."
   },
   {
    "ref": "C154",
@@ -6812,8 +6817,8 @@
    "nivel": 1,
    "foto": "c154-1.webp",
    "kit": true,
-   "estado": "pendiente",
-   "tanda": 1
+   "estado": "directa",
+   "nota": "Se queda la real: el tubo de contorno de ojos sale cortado por el borde derecho, con «BIOAQ» partido."
   },
   {
    "ref": "C155",
@@ -6824,8 +6829,8 @@
    "nivel": 1,
    "foto": "c155-1.webp",
    "kit": true,
-   "estado": "pendiente",
-   "tanda": 1
+   "estado": "descartada",
+   "nota": "Gemini: en la primera, el frasco del set Niacinome Avocado de Bioaqua dice «净含量:50ml» en vez de 30 ml, y en el tubo y el tarro «Elasticity Moisturizing» y «保湿» salen trocados; en el reintento, con las palabras deletreadas, el frasco dice «Elasticity Motaturtslog», el tarro «Arecado Babade Motalurtsing» y las líneas chinas pequeñas siguen trocadas. Se queda la real."
   },
   {
    "ref": "C156",
@@ -6836,8 +6841,8 @@
    "nivel": 1,
    "foto": "c156-1.webp",
    "kit": true,
-   "estado": "pendiente",
-   "tanda": 1
+   "estado": "descartada",
+   "nota": "Gemini: en la primera, las líneas pequeñas del set Vitamin C White de Bioaqua salen trocadas (el tónico «HIEN CONCENTNATIEN VE SATBACT» y «18X ANTIOXIDANT», el tarro «BERDTEN FACE CREAM», la caja «NIDH CONCENTRATION»); en el reintento, con las líneas escritas una a una, la caja dice «MOISTURIZING LOOK WATER» y «FIRM ELARTIC AND PLAWLESS», el sérum «BROSNTEN FACE SERUM» con su párrafo trocado y el limpiador «AS ANTIOKIDANT». Se queda la real."
   },
   {
    "ref": "C157",
@@ -6848,8 +6853,8 @@
    "nivel": 1,
    "foto": "c157-1.webp",
    "kit": true,
-   "estado": "pendiente",
-   "tanda": 1
+   "estado": "descartada",
+   "nota": "Gemini: en la primera, el set Rose Hyaluronic Acid de Bioaqua sale con el limpiador «ANTLOSIDATION», la caja «ANTI-DAIGATION», el frasco «SHRINA PORES» y las líneas del tubo de ojos trocadas; en el reintento, con las palabras deletreadas y el tubo de ojos pedido liso, sale «BEBPCY CLEANS PORES», «ESEENCE», «SHRONA PORES», el tarro con «MOISTIONISING» y «PEOGATAIN LOCK WATER», la caja «ANTI-ANDRATION», y el tubo de ojos sigue con letras inventadas. Se queda la real."
   },
   {
    "ref": "C158",
@@ -6909,7 +6914,7 @@
    "foto": "c163-1.webp",
    "kit": true,
    "estado": "pendiente",
-   "tanda": 2
+   "tanda": 1
   },
   {
    "ref": "C164",
@@ -6921,7 +6926,7 @@
    "foto": "c164-1.webp",
    "kit": true,
    "estado": "pendiente",
-   "tanda": 2
+   "tanda": 1
   },
   {
    "ref": "C165",
@@ -6933,7 +6938,7 @@
    "foto": "c165-1.webp",
    "kit": true,
    "estado": "pendiente",
-   "tanda": 2
+   "tanda": 1
   },
   {
    "ref": "B010",
@@ -6945,7 +6950,7 @@
    "foto": "b010-1.webp",
    "kit": true,
    "estado": "pendiente",
-   "tanda": 2
+   "tanda": 1
   },
   {
    "ref": "B011",
@@ -6957,7 +6962,7 @@
    "foto": "b011-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 2
+   "tanda": 1
   },
   {
    "ref": "B013",
@@ -6969,7 +6974,7 @@
    "foto": "b013-1.webp",
    "kit": true,
    "estado": "pendiente",
-   "tanda": 2
+   "tanda": 1
   },
   {
    "ref": "B015",
@@ -6981,7 +6986,7 @@
    "foto": "b015-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 2
+   "tanda": 1
   },
   {
    "ref": "B016",
@@ -6993,7 +6998,7 @@
    "foto": "b016-1.webp",
    "kit": true,
    "estado": "pendiente",
-   "tanda": 2
+   "tanda": 1
   },
   {
    "ref": "B017",
@@ -7005,7 +7010,7 @@
    "foto": "b017-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 2
+   "tanda": 1
   },
   {
    "ref": "B018",
@@ -7017,7 +7022,7 @@
    "foto": "b018-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 2
+   "tanda": 1
   },
   {
    "ref": "B019",
@@ -7029,7 +7034,7 @@
    "foto": "b019-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 2
+   "tanda": 1
   },
   {
    "ref": "B022",
@@ -7041,7 +7046,7 @@
    "foto": "b022-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 2
+   "tanda": 1
   },
   {
    "ref": "B024",
@@ -7053,7 +7058,7 @@
    "foto": "b024-1.webp",
    "kit": true,
    "estado": "pendiente",
-   "tanda": 2
+   "tanda": 1
   },
   {
    "ref": "B025",
@@ -7065,7 +7070,7 @@
    "foto": "b025-1.webp",
    "kit": true,
    "estado": "pendiente",
-   "tanda": 2
+   "tanda": 1
   },
   {
    "ref": "B028",
@@ -7077,7 +7082,7 @@
    "foto": "b028-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 2
+   "tanda": 1
   },
   {
    "ref": "B031",
@@ -7089,7 +7094,7 @@
    "foto": "b031-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 2
+   "tanda": 1
   },
   {
    "ref": "B032",
@@ -7101,7 +7106,7 @@
    "foto": "b032-1.webp",
    "kit": true,
    "estado": "pendiente",
-   "tanda": 2
+   "tanda": 1
   },
   {
    "ref": "B033",
@@ -7113,7 +7118,7 @@
    "foto": "b033-1.webp",
    "kit": true,
    "estado": "pendiente",
-   "tanda": 2
+   "tanda": 1
   },
   {
    "ref": "B034",
@@ -7125,7 +7130,7 @@
    "foto": "b034-1.webp",
    "kit": true,
    "estado": "pendiente",
-   "tanda": 2
+   "tanda": 1
   },
   {
    "ref": "B035",
@@ -7137,7 +7142,7 @@
    "foto": "b035-1.webp",
    "kit": true,
    "estado": "pendiente",
-   "tanda": 2
+   "tanda": 1
   },
   {
    "ref": "B036",
@@ -7149,7 +7154,7 @@
    "foto": "b036-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 2
+   "tanda": 1
   },
   {
    "ref": "B038",
@@ -7209,7 +7214,7 @@
    "foto": "a009-1.webp",
    "kit": true,
    "estado": "pendiente",
-   "tanda": 3
+   "tanda": 2
   },
   {
    "ref": "A010",
@@ -7221,7 +7226,7 @@
    "foto": "a010-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 3
+   "tanda": 2
   },
   {
    "ref": "A014",
@@ -7233,7 +7238,7 @@
    "foto": "a014-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 3
+   "tanda": 2
   },
   {
    "ref": "A021",
@@ -7245,7 +7250,7 @@
    "foto": "a021-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 3
+   "tanda": 2
   },
   {
    "ref": "A022",
@@ -7257,7 +7262,7 @@
    "foto": "a022-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 3
+   "tanda": 2
   },
   {
    "ref": "A023",
@@ -7269,7 +7274,7 @@
    "foto": "a023-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 3
+   "tanda": 2
   },
   {
    "ref": "A025",
@@ -7281,7 +7286,7 @@
    "foto": "a025-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 3
+   "tanda": 2
   },
   {
    "ref": "A026",
@@ -7293,7 +7298,7 @@
    "foto": "a026-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 3
+   "tanda": 2
   },
   {
    "ref": "A027",
@@ -7305,7 +7310,7 @@
    "foto": "a027-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 3
+   "tanda": 2
   },
   {
    "ref": "A028",
@@ -7317,7 +7322,7 @@
    "foto": "a028-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 3
+   "tanda": 2
   },
   {
    "ref": "A030",
@@ -7329,7 +7334,7 @@
    "foto": "a030-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 3
+   "tanda": 2
   },
   {
    "ref": "A031",
@@ -7341,7 +7346,7 @@
    "foto": "a031-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 3
+   "tanda": 2
   },
   {
    "ref": "A035",
@@ -7353,7 +7358,7 @@
    "foto": "a035-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 3
+   "tanda": 2
   },
   {
    "ref": "A038",
@@ -7365,7 +7370,7 @@
    "foto": "a038-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 3
+   "tanda": 2
   },
   {
    "ref": "A039",
@@ -7377,7 +7382,7 @@
    "foto": "a039-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 3
+   "tanda": 2
   },
   {
    "ref": "A041",
@@ -7389,7 +7394,7 @@
    "foto": "a041-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 3
+   "tanda": 2
   },
   {
    "ref": "A042",
@@ -7401,7 +7406,7 @@
    "foto": "a042-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 3
+   "tanda": 2
   },
   {
    "ref": "A043",
@@ -7413,7 +7418,7 @@
    "foto": "a043-1.webp",
    "kit": true,
    "estado": "pendiente",
-   "tanda": 3
+   "tanda": 2
   },
   {
    "ref": "A044",
@@ -7425,7 +7430,7 @@
    "foto": "a044-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 3
+   "tanda": 2
   },
   {
    "ref": "A047",
@@ -7437,7 +7442,7 @@
    "foto": "a047-1.webp",
    "kit": true,
    "estado": "pendiente",
-   "tanda": 3
+   "tanda": 2
   },
   {
    "ref": "A048",
@@ -7449,7 +7454,7 @@
    "foto": "a048-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 3
+   "tanda": 2
   },
   {
    "ref": "A051",
@@ -7509,7 +7514,7 @@
    "foto": "a057-1.webp",
    "kit": true,
    "estado": "pendiente",
-   "tanda": 4
+   "tanda": 3
   },
   {
    "ref": "A058",
@@ -7521,7 +7526,7 @@
    "foto": "a058-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 4
+   "tanda": 3
   },
   {
    "ref": "A060",
@@ -7533,7 +7538,7 @@
    "foto": "a060-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 4
+   "tanda": 3
   },
   {
    "ref": "A061",
@@ -7545,7 +7550,7 @@
    "foto": "a061-1.webp",
    "kit": true,
    "estado": "pendiente",
-   "tanda": 4
+   "tanda": 3
   },
   {
    "ref": "A062",
@@ -7557,7 +7562,7 @@
    "foto": "a062-1.webp",
    "kit": true,
    "estado": "pendiente",
-   "tanda": 4
+   "tanda": 3
   },
   {
    "ref": "A063",
@@ -7569,7 +7574,7 @@
    "foto": "a063-1.webp",
    "kit": true,
    "estado": "pendiente",
-   "tanda": 4
+   "tanda": 3
   },
   {
    "ref": "A064",
@@ -7581,7 +7586,7 @@
    "foto": "a064-1.webp",
    "kit": true,
    "estado": "pendiente",
-   "tanda": 4
+   "tanda": 3
   },
   {
    "ref": "A065",
@@ -7593,7 +7598,7 @@
    "foto": "a065-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 4
+   "tanda": 3
   },
   {
    "ref": "A066",
@@ -7605,7 +7610,7 @@
    "foto": "a066-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 4
+   "tanda": 3
   },
   {
    "ref": "A067",
@@ -7617,7 +7622,7 @@
    "foto": "a067-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 4
+   "tanda": 3
   },
   {
    "ref": "A068",
@@ -7629,7 +7634,7 @@
    "foto": "a068-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 4
+   "tanda": 3
   },
   {
    "ref": "A069",
@@ -7641,7 +7646,7 @@
    "foto": "a069-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 4
+   "tanda": 3
   },
   {
    "ref": "A071",
@@ -7653,7 +7658,7 @@
    "foto": "a071-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 4
+   "tanda": 3
   },
   {
    "ref": "A073",
@@ -7665,7 +7670,7 @@
    "foto": "a073-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 4
+   "tanda": 3
   },
   {
    "ref": "A075",
@@ -7677,7 +7682,7 @@
    "foto": "a075-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 4
+   "tanda": 3
   },
   {
    "ref": "A076",
@@ -7689,7 +7694,7 @@
    "foto": "a076-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 4
+   "tanda": 3
   },
   {
    "ref": "A078",
@@ -7701,7 +7706,7 @@
    "foto": "a078-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 4
+   "tanda": 3
   },
   {
    "ref": "A083",
@@ -7713,7 +7718,7 @@
    "foto": "a083-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 4
+   "tanda": 3
   },
   {
    "ref": "A084",
@@ -7725,7 +7730,7 @@
    "foto": "a084-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 4
+   "tanda": 3
   },
   {
    "ref": "A086",
@@ -7737,7 +7742,7 @@
    "foto": "a086-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 4
+   "tanda": 3
   },
   {
    "ref": "A087",
@@ -7749,7 +7754,7 @@
    "foto": "a087-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 4
+   "tanda": 3
   },
   {
    "ref": "A088",
@@ -7809,7 +7814,7 @@
    "foto": "a093-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 5
+   "tanda": 4
   },
   {
    "ref": "A095",
@@ -7821,7 +7826,7 @@
    "foto": "a095-1.webp",
    "kit": true,
    "estado": "pendiente",
-   "tanda": 5
+   "tanda": 4
   },
   {
    "ref": "A096",
@@ -7833,7 +7838,7 @@
    "foto": "a096-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 5
+   "tanda": 4
   },
   {
    "ref": "A097",
@@ -7845,7 +7850,7 @@
    "foto": "a097-1.webp",
    "kit": true,
    "estado": "pendiente",
-   "tanda": 5
+   "tanda": 4
   },
   {
    "ref": "A098",
@@ -7857,7 +7862,7 @@
    "foto": "a098-1.webp",
    "kit": true,
    "estado": "pendiente",
-   "tanda": 5
+   "tanda": 4
   },
   {
    "ref": "A099",
@@ -7869,7 +7874,7 @@
    "foto": "a099-1.webp",
    "kit": true,
    "estado": "pendiente",
-   "tanda": 5
+   "tanda": 4
   },
   {
    "ref": "A100",
@@ -7881,7 +7886,7 @@
    "foto": "a100-1.webp",
    "kit": true,
    "estado": "pendiente",
-   "tanda": 5
+   "tanda": 4
   },
   {
    "ref": "A102",
@@ -7893,7 +7898,7 @@
    "foto": "a102-1.webp",
    "kit": true,
    "estado": "pendiente",
-   "tanda": 5
+   "tanda": 4
   },
   {
    "ref": "A103",
@@ -7905,7 +7910,7 @@
    "foto": "a103-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 5
+   "tanda": 4
   },
   {
    "ref": "A105",
@@ -7917,7 +7922,7 @@
    "foto": "a105-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 5
+   "tanda": 4
   },
   {
    "ref": "A107",
@@ -7929,7 +7934,7 @@
    "foto": "a107-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 5
+   "tanda": 4
   },
   {
    "ref": "A108",
@@ -7941,7 +7946,7 @@
    "foto": "a108-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 5
+   "tanda": 4
   },
   {
    "ref": "A109",
@@ -7953,7 +7958,7 @@
    "foto": "a109-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 5
+   "tanda": 4
   },
   {
    "ref": "A110",
@@ -7965,7 +7970,7 @@
    "foto": "a110-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 5
+   "tanda": 4
   },
   {
    "ref": "A111",
@@ -7977,7 +7982,7 @@
    "foto": "a111-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 5
+   "tanda": 4
   },
   {
    "ref": "A112",
@@ -7989,7 +7994,7 @@
    "foto": "a112-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 5
+   "tanda": 4
   },
   {
    "ref": "A113",
@@ -8001,7 +8006,7 @@
    "foto": "a113-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 5
+   "tanda": 4
   },
   {
    "ref": "A114",
@@ -8013,7 +8018,7 @@
    "foto": "a114-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 5
+   "tanda": 4
   },
   {
    "ref": "A115",
@@ -8025,7 +8030,7 @@
    "foto": "a115-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 5
+   "tanda": 4
   },
   {
    "ref": "A116",
@@ -8037,7 +8042,7 @@
    "foto": "a116-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 5
+   "tanda": 4
   },
   {
    "ref": "N009",
@@ -8049,7 +8054,7 @@
    "foto": "n009-1.webp",
    "kit": true,
    "estado": "pendiente",
-   "tanda": 5
+   "tanda": 4
   },
   {
    "ref": "N010",

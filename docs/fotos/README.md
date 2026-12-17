@@ -749,3 +749,56 @@ original, con las piezas contadas, y el registro anota qué herramienta hizo cad
 
 Conteo al cerrar la tanda 19: 377 aprobadas, 123 directas, 30 descartadas y 123 pendientes de 653,
 que salen en 5 tandas.
+
+## Tanda 20 · prioridad 3 (sets y cuidado de la piel)
+
+Hoja: [tanda-20.jpg](tanda-20.jpg), contra la foto original completa.
+
+Toda con Gemini (Nano Banana) en el Chrome de Steven, un chat nuevo por producto, con las mismas
+reglas: un solo reintento, piezas contadas y cada candidata leída ampliada contra la original. Gemini
+llegó a su tope de imágenes hacia las 17:35 («Límite alcanzado. Restablecimiento: 21:08»), así que
+C158, C159, C160 y C162 quedan pendientes con su foto real y la parada anotada en
+`data/fotos-plan.json`.
+
+- **7 aprobadas**, 6 a la primera y 1 con el único reintento:
+  - C132: la primera dejó borrosa la línea china pequeña del frasco, con «精» y «华» deformados; en
+    el reintento, con los diez caracteres pedidos uno a uno, se lee «泊泉雅祛痘嫩肤精华液».
+- Piezas contadas contra la original: C132 (caja y frasco), C134 (2 tubos), C138 (3 frascos), C139
+  (caja y frasco), C144 (1 frasco), C145 (1 botella) y C146 (caja y frasco).
+- Las erratas del envase se respetan: «TENDER SKIN E LASTIC» en C138. Lo que la original no deja leer
+  se quita: la línea china enmarcada de letra menuda de C134 y el párrafo y la línea roja que dan la
+  vuelta al frasco de C144.
+- **11 descartadas**, se queda la real. Gemini no sostiene la letra pequeña de los sets: aunque se
+  le pidan las palabras letra por letra, en el reintento aparecen otras erratas.
+  - C128 y C129, los aceites corporales de Athos: como las aguas de la tanda 19, el sello y la
+    etiqueta dorada salen con erratas en la primera y en el reintento («Fármula Mejoraes», «Fòrmule
+    Mejorads», «Desde 1556», «Rebjjante», «Aqticelulitis»).
+  - C131: la primera puso «珀莱雅», que es otra marca, en vez de «泊泉雅»; el reintento lo corrige,
+    pero la línea de abajo sale «BIOAQUA为注朋商标，无具休含义».
+  - C133: la primera corrigió la errata impresa «ACNER EMOVING»; el reintento la copia en la caja,
+    pero trueca las letras pequeñas del tubo.
+  - C140: el borde vertical de la caja salió escrito con caracteres deformados; el reintento lo deja
+    liso, pero escribe «Lip 'Maak» y cambia «唇» por «盾».
+  - C148: la primera trocó el pie de la caja y escribió «Crystal Mugcle»; el reintento deja el pie
+    liso, pero el frasco dice «Cryaal Muscle».
+  - C151: los cuatro renglones del frasco salieron trocados; el reintento escribe «SAUGYLIC ACID»,
+    «CEGOLATE OIL SECRETION» y «NET:25ml» en vez de 35 ml.
+  - C152: «ANTIOXIDANT MSISTURNIZ» y «Noutishing» en la primera; «ANTIOKIDANT», «Sea fenual
+    extrast» y «Anti-Wrmkle Nousishing» en el reintento.
+  - C155: la primera cambió 30 ml por 50 ml en el frasco; el reintento escribe «Elasticity
+    Motaturtslog» y «Arecado Babade Motalurtsing», con las líneas chinas trocadas.
+  - C156: «HIEN CONCENTNATIEN VE SATBACT» y «18X ANTIOXIDANT» en la primera; «MOISTURIZING LOOK
+    WATER», «FIRM ELARTIC AND PLAWLESS» y «BROSNTEN FACE SERUM» en el reintento.
+  - C157: «ANTLOSIDATION» y «ANTI-DAIGATION» en la primera; «BEBPCY CLEANS PORES», «SHRONA PORES» y
+    «ANTI-ANDRATION» en el reintento, y el tubo de ojos sigue con letras inventadas.
+- **3 directas**, se queda la real:
+  - C135: ya es la foto de catálogo sobre blanco, y mide 630×800.
+  - C136: la foto mide 482×716.
+  - C154: el tubo de contorno de ojos sale cortado por el borde derecho, con «BIOAQ» partido.
+- **4 pendientes** para cuando vuelva el cupo: C158 y C159 con su reintento por hacer, y C160 y C162
+  sin empezar. La primera de C158 escribió «SERAM» en vez de «CREAM» y al quitar el fondo se perdió
+  la caja blanca; la de C159 trocó el contorno de ojos y el tarro.
+- Ninguna cambió el color del envase ni añadió tapas, cajas o caras que la original no muestra.
+
+Conteo al cerrar la tanda 20: 384 aprobadas, 126 directas, 41 descartadas y 102 pendientes de 653,
+que salen en 5 tandas.
