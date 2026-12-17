@@ -31,13 +31,45 @@
   "estado": "aprobada",
   "nota": "ChatGPT: estuche lila con 4 esponjas (lila clara, lila, blanca, morada) y estuche rosado con 4 (rosa, palo de rosa, durazno), en los mismos puestos. Sin texto."
  },
+ "A011": {
+  "estado": "aprobada",
+  "nota": "Codex: el tapete morado en forma de corazón con las seis texturas en los mismos sitios. Sin las brochas, la tela ni la marca @ykcosmetics01 que tenía la foto."
+ },
+ "A012": {
+  "estado": "aprobada",
+  "nota": "Codex: el limpiabrochas rosado con orejas de oso, la esponja negra y las dos esponjas blancas de las orejas. Sin la mano ni las bolsas del fondo. Sin texto."
+ },
+ "A013": {
+  "estado": "aprobada",
+  "nota": "Codex: el encrespador plateado con los mangos verde menta y blanco, el izquierdo con el apoyo para el dedo como en la real. Sin la mano ni el empaque del fondo. Sin texto."
+ },
+ "A015": {
+  "estado": "aprobada",
+  "nota": "Codex: la caja entera de frente con las 2 piezas (encrespador y protector de pestañas rosado) y lo impreso igual que en la real: Kiss Lovely, MASCARA BAFFLE, Lash & Dash EYELASH CURLER, la estrella y la foto impresa de la mujer, que es parte de la caja. Sin la mano."
+ },
+ "A016": {
+  "estado": "aprobada",
+  "nota": "Codex: el encrespador de mangos morados en su caja transparente, con lo impreso igual que en la real: Eyelash curler, COLORS, LINEA PRO… (cortado por el mango igual que en la real) y 0491. Sin la mano."
+ },
  "A017": {
   "estado": "aprobada",
   "nota": "Empaque, textos principales y número de piezas iguales al original."
  },
+ "A018": {
+  "estado": "aprobada",
+  "nota": "Codex: el encrespador oro rosa con los aros rosados y la almohadilla de peine rosada, entero. Sin la mano ni la caja del fondo. Sin texto."
+ },
+ "A019": {
+  "estado": "aprobada",
+  "nota": "Codex: las 4 cosmetiqueras en el mismo orden (plateada atrás, dorada, vinotinto y crema adelante), cada una con su parche PARIS de lentejuelas; la plateada con el parche de lentejuelas de colores y la correa dorada, como en la real. Sin la etiqueta de papel ni las flores."
+ },
  "A020": {
   "estado": "aprobada",
   "nota": "Empaque, textos principales y número de piezas iguales al original."
+ },
+ "A024": {
+  "estado": "aprobada",
+  "nota": "Codex: el espejo corazón verde azulado del gato con HAPPY y los corazones rosados, entero con el mango y su agujero. Sin la mano ni los otros espejos del fondo."
  },
  "A029": {
   "estado": "aprobada",
@@ -78,6 +110,62 @@
  "B008": {
   "estado": "aprobada",
   "nota": "ChatGPT: las 7 brochas con punta verde, virola oro rosa y mango con escarcha naranja, morada y verde; sin la mano."
+ },
+ "B009": {
+  "estado": "aprobada",
+  "nota": "Codex, como reintento de la de ChatGPT, que cortó los mangos en el borde: las 2 brochas enteras, la biselada de mango dorado y la de cepillo de mango gris, con las virolas rosadas metálicas como en la real. Sin el empaque del fondo. Las brochas no llevan texto."
+ },
+ "B012": {
+  "estado": "aprobada",
+  "nota": "Codex, como reintento de la de ChatGPT, que dejó la mano: las 6 brochas de mango rosado, enteras y en abanico, en el mismo orden y con las mismas puntas (cerdas oscuras con la punta blanca, virolas oro rosa). Sin los empaques del fondo. Sin texto."
+ },
+ "B014": {
+  "estado": "aprobada",
+  "nota": "Codex: el estuche Sweetbeauty de frente con las 5 piezas (3 brochas de mango amarillo, el aplicador de esponja y el peine con cepillo), el panel de los tres personajes y las caritas de los mangos como en la real. El texto del fondo («MAK… T…OL») queda tapado por los mangos igual que en la real. Sin el segundo estuche."
+ },
+ "B020": {
+  "estado": "aprobada",
+  "nota": "Codex: las mismas 12 puntas en el mismo orden (abanico, biseladas, lápiz, difuminadoras) y el cepillo de cejas abajo, mangos negros y virolas oro rosa como en la real. Sin la mano. Sin texto."
+ },
+ "B021": {
+  "estado": "aprobada",
+  "nota": "Codex: las 5 brochas de mango crema facetado y virola plateada, en abanico y en el mismo orden, con las cerdas grises. Sin la mano ni los estuches del fondo. Sin texto."
+ },
+ "B023": {
+  "estado": "aprobada",
+  "nota": "Codex: la brocha difuminadora de mango plateado con la unión a media altura y las cerdas marrón en punta, entera. Sin la mano ni el sobre del fondo. Sin texto."
+ },
+ "B026": {
+  "estado": "aprobada",
+  "nota": "Codex: la brocha de base con el mango corto rosado facetado y las cerdas planas en bisel, marrón con punta oscura. Sin la mano ni el frasco del fondo. Sin texto."
+ },
+ "B027": {
+  "estado": "aprobada",
+  "nota": "Codex: las 10 brochas acostadas en el mismo orden, 5 gruesas (naranja, cian, amarillo, fucsia y rosado claro) y 5 delgadas (punta roja, café, blanca, lila y gris), con los mismos colores de virola. Sin el objeto dorado. Sin texto."
+ },
+ "B029": {
+  "estado": "aprobada",
+  "nota": "Codex: las 8 brochas crema con virola bronce en abanico, en el mismo orden y la última con cepillo de pestañas. Sin la mano ni el sobre del fondo. Sin texto."
+ },
+ "B030": {
+  "estado": "aprobada",
+  "nota": "Codex: las 10 brochas lila con virola oro rosa en abanico, la primera en abanico como en la real y el resto en el mismo orden. Sin la mano. Sin texto."
+ },
+ "B037": {
+  "estado": "aprobada",
+  "nota": "Codex: las 10 brochas de mango negro, virola dorada y cerdas blanco y negro, en el mismo orden. Sin la mano ni los estuches del conejito del fondo. Sin texto."
+ },
+ "B041": {
+  "estado": "aprobada",
+  "nota": "Codex: las 7 brochas de mango transparente con cristales plateados, en el mismo orden y la última en abanico. Sin la mano ni el estuche del fondo. Sin texto."
+ },
+ "B042": {
+  "estado": "aprobada",
+  "nota": "Codex: las 6 brochas de mango gris escarchado con la punta celeste, virola oro rosa y cerdas blancas con la punta azul, en el mismo orden. Sin la mano ni los estuches del fondo. Sin texto."
+ },
+ "B044": {
+  "estado": "aprobada",
+  "nota": "Codex: las 4 brochas sirena con el mango transparente de escarcha rosada y verde, virola oro rosa y cerdas blancas con la punta verde, en el mismo orden. Sin la mano, el estuche ni los cristales de la mesa. Sin texto."
  },
  "C001": {
   "estado": "aprobada",
@@ -785,7 +873,7 @@
  },
  "S052": {
   "estado": "descartada",
-  "nota": "Las ocho sombras quedaron en el mismo orden, pero ChatGPT escribió un letrero grande y nítido («DREUVV») en la tapa transparente, donde la real apenas deja adivinar las letras tras el reflejo. Era texto que la real no deja leer y no hubo cómo hacer el reintento (Claude in Chrome desconectado tras el reinicio de la app). Se queda la real."
+  "nota": "Las ocho sombras quedaron en el mismo orden, pero ChatGPT escribió un letrero grande y nítido («DREUVV») en la tapa transparente, donde la real apenas deja adivinar las letras tras el reflejo. Era texto que la real no deja leer y no hubo cómo hacer el reintento (la extensión de Chrome desconectada tras el reinicio de la app). Se queda la real."
  },
  "S053": {
   "estado": "aprobada",

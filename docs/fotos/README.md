@@ -188,8 +188,8 @@ vuelve la foto real:
   estudio.
 - S052 (sombra Dream More, tanda 5): las ocho sombras estaban en su orden, pero la tapa transparente
   trae un letrero grande y nítido que en la real casi no se ve tras el reflejo. Es texto que la real no
-  deja leer, y el reintento no se pudo hacer: Claude in Chrome quedó desconectado tras el reinicio de
-  la app.
+  deja leer, y el reintento no se pudo hacer: la extensión de Chrome quedó desconectada tras el
+  reinicio de la app.
 - C061 (desmaquillador de leche hidrolizada, tanda 6): ChatGPT volvió azul claro un tubo que en la real
   es blanco azulado (saturación de 0,04 a 0,15 en la real y de 0,18 a 0,21 en la de estudio). La foto
   de la marca en una tienda, de un diseño más nuevo, confirma el tubo blanco.
@@ -205,25 +205,35 @@ nota de cada foto.
 
 Conteo tras las correcciones: 153 aprobadas, 44 directas, 9 descartadas y 447 pendientes de 653.
 
-## Tanda 7 · prioridad 2 (cuidado de la piel y brochas), parcial
+## Tanda 7 · prioridad 2 (cuidado de la piel, brochas y accesorios)
 
 Hoja: [tanda-07.jpg](tanda-07.jpg).
 
-ChatGPT llegó al tope diario de imágenes del plan de Steven después de las tres primeras, así que la
-tanda quedó en 3 de 25. El punto de parada está en `data/fotos-plan.json`.
+ChatGPT llegó al tope diario de imágenes del plan de Steven después de las tres primeras. Steven
+autorizó entonces Codex (imagegen integrado, en modo edición sobre la foto real), con el mismo prompt,
+las mismas reglas y la misma revisión contra la real. Las 22 restantes salieron con Codex.
 
-- **3 aprobadas**, todas de nivel 2 (montajes publicitarios de la marca Onix), donde solo se dejó el
-  frasco, sin la franja de color ni el texto de la pieza:
-  - C141: salió bien a la primera. Frasco blanco con la etiqueta fucsia; se lee igual que en la real.
-  - C142: usó el único reintento. La primera escribió entera la lista de ingredientes, que en la real no
-    se lee, y con errores («INGRENAMIDE», «GLYCOILIC»). Ahora esa franja queda lisa.
-  - C143: usó el único reintento. La primera completó con «a la piel.» una línea que en la real queda
-    cortada. Ahora queda en blanco.
-  - Cada una es una sola unidad, del mismo color que en la real.
-- **Sin terminar:** B009 y B012 tienen ya la primera candidata, pero les falta el reintento. B009
-  conserva las dos brochas y sus colores, aunque los mangos quedaron cortados en el borde. B012
-  conserva las 6 brochas en su orden, pero quedó la mano. B014 no alcanzó a generarse. Las tres
-  encabezan la siguiente tanda.
+- **25 aprobadas**, ninguna descartada:
+  - C141, C142 y C143 (ChatGPT, montajes publicitarios de Onix): solo el frasco, sin la franja de
+    color ni el texto de la pieza. C141 salió a la primera; C142 usó el reintento porque escribió
+    entera, y con errores, la lista de ingredientes que en la real no se lee; C143 lo usó porque
+    completó con «a la piel.» una línea que en la real queda cortada.
+  - B009 y B012 (Codex, como reintento de la candidata de ChatGPT): B009 con las 2 brochas enteras,
+    que ChatGPT había cortado en el borde; B012 con las 6 brochas sin la mano.
+  - Sets de brochas, todos con las piezas contadas contra la real y en el mismo orden: B020 (12 puntas
+    y el cepillo de cejas), B021 (5), B027 (10: 5 gruesas y 5 delgadas, con los mismos colores de mango
+    y virola), B029 (8, la última con cepillo), B030 (10, la primera en abanico), B037 (10), B041 (7),
+    B042 (6) y B044 (4 sirenas).
+  - B014: el estuche Sweetbeauty con sus 5 piezas y el panel de los tres personajes; el texto del
+    fondo queda tapado por los mangos igual que en la real.
+  - Una sola pieza: B023, B026, A011 (sin las brochas ni la marca @ykcosmetics01), A012, A013, A018
+    y A024 (el espejo HAPPY, con el agujero del mango que también tiene la real).
+  - A015 y A016 con su caja, porque la real la muestra: lo impreso se lee igual (Kiss Lovely, MASCARA
+    BAFFLE, Lash & Dash EYELASH CURLER; Eyelash curler, COLORS, 0491). La foto de la mujer de A015 está
+    impresa en la caja.
+  - A019: las 4 cosmetiqueras en el mismo orden, cada una con su parche PARIS; la correa dorada de la
+    plateada también está en la real. Sin la etiqueta de papel.
+- Ninguna cambió el color del envase ni añadió tapas, cajas o caras que la real no muestra.
 
-Conteo total en `data/fotos-plan.json`: 156 aprobadas, 44 directas, 9 descartadas y 444 pendientes de
-653, que salen en 18 tandas.
+Conteo al cerrar la tanda 7: 178 aprobadas, 44 directas, 9 descartadas y 422 pendientes de 653, que
+salen en 17 tandas.
