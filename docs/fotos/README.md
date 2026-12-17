@@ -364,3 +364,35 @@ original. Comprobadas a tamaño completo, las seis se sostienen y se quedan:
 
 Desde ahora las hojas de contacto comparan contra la foto original completa; las de las tandas 9 y 10
 se regeneraron así.
+
+## Tanda 11 · prioridad 3 (ojos: delineadores, cejas y pestañinas; labios)
+
+Hoja: [tanda-11.jpg](tanda-11.jpg), contra la foto original completa.
+
+Toda con Codex, cada candidata leída ampliada contra la original, con las piezas contadas.
+
+- **19 aprobadas**, 18 a la primera y 1 con el único reintento:
+  - P093: la primera copió los caracteres asiáticos diminutos del corazón «NEW», que la foto no deja
+    leer; en el reintento el corazón lleva solo «NEW».
+- Piezas contadas contra la original: P074 (tubo y varita), P076 (tarjeta, sobre y pincel), P081 (caja,
+  frasco de copa y pincel), P082 (caja, compacto con espejo, frasco de crema, pincel y frasco de cuello
+  largo), P083 (frasco y aplicador), P084 (1 delineador), P087 (6 frascos), P088 (exhibidora con 8
+  colores al frente), P090 (lata y cepillo), P091 y P092 (caja, lata con tapa y cepillo), P093 (1 lata),
+  P097 (2 tubos), L009 (6 labiales y 2 tapas), L011 (6 labiales y 6 tapas), L012 (6 labiales y 1 tapa),
+  L016 (5 bálsamos), L019 (5 labiales y 2 tapas) y L020 (3 cajas y 3 tubos).
+- Las caras impresas de P076 y los personajes de P090 y P093 conservan pose y dibujo. En L012 y L020
+  la letra que el giro del envase corta («CHANLEEVI», «Star CHARM LIP GLOSS») queda a medias como en
+  la original.
+- **1 descartada**, se queda la real:
+  - P085: la caja sale bien, pero el lápiz no: la primera deformó «Engol» y «collections», y en el
+    reintento la quinta letra de «WATERPROOF» parece una P.
+- **5 directas**, se queda la real:
+  - P073: montaje publicitario de 498 px con dos fotos de ojos.
+  - P075: foto borrosa que corta el delineador y deja el texto a medias.
+  - P096: la foto mide 385 px.
+  - L014: 506 px y marca de agua encima.
+  - L015: 537 px, con caritas dibujadas demasiado pequeñas para copiarlas sin inventar.
+- Ninguna cambió el color del envase ni añadió tapas, cajas o caras que la original no muestra.
+
+Conteo al cerrar la tanda 11: 261 aprobadas, 56 directas, 14 descartadas y 322 pendientes de 653,
+que salen en 13 tandas.

@@ -447,13 +447,37 @@
   "estado": "aprobada",
   "nota": "ChatGPT: los 3 brillos en forma de helado (amarillo, verde, morado) completos, en el mismo orden; ya no salen cortados ni con la mano."
  },
+ "L009": {
+  "estado": "aprobada",
+  "nota": "Codex: los seis labiales mate abiertos de estuche café y cuello negro en el mismo orden de tonos (caramelo, café rosado, nude rosado, coral, rojo y terracota) y las dos tapas con la etiqueta «Lip stick Matte Long-lasting» y «Romantic Beauty PROFESSIONAL MAKE-UP» a cada lado. Seis labiales, dos tapas."
+ },
  "L010": {
   "estado": "aprobada",
   "nota": "Empaque, textos principales y número de piezas iguales al original."
  },
+ "L011": {
+  "estado": "aprobada",
+  "nota": "Codex: los seis labiales Chanleevi de punta facetada y estuche oro rosa en diagonal, en el mismo orden (fucsia, rosado, fucsia, ciruela, malva y coral rojo), con sus seis tapas transparentes «CHANLEEVI Lipstick» delante. Seis labiales, seis tapas; sin las cajas ni la pared del fondo."
+ },
+ "L012": {
+  "estado": "aprobada",
+  "nota": "Codex: los seis labiales Chanleevi de estuche negro y banda dorada en fila, en el mismo orden (morado, fucsia, café malva, rosado, coral y el último bajo su tapa transparente de cúpula), con la letra de la banda a medias como la deja ver el giro del estuche. Seis labiales, una tapa."
+ },
  "L013": {
   "estado": "aprobada",
   "nota": "ChatGPT: el labial rosado abierto con «OH!» y su tapa transparente con «FLE®», «Tint», «リップ» y la fresa; sin la mano ni los demás labiales."
+ },
+ "L014": {
+  "estado": "directa",
+  "nota": "La foto mide 506 x 529 px y lleva la marca de agua de la tienda sobre los tubos; la letra «MAGIC» sobre el glitter no se puede copiar entera. Se queda la real."
+ },
+ "L015": {
+  "estado": "directa",
+  "nota": "La foto mide 537 x 552 px: las caritas dibujadas en las tapas de los cubos son demasiado pequeñas para copiarlas sin redibujarlas. Se queda la real."
+ },
+ "L016": {
+  "estado": "aprobada",
+  "nota": "Codex: los cinco bálsamos con forma de ratón (morado, verde limón, fucsia, azul y coral) con orejas, ojos, nariz y bigotes como en la real. Cinco bálsamos, sin texto; sin la piel, las flores, la bicicleta ni la marca de agua."
  },
  "L017": {
   "estado": "aprobada",
@@ -462,6 +486,14 @@
  "L018": {
   "estado": "directa",
   "nota": "La del catálogo ya está bien (nivel 1, nítida, completa y de frente): no se regenera."
+ },
+ "L019": {
+  "estado": "aprobada",
+  "nota": "Codex: los cinco labiales Moccallure de gelatina transparente con una flor seca dentro, en el mismo orden (morado, naranja, morado, amarillo y rojo), y las dos tapas transparentes «Moccallure LIP STICK» a cada lado. Cinco labiales, dos tapas."
+ },
+ "L020": {
+  "estado": "aprobada",
+  "nota": "Codex: las tres cajas de glitter holográfico con la etiqueta dorada «Sta… CHARM… LIP GLO…» a medias como en la real, y delante los tres tubos cuadrados transparentes con brillo rojo, tapa dorada de glitter, el sello Miis y «MasterKIT — lip gloss». Tres cajas, tres tubos; sin la mesa ni las perlas."
  },
  "L021": {
   "estado": "directa",
@@ -839,6 +871,22 @@
   "estado": "aprobada",
   "nota": "Codex: el kit de cejas M&K abierto con su tapa de espejo (la parte que la foto corta se completa como espejo liso), «Ilumina tu belleza», 4 polvos redondos (café oscuro, caramelo, gris café oscuro y tornasol), la plantilla transparente, la pinza plateada y el cepillo doble en sus ranuras, y «M&K COSMETICS» en la esquina. Sin la mano, la mesa ni el «# 2» que lleva la foto encima."
  },
+ "P073": {
+  "estado": "directa",
+  "nota": "La foto mide 498 x 568 px y es un montaje publicitario: el tubo es pequeño junto a dos fotos de ojos y su letra no se lee entera. Se queda la real."
+ },
+ "P074": {
+  "estado": "aprobada",
+  "nota": "Codex: el tubo morado PROSA de pie con su etiqueta («Máscara», «4en uno», el ojo cerrado impreso, «Maxi-Volumen», «Maximiza el Espesor de tus Pestañas», «Fórmula contra agua», «Cont. Net. 13 g») y la varita de cepillo negro en su tapa morada. Un tubo, una varita; sin el fondo rosado ni las dos fotos redondas de ojos."
+ },
+ "P075": {
+  "estado": "directa",
+  "nota": "Foto movida en la mano: los dedos cortan el delineador por abajo y su texto («EXTREME», «Crazy volume», «EYELINER») sale a medias y al revés; habría que inventar el resto. Se queda la real."
+ },
+ "P076": {
+  "estado": "aprobada",
+  "nota": "Codex: la tarjeta negra y dorada Color-1 con colgador, «TINTURA PARA CEJAS», «CASTAÑO OSCURO» con el punto café, «0,7gr» y la foto impresa de ojos cerrados; en el blíster, el sobre dorado con el mismo texto, «Color instantáneo Más brillo» y los ojos impresos, y el pincel sesgado. Las caras impresas conservan pose y maquillaje. Una tarjeta, un sobre, un pincel; sin la mano ni la segunda tarjeta."
+ },
  "P077": {
   "estado": "aprobada",
   "nota": "ChatGPT: caja CAKAILA «8Pcs Set» con los ocho delineadores en el mismo orden de colores, «NEW! NOUVEAU» y «LIQUID EYELINER»; sin la mesa."
@@ -855,13 +903,57 @@
   "estado": "aprobada",
   "nota": "ChatGPT: paleta karité® «MATTE TATTOO BROW POWDER & CREAM» abierta con las seis sombras de ceja y su pincel doble, y la cerrada debajo con «Natural Long Lasting Waterproof»."
  },
+ "P081": {
+  "estado": "aprobada",
+  "nota": "Codex: la caja lila Trendy «BY CAMILA ORREGO» «Brow COCKTAIL» con naranjas y hojas, el frasco de copa con la pomada café, la tapa transparente abierta y la etiqueta negra «Brow COCKTAIL», y el pincel sesgado delante. Una caja, un frasco, un pincel."
+ },
+ "P082": {
+  "estado": "aprobada",
+  "nota": "Codex: la caja café La Catelrra «EYEBROW POWDER & CREAM» con el ojo impreso, «Waterproof» y «3D»; delante, el compacto abierto con espejo y polvo café, el frasco de crema café oscura, el pincel doble sesgado y el frasco negro de cuello largo «EYEBROW POWDER & CREAM». Cinco piezas."
+ },
+ "P083": {
+  "estado": "aprobada",
+  "nota": "Codex: el frasco negro estriado Ruby Rose «DELINEADOR LÍQUIDO PRETO» y su aplicador de punta fina al lado. Un frasco, un aplicador; sin la exhibidora del fondo."
+ },
+ "P084": {
+  "estado": "aprobada",
+  "nota": "Codex: el delineador de sirena con escamas verde azuladas que pasan a morado, la cola fucsia y la punta negra, en el mismo ángulo. Un lápiz, sin texto; sin la mano ni la exhibidora."
+ },
+ "P085": {
+  "estado": "descartada",
+  "nota": "Codex: en la primera la letra menuda del lápiz salió deformada («Engol» y «collections» ilegibles) y en el reintento «WATERPROOF» sale con la quinta letra como P. Se queda la real."
+ },
  "P086": {
   "estado": "aprobada",
   "nota": "ChatGPT con reintento: lápiz doble F R S® negro y café con sus anillos dorados, la tapa con cepillo y la tapa con tajalápiz; el reintento quitó la lista de ingredientes que en la real no se lee y añadió la segunda tapa."
  },
+ "P087": {
+  "estado": "aprobada",
+  "nota": "Codex: los seis delineadores glitter «Unicorn Pop» de TRENDY en fila, frascos transparentes de tapa negra y glitter en el mismo orden (plateado, bronce, cobre, fucsia, rosado y dorado). Seis frascos."
+ },
+ "P088": {
+  "estado": "aprobada",
+  "nota": "Codex: la exhibidora Kiss Bèauty con «ITEM NO.59191-03», «Waterproof and durable eyeliner, Easy to stretch and dry quickly.», el sello «24 LONG LASTING» y los dos ojos impresos; los delineadores en el mismo orden al frente (blanco, amarillo, verde, lila, fucsia, café, azul y menta) con los repetidos detrás. Sin la base de glitter."
+ },
  "P089": {
   "estado": "directa",
   "nota": "La del catálogo ya está bien (nivel 1, nítida, completa y de frente): no se regenera."
+ },
+ "P090": {
+  "estado": "aprobada",
+  "nota": "Codex: el jabón Romantic Rain en su latita con la tapa transparente azul abierta, la etiqueta celeste «ROMANTIC RAIN Browin», la ceja dibujada, el conejito con el huevo rosado y los huevos de colores, y el cepillito negro al lado. Una lata, un cepillo; sin la mano, las cajas ni los cristales."
+ },
+ "P091": {
+  "estado": "aprobada",
+  "nota": "Codex: la caja negra USHAS «Brow Fixing Eyebrow», la lata plateada abierta con el jabón, su tapa negra con el mismo texto y el cepillito negro. Una caja, una lata con tapa, un cepillo."
+ },
+ "P092": {
+  "estado": "aprobada",
+  "nota": "Codex: la caja kraft Kiss Bèauty «super eyebrows» con la ceja dibujada y «The original brow soap», la lata plateada abierta, su tapa blanca con el mismo texto y el cepillito negro. Una caja, una lata con tapa, un cepillo."
+ },
+ "P093": {
+  "estado": "aprobada",
+  "nota": "Codex, reintento: la latita rosada Flower Rococo deslizada a medias con el jabón, el gato blanco con flor rosada y overol rosado, «Flower Rococo» en letras de colores con el corazón alado, el huevito rosado, «Net.wt:10g» y la banda negra «Brow styling soap». El corazón negro conserva solo «NEW»: sus caracteres asiáticos diminutos, que la foto no deja leer, se quitan en vez de inventarlos. Una lata; sin la mano, la caja ni el cepillo."
  },
  "P094": {
   "estado": "aprobada",
@@ -870,6 +962,14 @@
  "P095": {
   "estado": "aprobada",
   "nota": "ChatGPT con reintento: frascos de delineador IMAN OF NOBLE® con la corona y «WATERPROOF», uno abierto con su pincel al lado; el reintento dejó lisas las etiquetas blancas, cuya letra menuda no se lee en la real."
+ },
+ "P096": {
+  "estado": "directa",
+  "nota": "La foto mide 385 x 576 px: demasiado pequeña para copiar la letra del tubo sin inventarla. Se queda la real."
+ },
+ "P097": {
+  "estado": "aprobada",
+  "nota": "Codex: las dos pestañinas «Beauty mode Essence Collagen NUTRITION GEL MASCARA» de tubo transparente, tapa oro rosa y las bolitas doradas dentro. Dos tubos; sin la mesa."
  },
  "R001": {
   "estado": "directa",

@@ -4548,6 +4548,14 @@
   "descripcion": "Tus pestañas lucirán espectaculares, con color negro intenso. Cepillo Profesional que eleva y define con precisión cada una de las pestañas, para una aplicación perfecta, a prueba de agua y Complementada con los ingredientes naturales que caracterizan a nuestras fórmulas 4 en uno (Hueso de Mamey, Sábila, Jojoba y Germen de Trigo).",
   "fotos": [
    {
+    "origen": "estudio",
+    "base": "/productos/p074-estudio",
+    "ancho": 800,
+    "alto": 1000,
+    "nivel": 1,
+    "estudio": true
+   },
+   {
     "origen": "p074-1.webp",
     "base": "/productos/p074-1",
     "ancho": 800,
@@ -4621,6 +4629,14 @@
   "esKit": false,
   "descripcion": "",
   "fotos": [
+   {
+    "origen": "estudio",
+    "base": "/productos/p076-estudio",
+    "ancho": 800,
+    "alto": 1000,
+    "nivel": 1,
+    "estudio": true
+   },
    {
     "origen": "p076-1.webp",
     "base": "/productos/p076-1",
@@ -4788,6 +4804,14 @@
   "descripcion": "",
   "fotos": [
    {
+    "origen": "estudio",
+    "base": "/productos/p081-estudio",
+    "ancho": 800,
+    "alto": 1000,
+    "nivel": 1,
+    "estudio": true
+   },
+   {
     "origen": "p081-1.webp",
     "base": "/productos/p081-1",
     "ancho": 800,
@@ -4810,6 +4834,14 @@
   "esKit": true,
   "descripcion": "",
   "fotos": [
+   {
+    "origen": "estudio",
+    "base": "/productos/p082-estudio",
+    "ancho": 800,
+    "alto": 1000,
+    "nivel": 1,
+    "estudio": true
+   },
    {
     "origen": "p082-1.webp",
     "base": "/productos/p082-1",
@@ -4834,6 +4866,14 @@
   "descripcion": "",
   "fotos": [
    {
+    "origen": "estudio",
+    "base": "/productos/p083-estudio",
+    "ancho": 800,
+    "alto": 1000,
+    "nivel": 1,
+    "estudio": true
+   },
+   {
     "origen": "p083-1.webp",
     "base": "/productos/p083-1",
     "ancho": 800,
@@ -4856,6 +4896,14 @@
   "esKit": false,
   "descripcion": "",
   "fotos": [
+   {
+    "origen": "estudio",
+    "base": "/productos/p084-estudio",
+    "ancho": 800,
+    "alto": 1000,
+    "nivel": 1,
+    "estudio": true
+   },
    {
     "origen": "p084-1.webp",
     "base": "/productos/p084-1",
@@ -4945,6 +4993,14 @@
   "descripcion": "",
   "fotos": [
    {
+    "origen": "estudio",
+    "base": "/productos/p087-estudio",
+    "ancho": 800,
+    "alto": 1000,
+    "nivel": 1,
+    "estudio": true
+   },
+   {
     "origen": "p087-1.webp",
     "base": "/productos/p087-1",
     "ancho": 800,
@@ -4974,6 +5030,14 @@
   "esKit": false,
   "descripcion": "",
   "fotos": [
+   {
+    "origen": "estudio",
+    "base": "/productos/p088-estudio",
+    "ancho": 800,
+    "alto": 1000,
+    "nivel": 1,
+    "estudio": true
+   },
    {
     "origen": "p088-1.webp",
     "base": "/productos/p088-1",
@@ -5028,6 +5092,14 @@
   "descripcion": "",
   "fotos": [
    {
+    "origen": "estudio",
+    "base": "/productos/p090-estudio",
+    "ancho": 800,
+    "alto": 1000,
+    "nivel": 1,
+    "estudio": true
+   },
+   {
     "origen": "p090-1.webp",
     "base": "/productos/p090-1",
     "ancho": 800,
@@ -5051,6 +5123,14 @@
   "descripcion": "",
   "fotos": [
    {
+    "origen": "estudio",
+    "base": "/productos/p091-estudio",
+    "ancho": 800,
+    "alto": 1000,
+    "nivel": 1,
+    "estudio": true
+   },
+   {
     "origen": "p091-1.webp",
     "base": "/productos/p091-1",
     "ancho": 800,
@@ -5073,6 +5153,14 @@
   "esKit": false,
   "descripcion": "",
   "fotos": [
+   {
+    "origen": "estudio",
+    "base": "/productos/p092-estudio",
+    "ancho": 800,
+    "alto": 1000,
+    "nivel": 1,
+    "estudio": true
+   },
    {
     "origen": "p092-1.webp",
     "base": "/productos/p092-1",
@@ -5103,6 +5191,14 @@
   "esKit": false,
   "descripcion": "",
   "fotos": [
+   {
+    "origen": "estudio",
+    "base": "/productos/p093-estudio",
+    "ancho": 800,
+    "alto": 1000,
+    "nivel": 1,
+    "estudio": true
+   },
    {
     "origen": "p093-1.webp",
     "base": "/productos/p093-1",
@@ -5211,6 +5307,14 @@
   "esKit": false,
   "descripcion": "",
   "fotos": [
+   {
+    "origen": "estudio",
+    "base": "/productos/p097-estudio",
+    "ancho": 800,
+    "alto": 1000,
+    "nivel": 1,
+    "estudio": true
+   },
    {
     "origen": "p097-1.webp",
     "base": "/productos/p097-1",
@@ -5443,6 +5547,14 @@
   "descripcion": "",
   "fotos": [
    {
+    "origen": "estudio",
+    "base": "/productos/l009-estudio",
+    "ancho": 800,
+    "alto": 1000,
+    "nivel": 1,
+    "estudio": true
+   },
+   {
     "origen": "l009-1.webp",
     "base": "/productos/l009-1",
     "ancho": 800,
@@ -5497,6 +5609,14 @@
   "descripcion": "",
   "fotos": [
    {
+    "origen": "estudio",
+    "base": "/productos/l011-estudio",
+    "ancho": 800,
+    "alto": 1000,
+    "nivel": 1,
+    "estudio": true
+   },
+   {
     "origen": "l011-1.webp",
     "base": "/productos/l011-1",
     "ancho": 800,
@@ -5519,6 +5639,14 @@
   "esKit": false,
   "descripcion": "",
   "fotos": [
+   {
+    "origen": "estudio",
+    "base": "/productos/l012-estudio",
+    "ancho": 800,
+    "alto": 1000,
+    "nivel": 1,
+    "estudio": true
+   },
    {
     "origen": "l012-1.webp",
     "base": "/productos/l012-1",
@@ -5633,6 +5761,14 @@
    "12"
   ],
   "fotos": [
+   {
+    "origen": "estudio",
+    "base": "/productos/l016-estudio",
+    "ancho": 800,
+    "alto": 1000,
+    "nivel": 1,
+    "estudio": true
+   },
    {
     "origen": "l016-1.webp",
     "base": "/productos/l016-1",
@@ -5788,6 +5924,14 @@
   "descripcion": "",
   "fotos": [
    {
+    "origen": "estudio",
+    "base": "/productos/l019-estudio",
+    "ancho": 800,
+    "alto": 1000,
+    "nivel": 1,
+    "estudio": true
+   },
+   {
     "origen": "l019-1.webp",
     "base": "/productos/l019-1",
     "ancho": 800,
@@ -5817,6 +5961,14 @@
   "esKit": false,
   "descripcion": "",
   "fotos": [
+   {
+    "origen": "estudio",
+    "base": "/productos/l020-estudio",
+    "ancho": 800,
+    "alto": 1000,
+    "nivel": 1,
+    "estudio": true
+   },
    {
     "origen": "l020-1.webp",
     "base": "/productos/l020-1",
