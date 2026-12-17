@@ -430,3 +430,57 @@ Toda con Codex, cada candidata leída ampliada contra la original, con las pieza
 
 Conteo al cerrar la tanda 12: 278 aprobadas, 64 directas, 14 descartadas y 297 pendientes de 653,
 que salen en 12 tandas.
+
+## Recuento de L012 y L024 (tanda 11 y 12)
+
+Hoja: [verificacion-l012-l024.jpg](verificacion-l012-l024.jpg), con la foto original, el recorte del
+sitio y la de estudio de cada una.
+
+Las dos se volvieron a contar a tamaño completo sobre la foto original, incluidos los bordes:
+
+- L012 Labial Chanleevi Negro: seis labiales en la original (el último, bajo una tapa de cúpula
+  transparente) y seis en la de estudio.
+- L024 Brillo Engol: cinco tubos en la original (cinco tapas, nada más allá de los bordes) y cinco en
+  la de estudio.
+
+Las dos conservan sus piezas y se quedan con la de estudio, sin reintento.
+
+## Tanda 13 · prioridad 3 (labios: labiales, sets y brillos)
+
+Hoja: [tanda-13.jpg](tanda-13.jpg), contra la foto original completa.
+
+Toda con Codex, cada candidata leída ampliada contra la original, con las piezas contadas.
+
+- **19 aprobadas**, 14 a la primera y 5 con el único reintento:
+  - L059: la primera deformó el «MATTE» del recuadro y el «long lasting» manuscrito de las tapas;
+    esa letra menuda, que la original apenas deja leer, se quita y quedan «OROF®», «LIP» y «STICK».
+  - L069: la primera cambió el «collections» pequeño de los tubos por «cotcctins»; los tubos quedan
+    con «Engol®» y «LIP GLOSS». La tapa dice «Engol collections» como en la original, pero se lee al
+    derecho, como vista de frente, donde la original la muestra al revés a través del plástico.
+  - L073: la primera escribió «LIPCLOSS» con C en los seis tubos; ahora dice «LIPGLOSS».
+  - L077: la primera dejó el lazo del mismo rojo que la base; ahora es rojo frambuesa como en la
+    original, más rosado que la base.
+  - L082: la primera escribió «Paffer» donde la original dice «Super»; la línea de arriba de cada
+    frasco, cortada por la curva en la original, se deja fuera.
+- Piezas contadas contra la original: L057 (6 tubos), L058 (1 tapa suelta, 2 labiales abiertos y 1
+  cerrado), L059 (6 labiales y 2 tapas), L061 (exhibidora con 6 columnas), L062, L063, L066 y L067
+  (6 tubos cada uno), L064 (exhibidora, 6 labiales abiertos y 1 tapa), L068 (estuche y 6 minis),
+  L069 (estuche y 6 brillos), L071 (caja, 6 labiales y 6 tapas), L073 y L075 (6 brillos), L076 (6
+  botellitas), L077 (1 bálsamo), L079 (10 brillos), L080 (7 brillos) y L082 (1 brillo cerrado, 1
+  frasco abierto y 1 tapa con aplicador).
+- La cara impresa de la exhibidora L061 y la de Hello Kitty en L077 conservan pose y rasgos. En L068
+  y L069 sale el estuche sin la mano que lo sostiene; en L058 y L068 se quita lo que la foto corta por
+  el borde (la exhibidora del fondo y el segundo estuche).
+- **1 descartada**, se queda la real:
+  - L065: Codex deformó dos veces la ® de «CHANLEEVI® LIPSTICK» en las tapas (salió como una K o una
+    X dentro de un círculo).
+- **5 directas**, se queda la real:
+  - L055: en la mano, con los dedos sobre la parte de abajo de la etiqueta.
+  - L056: la foto mide 544 px y la mano sostiene los tubos.
+  - L070: los tubos salen cortados por los bordes derecho e inferior.
+  - L072: en la mano, con el segundo estuche borroso y cortado.
+  - R010: en la mano, con los dedos sobre el estuche abierto; las caras dibujadas no se arriesgan.
+- Ninguna cambió el color del envase ni añadió tapas, cajas o caras que la original no muestra.
+
+Conteo al cerrar la tanda 13: 297 aprobadas, 69 directas, 15 descartadas y 272 pendientes de 653,
+que salen en 11 tandas.
