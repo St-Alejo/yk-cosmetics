@@ -5,10 +5,10 @@
  "prompt_kit": "Keep all {n} items, same arrangement order.",
  "parada": null,
  "cuenta": {
-  "aprobada": 202,
-  "descartada": 9,
-  "directa": 45,
-  "pendiente": 397
+  "aprobada": 222,
+  "descartada": 11,
+  "directa": 48,
+  "pendiente": 372
  },
  "prioridades": {
   "1": 99,
@@ -3020,8 +3020,8 @@
    "nivel": 2,
    "foto": "a106-1.webp",
    "kit": false,
-   "estado": "pendiente",
-   "tanda": 1
+   "estado": "aprobada",
+   "nota": "Codex: el par de candongas doradas gruesas, iguales, con su bisagra abajo, pasadas por la tarjeta blanca con el pliegue y la marca que trae la real. Dos piezas; sin el dedo ni el mármol. Sin texto."
   },
   {
    "ref": "N012",
@@ -3032,8 +3032,8 @@
    "nivel": 2,
    "foto": "n012-1.webp",
    "kit": false,
-   "estado": "pendiente",
-   "tanda": 1
+   "estado": "aprobada",
+   "nota": "Codex: la caja rosada con colgador, «NUAN NUAN GONG ZHU», cerezas, sandía, paleta helada, estrellas y fresa grande; en la ventana la paleta de concha con sus sombras (óvalo lila, flor rosada, corazón durazno, gota amarilla y la rosadita de la derecha), la pulsera de bolitas con la fresa y la muñequita. Sin la mano ni el reloj."
   },
   {
    "ref": "S010",
@@ -3044,8 +3044,8 @@
    "nivel": 1,
    "foto": "s010-1.webp",
    "kit": true,
-   "estado": "pendiente",
-   "tanda": 1
+   "estado": "aprobada",
+   "nota": "Codex: las tres polveras negras meisNew: la izquierda con plateado y negro, la derecha con plateado y vinotinto, ambas con su tapa transparente, y la de adelante con dos medias lunas (dorado y gris dorado) sobre los ojos impresos y «meisNew COSMETICS». Tres polveras, dos glitters cada una; sin las flores, la piel ni la firma."
   },
   {
    "ref": "S012",
@@ -3056,8 +3056,8 @@
    "nivel": 1,
    "foto": "s012-1.webp",
    "kit": false,
-   "estado": "pendiente",
-   "tanda": 1
+   "estado": "aprobada",
+   "nota": "Codex con reintento: la primera pintó azul el costado de la caja y lo llenó de letra menuda inventada; el reintento lo deja gris, con el logo rosado y los íconos, y sin las tres líneas que la real no deja leer. Caja azul «Engol collections» con la luna y «Liquid eye shadow», el frasco cuadrado con tapa dorada, el aplicador y el panel negro con la luna. Una caja, un frasco, un aplicador; sin el fondo rosado de lunas."
   },
   {
    "ref": "S013",
@@ -3068,8 +3068,8 @@
    "nivel": 1,
    "foto": "s013-1.webp",
    "kit": false,
-   "estado": "pendiente",
-   "tanda": 1
+   "estado": "aprobada",
+   "nota": "Codex con reintento: la primera escribió «LOVE» bajo la sombra café oscura, donde la real no deja leer el nombre; el reintento deja ese sitio liso y pone solo QUARTZ, JOY, PRECIOUS, ENERGIZED, BLISSFUL, HAPPINESS, SERENITY, ABUNDANCE, MOONMAGIC, RADIATE y SELF LOVE. 18 sombras (3 filas de 6) en el mismo orden; la tapa con «ROSE QUARTZ» y la S invertida del logo, como en la real. Sin la segunda paleta."
   },
   {
    "ref": "S015",
@@ -3080,8 +3080,8 @@
    "nivel": 1,
    "foto": "s015-1.webp",
    "kit": false,
-   "estado": "pendiente",
-   "tanda": 1
+   "estado": "aprobada",
+   "nota": "Codex con reintento: a la primera le faltaban «La Calebra» en la tapa y la foto impresa de los ojos en la caja; el reintento los trae. 14 sombras en la misma disposición de tamaños alternos y el mismo orden; caja con «La Calebra», «Dreamer» y «14 COLORS EYESHADOW PALETTE». Sin la lata plateada."
   },
   {
    "ref": "S016",
@@ -3092,8 +3092,8 @@
    "nivel": 1,
    "foto": "s016-1.webp",
    "kit": false,
-   "estado": "pendiente",
-   "tanda": 1
+   "estado": "aprobada",
+   "nota": "Codex: la paleta durazno Ushas con 16 sombras redondas (4 filas de 4) en los mismos colores y orden, del durazno y el rosa a la fila de turquesa, azul, verde oscuro y gris; la tapa transparente lisa con el trozo de estrella que se ve en la real. Sin la mano, las plantas ni el «# 3» sobrepuesto."
   },
   {
    "ref": "S017",
@@ -3104,8 +3104,8 @@
    "nivel": 1,
    "foto": "s017-1.webp",
    "kit": false,
-   "estado": "pendiente",
-   "tanda": 1
+   "estado": "aprobada",
+   "nota": "Codex: la paleta Biggerbowie con 18 sombras cuadradas (3 filas de 6) en el mismo orden, revisadas una por una, y la tapa transparente con el logo «BIGGERBOWIE®» y las flores blancas que trae impresas. Sin la mano ni la caja rosada del fondo."
   },
   {
    "ref": "S019",
@@ -3116,8 +3116,8 @@
    "nivel": 1,
    "foto": "s019-1.webp",
    "kit": false,
-   "estado": "pendiente",
-   "tanda": 1
+   "estado": "directa",
+   "nota": "Se queda la real: la foto mide 529 px y corta la mitad izquierda de la paleta abierta, así que generarla obligaría a inventar las sombras que no se ven."
   },
   {
    "ref": "S020",
@@ -3128,8 +3128,8 @@
    "nivel": 1,
    "foto": "s020-1.webp",
    "kit": false,
-   "estado": "pendiente",
-   "tanda": 1
+   "estado": "aprobada",
+   "nota": "Codex: la paleta holográfica lila Raymar con 15 sombras (5 filas de 3) en el mismo orden: malva, glitter dorado, carbón; champaña, terracota, glitter plateado; glitter ciruela, glitter rosado, café; arena, café, glitter dorado; menta, glitter plateado, arena. Con su tapa abierta a la izquierda; sin el letrero del fondo ni el «#1» sobrepuesto."
   },
   {
    "ref": "S021",
@@ -3140,8 +3140,8 @@
    "nivel": 1,
    "foto": "s021-1.webp",
    "kit": false,
-   "estado": "pendiente",
-   "tanda": 1
+   "estado": "aprobada",
+   "nota": "Codex con reintento: la primera inventó «10 SOMBRAS EN TONOS DE VERANO» y «Palette» en la tapa; el reintento deja solo USHAS, Summer, EYE SHADOW y OMBRETTO • SOMBRAS DE OJOS, con las gotas y las rodajas de limón, y sin la palabra bajo «Summer» que la real no deja leer. 10 sombras (2 filas de 5) en el mismo orden; sin la mano, las plantas ni la segunda paleta."
   },
   {
    "ref": "S022",
@@ -3152,8 +3152,8 @@
    "nivel": 1,
    "foto": "s022-1.webp",
    "kit": false,
-   "estado": "pendiente",
-   "tanda": 1
+   "estado": "aprobada",
+   "nota": "Codex: la paleta negra Ruby Rose con sus 19 sombras redondas en los mismos tamaños y sitios: 5 glitters grandes (plateado verdoso, azul, dorado, fucsia y rosa claro) y 14 pequeñas. Los bordes que la foto corta quedan en negro liso; sin las brochas, las cajas ni el fondo."
   },
   {
    "ref": "S023",
@@ -3164,8 +3164,8 @@
    "nivel": 1,
    "foto": "s023-1.webp",
    "kit": false,
-   "estado": "pendiente",
-   "tanda": 1
+   "estado": "aprobada",
+   "nota": "Codex: la polvera negra MyK abierta con su espejo, 6 sombras en relieve (cobre, lila grisáceo, azul; bronce, negro, blanco) y el aplicador doble de esponja en su ranura. Una polvera; sin la mano ni las otras del fondo. Sin texto."
   },
   {
    "ref": "S026",
@@ -3176,8 +3176,8 @@
    "nivel": 1,
    "foto": "s026-1.webp",
    "kit": false,
-   "estado": "pendiente",
-   "tanda": 1
+   "estado": "descartada",
+   "nota": "Se queda la real. La primera de Codex escribió nombres de sombras inventados (Cabbage, Lambeer, Melting) y cambió la disposición; el reintento dejó las 35 sombras en su diamante con los nombres legibles, pero puso «Pretty» bajo la sombra que en la real dice Party y «Natural» bajo la que dice Hollywood."
   },
   {
    "ref": "S027",
@@ -3188,8 +3188,8 @@
    "nivel": 1,
    "foto": "s027-1.webp",
    "kit": false,
-   "estado": "pendiente",
-   "tanda": 1
+   "estado": "aprobada",
+   "nota": "Codex: las tres cajas Favorbeauty cerradas, en el mismo orden: la azul con la gatita coronada, la beige con el cervatillo coronado y su regalito, la lila con el mapache coronado, cada una con su marco dorado, moño verde y «FAVORBEAUTY®» en la cinta."
   },
   {
    "ref": "S029",
@@ -3200,8 +3200,8 @@
    "nivel": 1,
    "foto": "s029-1.webp",
    "kit": false,
-   "estado": "pendiente",
-   "tanda": 1
+   "estado": "directa",
+   "nota": "Se queda la real: la foto del catálogo ya es de producto sobre fondo blanco, con la caja y la paleta abierta de 48 sombras enteras."
   },
   {
    "ref": "S032",
@@ -3212,8 +3212,8 @@
    "nivel": 1,
    "foto": "s032-1.webp",
    "kit": false,
-   "estado": "pendiente",
-   "tanda": 1
+   "estado": "aprobada",
+   "nota": "Codex: la paleta Gemstones con 48 sombras redondas (8 filas de 6) en los mismos colores y orden, revisadas fila por fila, el borde dorado y la gema rosada con azul en el centro; la tapa rosada solo como el canto que se ve en la real. Sin la mano. Sin texto."
   },
   {
    "ref": "S033",
@@ -3224,8 +3224,8 @@
    "nivel": 1,
    "foto": "s033-1.webp",
    "kit": false,
-   "estado": "pendiente",
-   "tanda": 1
+   "estado": "aprobada",
+   "nota": "Codex: la paleta de espiral turquesa de Kevin & Coco abierta: 36 sombras (6 filas de 6) a la izquierda; a la derecha 18 (3 filas de 6) y 8 grandes (2 filas de 4), en los mismos colores y orden, con las notas musicales y «KEVIN&COCO®» dos veces con la misma letra estilizada de la real. Sin la pared."
   },
   {
    "ref": "S035",
@@ -3236,8 +3236,8 @@
    "nivel": 1,
    "foto": "s035-1.webp",
    "kit": true,
-   "estado": "pendiente",
-   "tanda": 1
+   "estado": "aprobada",
+   "nota": "Codex: el cofre Raymar abierto: tapa con espejo, el adhesivo de flores y 8 gemas (4 por lado); bandeja de arriba con 12 sombras; centro con iluminador, bronceador y 3 rubores; bandeja izquierda con 12 sombras; bandeja derecha con la esponja, 2 aplicadores dobles y 8 labiales (2 filas de 4). Mismos colores y orden; sin la piel ni el «#3» sobrepuesto."
   },
   {
    "ref": "S040",
@@ -3248,8 +3248,8 @@
    "nivel": 1,
    "foto": "s040-1.webp",
    "kit": false,
-   "estado": "pendiente",
-   "tanda": 1
+   "estado": "aprobada",
+   "nota": "Codex: el estuche libro abierto: a la izquierda el espejo, iluminador, rubor de rosa en relieve, rubor grande de rosa, 2 contornos ovalados cafés y 4 labiales redondos (coral, rosado, rojo naranja, vinotinto); a la derecha 24 sombras (8 filas de 3, la última con glitter dorado, champaña y rojo), 2 aplicadores y la brochita. Sin la mesa, perlas ni cristales."
   },
   {
    "ref": "S043",
@@ -3260,8 +3260,8 @@
    "nivel": 1,
    "foto": "s043-1.webp",
    "kit": false,
-   "estado": "pendiente",
-   "tanda": 1
+   "estado": "aprobada",
+   "nota": "Codex: la paleta doble hexagonal fucsia: arriba iluminador en espiral, dorado, dos rubores naranja, el tostado del centro y el de abajo (6), con los corazones pixelados y la estrella; abajo 22 sombras en filas de 2, 3, 4, 4, 4, 3 y 2 en el mismo orden, con los corazoncitos entre ellas. Sin la pared ni la mesa. Sin texto."
   },
   {
    "ref": "S044",
@@ -3272,8 +3272,8 @@
    "nivel": 1,
    "foto": "s044-1.webp",
    "kit": false,
-   "estado": "pendiente",
-   "tanda": 1
+   "estado": "aprobada",
+   "nota": "Codex: la paleta plateada Kirsche de tres paneles con 63 sombras (arriba 2 filas de 7, en medio 5 filas de 7, abajo 2 filas de 7) en los mismos colores y orden, revisadas fila por fila. Sin la mano ni la estantería. Sin texto."
   },
   {
    "ref": "S046",
@@ -3284,8 +3284,8 @@
    "nivel": 1,
    "foto": "s046-1.webp",
    "kit": false,
-   "estado": "pendiente",
-   "tanda": 1
+   "estado": "aprobada",
+   "nota": "Codex: las dos paletas «Joy to the world» de S.T.R COLOR, cada una con 12 sombras octagonales en 2 columnas y la rosada grande del centro, en los mismos colores y orden, con la letra dorada, las estrellas y los dibujos de la tapa. Sin la mano ni la madera."
   },
   {
    "ref": "S047",
@@ -3296,8 +3296,8 @@
    "nivel": 1,
    "foto": "s047-1.webp",
    "kit": false,
-   "estado": "pendiente",
-   "tanda": 1
+   "estado": "directa",
+   "nota": "Se queda la real: la foto corta la página izquierda de la paleta, que también lleva sombras, y la derecha trae más de veinte nombres impresos; generarla obligaría a inventar lo que no se ve."
   },
   {
    "ref": "S051",
@@ -3308,8 +3308,8 @@
    "nivel": 1,
    "foto": "s051-1.webp",
    "kit": false,
-   "estado": "pendiente",
-   "tanda": 1
+   "estado": "descartada",
+   "nota": "Se queda la real. Las 58 sombras quedaron en el mismo orden, pero en los dos intentos Codex redibujó a la chica de la ilustración con otra cara (ojos abiertos donde la real los tiene entrecerrados); la primera además escribió «KEVIIN&COCO» en el lomo."
   },
   {
    "ref": "S052",
@@ -3621,7 +3621,7 @@
    "foto": "p038-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 2
+   "tanda": 1
   },
   {
    "ref": "P040",
@@ -3633,7 +3633,7 @@
    "foto": "p040-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 2
+   "tanda": 1
   },
   {
    "ref": "P044",
@@ -3645,7 +3645,7 @@
    "foto": "p044-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 2
+   "tanda": 1
   },
   {
    "ref": "P046",
@@ -3657,7 +3657,7 @@
    "foto": "p046-1.webp",
    "kit": true,
    "estado": "pendiente",
-   "tanda": 2
+   "tanda": 1
   },
   {
    "ref": "P047",
@@ -3669,7 +3669,7 @@
    "foto": "p047-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 2
+   "tanda": 1
   },
   {
    "ref": "P048",
@@ -3681,7 +3681,7 @@
    "foto": "p048-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 2
+   "tanda": 1
   },
   {
    "ref": "P049",
@@ -3693,7 +3693,7 @@
    "foto": "p049-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 2
+   "tanda": 1
   },
   {
    "ref": "P050",
@@ -3705,7 +3705,7 @@
    "foto": "p050-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 2
+   "tanda": 1
   },
   {
    "ref": "P051",
@@ -3717,7 +3717,7 @@
    "foto": "p051-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 2
+   "tanda": 1
   },
   {
    "ref": "P052",
@@ -3729,7 +3729,7 @@
    "foto": "p052-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 2
+   "tanda": 1
   },
   {
    "ref": "P054",
@@ -3741,7 +3741,7 @@
    "foto": "p054-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 2
+   "tanda": 1
   },
   {
    "ref": "P055",
@@ -3753,7 +3753,7 @@
    "foto": "p055-1.webp",
    "kit": true,
    "estado": "pendiente",
-   "tanda": 2
+   "tanda": 1
   },
   {
    "ref": "P056",
@@ -3765,7 +3765,7 @@
    "foto": "p056-1.webp",
    "kit": true,
    "estado": "pendiente",
-   "tanda": 2
+   "tanda": 1
   },
   {
    "ref": "P058",
@@ -3777,7 +3777,7 @@
    "foto": "p058-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 2
+   "tanda": 1
   },
   {
    "ref": "P060",
@@ -3789,7 +3789,7 @@
    "foto": "p060-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 2
+   "tanda": 1
   },
   {
    "ref": "P061",
@@ -3801,7 +3801,7 @@
    "foto": "p061-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 2
+   "tanda": 1
   },
   {
    "ref": "P063",
@@ -3813,7 +3813,7 @@
    "foto": "p063-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 2
+   "tanda": 1
   },
   {
    "ref": "P064",
@@ -3825,7 +3825,7 @@
    "foto": "p064-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 2
+   "tanda": 1
   },
   {
    "ref": "P065",
@@ -3837,7 +3837,7 @@
    "foto": "p065-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 2
+   "tanda": 1
   },
   {
    "ref": "P066",
@@ -3849,7 +3849,7 @@
    "foto": "p066-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 2
+   "tanda": 1
   },
   {
    "ref": "P067",
@@ -3861,7 +3861,7 @@
    "foto": "p067-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 2
+   "tanda": 1
   },
   {
    "ref": "P068",
@@ -3873,7 +3873,7 @@
    "foto": "p068-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 2
+   "tanda": 1
   },
   {
    "ref": "P069",
@@ -3885,7 +3885,7 @@
    "foto": "p069-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 2
+   "tanda": 1
   },
   {
    "ref": "P070",
@@ -3897,7 +3897,7 @@
    "foto": "p070-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 2
+   "tanda": 1
   },
   {
    "ref": "P072",
@@ -3909,7 +3909,7 @@
    "foto": "p072-1.webp",
    "kit": true,
    "estado": "pendiente",
-   "tanda": 2
+   "tanda": 1
   },
   {
    "ref": "P073",
@@ -3921,7 +3921,7 @@
    "foto": "p073-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 3
+   "tanda": 2
   },
   {
    "ref": "P074",
@@ -3933,7 +3933,7 @@
    "foto": "p074-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 3
+   "tanda": 2
   },
   {
    "ref": "P075",
@@ -3945,7 +3945,7 @@
    "foto": "p075-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 3
+   "tanda": 2
   },
   {
    "ref": "P076",
@@ -3957,7 +3957,7 @@
    "foto": "p076-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 3
+   "tanda": 2
   },
   {
    "ref": "P081",
@@ -3969,7 +3969,7 @@
    "foto": "p081-1.webp",
    "kit": true,
    "estado": "pendiente",
-   "tanda": 3
+   "tanda": 2
   },
   {
    "ref": "P082",
@@ -3981,7 +3981,7 @@
    "foto": "p082-1.webp",
    "kit": true,
    "estado": "pendiente",
-   "tanda": 3
+   "tanda": 2
   },
   {
    "ref": "P083",
@@ -3993,7 +3993,7 @@
    "foto": "p083-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 3
+   "tanda": 2
   },
   {
    "ref": "P084",
@@ -4005,7 +4005,7 @@
    "foto": "p084-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 3
+   "tanda": 2
   },
   {
    "ref": "P085",
@@ -4017,7 +4017,7 @@
    "foto": "p085-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 3
+   "tanda": 2
   },
   {
    "ref": "P087",
@@ -4029,7 +4029,7 @@
    "foto": "p087-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 3
+   "tanda": 2
   },
   {
    "ref": "P088",
@@ -4041,7 +4041,7 @@
    "foto": "p088-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 3
+   "tanda": 2
   },
   {
    "ref": "P090",
@@ -4053,7 +4053,7 @@
    "foto": "p090-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 3
+   "tanda": 2
   },
   {
    "ref": "P091",
@@ -4065,7 +4065,7 @@
    "foto": "p091-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 3
+   "tanda": 2
   },
   {
    "ref": "P092",
@@ -4077,7 +4077,7 @@
    "foto": "p092-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 3
+   "tanda": 2
   },
   {
    "ref": "P093",
@@ -4089,7 +4089,7 @@
    "foto": "p093-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 3
+   "tanda": 2
   },
   {
    "ref": "P096",
@@ -4101,7 +4101,7 @@
    "foto": "p096-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 3
+   "tanda": 2
   },
   {
    "ref": "P097",
@@ -4113,7 +4113,7 @@
    "foto": "p097-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 3
+   "tanda": 2
   },
   {
    "ref": "L009",
@@ -4125,7 +4125,7 @@
    "foto": "l009-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 3
+   "tanda": 2
   },
   {
    "ref": "L011",
@@ -4137,7 +4137,7 @@
    "foto": "l011-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 3
+   "tanda": 2
   },
   {
    "ref": "L012",
@@ -4149,7 +4149,7 @@
    "foto": "l012-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 3
+   "tanda": 2
   },
   {
    "ref": "L014",
@@ -4161,7 +4161,7 @@
    "foto": "l014-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 3
+   "tanda": 2
   },
   {
    "ref": "L015",
@@ -4173,7 +4173,7 @@
    "foto": "l015-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 3
+   "tanda": 2
   },
   {
    "ref": "L016",
@@ -4185,7 +4185,7 @@
    "foto": "l016-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 3
+   "tanda": 2
   },
   {
    "ref": "L019",
@@ -4197,7 +4197,7 @@
    "foto": "l019-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 3
+   "tanda": 2
   },
   {
    "ref": "L020",
@@ -4209,7 +4209,7 @@
    "foto": "l020-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 3
+   "tanda": 2
   },
   {
    "ref": "L022",
@@ -4221,7 +4221,7 @@
    "foto": "l022-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 4
+   "tanda": 3
   },
   {
    "ref": "L023",
@@ -4233,7 +4233,7 @@
    "foto": "l023-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 4
+   "tanda": 3
   },
   {
    "ref": "L024",
@@ -4245,7 +4245,7 @@
    "foto": "l024-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 4
+   "tanda": 3
   },
   {
    "ref": "L026",
@@ -4257,7 +4257,7 @@
    "foto": "l026-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 4
+   "tanda": 3
   },
   {
    "ref": "L027",
@@ -4269,7 +4269,7 @@
    "foto": "l027-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 4
+   "tanda": 3
   },
   {
    "ref": "L028",
@@ -4281,7 +4281,7 @@
    "foto": "l028-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 4
+   "tanda": 3
   },
   {
    "ref": "L029",
@@ -4293,7 +4293,7 @@
    "foto": "l029-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 4
+   "tanda": 3
   },
   {
    "ref": "L030",
@@ -4305,7 +4305,7 @@
    "foto": "l030-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 4
+   "tanda": 3
   },
   {
    "ref": "L031",
@@ -4317,7 +4317,7 @@
    "foto": "l031-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 4
+   "tanda": 3
   },
   {
    "ref": "L032",
@@ -4329,7 +4329,7 @@
    "foto": "l032-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 4
+   "tanda": 3
   },
   {
    "ref": "L033",
@@ -4341,7 +4341,7 @@
    "foto": "l033-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 4
+   "tanda": 3
   },
   {
    "ref": "L034",
@@ -4353,7 +4353,7 @@
    "foto": "l034-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 4
+   "tanda": 3
   },
   {
    "ref": "L036",
@@ -4365,7 +4365,7 @@
    "foto": "l036-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 4
+   "tanda": 3
   },
   {
    "ref": "L037",
@@ -4377,7 +4377,7 @@
    "foto": "l037-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 4
+   "tanda": 3
   },
   {
    "ref": "L038",
@@ -4389,7 +4389,7 @@
    "foto": "l038-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 4
+   "tanda": 3
   },
   {
    "ref": "L040",
@@ -4401,7 +4401,7 @@
    "foto": "l040-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 4
+   "tanda": 3
   },
   {
    "ref": "L041",
@@ -4413,7 +4413,7 @@
    "foto": "l041-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 4
+   "tanda": 3
   },
   {
    "ref": "L042",
@@ -4425,7 +4425,7 @@
    "foto": "l042-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 4
+   "tanda": 3
   },
   {
    "ref": "L043",
@@ -4437,7 +4437,7 @@
    "foto": "l043-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 4
+   "tanda": 3
   },
   {
    "ref": "L047",
@@ -4449,7 +4449,7 @@
    "foto": "l047-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 4
+   "tanda": 3
   },
   {
    "ref": "L048",
@@ -4461,7 +4461,7 @@
    "foto": "l048-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 4
+   "tanda": 3
   },
   {
    "ref": "L049",
@@ -4473,7 +4473,7 @@
    "foto": "l049-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 4
+   "tanda": 3
   },
   {
    "ref": "L052",
@@ -4485,7 +4485,7 @@
    "foto": "l052-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 4
+   "tanda": 3
   },
   {
    "ref": "L053",
@@ -4497,7 +4497,7 @@
    "foto": "l053-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 4
+   "tanda": 3
   },
   {
    "ref": "L054",
@@ -4509,7 +4509,7 @@
    "foto": "l054-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 4
+   "tanda": 3
   },
   {
    "ref": "L055",
@@ -4521,7 +4521,7 @@
    "foto": "l055-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 5
+   "tanda": 4
   },
   {
    "ref": "L056",
@@ -4533,7 +4533,7 @@
    "foto": "l056-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 5
+   "tanda": 4
   },
   {
    "ref": "L057",
@@ -4545,7 +4545,7 @@
    "foto": "l057-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 5
+   "tanda": 4
   },
   {
    "ref": "L058",
@@ -4557,7 +4557,7 @@
    "foto": "l058-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 5
+   "tanda": 4
   },
   {
    "ref": "L059",
@@ -4569,7 +4569,7 @@
    "foto": "l059-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 5
+   "tanda": 4
   },
   {
    "ref": "L061",
@@ -4581,7 +4581,7 @@
    "foto": "l061-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 5
+   "tanda": 4
   },
   {
    "ref": "L062",
@@ -4593,7 +4593,7 @@
    "foto": "l062-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 5
+   "tanda": 4
   },
   {
    "ref": "L063",
@@ -4605,7 +4605,7 @@
    "foto": "l063-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 5
+   "tanda": 4
   },
   {
    "ref": "L064",
@@ -4617,7 +4617,7 @@
    "foto": "l064-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 5
+   "tanda": 4
   },
   {
    "ref": "L065",
@@ -4629,7 +4629,7 @@
    "foto": "l065-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 5
+   "tanda": 4
   },
   {
    "ref": "L066",
@@ -4641,7 +4641,7 @@
    "foto": "l066-1.webp",
    "kit": true,
    "estado": "pendiente",
-   "tanda": 5
+   "tanda": 4
   },
   {
    "ref": "L067",
@@ -4653,7 +4653,7 @@
    "foto": "l067-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 5
+   "tanda": 4
   },
   {
    "ref": "L068",
@@ -4665,7 +4665,7 @@
    "foto": "l068-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 5
+   "tanda": 4
   },
   {
    "ref": "L069",
@@ -4677,7 +4677,7 @@
    "foto": "l069-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 5
+   "tanda": 4
   },
   {
    "ref": "L070",
@@ -4689,7 +4689,7 @@
    "foto": "l070-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 5
+   "tanda": 4
   },
   {
    "ref": "L071",
@@ -4701,7 +4701,7 @@
    "foto": "l071-1.webp",
    "kit": true,
    "estado": "pendiente",
-   "tanda": 5
+   "tanda": 4
   },
   {
    "ref": "L072",
@@ -4713,7 +4713,7 @@
    "foto": "l072-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 5
+   "tanda": 4
   },
   {
    "ref": "L073",
@@ -4725,7 +4725,7 @@
    "foto": "l073-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 5
+   "tanda": 4
   },
   {
    "ref": "L075",
@@ -4737,7 +4737,7 @@
    "foto": "l075-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 5
+   "tanda": 4
   },
   {
    "ref": "L076",
@@ -4749,7 +4749,7 @@
    "foto": "l076-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 5
+   "tanda": 4
   },
   {
    "ref": "L077",
@@ -4761,7 +4761,7 @@
    "foto": "l077-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 5
+   "tanda": 4
   },
   {
    "ref": "L079",
@@ -4773,7 +4773,7 @@
    "foto": "l079-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 5
+   "tanda": 4
   },
   {
    "ref": "L080",
@@ -4785,7 +4785,7 @@
    "foto": "l080-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 5
+   "tanda": 4
   },
   {
    "ref": "L082",
@@ -4797,7 +4797,7 @@
    "foto": "l082-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 5
+   "tanda": 4
   },
   {
    "ref": "R010",
@@ -4809,7 +4809,7 @@
    "foto": "r010-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 5
+   "tanda": 4
   },
   {
    "ref": "R011",
@@ -4821,7 +4821,7 @@
    "foto": "r011-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 6
+   "tanda": 5
   },
   {
    "ref": "R013",
@@ -4833,7 +4833,7 @@
    "foto": "r013-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 6
+   "tanda": 5
   },
   {
    "ref": "R014",
@@ -4845,7 +4845,7 @@
    "foto": "r014-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 6
+   "tanda": 5
   },
   {
    "ref": "R015",
@@ -4857,7 +4857,7 @@
    "foto": "r015-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 6
+   "tanda": 5
   },
   {
    "ref": "R017",
@@ -4869,7 +4869,7 @@
    "foto": "r017-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 6
+   "tanda": 5
   },
   {
    "ref": "R019",
@@ -4881,7 +4881,7 @@
    "foto": "r019-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 6
+   "tanda": 5
   },
   {
    "ref": "R020",
@@ -4893,7 +4893,7 @@
    "foto": "r020-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 6
+   "tanda": 5
   },
   {
    "ref": "R021",
@@ -4905,7 +4905,7 @@
    "foto": "r021-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 6
+   "tanda": 5
   },
   {
    "ref": "R024",
@@ -4917,7 +4917,7 @@
    "foto": "r024-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 6
+   "tanda": 5
   },
   {
    "ref": "R025",
@@ -4929,7 +4929,7 @@
    "foto": "r025-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 6
+   "tanda": 5
   },
   {
    "ref": "R026",
@@ -4941,7 +4941,7 @@
    "foto": "r026-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 6
+   "tanda": 5
   },
   {
    "ref": "R027",
@@ -4953,7 +4953,7 @@
    "foto": "r027-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 6
+   "tanda": 5
   },
   {
    "ref": "R028",
@@ -4965,7 +4965,7 @@
    "foto": "r028-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 6
+   "tanda": 5
   },
   {
    "ref": "R029",
@@ -4977,7 +4977,7 @@
    "foto": "r029-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 6
+   "tanda": 5
   },
   {
    "ref": "R030",
@@ -4989,7 +4989,7 @@
    "foto": "r030-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 6
+   "tanda": 5
   },
   {
    "ref": "R031",
@@ -5001,7 +5001,7 @@
    "foto": "r031-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 6
+   "tanda": 5
   },
   {
    "ref": "R033",
@@ -5013,7 +5013,7 @@
    "foto": "r033-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 6
+   "tanda": 5
   },
   {
    "ref": "R034",
@@ -5025,7 +5025,7 @@
    "foto": "r034-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 6
+   "tanda": 5
   },
   {
    "ref": "R035",
@@ -5037,7 +5037,7 @@
    "foto": "r035-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 6
+   "tanda": 5
   },
   {
    "ref": "R036",
@@ -5049,7 +5049,7 @@
    "foto": "r036-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 6
+   "tanda": 5
   },
   {
    "ref": "R037",
@@ -5061,7 +5061,7 @@
    "foto": "r037-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 6
+   "tanda": 5
   },
   {
    "ref": "R038",
@@ -5073,7 +5073,7 @@
    "foto": "r038-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 6
+   "tanda": 5
   },
   {
    "ref": "R039",
@@ -5085,7 +5085,7 @@
    "foto": "r039-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 6
+   "tanda": 5
   },
   {
    "ref": "R041",
@@ -5097,7 +5097,7 @@
    "foto": "r041-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 6
+   "tanda": 5
   },
   {
    "ref": "R042",
@@ -5109,7 +5109,7 @@
    "foto": "r042-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 6
+   "tanda": 5
   },
   {
    "ref": "R045",
@@ -5121,7 +5121,7 @@
    "foto": "r045-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 7
+   "tanda": 6
   },
   {
    "ref": "R046",
@@ -5133,7 +5133,7 @@
    "foto": "r046-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 7
+   "tanda": 6
   },
   {
    "ref": "R048",
@@ -5145,7 +5145,7 @@
    "foto": "r048-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 7
+   "tanda": 6
   },
   {
    "ref": "R049",
@@ -5157,7 +5157,7 @@
    "foto": "r049-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 7
+   "tanda": 6
   },
   {
    "ref": "R051",
@@ -5169,7 +5169,7 @@
    "foto": "r051-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 7
+   "tanda": 6
   },
   {
    "ref": "R052",
@@ -5181,7 +5181,7 @@
    "foto": "r052-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 7
+   "tanda": 6
   },
   {
    "ref": "R053",
@@ -5193,7 +5193,7 @@
    "foto": "r053-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 7
+   "tanda": 6
   },
   {
    "ref": "R054",
@@ -5205,7 +5205,7 @@
    "foto": "r054-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 7
+   "tanda": 6
   },
   {
    "ref": "R055",
@@ -5217,7 +5217,7 @@
    "foto": "r055-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 7
+   "tanda": 6
   },
   {
    "ref": "R057",
@@ -5229,7 +5229,7 @@
    "foto": "r057-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 7
+   "tanda": 6
   },
   {
    "ref": "R058",
@@ -5241,7 +5241,7 @@
    "foto": "r058-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 7
+   "tanda": 6
   },
   {
    "ref": "R059",
@@ -5253,7 +5253,7 @@
    "foto": "r059-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 7
+   "tanda": 6
   },
   {
    "ref": "R060",
@@ -5265,7 +5265,7 @@
    "foto": "r060-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 7
+   "tanda": 6
   },
   {
    "ref": "R061",
@@ -5277,7 +5277,7 @@
    "foto": "r061-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 7
+   "tanda": 6
   },
   {
    "ref": "R062",
@@ -5289,7 +5289,7 @@
    "foto": "r062-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 7
+   "tanda": 6
   },
   {
    "ref": "R063",
@@ -5301,7 +5301,7 @@
    "foto": "r063-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 7
+   "tanda": 6
   },
   {
    "ref": "R065",
@@ -5313,7 +5313,7 @@
    "foto": "r065-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 7
+   "tanda": 6
   },
   {
    "ref": "R066",
@@ -5325,7 +5325,7 @@
    "foto": "r066-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 7
+   "tanda": 6
   },
   {
    "ref": "R067",
@@ -5337,7 +5337,7 @@
    "foto": "r067-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 7
+   "tanda": 6
   },
   {
    "ref": "R068",
@@ -5349,7 +5349,7 @@
    "foto": "r068-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 7
+   "tanda": 6
   },
   {
    "ref": "R070",
@@ -5361,7 +5361,7 @@
    "foto": "r070-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 7
+   "tanda": 6
   },
   {
    "ref": "R072",
@@ -5373,7 +5373,7 @@
    "foto": "r072-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 7
+   "tanda": 6
   },
   {
    "ref": "R073",
@@ -5385,7 +5385,7 @@
    "foto": "r073-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 7
+   "tanda": 6
   },
   {
    "ref": "C012",
@@ -5397,7 +5397,7 @@
    "foto": "c012-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 7
+   "tanda": 6
   },
   {
    "ref": "C013",
@@ -5409,7 +5409,7 @@
    "foto": "c013-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 7
+   "tanda": 6
   },
   {
    "ref": "C014",
@@ -5421,7 +5421,7 @@
    "foto": "c014-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 8
+   "tanda": 7
   },
   {
    "ref": "C018",
@@ -5433,7 +5433,7 @@
    "foto": "c018-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 8
+   "tanda": 7
   },
   {
    "ref": "C019",
@@ -5445,7 +5445,7 @@
    "foto": "c019-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 8
+   "tanda": 7
   },
   {
    "ref": "C020",
@@ -5457,7 +5457,7 @@
    "foto": "c020-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 8
+   "tanda": 7
   },
   {
    "ref": "C021",
@@ -5469,7 +5469,7 @@
    "foto": "c021-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 8
+   "tanda": 7
   },
   {
    "ref": "C022",
@@ -5481,7 +5481,7 @@
    "foto": "c022-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 8
+   "tanda": 7
   },
   {
    "ref": "C023",
@@ -5493,7 +5493,7 @@
    "foto": "c023-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 8
+   "tanda": 7
   },
   {
    "ref": "C024",
@@ -5505,7 +5505,7 @@
    "foto": "c024-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 8
+   "tanda": 7
   },
   {
    "ref": "C025",
@@ -5517,7 +5517,7 @@
    "foto": "c025-1.webp",
    "kit": true,
    "estado": "pendiente",
-   "tanda": 8
+   "tanda": 7
   },
   {
    "ref": "C026",
@@ -5529,7 +5529,7 @@
    "foto": "c026-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 8
+   "tanda": 7
   },
   {
    "ref": "C027",
@@ -5541,7 +5541,7 @@
    "foto": "c027-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 8
+   "tanda": 7
   },
   {
    "ref": "C030",
@@ -5553,7 +5553,7 @@
    "foto": "c030-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 8
+   "tanda": 7
   },
   {
    "ref": "C031",
@@ -5565,7 +5565,7 @@
    "foto": "c031-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 8
+   "tanda": 7
   },
   {
    "ref": "C032",
@@ -5577,7 +5577,7 @@
    "foto": "c032-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 8
+   "tanda": 7
   },
   {
    "ref": "C035",
@@ -5589,7 +5589,7 @@
    "foto": "c035-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 8
+   "tanda": 7
   },
   {
    "ref": "C036",
@@ -5601,7 +5601,7 @@
    "foto": "c036-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 8
+   "tanda": 7
   },
   {
    "ref": "C037",
@@ -5613,7 +5613,7 @@
    "foto": "c037-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 8
+   "tanda": 7
   },
   {
    "ref": "C038",
@@ -5625,7 +5625,7 @@
    "foto": "c038-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 8
+   "tanda": 7
   },
   {
    "ref": "C040",
@@ -5637,7 +5637,7 @@
    "foto": "c040-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 8
+   "tanda": 7
   },
   {
    "ref": "C041",
@@ -5649,7 +5649,7 @@
    "foto": "c041-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 8
+   "tanda": 7
   },
   {
    "ref": "C042",
@@ -5661,7 +5661,7 @@
    "foto": "c042-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 8
+   "tanda": 7
   },
   {
    "ref": "C043",
@@ -5673,7 +5673,7 @@
    "foto": "c043-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 8
+   "tanda": 7
   },
   {
    "ref": "C045",
@@ -5685,7 +5685,7 @@
    "foto": "c045-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 8
+   "tanda": 7
   },
   {
    "ref": "C046",
@@ -5697,7 +5697,7 @@
    "foto": "c046-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 8
+   "tanda": 7
   },
   {
    "ref": "C047",
@@ -5709,7 +5709,7 @@
    "foto": "c047-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 8
+   "tanda": 7
   },
   {
    "ref": "C048",
@@ -5721,7 +5721,7 @@
    "foto": "c048-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 9
+   "tanda": 8
   },
   {
    "ref": "C049",
@@ -5733,7 +5733,7 @@
    "foto": "c049-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 9
+   "tanda": 8
   },
   {
    "ref": "C050",
@@ -5745,7 +5745,7 @@
    "foto": "c050-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 9
+   "tanda": 8
   },
   {
    "ref": "C051",
@@ -5757,7 +5757,7 @@
    "foto": "c051-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 9
+   "tanda": 8
   },
   {
    "ref": "C052",
@@ -5769,7 +5769,7 @@
    "foto": "c052-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 9
+   "tanda": 8
   },
   {
    "ref": "C054",
@@ -5781,7 +5781,7 @@
    "foto": "c054-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 9
+   "tanda": 8
   },
   {
    "ref": "C055",
@@ -5793,7 +5793,7 @@
    "foto": "c055-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 9
+   "tanda": 8
   },
   {
    "ref": "C056",
@@ -5805,7 +5805,7 @@
    "foto": "c056-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 9
+   "tanda": 8
   },
   {
    "ref": "C057",
@@ -5817,7 +5817,7 @@
    "foto": "c057-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 9
+   "tanda": 8
   },
   {
    "ref": "C058",
@@ -5829,7 +5829,7 @@
    "foto": "c058-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 9
+   "tanda": 8
   },
   {
    "ref": "C059",
@@ -5841,7 +5841,7 @@
    "foto": "c059-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 9
+   "tanda": 8
   },
   {
    "ref": "C060",
@@ -5853,7 +5853,7 @@
    "foto": "c060-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 9
+   "tanda": 8
   },
   {
    "ref": "C062",
@@ -5865,7 +5865,7 @@
    "foto": "c062-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 9
+   "tanda": 8
   },
   {
    "ref": "C064",
@@ -5877,7 +5877,7 @@
    "foto": "c064-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 9
+   "tanda": 8
   },
   {
    "ref": "C065",
@@ -5889,7 +5889,7 @@
    "foto": "c065-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 9
+   "tanda": 8
   },
   {
    "ref": "C066",
@@ -5901,7 +5901,7 @@
    "foto": "c066-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 9
+   "tanda": 8
   },
   {
    "ref": "C067",
@@ -5913,7 +5913,7 @@
    "foto": "c067-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 9
+   "tanda": 8
   },
   {
    "ref": "C069",
@@ -5925,7 +5925,7 @@
    "foto": "c069-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 9
+   "tanda": 8
   },
   {
    "ref": "C070",
@@ -5937,7 +5937,7 @@
    "foto": "c070-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 9
+   "tanda": 8
   },
   {
    "ref": "C072",
@@ -5949,7 +5949,7 @@
    "foto": "c072-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 9
+   "tanda": 8
   },
   {
    "ref": "C073",
@@ -5961,7 +5961,7 @@
    "foto": "c073-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 9
+   "tanda": 8
   },
   {
    "ref": "C074",
@@ -5973,7 +5973,7 @@
    "foto": "c074-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 9
+   "tanda": 8
   },
   {
    "ref": "C075",
@@ -5985,7 +5985,7 @@
    "foto": "c075-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 9
+   "tanda": 8
   },
   {
    "ref": "C076",
@@ -5997,7 +5997,7 @@
    "foto": "c076-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 9
+   "tanda": 8
   },
   {
    "ref": "C077",
@@ -6009,7 +6009,7 @@
    "foto": "c077-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 9
+   "tanda": 8
   },
   {
    "ref": "C078",
@@ -6021,7 +6021,7 @@
    "foto": "c078-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 10
+   "tanda": 9
   },
   {
    "ref": "C079",
@@ -6033,7 +6033,7 @@
    "foto": "c079-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 10
+   "tanda": 9
   },
   {
    "ref": "C080",
@@ -6045,7 +6045,7 @@
    "foto": "c080-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 10
+   "tanda": 9
   },
   {
    "ref": "C081",
@@ -6057,7 +6057,7 @@
    "foto": "c081-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 10
+   "tanda": 9
   },
   {
    "ref": "C082",
@@ -6069,7 +6069,7 @@
    "foto": "c082-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 10
+   "tanda": 9
   },
   {
    "ref": "C083",
@@ -6081,7 +6081,7 @@
    "foto": "c083-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 10
+   "tanda": 9
   },
   {
    "ref": "C084",
@@ -6093,7 +6093,7 @@
    "foto": "c084-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 10
+   "tanda": 9
   },
   {
    "ref": "C085",
@@ -6105,7 +6105,7 @@
    "foto": "c085-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 10
+   "tanda": 9
   },
   {
    "ref": "C086",
@@ -6117,7 +6117,7 @@
    "foto": "c086-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 10
+   "tanda": 9
   },
   {
    "ref": "C087",
@@ -6129,7 +6129,7 @@
    "foto": "c087-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 10
+   "tanda": 9
   },
   {
    "ref": "C088",
@@ -6141,7 +6141,7 @@
    "foto": "c088-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 10
+   "tanda": 9
   },
   {
    "ref": "C089",
@@ -6153,7 +6153,7 @@
    "foto": "c089-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 10
+   "tanda": 9
   },
   {
    "ref": "C090",
@@ -6165,7 +6165,7 @@
    "foto": "c090-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 10
+   "tanda": 9
   },
   {
    "ref": "C091",
@@ -6177,7 +6177,7 @@
    "foto": "c091-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 10
+   "tanda": 9
   },
   {
    "ref": "C092",
@@ -6189,7 +6189,7 @@
    "foto": "c092-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 10
+   "tanda": 9
   },
   {
    "ref": "C093",
@@ -6201,7 +6201,7 @@
    "foto": "c093-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 10
+   "tanda": 9
   },
   {
    "ref": "C094",
@@ -6213,7 +6213,7 @@
    "foto": "c094-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 10
+   "tanda": 9
   },
   {
    "ref": "C095",
@@ -6225,7 +6225,7 @@
    "foto": "c095-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 10
+   "tanda": 9
   },
   {
    "ref": "C096",
@@ -6237,7 +6237,7 @@
    "foto": "c096-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 10
+   "tanda": 9
   },
   {
    "ref": "C097",
@@ -6249,7 +6249,7 @@
    "foto": "c097-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 10
+   "tanda": 9
   },
   {
    "ref": "C098",
@@ -6261,7 +6261,7 @@
    "foto": "c098-1.webp",
    "kit": true,
    "estado": "pendiente",
-   "tanda": 10
+   "tanda": 9
   },
   {
    "ref": "C099",
@@ -6273,7 +6273,7 @@
    "foto": "c099-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 10
+   "tanda": 9
   },
   {
    "ref": "C100",
@@ -6285,7 +6285,7 @@
    "foto": "c100-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 10
+   "tanda": 9
   },
   {
    "ref": "C101",
@@ -6297,7 +6297,7 @@
    "foto": "c101-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 10
+   "tanda": 9
   },
   {
    "ref": "C102",
@@ -6309,7 +6309,7 @@
    "foto": "c102-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 10
+   "tanda": 9
   },
   {
    "ref": "C103",
@@ -6321,7 +6321,7 @@
    "foto": "c103-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 11
+   "tanda": 10
   },
   {
    "ref": "C104",
@@ -6333,7 +6333,7 @@
    "foto": "c104-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 11
+   "tanda": 10
   },
   {
    "ref": "C105",
@@ -6345,7 +6345,7 @@
    "foto": "c105-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 11
+   "tanda": 10
   },
   {
    "ref": "C106",
@@ -6357,7 +6357,7 @@
    "foto": "c106-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 11
+   "tanda": 10
   },
   {
    "ref": "C107",
@@ -6369,7 +6369,7 @@
    "foto": "c107-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 11
+   "tanda": 10
   },
   {
    "ref": "C108",
@@ -6381,7 +6381,7 @@
    "foto": "c108-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 11
+   "tanda": 10
   },
   {
    "ref": "C110",
@@ -6393,7 +6393,7 @@
    "foto": "c110-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 11
+   "tanda": 10
   },
   {
    "ref": "C111",
@@ -6405,7 +6405,7 @@
    "foto": "c111-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 11
+   "tanda": 10
   },
   {
    "ref": "C112",
@@ -6417,7 +6417,7 @@
    "foto": "c112-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 11
+   "tanda": 10
   },
   {
    "ref": "C113",
@@ -6429,7 +6429,7 @@
    "foto": "c113-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 11
+   "tanda": 10
   },
   {
    "ref": "C114",
@@ -6441,7 +6441,7 @@
    "foto": "c114-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 11
+   "tanda": 10
   },
   {
    "ref": "C115",
@@ -6453,7 +6453,7 @@
    "foto": "c115-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 11
+   "tanda": 10
   },
   {
    "ref": "C116",
@@ -6465,7 +6465,7 @@
    "foto": "c116-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 11
+   "tanda": 10
   },
   {
    "ref": "C117",
@@ -6477,7 +6477,7 @@
    "foto": "c117-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 11
+   "tanda": 10
   },
   {
    "ref": "C118",
@@ -6489,7 +6489,7 @@
    "foto": "c118-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 11
+   "tanda": 10
   },
   {
    "ref": "C119",
@@ -6501,7 +6501,7 @@
    "foto": "c119-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 11
+   "tanda": 10
   },
   {
    "ref": "C120",
@@ -6513,7 +6513,7 @@
    "foto": "c120-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 11
+   "tanda": 10
   },
   {
    "ref": "C121",
@@ -6525,7 +6525,7 @@
    "foto": "c121-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 11
+   "tanda": 10
   },
   {
    "ref": "C122",
@@ -6537,7 +6537,7 @@
    "foto": "c122-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 11
+   "tanda": 10
   },
   {
    "ref": "C123",
@@ -6549,7 +6549,7 @@
    "foto": "c123-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 11
+   "tanda": 10
   },
   {
    "ref": "C124",
@@ -6561,7 +6561,7 @@
    "foto": "c124-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 11
+   "tanda": 10
   },
   {
    "ref": "C125",
@@ -6573,7 +6573,7 @@
    "foto": "c125-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 11
+   "tanda": 10
   },
   {
    "ref": "C126",
@@ -6585,7 +6585,7 @@
    "foto": "c126-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 11
+   "tanda": 10
   },
   {
    "ref": "C127",
@@ -6597,7 +6597,7 @@
    "foto": "c127-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 11
+   "tanda": 10
   },
   {
    "ref": "C128",
@@ -6609,7 +6609,7 @@
    "foto": "c128-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 11
+   "tanda": 10
   },
   {
    "ref": "C129",
@@ -6621,7 +6621,7 @@
    "foto": "c129-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 12
+   "tanda": 11
   },
   {
    "ref": "C131",
@@ -6633,7 +6633,7 @@
    "foto": "c131-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 12
+   "tanda": 11
   },
   {
    "ref": "C132",
@@ -6645,7 +6645,7 @@
    "foto": "c132-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 12
+   "tanda": 11
   },
   {
    "ref": "C133",
@@ -6657,7 +6657,7 @@
    "foto": "c133-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 12
+   "tanda": 11
   },
   {
    "ref": "C134",
@@ -6669,7 +6669,7 @@
    "foto": "c134-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 12
+   "tanda": 11
   },
   {
    "ref": "C135",
@@ -6681,7 +6681,7 @@
    "foto": "c135-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 12
+   "tanda": 11
   },
   {
    "ref": "C136",
@@ -6693,7 +6693,7 @@
    "foto": "c136-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 12
+   "tanda": 11
   },
   {
    "ref": "C138",
@@ -6705,7 +6705,7 @@
    "foto": "c138-1.webp",
    "kit": true,
    "estado": "pendiente",
-   "tanda": 12
+   "tanda": 11
   },
   {
    "ref": "C139",
@@ -6717,7 +6717,7 @@
    "foto": "c139-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 12
+   "tanda": 11
   },
   {
    "ref": "C140",
@@ -6729,7 +6729,7 @@
    "foto": "c140-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 12
+   "tanda": 11
   },
   {
    "ref": "C144",
@@ -6741,7 +6741,7 @@
    "foto": "c144-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 12
+   "tanda": 11
   },
   {
    "ref": "C145",
@@ -6753,7 +6753,7 @@
    "foto": "c145-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 12
+   "tanda": 11
   },
   {
    "ref": "C146",
@@ -6765,7 +6765,7 @@
    "foto": "c146-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 12
+   "tanda": 11
   },
   {
    "ref": "C148",
@@ -6777,7 +6777,7 @@
    "foto": "c148-1.webp",
    "kit": true,
    "estado": "pendiente",
-   "tanda": 12
+   "tanda": 11
   },
   {
    "ref": "C151",
@@ -6789,7 +6789,7 @@
    "foto": "c151-1.webp",
    "kit": true,
    "estado": "pendiente",
-   "tanda": 12
+   "tanda": 11
   },
   {
    "ref": "C152",
@@ -6801,7 +6801,7 @@
    "foto": "c152-1.webp",
    "kit": true,
    "estado": "pendiente",
-   "tanda": 12
+   "tanda": 11
   },
   {
    "ref": "C154",
@@ -6813,7 +6813,7 @@
    "foto": "c154-1.webp",
    "kit": true,
    "estado": "pendiente",
-   "tanda": 12
+   "tanda": 11
   },
   {
    "ref": "C155",
@@ -6825,7 +6825,7 @@
    "foto": "c155-1.webp",
    "kit": true,
    "estado": "pendiente",
-   "tanda": 12
+   "tanda": 11
   },
   {
    "ref": "C156",
@@ -6837,7 +6837,7 @@
    "foto": "c156-1.webp",
    "kit": true,
    "estado": "pendiente",
-   "tanda": 12
+   "tanda": 11
   },
   {
    "ref": "C157",
@@ -6849,7 +6849,7 @@
    "foto": "c157-1.webp",
    "kit": true,
    "estado": "pendiente",
-   "tanda": 12
+   "tanda": 11
   },
   {
    "ref": "C158",
@@ -6861,7 +6861,7 @@
    "foto": "c158-1.webp",
    "kit": true,
    "estado": "pendiente",
-   "tanda": 12
+   "tanda": 11
   },
   {
    "ref": "C159",
@@ -6873,7 +6873,7 @@
    "foto": "c159-1.webp",
    "kit": true,
    "estado": "pendiente",
-   "tanda": 12
+   "tanda": 11
   },
   {
    "ref": "C160",
@@ -6885,7 +6885,7 @@
    "foto": "c160-1.webp",
    "kit": true,
    "estado": "pendiente",
-   "tanda": 12
+   "tanda": 11
   },
   {
    "ref": "C162",
@@ -6897,7 +6897,7 @@
    "foto": "c162-1.webp",
    "kit": true,
    "estado": "pendiente",
-   "tanda": 12
+   "tanda": 11
   },
   {
    "ref": "C163",
@@ -6909,7 +6909,7 @@
    "foto": "c163-1.webp",
    "kit": true,
    "estado": "pendiente",
-   "tanda": 12
+   "tanda": 11
   },
   {
    "ref": "C164",
@@ -6921,7 +6921,7 @@
    "foto": "c164-1.webp",
    "kit": true,
    "estado": "pendiente",
-   "tanda": 13
+   "tanda": 12
   },
   {
    "ref": "C165",
@@ -6933,7 +6933,7 @@
    "foto": "c165-1.webp",
    "kit": true,
    "estado": "pendiente",
-   "tanda": 13
+   "tanda": 12
   },
   {
    "ref": "B010",
@@ -6945,7 +6945,7 @@
    "foto": "b010-1.webp",
    "kit": true,
    "estado": "pendiente",
-   "tanda": 13
+   "tanda": 12
   },
   {
    "ref": "B011",
@@ -6957,7 +6957,7 @@
    "foto": "b011-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 13
+   "tanda": 12
   },
   {
    "ref": "B013",
@@ -6969,7 +6969,7 @@
    "foto": "b013-1.webp",
    "kit": true,
    "estado": "pendiente",
-   "tanda": 13
+   "tanda": 12
   },
   {
    "ref": "B015",
@@ -6981,7 +6981,7 @@
    "foto": "b015-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 13
+   "tanda": 12
   },
   {
    "ref": "B016",
@@ -6993,7 +6993,7 @@
    "foto": "b016-1.webp",
    "kit": true,
    "estado": "pendiente",
-   "tanda": 13
+   "tanda": 12
   },
   {
    "ref": "B017",
@@ -7005,7 +7005,7 @@
    "foto": "b017-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 13
+   "tanda": 12
   },
   {
    "ref": "B018",
@@ -7017,7 +7017,7 @@
    "foto": "b018-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 13
+   "tanda": 12
   },
   {
    "ref": "B019",
@@ -7029,7 +7029,7 @@
    "foto": "b019-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 13
+   "tanda": 12
   },
   {
    "ref": "B022",
@@ -7041,7 +7041,7 @@
    "foto": "b022-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 13
+   "tanda": 12
   },
   {
    "ref": "B024",
@@ -7053,7 +7053,7 @@
    "foto": "b024-1.webp",
    "kit": true,
    "estado": "pendiente",
-   "tanda": 13
+   "tanda": 12
   },
   {
    "ref": "B025",
@@ -7065,7 +7065,7 @@
    "foto": "b025-1.webp",
    "kit": true,
    "estado": "pendiente",
-   "tanda": 13
+   "tanda": 12
   },
   {
    "ref": "B028",
@@ -7077,7 +7077,7 @@
    "foto": "b028-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 13
+   "tanda": 12
   },
   {
    "ref": "B031",
@@ -7089,7 +7089,7 @@
    "foto": "b031-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 13
+   "tanda": 12
   },
   {
    "ref": "B032",
@@ -7101,7 +7101,7 @@
    "foto": "b032-1.webp",
    "kit": true,
    "estado": "pendiente",
-   "tanda": 13
+   "tanda": 12
   },
   {
    "ref": "B033",
@@ -7113,7 +7113,7 @@
    "foto": "b033-1.webp",
    "kit": true,
    "estado": "pendiente",
-   "tanda": 13
+   "tanda": 12
   },
   {
    "ref": "B034",
@@ -7125,7 +7125,7 @@
    "foto": "b034-1.webp",
    "kit": true,
    "estado": "pendiente",
-   "tanda": 13
+   "tanda": 12
   },
   {
    "ref": "B035",
@@ -7137,7 +7137,7 @@
    "foto": "b035-1.webp",
    "kit": true,
    "estado": "pendiente",
-   "tanda": 13
+   "tanda": 12
   },
   {
    "ref": "B036",
@@ -7149,7 +7149,7 @@
    "foto": "b036-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 13
+   "tanda": 12
   },
   {
    "ref": "B038",
@@ -7161,7 +7161,7 @@
    "foto": "b038-1.webp",
    "kit": true,
    "estado": "pendiente",
-   "tanda": 13
+   "tanda": 12
   },
   {
    "ref": "B039",
@@ -7173,7 +7173,7 @@
    "foto": "b039-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 13
+   "tanda": 12
   },
   {
    "ref": "B040",
@@ -7185,7 +7185,7 @@
    "foto": "b040-1.webp",
    "kit": true,
    "estado": "pendiente",
-   "tanda": 13
+   "tanda": 12
   },
   {
    "ref": "B043",
@@ -7197,7 +7197,7 @@
    "foto": "b043-1.webp",
    "kit": true,
    "estado": "pendiente",
-   "tanda": 13
+   "tanda": 12
   },
   {
    "ref": "A009",
@@ -7209,7 +7209,7 @@
    "foto": "a009-1.webp",
    "kit": true,
    "estado": "pendiente",
-   "tanda": 13
+   "tanda": 12
   },
   {
    "ref": "A010",
@@ -7221,7 +7221,7 @@
    "foto": "a010-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 14
+   "tanda": 13
   },
   {
    "ref": "A014",
@@ -7233,7 +7233,7 @@
    "foto": "a014-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 14
+   "tanda": 13
   },
   {
    "ref": "A021",
@@ -7245,7 +7245,7 @@
    "foto": "a021-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 14
+   "tanda": 13
   },
   {
    "ref": "A022",
@@ -7257,7 +7257,7 @@
    "foto": "a022-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 14
+   "tanda": 13
   },
   {
    "ref": "A023",
@@ -7269,7 +7269,7 @@
    "foto": "a023-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 14
+   "tanda": 13
   },
   {
    "ref": "A025",
@@ -7281,7 +7281,7 @@
    "foto": "a025-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 14
+   "tanda": 13
   },
   {
    "ref": "A026",
@@ -7293,7 +7293,7 @@
    "foto": "a026-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 14
+   "tanda": 13
   },
   {
    "ref": "A027",
@@ -7305,7 +7305,7 @@
    "foto": "a027-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 14
+   "tanda": 13
   },
   {
    "ref": "A028",
@@ -7317,7 +7317,7 @@
    "foto": "a028-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 14
+   "tanda": 13
   },
   {
    "ref": "A030",
@@ -7329,7 +7329,7 @@
    "foto": "a030-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 14
+   "tanda": 13
   },
   {
    "ref": "A031",
@@ -7341,7 +7341,7 @@
    "foto": "a031-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 14
+   "tanda": 13
   },
   {
    "ref": "A035",
@@ -7353,7 +7353,7 @@
    "foto": "a035-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 14
+   "tanda": 13
   },
   {
    "ref": "A038",
@@ -7365,7 +7365,7 @@
    "foto": "a038-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 14
+   "tanda": 13
   },
   {
    "ref": "A039",
@@ -7377,7 +7377,7 @@
    "foto": "a039-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 14
+   "tanda": 13
   },
   {
    "ref": "A041",
@@ -7389,7 +7389,7 @@
    "foto": "a041-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 14
+   "tanda": 13
   },
   {
    "ref": "A042",
@@ -7401,7 +7401,7 @@
    "foto": "a042-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 14
+   "tanda": 13
   },
   {
    "ref": "A043",
@@ -7413,7 +7413,7 @@
    "foto": "a043-1.webp",
    "kit": true,
    "estado": "pendiente",
-   "tanda": 14
+   "tanda": 13
   },
   {
    "ref": "A044",
@@ -7425,7 +7425,7 @@
    "foto": "a044-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 14
+   "tanda": 13
   },
   {
    "ref": "A047",
@@ -7437,7 +7437,7 @@
    "foto": "a047-1.webp",
    "kit": true,
    "estado": "pendiente",
-   "tanda": 14
+   "tanda": 13
   },
   {
    "ref": "A048",
@@ -7449,7 +7449,7 @@
    "foto": "a048-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 14
+   "tanda": 13
   },
   {
    "ref": "A051",
@@ -7461,7 +7461,7 @@
    "foto": "a051-1.webp",
    "kit": true,
    "estado": "pendiente",
-   "tanda": 14
+   "tanda": 13
   },
   {
    "ref": "A053",
@@ -7473,7 +7473,7 @@
    "foto": "a053-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 14
+   "tanda": 13
   },
   {
    "ref": "A055",
@@ -7485,7 +7485,7 @@
    "foto": "a055-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 14
+   "tanda": 13
   },
   {
    "ref": "A056",
@@ -7497,7 +7497,7 @@
    "foto": "a056-1.webp",
    "kit": true,
    "estado": "pendiente",
-   "tanda": 14
+   "tanda": 13
   },
   {
    "ref": "A057",
@@ -7509,7 +7509,7 @@
    "foto": "a057-1.webp",
    "kit": true,
    "estado": "pendiente",
-   "tanda": 14
+   "tanda": 13
   },
   {
    "ref": "A058",
@@ -7521,7 +7521,7 @@
    "foto": "a058-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 15
+   "tanda": 14
   },
   {
    "ref": "A060",
@@ -7533,7 +7533,7 @@
    "foto": "a060-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 15
+   "tanda": 14
   },
   {
    "ref": "A061",
@@ -7545,7 +7545,7 @@
    "foto": "a061-1.webp",
    "kit": true,
    "estado": "pendiente",
-   "tanda": 15
+   "tanda": 14
   },
   {
    "ref": "A062",
@@ -7557,7 +7557,7 @@
    "foto": "a062-1.webp",
    "kit": true,
    "estado": "pendiente",
-   "tanda": 15
+   "tanda": 14
   },
   {
    "ref": "A063",
@@ -7569,7 +7569,7 @@
    "foto": "a063-1.webp",
    "kit": true,
    "estado": "pendiente",
-   "tanda": 15
+   "tanda": 14
   },
   {
    "ref": "A064",
@@ -7581,7 +7581,7 @@
    "foto": "a064-1.webp",
    "kit": true,
    "estado": "pendiente",
-   "tanda": 15
+   "tanda": 14
   },
   {
    "ref": "A065",
@@ -7593,7 +7593,7 @@
    "foto": "a065-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 15
+   "tanda": 14
   },
   {
    "ref": "A066",
@@ -7605,7 +7605,7 @@
    "foto": "a066-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 15
+   "tanda": 14
   },
   {
    "ref": "A067",
@@ -7617,7 +7617,7 @@
    "foto": "a067-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 15
+   "tanda": 14
   },
   {
    "ref": "A068",
@@ -7629,7 +7629,7 @@
    "foto": "a068-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 15
+   "tanda": 14
   },
   {
    "ref": "A069",
@@ -7641,7 +7641,7 @@
    "foto": "a069-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 15
+   "tanda": 14
   },
   {
    "ref": "A071",
@@ -7653,7 +7653,7 @@
    "foto": "a071-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 15
+   "tanda": 14
   },
   {
    "ref": "A073",
@@ -7665,7 +7665,7 @@
    "foto": "a073-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 15
+   "tanda": 14
   },
   {
    "ref": "A075",
@@ -7677,7 +7677,7 @@
    "foto": "a075-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 15
+   "tanda": 14
   },
   {
    "ref": "A076",
@@ -7689,7 +7689,7 @@
    "foto": "a076-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 15
+   "tanda": 14
   },
   {
    "ref": "A078",
@@ -7701,7 +7701,7 @@
    "foto": "a078-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 15
+   "tanda": 14
   },
   {
    "ref": "A083",
@@ -7713,7 +7713,7 @@
    "foto": "a083-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 15
+   "tanda": 14
   },
   {
    "ref": "A084",
@@ -7725,7 +7725,7 @@
    "foto": "a084-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 15
+   "tanda": 14
   },
   {
    "ref": "A086",
@@ -7737,7 +7737,7 @@
    "foto": "a086-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 15
+   "tanda": 14
   },
   {
    "ref": "A087",
@@ -7749,7 +7749,7 @@
    "foto": "a087-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 15
+   "tanda": 14
   },
   {
    "ref": "A088",
@@ -7761,7 +7761,7 @@
    "foto": "a088-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 15
+   "tanda": 14
   },
   {
    "ref": "A089",
@@ -7773,7 +7773,7 @@
    "foto": "a089-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 15
+   "tanda": 14
   },
   {
    "ref": "A090",
@@ -7785,7 +7785,7 @@
    "foto": "a090-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 15
+   "tanda": 14
   },
   {
    "ref": "A091",
@@ -7797,7 +7797,7 @@
    "foto": "a091-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 15
+   "tanda": 14
   },
   {
    "ref": "A093",
@@ -7809,7 +7809,7 @@
    "foto": "a093-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 15
+   "tanda": 14
   },
   {
    "ref": "A095",
@@ -7821,7 +7821,7 @@
    "foto": "a095-1.webp",
    "kit": true,
    "estado": "pendiente",
-   "tanda": 16
+   "tanda": 15
   },
   {
    "ref": "A096",
@@ -7833,7 +7833,7 @@
    "foto": "a096-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 16
+   "tanda": 15
   },
   {
    "ref": "A097",
@@ -7845,7 +7845,7 @@
    "foto": "a097-1.webp",
    "kit": true,
    "estado": "pendiente",
-   "tanda": 16
+   "tanda": 15
   },
   {
    "ref": "A098",
@@ -7857,7 +7857,7 @@
    "foto": "a098-1.webp",
    "kit": true,
    "estado": "pendiente",
-   "tanda": 16
+   "tanda": 15
   },
   {
    "ref": "A099",
@@ -7869,7 +7869,7 @@
    "foto": "a099-1.webp",
    "kit": true,
    "estado": "pendiente",
-   "tanda": 16
+   "tanda": 15
   },
   {
    "ref": "A100",
@@ -7881,7 +7881,7 @@
    "foto": "a100-1.webp",
    "kit": true,
    "estado": "pendiente",
-   "tanda": 16
+   "tanda": 15
   },
   {
    "ref": "A102",
@@ -7893,7 +7893,7 @@
    "foto": "a102-1.webp",
    "kit": true,
    "estado": "pendiente",
-   "tanda": 16
+   "tanda": 15
   },
   {
    "ref": "A103",
@@ -7905,7 +7905,7 @@
    "foto": "a103-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 16
+   "tanda": 15
   },
   {
    "ref": "A105",
@@ -7917,7 +7917,7 @@
    "foto": "a105-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 16
+   "tanda": 15
   },
   {
    "ref": "A107",
@@ -7929,7 +7929,7 @@
    "foto": "a107-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 16
+   "tanda": 15
   },
   {
    "ref": "A108",
@@ -7941,7 +7941,7 @@
    "foto": "a108-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 16
+   "tanda": 15
   },
   {
    "ref": "A109",
@@ -7953,7 +7953,7 @@
    "foto": "a109-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 16
+   "tanda": 15
   },
   {
    "ref": "A110",
@@ -7965,7 +7965,7 @@
    "foto": "a110-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 16
+   "tanda": 15
   },
   {
    "ref": "A111",
@@ -7977,7 +7977,7 @@
    "foto": "a111-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 16
+   "tanda": 15
   },
   {
    "ref": "A112",
@@ -7989,7 +7989,7 @@
    "foto": "a112-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 16
+   "tanda": 15
   },
   {
    "ref": "A113",
@@ -8001,7 +8001,7 @@
    "foto": "a113-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 16
+   "tanda": 15
   },
   {
    "ref": "A114",
@@ -8013,7 +8013,7 @@
    "foto": "a114-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 16
+   "tanda": 15
   },
   {
    "ref": "A115",
@@ -8025,7 +8025,7 @@
    "foto": "a115-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 16
+   "tanda": 15
   },
   {
    "ref": "A116",
@@ -8037,7 +8037,7 @@
    "foto": "a116-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 16
+   "tanda": 15
   },
   {
    "ref": "N009",
@@ -8049,7 +8049,7 @@
    "foto": "n009-1.webp",
    "kit": true,
    "estado": "pendiente",
-   "tanda": 16
+   "tanda": 15
   },
   {
    "ref": "N010",
@@ -8061,7 +8061,7 @@
    "foto": "n010-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 16
+   "tanda": 15
   },
   {
    "ref": "N011",
@@ -8073,7 +8073,7 @@
    "foto": "n011-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 16
+   "tanda": 15
   }
  ]
 }

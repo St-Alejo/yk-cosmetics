@@ -269,3 +269,39 @@ contra la real.
 
 Conteo al cerrar la tanda 8: 202 aprobadas, 45 directas, 9 descartadas y 397 pendientes de 653, que
 salen en 16 tandas.
+
+## Tanda 9 · prioridades 2 y 3 (accesorios, niñas y sombras)
+
+Hoja: [tanda-09.jpg](tanda-09.jpg).
+
+Toda con Codex. La cola pasa a las paletas de sombras, así que cada candidata se revisó fila por fila
+contra la real: número de sombras, colores, acabados (mate, satinado, glitter) y orden.
+
+- **20 aprobadas**, 16 a la primera y 4 con el único reintento:
+  - S012: la primera pintó azul el costado de la caja y lo llenó de letra menuda inventada; ahora es
+    gris y liso, como en la real.
+  - S013: la primera escribió «LOVE» bajo la sombra café oscura, cuyo nombre la real no deja leer;
+    ahora ese sitio queda liso. La S invertida de «ROSE QUARTZ» es la del logo real.
+  - S015: a la primera le faltaban «La Calebra» en la tapa y la foto de los ojos impresa en la caja.
+  - S021: la primera inventó «10 SOMBRAS EN TONOS DE VERANO» y «Palette» en la tapa; ahora lleva solo
+    lo que se lee en la real.
+- Piezas contadas contra la real: A106 (2 candongas), S010 (3 polveras de 2 glitters), S012 (caja,
+  frasco y aplicador), S013 (18), S015 (14), S016 (16), S017 (18), S020 (15), S021 (10), S022 (19,
+  5 de ellas grandes), S023 (6 y el aplicador), S027 (3 cajas), S032 (48), S033 (36 + 18 + 8), S035
+  (12 + 5 + 12 sombras y rubores, 8 labiales, esponja y 2 aplicadores), S040 (9 + 24, 2 aplicadores y
+  la brochita), S043 (6 + 22), S044 (63) y S046 (2 paletas de 13).
+- **2 descartadas**, se queda la real:
+  - S026: la primera inventó nombres de sombras («Cabbage», «Lambeer», «Melting»); el reintento dejó
+    las 35 en su sitio, pero puso «Pretty» y «Natural» bajo sombras que en la real dicen Party y
+    Hollywood.
+  - S051: las 58 sombras quedaron bien, pero en los dos intentos la chica de la ilustración salió con
+    otra cara (ojos abiertos donde la real los tiene entrecerrados).
+- **3 directas**, se queda la real:
+  - S019: la foto mide 529 px y corta la mitad de la paleta.
+  - S029: la foto ya es de producto sobre fondo blanco.
+  - S047: la foto corta la página izquierda, que también lleva sombras.
+- Ninguna cambió el color del envase ni añadió tapas, cajas o caras que la real no muestra; las cajas
+  ilustradas, las latas y las segundas unidades que se colaban en la foto quedaron fuera.
+
+Conteo al cerrar la tanda 9: 222 aprobadas, 48 directas, 11 descartadas y 372 pendientes de 653, que
+salen en 15 tandas.

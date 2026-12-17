@@ -179,6 +179,10 @@
   "estado": "directa",
   "nota": "Pijama enterizo puesto en la modelo: para sacarlo sin ella habría que inventar la forma de la prenda, así que se queda la foto real."
  },
+ "A106": {
+  "estado": "aprobada",
+  "nota": "Codex: el par de candongas doradas gruesas, iguales, con su bisagra abajo, pasadas por la tarjeta blanca con el pliegue y la marca que trae la real. Dos piezas; sin el dedo ni el mármol. Sin texto."
+ },
  "B001": {
   "estado": "directa",
   "nota": "La del catálogo ya está bien (nivel 1, nítida, completa y de frente): no se regenera."
@@ -543,6 +547,10 @@
   "estado": "directa",
   "nota": "La del catálogo ya está bien (nivel 1, nítida, completa y de frente): no se regenera."
  },
+ "N012": {
+  "estado": "aprobada",
+  "nota": "Codex: la caja rosada con colgador, «NUAN NUAN GONG ZHU», cerezas, sandía, paleta helada, estrellas y fresa grande; en la ventana la paleta de concha con sus sombras (óvalo lila, flor rosada, corazón durazno, gota amarilla y la rosadita de la derecha), la pulsera de bolitas con la fresa y la muñequita. Sin la mano ni el reloj."
+ },
  "P001": {
   "estado": "aprobada",
   "nota": "ChatGPT, un reintento: la primera cortaba AQUA RESIST en QUA ESIST; la segunda lo escribe completo como en el tubo. Recortada con birefnet."
@@ -895,17 +903,61 @@
   "estado": "aprobada",
   "nota": "ChatGPT con reintento: el primero escribió «Paiilis BEAUTY»; el logo real es la flor de Paulis (verificado en paulismakeup.co) y la palabra pequeña de debajo no se lee, así que el reintento deja solo «Paulis». 3 sombras en la tapa y 16 abajo en los mismos colores y orden; sin la planta ni el #2."
  },
+ "S010": {
+  "estado": "aprobada",
+  "nota": "Codex: las tres polveras negras meisNew: la izquierda con plateado y negro, la derecha con plateado y vinotinto, ambas con su tapa transparente, y la de adelante con dos medias lunas (dorado y gris dorado) sobre los ojos impresos y «meisNew COSMETICS». Tres polveras, dos glitters cada una; sin las flores, la piel ni la firma."
+ },
  "S011": {
   "estado": "aprobada",
   "nota": "ChatGPT: paleta libro KEVIN&COCO con espejo ovalado y COLOR; las 18 sombras (3 corazones) en los mismos colores y orden; sin la mano."
+ },
+ "S012": {
+  "estado": "aprobada",
+  "nota": "Codex con reintento: la primera pintó azul el costado de la caja y lo llenó de letra menuda inventada; el reintento lo deja gris, con el logo rosado y los íconos, y sin las tres líneas que la real no deja leer. Caja azul «Engol collections» con la luna y «Liquid eye shadow», el frasco cuadrado con tapa dorada, el aplicador y el panel negro con la luna. Una caja, un frasco, un aplicador; sin el fondo rosado de lunas."
+ },
+ "S013": {
+  "estado": "aprobada",
+  "nota": "Codex con reintento: la primera escribió «LOVE» bajo la sombra café oscura, donde la real no deja leer el nombre; el reintento deja ese sitio liso y pone solo QUARTZ, JOY, PRECIOUS, ENERGIZED, BLISSFUL, HAPPINESS, SERENITY, ABUNDANCE, MOONMAGIC, RADIATE y SELF LOVE. 18 sombras (3 filas de 6) en el mismo orden; la tapa con «ROSE QUARTZ» y la S invertida del logo, como en la real. Sin la segunda paleta."
  },
  "S014": {
   "estado": "aprobada",
   "nota": "ChatGPT con reintento: el primero pintó el tigre dentro de la tapa y escribió «WIILDEST», que en la real se ve cortado; el reintento deja la tapa con su espejo entero. Las 9 sombras con sus nombres (MILK, PRIDE, HEART, STONEWALL, CULTURE, #LOVEWINS, SUNLIGHT, LIFE, SEXUALITY) en el mismo orden."
  },
+ "S015": {
+  "estado": "aprobada",
+  "nota": "Codex con reintento: a la primera le faltaban «La Calebra» en la tapa y la foto impresa de los ojos en la caja; el reintento los trae. 14 sombras en la misma disposición de tamaños alternos y el mismo orden; caja con «La Calebra», «Dreamer» y «14 COLORS EYESHADOW PALETTE». Sin la lata plateada."
+ },
+ "S016": {
+  "estado": "aprobada",
+  "nota": "Codex: la paleta durazno Ushas con 16 sombras redondas (4 filas de 4) en los mismos colores y orden, del durazno y el rosa a la fila de turquesa, azul, verde oscuro y gris; la tapa transparente lisa con el trozo de estrella que se ve en la real. Sin la mano, las plantas ni el «# 3» sobrepuesto."
+ },
+ "S017": {
+  "estado": "aprobada",
+  "nota": "Codex: la paleta Biggerbowie con 18 sombras cuadradas (3 filas de 6) en el mismo orden, revisadas una por una, y la tapa transparente con el logo «BIGGERBOWIE®» y las flores blancas que trae impresas. Sin la mano ni la caja rosada del fondo."
+ },
  "S018": {
   "estado": "aprobada",
   "nota": "ChatGPT con reintento: el primero cambió el espejo de la tapa por la portada y escribió «KALIYABEAUTY®», que en la real no se lee; el reintento deja el espejo en el marco azul con los monstruos abajo. Las 20 sombras con sus nombres (HEY a ROCK) en el mismo orden."
+ },
+ "S019": {
+  "estado": "directa",
+  "nota": "Se queda la real: la foto mide 529 px y corta la mitad izquierda de la paleta abierta, así que generarla obligaría a inventar las sombras que no se ven."
+ },
+ "S020": {
+  "estado": "aprobada",
+  "nota": "Codex: la paleta holográfica lila Raymar con 15 sombras (5 filas de 3) en el mismo orden: malva, glitter dorado, carbón; champaña, terracota, glitter plateado; glitter ciruela, glitter rosado, café; arena, café, glitter dorado; menta, glitter plateado, arena. Con su tapa abierta a la izquierda; sin el letrero del fondo ni el «#1» sobrepuesto."
+ },
+ "S021": {
+  "estado": "aprobada",
+  "nota": "Codex con reintento: la primera inventó «10 SOMBRAS EN TONOS DE VERANO» y «Palette» en la tapa; el reintento deja solo USHAS, Summer, EYE SHADOW y OMBRETTO • SOMBRAS DE OJOS, con las gotas y las rodajas de limón, y sin la palabra bajo «Summer» que la real no deja leer. 10 sombras (2 filas de 5) en el mismo orden; sin la mano, las plantas ni la segunda paleta."
+ },
+ "S022": {
+  "estado": "aprobada",
+  "nota": "Codex: la paleta negra Ruby Rose con sus 19 sombras redondas en los mismos tamaños y sitios: 5 glitters grandes (plateado verdoso, azul, dorado, fucsia y rosa claro) y 14 pequeñas. Los bordes que la foto corta quedan en negro liso; sin las brochas, las cajas ni el fondo."
+ },
+ "S023": {
+  "estado": "aprobada",
+  "nota": "Codex: la polvera negra MyK abierta con su espejo, 6 sombras en relieve (cobre, lila grisáceo, azul; bronce, negro, blanco) y el aplicador doble de esponja en su ranura. Una polvera; sin la mano ni las otras del fondo. Sin texto."
  },
  "S024": {
   "estado": "aprobada",
@@ -915,9 +967,21 @@
   "estado": "aprobada",
   "nota": "Empaque, textos principales y número de piezas iguales al original."
  },
+ "S026": {
+  "estado": "descartada",
+  "nota": "Se queda la real. La primera de Codex escribió nombres de sombras inventados (Cabbage, Lambeer, Melting) y cambió la disposición; el reintento dejó las 35 sombras en su diamante con los nombres legibles, pero puso «Pretty» bajo la sombra que en la real dice Party y «Natural» bajo la que dice Hollywood."
+ },
+ "S027": {
+  "estado": "aprobada",
+  "nota": "Codex: las tres cajas Favorbeauty cerradas, en el mismo orden: la azul con la gatita coronada, la beige con el cervatillo coronado y su regalito, la lila con el mapache coronado, cada una con su marco dorado, moño verde y «FAVORBEAUTY®» en la cinta."
+ },
  "S028": {
   "estado": "aprobada",
   "nota": "ChatGPT con reintento: el primero escribió «MIRANDA EYESHADOW» en la tapa, que en la real sale cortada y no se lee; el reintento deja la tapa transparente lisa. Las 25 sombras en los mismos colores y orden; sin la mano."
+ },
+ "S029": {
+  "estado": "directa",
+  "nota": "Se queda la real: la foto del catálogo ya es de producto sobre fondo blanco, con la caja y la paleta abierta de 48 sombras enteras."
  },
  "S030": {
   "estado": "aprobada",
@@ -927,9 +991,21 @@
   "estado": "aprobada",
   "nota": "ChatGPT: pote transparente con tapa negra y pigmento blanco; «LOOSE EYESHADOW» y «Kiss Bèauty®» igual que en la real; sin la mano."
  },
+ "S032": {
+  "estado": "aprobada",
+  "nota": "Codex: la paleta Gemstones con 48 sombras redondas (8 filas de 6) en los mismos colores y orden, revisadas fila por fila, el borde dorado y la gema rosada con azul en el centro; la tapa rosada solo como el canto que se ve en la real. Sin la mano. Sin texto."
+ },
+ "S033": {
+  "estado": "aprobada",
+  "nota": "Codex: la paleta de espiral turquesa de Kevin & Coco abierta: 36 sombras (6 filas de 6) a la izquierda; a la derecha 18 (3 filas de 6) y 8 grandes (2 filas de 4), en los mismos colores y orden, con las notas musicales y «KEVIN&COCO®» dos veces con la misma letra estilizada de la real. Sin la pared."
+ },
  "S034": {
   "estado": "aprobada",
   "nota": "ChatGPT: la paleta KEVIN&COCO con espejo ovalado y sus 10 sombras en los mismos colores y orden; sin la mano ni las cajas de atrás. Es la caja de lujo: la foto muestra la paleta de sombras, como la real; los demás artículos van en «incluye»."
+ },
+ "S035": {
+  "estado": "aprobada",
+  "nota": "Codex: el cofre Raymar abierto: tapa con espejo, el adhesivo de flores y 8 gemas (4 por lado); bandeja de arriba con 12 sombras; centro con iluminador, bronceador y 3 rubores; bandeja izquierda con 12 sombras; bandeja derecha con la esponja, 2 aplicadores dobles y 8 labiales (2 filas de 4). Mismos colores y orden; sin la piel ni el «#3» sobrepuesto."
  },
  "S036": {
   "estado": "aprobada",
@@ -947,6 +1023,10 @@
   "estado": "aprobada",
   "nota": "ChatGPT: libro abierto de dos bandejas (30 sombras y 3 rectángulos por lado) con la portada de la sirena de pie detrás, como en la real; «ICOOLCC» en el lomo; sin las manos."
  },
+ "S040": {
+  "estado": "aprobada",
+  "nota": "Codex: el estuche libro abierto: a la izquierda el espejo, iluminador, rubor de rosa en relieve, rubor grande de rosa, 2 contornos ovalados cafés y 4 labiales redondos (coral, rosado, rojo naranja, vinotinto); a la derecha 24 sombras (8 filas de 3, la última con glitter dorado, champaña y rojo), 2 aplicadores y la brochita. Sin la mesa, perlas ni cristales."
+ },
  "S041": {
   "estado": "aprobada",
   "nota": "ChatGPT: paleta Engol de animal print con espejo y 12 sombras en el mismo orden, brocha doble con «Engol»; sin la caja ni los cristales."
@@ -955,9 +1035,25 @@
   "estado": "aprobada",
   "nota": "Empaque, textos principales y número de piezas iguales al original."
  },
+ "S043": {
+  "estado": "aprobada",
+  "nota": "Codex: la paleta doble hexagonal fucsia: arriba iluminador en espiral, dorado, dos rubores naranja, el tostado del centro y el de abajo (6), con los corazones pixelados y la estrella; abajo 22 sombras en filas de 2, 3, 4, 4, 4, 3 y 2 en el mismo orden, con los corazoncitos entre ellas. Sin la pared ni la mesa. Sin texto."
+ },
+ "S044": {
+  "estado": "aprobada",
+  "nota": "Codex: la paleta plateada Kirsche de tres paneles con 63 sombras (arriba 2 filas de 7, en medio 5 filas de 7, abajo 2 filas de 7) en los mismos colores y orden, revisadas fila por fila. Sin la mano ni la estantería. Sin texto."
+ },
  "S045": {
   "estado": "aprobada",
   "nota": "ChatGPT: paleta de pintura facial IGOODCO con espejo de corazón, la ilustración y «FACE PAINTING BEAUTY MAKEUP PALETTE»; 15 colores en el mismo orden y su brocha; sin la mesa."
+ },
+ "S046": {
+  "estado": "aprobada",
+  "nota": "Codex: las dos paletas «Joy to the world» de S.T.R COLOR, cada una con 12 sombras octagonales en 2 columnas y la rosada grande del centro, en los mismos colores y orden, con la letra dorada, las estrellas y los dibujos de la tapa. Sin la mano ni la madera."
+ },
+ "S047": {
+  "estado": "directa",
+  "nota": "Se queda la real: la foto corta la página izquierda de la paleta, que también lleva sombras, y la derecha trae más de veinte nombres impresos; generarla obligaría a inventar lo que no se ve."
  },
  "S048": {
   "estado": "aprobada",
@@ -970,6 +1066,10 @@
  "S050": {
   "estado": "aprobada",
   "nota": "ChatGPT: paleta lila con espejo y 18 sombras (6 filas de 3) en el mismo orden, «18 COLOR EYESHADOW PALETTE» en el lomo; sin la mano ni la caja ilustrada."
+ },
+ "S051": {
+  "estado": "descartada",
+  "nota": "Se queda la real. Las 58 sombras quedaron en el mismo orden, pero en los dos intentos Codex redibujó a la chica de la ilustración con otra cara (ojos abiertos donde la real los tiene entrecerrados); la primera además escribió «KEVIIN&COCO» en el lomo."
  },
  "S052": {
   "estado": "descartada",
