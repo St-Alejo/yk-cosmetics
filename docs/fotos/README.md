@@ -961,3 +961,19 @@ llegó a su tope en esta tanda.
 
 Conteo al cerrar la tanda 24: 450 aprobadas, 153 directas, 48 descartadas y 2 pendientes de 653,
 que salen en 1 tanda.
+
+## Tanda 25 · prioridad 3 (niñas), cierre de R8-A
+
+Hoja: [tanda-25.jpg](tanda-25.jpg), contra la foto original completa.
+
+Las dos últimas referencias del plan. N010 es un set de cuatro piezas y se hizo con Codex.
+
+- **1 descartada**, se queda la real:
+  - N010, con Codex: la primera escribió «Kiss Béauty» con tilde aguda, y la real dice «Kiss
+    Bèauty»; el reintento pone bien la tilde, pero quita el ® que la real lleva impreso en los tres
+    labiales. Las dos niñas dibujadas sí conservaban sus rasgos.
+- **1 directa**, se queda la real:
+  - N011: el bolso reproduce un personaje de una marca ajena y no se regenera.
+
+Conteo final de R8-A: 450 aprobadas, 154 directas, 49 descartadas y ninguna pendiente de 653. Las
+aprobadas se montan primero en la ficha; las directas y las descartadas siguen con la foto real.

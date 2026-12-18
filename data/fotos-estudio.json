@@ -1773,6 +1773,15 @@
   "nota": "Fiel: el morral rosado metalizado con el frente acolchado, la corona de escarcha con ventana de confeti y tres perlas, y el bolsillo de lentejuelas con la cara de gato, que conserva sus rasgos. Una pieza.",
   "herramienta": "Gemini"
  },
+ "N010": {
+  "estado": "descartada",
+  "nota": "Se queda la real: la primera de Codex escribió «Kiss Béauty» con tilde aguda, y la real dice «Kiss Bèauty»; el reintento pone bien la tilde, pero quita el ® que la real lleva impreso en los tres labiales.",
+  "herramienta": "Codex"
+ },
+ "N011": {
+  "estado": "directa",
+  "nota": "Se queda la real: el bolso reproduce un personaje de una marca ajena y no se regenera; la foto ya es nítida y mide 1200×998."
+ },
  "N012": {
   "estado": "aprobada",
   "nota": "Codex: la caja rosada con colgador, «NUAN NUAN GONG ZHU», cerezas, sandía, paleta helada, estrellas y fresa grande; en la ventana la paleta de concha con sus sombras (óvalo lila, flor rosada, corazón durazno, gota amarilla y la rosadita de la derecha), la pulsera de bolitas con la fresa y la muñequita. Sin la mano ni el reloj."

@@ -1,19 +1,18 @@
 {
- "actualizado": "2026-12-17",
+ "actualizado": "2026-12-18",
  "nota": "Generado por scripts/plan_fotos.py. Estados: pendiente, aprobada (estudio montada), descartada (se queda la real), directa (la del catálogo ya está bien, sin regenerar).",
  "prompt": "Recreate this exact product as a professional e-commerce studio packshot. Keep the packaging, shape, colors, proportions and every printed word exactly as in the photo; do not invent, translate or redraw text. Remove hands, table, cloth and props. Front three-quarter view, product upright and whole in frame, transparent background, soft contact shadow only. /STUDIO /SOFTLIGHTING /ULTRAREALISTIC /4K — no extra objects, no watermark, no added logos.",
  "prompt_kit": "Keep all {n} items, same arrangement order.",
  "parada": {
   "fecha": "2026-12-17",
   "motivo": "El PC se apagó hacia las 23:50 del 2026-12-17 con la tanda 24 montada y sus pruebas a medias; se retomó el 2026-12-18. Ninguna herramienta llegó a su tope en las tandas 20 a 25.",
-  "siguiente": "Reparto desde el 2026-12-17 por indicación del orquestador: productos sueltos y de 2 o 3 piezas con Gemini; sets y kits de 4 piezas o más con Codex. Tandas 20 a 24 cerradas. Falta la tanda 25 del informe (N010 descartada y N011 directa), ya revisada.",
-  "pendiente": "Las 2 pendientes del plan son la tanda 25 del informe (N010 y N011); mientras no se monten siguen con su foto real."
+  "siguiente": "R8-A cerrado el 2026-12-18: las 653 referencias están revisadas (450 aprobadas, 154 directas, 49 descartadas). No queda nada por generar; una descartada no vuelve a la cola.",
+  "pendiente": "Ninguna."
  },
  "cuenta": {
   "aprobada": 450,
-  "descartada": 48,
-  "directa": 153,
-  "pendiente": 2
+  "descartada": 49,
+  "directa": 154
  },
  "prioridades": {
   "1": 99,
@@ -8065,8 +8064,8 @@
    "nivel": 1,
    "foto": "n010-1.webp",
    "kit": false,
-   "estado": "pendiente",
-   "tanda": 1
+   "estado": "descartada",
+   "nota": "Se queda la real: la primera de Codex escribió «Kiss Béauty» con tilde aguda, y la real dice «Kiss Bèauty»; el reintento pone bien la tilde, pero quita el ® que la real lleva impreso en los tres labiales."
   },
   {
    "ref": "N011",
@@ -8077,8 +8076,8 @@
    "nivel": 1,
    "foto": "n011-1.webp",
    "kit": false,
-   "estado": "pendiente",
-   "tanda": 1
+   "estado": "directa",
+   "nota": "Se queda la real: el bolso reproduce un personaje de una marca ajena y no se regenera; la foto ya es nítida y mide 1200×998."
   }
  ]
 }
