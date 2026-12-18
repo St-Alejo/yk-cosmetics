@@ -936,9 +936,29 @@
   "nota": "Gemini: en la primera, el set Rose Hyaluronic Acid de Bioaqua sale con el limpiador «ANTLOSIDATION», la caja «ANTI-DAIGATION», el frasco «SHRINA PORES» y las líneas del tubo de ojos trocadas; en el reintento, con las palabras deletreadas y el tubo de ojos pedido liso, sale «BEBPCY CLEANS PORES», «ESEENCE», «SHRONA PORES», el tarro con «MOISTIONISING» y «PEOGATAIN LOCK WATER», la caja «ANTI-ANDRATION», y el tubo de ojos sigue con letras inventadas. Se queda la real.",
   "herramienta": "Gemini"
  },
+ "C158": {
+  "estado": "aprobada",
+  "nota": "Reintento con Codex: la caja abierta con la bandeja y las seis piezas Rice Raw Pulp (contorno, CLEANSER, LOTION, ESSENCE, CREAM, TONER) con sus textos y contenidos como en la real; las líneas menudas ilegibles quedan lisas. Seis piezas y la caja.",
+  "herramienta": "Codex"
+ },
+ "C159": {
+  "estado": "descartada",
+  "nota": "Se queda la real: el reintento con Codex reproduce bien el set Paulis, pero cambia el contenido impreso del sérum (dice 10 ml ℮0.33 y la real dice 15 ml ℮0.53); un dato cambiado no se acepta.",
+  "herramienta": "Codex"
+ },
+ "C160": {
+  "estado": "aprobada",
+  "nota": "Codex, fiel: las cinco piezas Senana Marina (CLENASING con su grafía, TONER, crema NICOTINAMIDE FULLERENES, EYE CREAM y EMULSION) con sus textos en inglés y chino y sus contenidos como en la real. Cinco piezas.",
+  "herramienta": "Codex"
+ },
  "C161": {
   "estado": "aprobada",
   "nota": "Revisado de cerca: «Factor 85 FPS» y textos de etiqueta iguales."
+ },
+ "C162": {
+  "estado": "descartada",
+  "nota": "Se queda la real: en los dos intentos con Codex el tubo pequeño sale con letra trocada; la primera inventa un código en la tapa y escribe «ACNES EMOHNS», y el reintento escribe «泊泉雅祛细细滑嫩肤霜», «ACNRE REOYING» y «COSSPARING CREAM».",
+  "herramienta": "Codex"
  },
  "L001": {
   "estado": "directa",

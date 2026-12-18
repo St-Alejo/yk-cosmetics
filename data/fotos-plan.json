@@ -5,15 +5,15 @@
  "prompt_kit": "Keep all {n} items, same arrangement order.",
  "parada": {
   "fecha": "2026-12-17",
-  "motivo": "Gemini llegó al tope de imágenes de la cuenta de Steven hacia las 17:35: «Límite alcanzado. Restablecimiento: 21:08». Vuelve hacia las 21:08 del 2026-12-17; ChatGPT y Codex siguen con su propio tope hasta las 22:21.",
-  "siguiente": "Tanda 20 del informe: faltan C158 y C159 con su reintento, y C160 y C162 sin empezar. La primera de C158 escribió «SERAM» en vez de «CREAM» en el tarro, «Rice Row Pulp» y «ADDEO MICE EXTRACT», y al quitar el fondo gris claro se perdió la caja blanca con su bandeja (el reintento pide fondo gris medio). La primera de C159 escribió «CUOS OR TIONEIANTE» en el contorno de ojos y «E RIRRANINTE» en el tarro, y trocó las líneas pequeñas del tónico y la loción. Después sigue la tanda 21 del plan.",
-  "pendiente": "C158, C159, C160 y C162 siguen con su foto real; si el reintento de C158 o C159 vuelve a fallar, quedan descartadas."
+  "motivo": "Gemini llegó al tope de imágenes de la cuenta de Steven hacia las 17:35 del 2026-12-17 («Límite alcanzado. Restablecimiento: 21:08»); volvió a las 21:08 y desde entonces no ha vuelto a topar. Codex trabaja desde las 22:21.",
+  "siguiente": "Reparto desde el 2026-12-17 por indicación del orquestador: productos sueltos y de 2 o 3 piezas con Gemini; sets y kits de 4 piezas o más con Codex. La tanda 20 queda cerrada: C158 y C160 aprobadas con Codex, C159 y C162 descartadas tras su único reintento. Siguen las tandas 21 a 25 del informe, ya generadas y en revisión; quedan A102 (reintento con Codex) y N010 (kit con Codex).",
+  "pendiente": "Las 98 pendientes del plan son las tandas 21 a 25 del informe; mientras no se monten siguen con su foto real."
  },
  "cuenta": {
-  "aprobada": 384,
-  "descartada": 41,
+  "aprobada": 386,
+  "descartada": 43,
   "directa": 126,
-  "pendiente": 102
+  "pendiente": 98
  },
  "prioridades": {
   "1": 99,
@@ -6865,8 +6865,8 @@
    "nivel": 1,
    "foto": "c158-1.webp",
    "kit": true,
-   "estado": "pendiente",
-   "tanda": 1
+   "estado": "aprobada",
+   "nota": "Reintento con Codex: la caja abierta con la bandeja y las seis piezas Rice Raw Pulp (contorno, CLEANSER, LOTION, ESSENCE, CREAM, TONER) con sus textos y contenidos como en la real; las líneas menudas ilegibles quedan lisas. Seis piezas y la caja."
   },
   {
    "ref": "C159",
@@ -6877,8 +6877,8 @@
    "nivel": 1,
    "foto": "c159-1.webp",
    "kit": true,
-   "estado": "pendiente",
-   "tanda": 1
+   "estado": "descartada",
+   "nota": "Se queda la real: el reintento con Codex reproduce bien el set Paulis, pero cambia el contenido impreso del sérum (dice 10 ml ℮0.33 y la real dice 15 ml ℮0.53); un dato cambiado no se acepta."
   },
   {
    "ref": "C160",
@@ -6889,8 +6889,8 @@
    "nivel": 1,
    "foto": "c160-1.webp",
    "kit": true,
-   "estado": "pendiente",
-   "tanda": 1
+   "estado": "aprobada",
+   "nota": "Codex, fiel: las cinco piezas Senana Marina (CLENASING con su grafía, TONER, crema NICOTINAMIDE FULLERENES, EYE CREAM y EMULSION) con sus textos en inglés y chino y sus contenidos como en la real. Cinco piezas."
   },
   {
    "ref": "C162",
@@ -6901,8 +6901,8 @@
    "nivel": 1,
    "foto": "c162-1.webp",
    "kit": true,
-   "estado": "pendiente",
-   "tanda": 1
+   "estado": "descartada",
+   "nota": "Se queda la real: en los dos intentos con Codex el tubo pequeño sale con letra trocada; la primera inventa un código en la tapa y escribe «ACNES EMOHNS», y el reintento escribe «泊泉雅祛细细滑嫩肤霜», «ACNRE REOYING» y «COSSPARING CREAM»."
   },
   {
    "ref": "C163",
@@ -7166,7 +7166,7 @@
    "foto": "b038-1.webp",
    "kit": true,
    "estado": "pendiente",
-   "tanda": 2
+   "tanda": 1
   },
   {
    "ref": "B039",
@@ -7178,7 +7178,7 @@
    "foto": "b039-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 2
+   "tanda": 1
   },
   {
    "ref": "B040",
@@ -7190,7 +7190,7 @@
    "foto": "b040-1.webp",
    "kit": true,
    "estado": "pendiente",
-   "tanda": 2
+   "tanda": 1
   },
   {
    "ref": "B043",
@@ -7202,7 +7202,7 @@
    "foto": "b043-1.webp",
    "kit": true,
    "estado": "pendiente",
-   "tanda": 2
+   "tanda": 1
   },
   {
    "ref": "A009",
@@ -7466,7 +7466,7 @@
    "foto": "a051-1.webp",
    "kit": true,
    "estado": "pendiente",
-   "tanda": 3
+   "tanda": 2
   },
   {
    "ref": "A053",
@@ -7478,7 +7478,7 @@
    "foto": "a053-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 3
+   "tanda": 2
   },
   {
    "ref": "A055",
@@ -7490,7 +7490,7 @@
    "foto": "a055-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 3
+   "tanda": 2
   },
   {
    "ref": "A056",
@@ -7502,7 +7502,7 @@
    "foto": "a056-1.webp",
    "kit": true,
    "estado": "pendiente",
-   "tanda": 3
+   "tanda": 2
   },
   {
    "ref": "A057",
@@ -7766,7 +7766,7 @@
    "foto": "a088-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 4
+   "tanda": 3
   },
   {
    "ref": "A089",
@@ -7778,7 +7778,7 @@
    "foto": "a089-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 4
+   "tanda": 3
   },
   {
    "ref": "A090",
@@ -7790,7 +7790,7 @@
    "foto": "a090-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 4
+   "tanda": 3
   },
   {
    "ref": "A091",
@@ -7802,7 +7802,7 @@
    "foto": "a091-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 4
+   "tanda": 3
   },
   {
    "ref": "A093",
@@ -8066,7 +8066,7 @@
    "foto": "n010-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 5
+   "tanda": 4
   },
   {
    "ref": "N011",
@@ -8078,7 +8078,7 @@
    "foto": "n011-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 5
+   "tanda": 4
   }
  ]
 }

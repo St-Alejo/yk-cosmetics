@@ -754,22 +754,33 @@ que salen en 5 tandas.
 
 Hoja: [tanda-20.jpg](tanda-20.jpg), contra la foto original completa.
 
-Toda con Gemini (Nano Banana) en el Chrome de Steven, un chat nuevo por producto, con las mismas
+Casi toda con Gemini (Nano Banana) en el Chrome de Steven, un chat nuevo por producto, con las mismas
 reglas: un solo reintento, piezas contadas y cada candidata leída ampliada contra la original. Gemini
-llegó a su tope de imágenes hacia las 17:35 («Límite alcanzado. Restablecimiento: 21:08»), así que
-C158, C159, C160 y C162 quedan pendientes con su foto real y la parada anotada en
-`data/fotos-plan.json`.
+llegó a su tope de imágenes hacia las 17:35 («Límite alcanzado. Restablecimiento: 21:08»), y C158,
+C159, C160 y C162 quedaron pendientes con la parada anotada en `data/fotos-plan.json`. Desde las
+22:21 se cerraron con Codex, que desde ahora hace los sets y kits de 4 piezas o más; Gemini sigue con
+los productos sueltos y de 2 o 3 piezas.
 
-- **7 aprobadas**, 6 a la primera y 1 con el único reintento:
+- **9 aprobadas**, 7 a la primera y 2 con el único reintento:
   - C132: la primera dejó borrosa la línea china pequeña del frasco, con «精» y «华» deformados; en
     el reintento, con los diez caracteres pedidos uno a uno, se lee «泊泉雅祛痘嫩肤精华液».
+  - C158, con Codex: la primera de Gemini escribió «SERAM» en vez de «CREAM» y al quitar el fondo se
+    perdió la caja blanca; el reintento con Codex deja la caja abierta con su bandeja y las seis
+    piezas Rice Raw Pulp con sus textos, y las líneas menudas que la real no deja leer quedan lisas.
+  - C160, con Codex a la primera: las cinco piezas Senana Marina con sus textos en inglés y chino.
 - Piezas contadas contra la original: C132 (caja y frasco), C134 (2 tubos), C138 (3 frascos), C139
-  (caja y frasco), C144 (1 frasco), C145 (1 botella) y C146 (caja y frasco).
-- Las erratas del envase se respetan: «TENDER SKIN E LASTIC» en C138. Lo que la original no deja leer
-  se quita: la línea china enmarcada de letra menuda de C134 y el párrafo y la línea roja que dan la
-  vuelta al frasco de C144.
-- **11 descartadas**, se queda la real. Gemini no sostiene la letra pequeña de los sets: aunque se
+  (caja y frasco), C144 (1 frasco), C145 (1 botella), C146 (caja y frasco), C158 (caja y 6 piezas) y
+  C160 (5 piezas).
+- Las erratas del envase se respetan: «TENDER SKIN E LASTIC» en C138 y «CLENASING» en C160. Lo que
+  la original no deja leer se quita: la línea china enmarcada de letra menuda de C134 y el párrafo y
+  la línea roja que dan la vuelta al frasco de C144.
+- **13 descartadas**, se queda la real. Gemini no sostiene la letra pequeña de los sets: aunque se
   le pidan las palabras letra por letra, en el reintento aparecen otras erratas.
+  - C159: la primera de Gemini trocó el contorno de ojos y el tarro; el reintento con Codex copia
+    bien el set Paulis, pero el sérum dice 10 ml ℮0.33 y la real dice 15 ml ℮0.53.
+  - C162, con Codex en los dos intentos: el tubo pequeño sale con letra trocada; la primera inventa
+    un código en la tapa y escribe «ACNES EMOHNS», y el reintento escribe «泊泉雅祛细细滑嫩肤霜»,
+    «ACNRE REOYING» y «COSSPARING CREAM».
   - C128 y C129, los aceites corporales de Athos: como las aguas de la tanda 19, el sello y la
     etiqueta dorada salen con erratas en la primera y en el reintento («Fármula Mejoraes», «Fòrmule
     Mejorads», «Desde 1556», «Rebjjante», «Aqticelulitis»).
@@ -795,10 +806,7 @@ C158, C159, C160 y C162 quedan pendientes con su foto real y la parada anotada e
   - C135: ya es la foto de catálogo sobre blanco, y mide 630×800.
   - C136: la foto mide 482×716.
   - C154: el tubo de contorno de ojos sale cortado por el borde derecho, con «BIOAQ» partido.
-- **4 pendientes** para cuando vuelva el cupo: C158 y C159 con su reintento por hacer, y C160 y C162
-  sin empezar. La primera de C158 escribió «SERAM» en vez de «CREAM» y al quitar el fondo se perdió
-  la caja blanca; la de C159 trocó el contorno de ojos y el tarro.
 - Ninguna cambió el color del envase ni añadió tapas, cajas o caras que la original no muestra.
 
-Conteo al cerrar la tanda 20: 384 aprobadas, 126 directas, 41 descartadas y 102 pendientes de 653,
-que salen en 5 tandas.
+Conteo al cerrar la tanda 20: 386 aprobadas, 126 directas, 43 descartadas y 98 pendientes de 653,
+que salen en 4 tandas.

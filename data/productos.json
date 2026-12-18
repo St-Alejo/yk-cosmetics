@@ -14991,6 +14991,14 @@
   ],
   "fotos": [
    {
+    "origen": "estudio",
+    "base": "/productos/c158-estudio",
+    "ancho": 800,
+    "alto": 1000,
+    "nivel": 1,
+    "estudio": true
+   },
+   {
     "origen": "c158-1.webp",
     "base": "/productos/c158-1",
     "ancho": 800,
@@ -15059,6 +15067,14 @@
    "Crema"
   ],
   "fotos": [
+   {
+    "origen": "estudio",
+    "base": "/productos/c160-estudio",
+    "ancho": 800,
+    "alto": 1000,
+    "nivel": 1,
+    "estudio": true
+   },
    {
     "origen": "c160-1.webp",
     "base": "/productos/c160-1",
