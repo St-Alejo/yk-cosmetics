@@ -5,15 +5,15 @@
  "prompt_kit": "Keep all {n} items, same arrangement order.",
  "parada": {
   "fecha": "2026-12-17",
-  "motivo": "Gemini llegó al tope de imágenes de la cuenta de Steven hacia las 17:35 del 2026-12-17 («Límite alcanzado. Restablecimiento: 21:08»); volvió a las 21:08 y desde entonces no ha vuelto a topar. Codex trabaja desde las 22:21.",
-  "siguiente": "Reparto desde el 2026-12-17 por indicación del orquestador: productos sueltos y de 2 o 3 piezas con Gemini; sets y kits de 4 piezas o más con Codex. Tandas 20 a 23 cerradas. Las tandas 24 y 25 del informe ya están generadas y revisadas; falta montarlas y subirlas.",
-  "pendiente": "Las 27 pendientes del plan son las tandas 24 y 25 del informe; mientras no se monten siguen con su foto real."
+  "motivo": "El PC se apagó hacia las 23:50 del 2026-12-17 con la tanda 24 montada y sus pruebas a medias; se retomó el 2026-12-18. Ninguna herramienta llegó a su tope en las tandas 20 a 25.",
+  "siguiente": "Reparto desde el 2026-12-17 por indicación del orquestador: productos sueltos y de 2 o 3 piezas con Gemini; sets y kits de 4 piezas o más con Codex. Tandas 20 a 24 cerradas. Falta la tanda 25 del informe (N010 descartada y N011 directa), ya revisada.",
+  "pendiente": "Las 2 pendientes del plan son la tanda 25 del informe (N010 y N011); mientras no se monten siguen con su foto real."
  },
  "cuenta": {
-  "aprobada": 431,
-  "descartada": 46,
-  "directa": 149,
-  "pendiente": 27
+  "aprobada": 450,
+  "descartada": 48,
+  "directa": 153,
+  "pendiente": 2
  },
  "prioridades": {
   "1": 99,
@@ -7765,8 +7765,8 @@
    "nivel": 1,
    "foto": "a088-1.webp",
    "kit": false,
-   "estado": "pendiente",
-   "tanda": 1
+   "estado": "descartada",
+   "nota": "Se queda la real: en los dos intentos la lámina, el texto y las piedras salen bien, pero el retrato impreso de la modelo sale con otra cara (y en c1 con una pestaña de colgar añadida); una cara cambiada en el empaque no se acepta."
   },
   {
    "ref": "A089",
@@ -7777,8 +7777,8 @@
    "nivel": 1,
    "foto": "a089-1.webp",
    "kit": false,
-   "estado": "pendiente",
-   "tanda": 1
+   "estado": "aprobada",
+   "nota": "Lámina de stickers fiel: la foto del ojo con el maquillaje de piedras, «Stickers Autoadhesivos», «3D NAIL ART», «STICKERS CORPORALES» y las filas de corazones con la columna de piedras redondas; sin la mano ni el estante. Una pieza."
   },
   {
    "ref": "A090",
@@ -7789,8 +7789,8 @@
    "nivel": 1,
    "foto": "a090-1.webp",
    "kit": false,
-   "estado": "pendiente",
-   "tanda": 1
+   "estado": "aprobada",
+   "nota": "Codex, fiel: las tres cajas «HAIRY SHOWER Headband» con su diadema de peluche a rayas adentro (rosada, pastel y lila con «CLEAN» y «MAKEUP TOOL CLEAN») y el elefante rosado que conserva su dibujo, y encima la diadema suelta de moño a rayas; el nombre de la marca, que la diadema tapa en la real, no se escribe. Cuatro piezas."
   },
   {
    "ref": "A091",
@@ -7801,8 +7801,8 @@
    "nivel": 1,
    "foto": "a091-1.webp",
    "kit": false,
-   "estado": "pendiente",
-   "tanda": 1
+   "estado": "aprobada",
+   "nota": "Fiel: la balaca de moño peluda menta con manchas lilas, la esponja menta en gota y el cepillo de silicona con mango blanco y cabeza azul; sin la mesa de mármol. Tres piezas."
   },
   {
    "ref": "A093",
@@ -7813,8 +7813,8 @@
    "nivel": 1,
    "foto": "a093-1.webp",
    "kit": false,
-   "estado": "pendiente",
-   "tanda": 1
+   "estado": "aprobada",
+   "nota": "Codex, fiel: las cinco diademas de cristales facetados (dorada, gris humo, rosada, transparente y negra), sin la mano ni la pared. Cinco diademas."
   },
   {
    "ref": "A095",
@@ -7825,8 +7825,8 @@
    "nivel": 1,
    "foto": "a095-1.webp",
    "kit": true,
-   "estado": "pendiente",
-   "tanda": 1
+   "estado": "aprobada",
+   "nota": "Neceseres rojos fieles: el patrón de líneas doradas en triángulos, las cremalleras iridiscentes, los tiradores dorados y las asas plateadas como en la real; sin el fondo de flores. Tres piezas."
   },
   {
    "ref": "A096",
@@ -7837,8 +7837,8 @@
    "nivel": 1,
    "foto": "a096-1.webp",
    "kit": false,
-   "estado": "pendiente",
-   "tanda": 1
+   "estado": "directa",
+   "nota": "Se queda la real: el estampado reproduce una marca registrada ajena y no se regenera; la foto ya es nítida y mide 1200×1022."
   },
   {
    "ref": "A097",
@@ -7849,8 +7849,8 @@
    "nivel": 1,
    "foto": "a097-1.webp",
    "kit": true,
-   "estado": "pendiente",
-   "tanda": 1
+   "estado": "directa",
+   "nota": "Se queda la real: ya es la foto de catálogo sobre blanco, y mide 605×595."
   },
   {
    "ref": "A098",
@@ -7861,8 +7861,8 @@
    "nivel": 1,
    "foto": "a098-1.webp",
    "kit": true,
-   "estado": "pendiente",
-   "tanda": 1
+   "estado": "directa",
+   "nota": "Se queda la real: ya es la foto de catálogo sobre blanco, y mide 598×635."
   },
   {
    "ref": "A099",
@@ -7873,8 +7873,8 @@
    "nivel": 1,
    "foto": "a099-1.webp",
    "kit": true,
-   "estado": "pendiente",
-   "tanda": 1
+   "estado": "aprobada",
+   "nota": "Codex, fiel: la bolsa transparente con los tres neceseres de rayas (rosado, azul y fucsia), cada uno con su monedero de lunares, y «Queen's Secret» en el rosado y el fucsia como en la real; sin la mano ni la pared. Siete piezas."
   },
   {
    "ref": "A100",
@@ -7885,8 +7885,8 @@
    "nivel": 1,
    "foto": "a100-1.webp",
    "kit": true,
-   "estado": "pendiente",
-   "tanda": 1
+   "estado": "aprobada",
+   "nota": "Fieles: los tres neceseres rosa con frente esmerilado y «WAHSBAG» tal como viene impreso (con esa grafía), la grande con asas, la mediana con correa lateral y la pequeña plana; sin la persona, los frascos ni la cama. Tres piezas."
   },
   {
    "ref": "A102",
@@ -7897,8 +7897,8 @@
    "nivel": 1,
    "foto": "a102-1.webp",
    "kit": true,
-   "estado": "pendiente",
-   "tanda": 1
+   "estado": "descartada",
+   "nota": "Se queda la real: la primera de Codex escribió «no te das por vencido» en el termo pequeño; el reintento lo corrige y deja lisas las frases de los dos termos grandes, pero en los dos intentos el dije rosado, que en la real es una galleta con dos ojos, sale como una flor, y las uvas lilas como una florecita."
   },
   {
    "ref": "A103",
@@ -7909,8 +7909,8 @@
    "nivel": 1,
    "foto": "a103-1.webp",
    "kit": false,
-   "estado": "pendiente",
-   "tanda": 1
+   "estado": "directa",
+   "nota": "Se queda la real: es una persona modelando la pijama; no se recrea a una persona ni se inventa la prenda extendida. Mide 922×1200."
   },
   {
    "ref": "A105",
@@ -7921,8 +7921,8 @@
    "nivel": 1,
    "foto": "a105-1.webp",
    "kit": false,
-   "estado": "pendiente",
-   "tanda": 1
+   "estado": "aprobada",
+   "nota": "Reintento con fondo oscuro para que el recorte no se coma la tarjeta: la tarjeta blanca entera, recta, con los seis topos dorados en dos columnas como en la real."
   },
   {
    "ref": "A107",
@@ -7933,8 +7933,8 @@
    "nivel": 1,
    "foto": "a107-1.webp",
    "kit": false,
-   "estado": "pendiente",
-   "tanda": 1
+   "estado": "aprobada",
+   "nota": "Fiel: la tarjetica gris azulada con un par de argollas gruesas doradas colgadas y el segundo par igual delante; sin el peluche rosa. Dos pares y una tarjeta."
   },
   {
    "ref": "A108",
@@ -7945,8 +7945,8 @@
    "nivel": 1,
    "foto": "a108-1.webp",
    "kit": false,
-   "estado": "pendiente",
-   "tanda": 1
+   "estado": "aprobada",
+   "nota": "Fiel: las argollas doradas con la fila de cristales redondos engastados, un par de pie y el otro par acostado delante; sin la mano ni la mesa. Dos pares."
   },
   {
    "ref": "A109",
@@ -7957,8 +7957,8 @@
    "nivel": 1,
    "foto": "a109-1.webp",
    "kit": false,
-   "estado": "pendiente",
-   "tanda": 1
+   "estado": "aprobada",
+   "nota": "Fiel: la tarjeta crema con el diamante verde, «RECUERDA QUE LA JOYA ERES Tú», la luna verde y los tres pares abajo (eslabones, argollas lisas y topos con cristal); sin el peluche lila. Una tarjeta con tres pares."
   },
   {
    "ref": "A110",
@@ -7969,8 +7969,8 @@
    "nivel": 1,
    "foto": "a110-1.webp",
    "kit": false,
-   "estado": "pendiente",
-   "tanda": 1
+   "estado": "aprobada",
+   "nota": "Reintento con fondo oscuro para conservar las bolsitas perladas, que el recorte se comía en c1: las tres bolsas con su ojal y cierre, cada una con su par de argollas (ovaladas, de gota y rectangulares)."
   },
   {
    "ref": "A111",
@@ -7981,8 +7981,8 @@
    "nivel": 1,
    "foto": "a111-1.webp",
    "kit": false,
-   "estado": "pendiente",
-   "tanda": 1
+   "estado": "aprobada",
+   "nota": "Fiel: el par de argollas grandes doradas de tres bandas unidas, con el cierre de bisagra arriba; sin el lapicero. Un par."
   },
   {
    "ref": "A112",
@@ -7993,8 +7993,8 @@
    "nivel": 1,
    "foto": "a112-1.webp",
    "kit": false,
-   "estado": "pendiente",
-   "tanda": 1
+   "estado": "aprobada",
+   "nota": "Fieles: los dos espejos de bolsillo, el durazno con marco rosado, «CARROT» y el conejo con zanahoria, y el rosado con soporte negro, «strawberry» y el conejo con fresa; los dibujos conservan sus rasgos. Dos piezas."
   },
   {
    "ref": "A113",
@@ -8005,8 +8005,8 @@
    "nivel": 1,
    "foto": "a113-1.webp",
    "kit": false,
-   "estado": "pendiente",
-   "tanda": 1
+   "estado": "aprobada",
+   "nota": "Fiel: el espejo plegable azul claro con la tapa interior crema de florecitas rosadas y la solapa de la base; el vidrio sin reflejos de objetos. Una pieza."
   },
   {
    "ref": "A114",
@@ -8017,8 +8017,8 @@
    "nivel": 1,
    "foto": "a114-1.webp",
    "kit": false,
-   "estado": "pendiente",
-   "tanda": 1
+   "estado": "aprobada",
+   "nota": "Fiel: el espejo redondo blanco con orejas de gato rosadas, el brazo giratorio y la base redonda; sin la mesa ni las perlas. Una pieza."
   },
   {
    "ref": "A115",
@@ -8029,8 +8029,8 @@
    "nivel": 1,
    "foto": "a115-1.webp",
    "kit": false,
-   "estado": "pendiente",
-   "tanda": 1
+   "estado": "aprobada",
+   "nota": "Fiel: el espejo de marco rosado tipo cuero con costura y esquinas redondeadas; el vidrio sin el reflejo de la pared ni las perlas. Una pieza."
   },
   {
    "ref": "A116",
@@ -8041,8 +8041,8 @@
    "nivel": 1,
    "foto": "a116-1.webp",
    "kit": false,
-   "estado": "pendiente",
-   "tanda": 1
+   "estado": "aprobada",
+   "nota": "Fiel: el separador de pestañas negro con los dos brazos curvos y la peineta de dientes metálicos; el mango, que la foto corta, se completa liso y negro. Una pieza."
   },
   {
    "ref": "N009",
@@ -8053,8 +8053,8 @@
    "nivel": 1,
    "foto": "n009-1.webp",
    "kit": true,
-   "estado": "pendiente",
-   "tanda": 1
+   "estado": "aprobada",
+   "nota": "Fiel: el morral rosado metalizado con el frente acolchado, la corona de escarcha con ventana de confeti y tres perlas, y el bolsillo de lentejuelas con la cara de gato, que conserva sus rasgos. Una pieza."
   },
   {
    "ref": "N010",
@@ -8066,7 +8066,7 @@
    "foto": "n010-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 2
+   "tanda": 1
   },
   {
    "ref": "N011",
@@ -8078,7 +8078,7 @@
    "foto": "n011-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 2
+   "tanda": 1
   }
  ]
 }

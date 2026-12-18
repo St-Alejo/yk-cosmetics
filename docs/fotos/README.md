@@ -921,3 +921,43 @@ llegó a su tope en esta tanda.
 
 Conteo al cerrar la tanda 23: 431 aprobadas, 149 directas, 46 descartadas y 27 pendientes de 653,
 que salen en 2 tandas.
+
+## Tanda 24 · prioridad 3 (accesorios, bisutería, espejos y cosmetiqueras)
+
+Hoja: [tanda-24.jpg](tanda-24.jpg), contra la foto original completa.
+
+Con el mismo reparto: los productos sueltos y de 2 o 3 piezas con Gemini (Nano Banana) en el Chrome de
+Steven, un chat nuevo por producto, y los sets de 4 piezas o más con Codex. Mismas reglas: un solo
+reintento, piezas contadas y cada candidata leída ampliada contra la original. Ninguna herramienta
+llegó a su tope en esta tanda.
+
+- **19 aprobadas**, 17 a la primera y 2 con el único reintento: 16 con Gemini (A089, A091, A095,
+  A100, A105, A107, A108, A109, A110, A111, A112, A113, A114, A115, A116 y N009) y 3 con Codex (A090,
+  A093 y A099).
+  - A105 y A110: en la primera el recorte se comió la tarjeta blanca de los topos y las bolsitas
+    perladas de las argollas; el reintento, sobre fondo oscuro, las conserva enteras.
+  - A090: el nombre de la marca, que la diadema tapa en la real, no se escribe; el elefante rosado
+    conserva su dibujo.
+  - A100: «WAHSBAG» se deja con la grafía que trae impresa.
+  - A112 y N009: los conejos y la cara de gato conservan sus rasgos.
+  - A116: el mango, que la foto corta, se completa liso y negro; completar una pieza cortada no es
+    inventarla.
+- Piezas contadas contra la original: A089 (1 lámina), A090 (3 cajas y la diadema suelta), A091
+  (balaca, esponja y cepillo), A093 (5 diademas), A095 (3 neceseres), A099 (bolsa, 3 neceseres y 3
+  monederos), A100 (3 neceseres), A105 (tarjeta con 6 topos), A107 (tarjeta y 2 pares), A108 (2
+  pares), A109 (tarjeta con 3 pares), A110 (3 bolsas con su par), A111 (1 par), A112 (2 espejos),
+  A113, A114 y A115 (1 espejo cada uno), A116 (1 separador) y N009 (1 morral).
+- **2 descartadas**, se queda la real:
+  - A088: en los dos intentos el retrato impreso de la modelo sale con otra cara; una cara cambiada
+    en el empaque no se acepta.
+  - A102, con Codex: la primera escribió «no te das por vencido» en el termo pequeño; el reintento lo
+    corrige, pero en los dos intentos el dije rosado, que en la real es una galleta con dos ojos, sale
+    como una flor, y las uvas lilas como una florecita.
+- **4 directas**, se queda la real:
+  - A096: el estampado reproduce una marca registrada ajena y no se regenera.
+  - A097 y A098: ya son la foto de catálogo sobre blanco.
+  - A103: es una persona modelando la pijama; no se recrea a una persona ni se inventa la prenda.
+- Ninguna cambió el color del envase ni añadió tapas, cajas o caras que la original no muestra.
+
+Conteo al cerrar la tanda 24: 450 aprobadas, 153 directas, 48 descartadas y 2 pendientes de 653,
+que salen en 1 tanda.

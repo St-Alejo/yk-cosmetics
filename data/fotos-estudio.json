@@ -382,25 +382,141 @@
   "nota": "Lámina Face shine fiel: «Face shine», las estrellas, el agujero para colgar, los ojos dibujados con las gemas azules y turquesa encima y la fila de rombos negros. Una pieza.",
   "herramienta": "Gemini"
  },
+ "A088": {
+  "estado": "descartada",
+  "nota": "Se queda la real: en los dos intentos la lámina, el texto y las piedras salen bien, pero el retrato impreso de la modelo sale con otra cara (y en c1 con una pestaña de colgar añadida); una cara cambiada en el empaque no se acepta.",
+  "herramienta": "Gemini"
+ },
+ "A089": {
+  "estado": "aprobada",
+  "nota": "Lámina de stickers fiel: la foto del ojo con el maquillaje de piedras, «Stickers Autoadhesivos», «3D NAIL ART», «STICKERS CORPORALES» y las filas de corazones con la columna de piedras redondas; sin la mano ni el estante. Una pieza.",
+  "herramienta": "Gemini"
+ },
+ "A090": {
+  "estado": "aprobada",
+  "nota": "Codex, fiel: las tres cajas «HAIRY SHOWER Headband» con su diadema de peluche a rayas adentro (rosada, pastel y lila con «CLEAN» y «MAKEUP TOOL CLEAN») y el elefante rosado que conserva su dibujo, y encima la diadema suelta de moño a rayas; el nombre de la marca, que la diadema tapa en la real, no se escribe. Cuatro piezas.",
+  "herramienta": "Codex"
+ },
+ "A091": {
+  "estado": "aprobada",
+  "nota": "Fiel: la balaca de moño peluda menta con manchas lilas, la esponja menta en gota y el cepillo de silicona con mango blanco y cabeza azul; sin la mesa de mármol. Tres piezas.",
+  "herramienta": "Gemini"
+ },
  "A092": {
   "estado": "aprobada",
   "nota": "Codex: las 2 balacas de nudo, la rosada con brillantes y la banda de flores y la crema con cuadros plateados escarchados, como en la real. Sin las manos. Sin texto."
+ },
+ "A093": {
+  "estado": "aprobada",
+  "nota": "Codex, fiel: las cinco diademas de cristales facetados (dorada, gris humo, rosada, transparente y negra), sin la mano ni la pared. Cinco diademas.",
+  "herramienta": "Codex"
  },
  "A094": {
   "estado": "aprobada",
   "nota": "Codex: la cosmetiquera negra con la cara blanca del personaje, la calavera rosada y las dos orejas, con su asa y su cremallera. Sin la persona ni el celular."
  },
+ "A095": {
+  "estado": "aprobada",
+  "nota": "Neceseres rojos fieles: el patrón de líneas doradas en triángulos, las cremalleras iridiscentes, los tiradores dorados y las asas plateadas como en la real; sin el fondo de flores. Tres piezas.",
+  "herramienta": "Gemini"
+ },
+ "A096": {
+  "estado": "directa",
+  "nota": "Se queda la real: el estampado reproduce una marca registrada ajena y no se regenera; la foto ya es nítida y mide 1200×1022."
+ },
+ "A097": {
+  "estado": "directa",
+  "nota": "Se queda la real: ya es la foto de catálogo sobre blanco, y mide 605×595."
+ },
+ "A098": {
+  "estado": "directa",
+  "nota": "Se queda la real: ya es la foto de catálogo sobre blanco, y mide 598×635."
+ },
+ "A099": {
+  "estado": "aprobada",
+  "nota": "Codex, fiel: la bolsa transparente con los tres neceseres de rayas (rosado, azul y fucsia), cada uno con su monedero de lunares, y «Queen's Secret» en el rosado y el fucsia como en la real; sin la mano ni la pared. Siete piezas.",
+  "herramienta": "Codex"
+ },
+ "A100": {
+  "estado": "aprobada",
+  "nota": "Fieles: los tres neceseres rosa con frente esmerilado y «WAHSBAG» tal como viene impreso (con esa grafía), la grande con asas, la mediana con correa lateral y la pequeña plana; sin la persona, los frascos ni la cama. Tres piezas.",
+  "herramienta": "Gemini"
+ },
  "A101": {
   "estado": "aprobada",
   "nota": "Codex: el bolso de rayas rosadas y negras con asas negras y lo impreso igual que en la real: Beautiful Girl, Love, el corazón y los labios. Sin la mano."
+ },
+ "A102": {
+  "estado": "descartada",
+  "nota": "Se queda la real: la primera de Codex escribió «no te das por vencido» en el termo pequeño; el reintento lo corrige y deja lisas las frases de los dos termos grandes, pero en los dos intentos el dije rosado, que en la real es una galleta con dos ojos, sale como una flor, y las uvas lilas como una florecita.",
+  "herramienta": "Codex"
+ },
+ "A103": {
+  "estado": "directa",
+  "nota": "Se queda la real: es una persona modelando la pijama; no se recrea a una persona ni se inventa la prenda extendida. Mide 922×1200."
  },
  "A104": {
   "estado": "directa",
   "nota": "Pijama enterizo puesto en la modelo: para sacarlo sin ella habría que inventar la forma de la prenda, así que se queda la foto real."
  },
+ "A105": {
+  "estado": "aprobada",
+  "nota": "Reintento con fondo oscuro para que el recorte no se coma la tarjeta: la tarjeta blanca entera, recta, con los seis topos dorados en dos columnas como en la real.",
+  "herramienta": "Gemini"
+ },
  "A106": {
   "estado": "aprobada",
   "nota": "Codex: el par de candongas doradas gruesas, iguales, con su bisagra abajo, pasadas por la tarjeta blanca con el pliegue y la marca que trae la real. Dos piezas; sin el dedo ni el mármol. Sin texto."
+ },
+ "A107": {
+  "estado": "aprobada",
+  "nota": "Fiel: la tarjetica gris azulada con un par de argollas gruesas doradas colgadas y el segundo par igual delante; sin el peluche rosa. Dos pares y una tarjeta.",
+  "herramienta": "Gemini"
+ },
+ "A108": {
+  "estado": "aprobada",
+  "nota": "Fiel: las argollas doradas con la fila de cristales redondos engastados, un par de pie y el otro par acostado delante; sin la mano ni la mesa. Dos pares.",
+  "herramienta": "Gemini"
+ },
+ "A109": {
+  "estado": "aprobada",
+  "nota": "Fiel: la tarjeta crema con el diamante verde, «RECUERDA QUE LA JOYA ERES Tú», la luna verde y los tres pares abajo (eslabones, argollas lisas y topos con cristal); sin el peluche lila. Una tarjeta con tres pares.",
+  "herramienta": "Gemini"
+ },
+ "A110": {
+  "estado": "aprobada",
+  "nota": "Reintento con fondo oscuro para conservar las bolsitas perladas, que el recorte se comía en c1: las tres bolsas con su ojal y cierre, cada una con su par de argollas (ovaladas, de gota y rectangulares).",
+  "herramienta": "Gemini"
+ },
+ "A111": {
+  "estado": "aprobada",
+  "nota": "Fiel: el par de argollas grandes doradas de tres bandas unidas, con el cierre de bisagra arriba; sin el lapicero. Un par.",
+  "herramienta": "Gemini"
+ },
+ "A112": {
+  "estado": "aprobada",
+  "nota": "Fieles: los dos espejos de bolsillo, el durazno con marco rosado, «CARROT» y el conejo con zanahoria, y el rosado con soporte negro, «strawberry» y el conejo con fresa; los dibujos conservan sus rasgos. Dos piezas.",
+  "herramienta": "Gemini"
+ },
+ "A113": {
+  "estado": "aprobada",
+  "nota": "Fiel: el espejo plegable azul claro con la tapa interior crema de florecitas rosadas y la solapa de la base; el vidrio sin reflejos de objetos. Una pieza.",
+  "herramienta": "Gemini"
+ },
+ "A114": {
+  "estado": "aprobada",
+  "nota": "Fiel: el espejo redondo blanco con orejas de gato rosadas, el brazo giratorio y la base redonda; sin la mesa ni las perlas. Una pieza.",
+  "herramienta": "Gemini"
+ },
+ "A115": {
+  "estado": "aprobada",
+  "nota": "Fiel: el espejo de marco rosado tipo cuero con costura y esquinas redondeadas; el vidrio sin el reflejo de la pared ni las perlas. Una pieza.",
+  "herramienta": "Gemini"
+ },
+ "A116": {
+  "estado": "aprobada",
+  "nota": "Fiel: el separador de pestañas negro con los dos brazos curvos y la peineta de dientes metálicos; el mango, que la foto corta, se completa liso y negro. Una pieza.",
+  "herramienta": "Gemini"
  },
  "B001": {
   "estado": "directa",
@@ -1651,6 +1767,11 @@
  "N008": {
   "estado": "directa",
   "nota": "La del catálogo ya está bien (nivel 1, nítida, completa y de frente): no se regenera."
+ },
+ "N009": {
+  "estado": "aprobada",
+  "nota": "Fiel: el morral rosado metalizado con el frente acolchado, la corona de escarcha con ventana de confeti y tres perlas, y el bolsillo de lentejuelas con la cara de gato, que conserva sus rasgos. Una pieza.",
+  "herramienta": "Gemini"
  },
  "N012": {
   "estado": "aprobada",
