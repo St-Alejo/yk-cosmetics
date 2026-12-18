@@ -15217,6 +15217,14 @@
   ],
   "fotos": [
    {
+    "origen": "estudio",
+    "base": "/productos/c164-estudio",
+    "ancho": 800,
+    "alto": 1000,
+    "nivel": 1,
+    "estudio": true
+   },
+   {
     "origen": "c164-1.webp",
     "base": "/productos/c164-1",
     "ancho": 800,
@@ -15246,6 +15254,14 @@
    "Mascarilla velo"
   ],
   "fotos": [
+   {
+    "origen": "estudio",
+    "base": "/productos/c165-estudio",
+    "ancho": 800,
+    "alto": 1000,
+    "nivel": 1,
+    "estudio": true
+   },
    {
     "origen": "c165-1.webp",
     "base": "/productos/c165-1",
@@ -15617,6 +15633,14 @@
   "descripcion": "",
   "fotos": [
    {
+    "origen": "estudio",
+    "base": "/productos/b013-estudio",
+    "ancho": 800,
+    "alto": 1000,
+    "nivel": 1,
+    "estudio": true
+   },
+   {
     "origen": "b013-1.webp",
     "base": "/productos/b013-1",
     "ancho": 800,
@@ -15767,6 +15791,14 @@
   "descripcion": "",
   "fotos": [
    {
+    "origen": "estudio",
+    "base": "/productos/b019-estudio",
+    "ancho": 800,
+    "alto": 1000,
+    "nivel": 1,
+    "estudio": true
+   },
+   {
     "origen": "b019-1.webp",
     "base": "/productos/b019-1",
     "ancho": 800,
@@ -15866,6 +15898,14 @@
   "descripcion": "",
   "fotos": [
    {
+    "origen": "estudio",
+    "base": "/productos/b022-estudio",
+    "ancho": 800,
+    "alto": 1000,
+    "nivel": 1,
+    "estudio": true
+   },
+   {
     "origen": "b022-1.webp",
     "base": "/productos/b022-1",
     "ancho": 800,
@@ -15955,6 +15995,14 @@
   "descripcion": "",
   "fotos": [
    {
+    "origen": "estudio",
+    "base": "/productos/b025-estudio",
+    "ancho": 800,
+    "alto": 1000,
+    "nivel": 1,
+    "estudio": true
+   },
+   {
     "origen": "b025-1.webp",
     "base": "/productos/b025-1",
     "ancho": 800,
@@ -16039,6 +16087,14 @@
   "esKit": false,
   "descripcion": "",
   "fotos": [
+   {
+    "origen": "estudio",
+    "base": "/productos/b028-estudio",
+    "ancho": 800,
+    "alto": 1000,
+    "nivel": 1,
+    "estudio": true
+   },
    {
     "origen": "b028-1.webp",
     "base": "/productos/b028-1",
@@ -16197,6 +16253,14 @@
   "descripcion": "",
   "fotos": [
    {
+    "origen": "estudio",
+    "base": "/productos/b033-estudio",
+    "ancho": 800,
+    "alto": 1000,
+    "nivel": 1,
+    "estudio": true
+   },
+   {
     "origen": "b033-1.webp",
     "base": "/productos/b033-1",
     "ancho": 800,
@@ -16231,6 +16295,14 @@
    "Borla de terciopelo en forma de corazón"
   ],
   "fotos": [
+   {
+    "origen": "estudio",
+    "base": "/productos/b034-estudio",
+    "ancho": 800,
+    "alto": 1000,
+    "nivel": 1,
+    "estudio": true
+   },
    {
     "origen": "b034-1.webp",
     "base": "/productos/b034-1",
@@ -16291,6 +16363,14 @@
   "esKit": false,
   "descripcion": "",
   "fotos": [
+   {
+    "origen": "estudio",
+    "base": "/productos/b036-estudio",
+    "ancho": 800,
+    "alto": 1000,
+    "nivel": 1,
+    "estudio": true
+   },
    {
     "origen": "b036-1.webp",
     "base": "/productos/b036-1",

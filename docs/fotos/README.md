@@ -810,3 +810,36 @@ los productos sueltos y de 2 o 3 piezas.
 
 Conteo al cerrar la tanda 20: 386 aprobadas, 126 directas, 43 descartadas y 98 pendientes de 653,
 que salen en 4 tandas.
+
+## Tanda 21 · prioridad 3 (sets de cuidado de la piel y brochas)
+
+Hoja: [tanda-21.jpg](tanda-21.jpg), contra la foto original completa.
+
+Desde aquí, por indicación del orquestador, los productos sueltos y de 2 o 3 piezas se hacen con Gemini
+(Nano Banana) en el Chrome de Steven, un chat nuevo por producto, y los sets y kits de 4 piezas o más
+con Codex. Mismas reglas: un solo reintento, piezas contadas y cada candidata leída ampliada contra la
+original. Ninguna herramienta llegó a su tope en esta tanda.
+
+- **10 aprobadas**, 9 con Codex a la primera y 1 con Gemini en el reintento:
+  - B028, con Gemini: en la primera la banda pequeña bajo el título de la caja salió «vniabing»; en el
+    reintento queda lisa, con «BRUSH DRYING/STORAGE RACK» y sus cuatro líneas cortas.
+  - C164: el código en relieve del pliegue del tubo copia el de la real.
+  - B033: el personaje impreso en el estuche conserva sus rasgos, como en la real.
+- Piezas contadas contra la original: C164 (5), C165 (8: caja y frasco del sérum, limpiador, agua
+  esencia, cajita, sobre, tarro y caja de la crema), B013 (7 brochas y la caja), B019 (5 en el
+  blíster), B022 (8 brochas en el blíster), B025 (7 brochas), B028 (soporte y caja), B033 (5 brochas,
+  encrespador y esponja), B034 (12 piezas) y B036 (estuche y 24 herramientas, en el mismo orden).
+- Lo que la original no deja leer se quita, y lo que el producto tapa en la real no se escribe:
+  «Sweet beauty» queda tapado por las brochas en B013, como en la real.
+- **1 descartada**, se queda la real:
+  - C163, con Codex: la primera cambió «ANTI-AGING» por «BALANCE OIL» en los frascos; el reintento lo
+    corrige en el tónico y la loción, pero el gotero dice «ANTI-OBIDATION» y «ANTI-GGING» y el tarro
+    «ROSE HYALDRONIC ACID».
+- **10 directas**, se queda la real:
+  - B011, B016, B017, B018, B024 y B031: la foto mide menos de 530 px de lado (de 408×378 a 522×507).
+  - B010, B032 y B035: las brochas salen en la mano, con los mangos cortados por un borde.
+  - B015: las 15 brochas negras salen sueltas y cortadas por los bordes izquierdo, derecho e inferior.
+- Ninguna cambió el color del envase ni añadió tapas, cajas o caras que la original no muestra.
+
+Conteo al cerrar la tanda 21: 396 aprobadas, 136 directas, 44 descartadas y 77 pendientes de 653,
+que salen en 4 tandas.

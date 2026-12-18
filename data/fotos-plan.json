@@ -6,14 +6,14 @@
  "parada": {
   "fecha": "2026-12-17",
   "motivo": "Gemini llegó al tope de imágenes de la cuenta de Steven hacia las 17:35 del 2026-12-17 («Límite alcanzado. Restablecimiento: 21:08»); volvió a las 21:08 y desde entonces no ha vuelto a topar. Codex trabaja desde las 22:21.",
-  "siguiente": "Reparto desde el 2026-12-17 por indicación del orquestador: productos sueltos y de 2 o 3 piezas con Gemini; sets y kits de 4 piezas o más con Codex. La tanda 20 queda cerrada: C158 y C160 aprobadas con Codex, C159 y C162 descartadas tras su único reintento. Siguen las tandas 21 a 25 del informe, ya generadas y en revisión; quedan A102 (reintento con Codex) y N010 (kit con Codex).",
-  "pendiente": "Las 98 pendientes del plan son las tandas 21 a 25 del informe; mientras no se monten siguen con su foto real."
+  "siguiente": "Reparto desde el 2026-12-17 por indicación del orquestador: productos sueltos y de 2 o 3 piezas con Gemini; sets y kits de 4 piezas o más con Codex. Tandas 20 y 21 cerradas. Las tandas 22 a 25 del informe ya están generadas y revisadas; falta montarlas y subirlas.",
+  "pendiente": "Las 77 pendientes del plan son las tandas 22 a 25 del informe; mientras no se monten siguen con su foto real."
  },
  "cuenta": {
-  "aprobada": 386,
-  "descartada": 43,
-  "directa": 126,
-  "pendiente": 98
+  "aprobada": 396,
+  "descartada": 44,
+  "directa": 136,
+  "pendiente": 77
  },
  "prioridades": {
   "1": 99,
@@ -6913,8 +6913,8 @@
    "nivel": 1,
    "foto": "c163-1.webp",
    "kit": true,
-   "estado": "pendiente",
-   "tanda": 1
+   "estado": "descartada",
+   "nota": "Se queda la real: la primera de Codex cambió «ANTI-AGING» por «BALANCE OIL» en los frascos; el reintento lo corrige en el tónico y la loción, pero el gotero dice «ANTI-OBIDATION» y «ANTI-GGING» y el tarro «ROSE HYALDRONIC ACID»."
   },
   {
    "ref": "C164",
@@ -6925,8 +6925,8 @@
    "nivel": 1,
    "foto": "c164-1.webp",
    "kit": true,
-   "estado": "pendiente",
-   "tanda": 1
+   "estado": "aprobada",
+   "nota": "Codex, fiel: las cinco piezas Sea Fennel (limpiador, sobre de mascarilla con su foto de hinojo marino, esencia con gotero, crema y agua esencia) con sus textos y contenidos como en la real; el código en relieve del pliegue del tubo copia el de la real. Cinco piezas."
   },
   {
    "ref": "C165",
@@ -6937,8 +6937,8 @@
    "nivel": 1,
    "foto": "c165-1.webp",
    "kit": true,
-   "estado": "pendiente",
-   "tanda": 1
+   "estado": "aprobada",
+   "nota": "Codex, fiel: el set Polypeptide Perilla con sus ocho piezas (caja y frasco del sérum, limpiador, agua esencia con bomba, cajita de fondo, sobre de mascarilla, tarro y caja de la crema) con sus textos, contenidos y dibujos de perilla como en la real."
   },
   {
    "ref": "B010",
@@ -6949,8 +6949,8 @@
    "nivel": 1,
    "foto": "b010-1.webp",
    "kit": true,
-   "estado": "pendiente",
-   "tanda": 1
+   "estado": "directa",
+   "nota": "Se queda la real: las 4 brochas sirena salen en la mano, con los mangos cortados por el borde izquierdo."
   },
   {
    "ref": "B011",
@@ -6961,8 +6961,8 @@
    "nivel": 1,
    "foto": "b011-1.webp",
    "kit": false,
-   "estado": "pendiente",
-   "tanda": 1
+   "estado": "directa",
+   "nota": "Se queda la real: la foto mide 506×536."
   },
   {
    "ref": "B013",
@@ -6973,8 +6973,8 @@
    "nivel": 1,
    "foto": "b013-1.webp",
    "kit": true,
-   "estado": "pendiente",
-   "tanda": 1
+   "estado": "aprobada",
+   "nota": "Codex, fiel: las siete brochas de mango transparente con escarcha rosada y férula rosa dorado, sin la mano, delante de su caja tornasol con la ventana, las brochas azules dentro, el colgador y «Sweet beauty» tapado como en la real. Siete brochas y la caja."
   },
   {
    "ref": "B015",
@@ -6985,8 +6985,8 @@
    "nivel": 1,
    "foto": "b015-1.webp",
    "kit": false,
-   "estado": "pendiente",
-   "tanda": 1
+   "estado": "directa",
+   "nota": "Se queda la real: las 15 brochas negras salen sueltas y cortadas por los bordes izquierdo, derecho e inferior."
   },
   {
    "ref": "B016",
@@ -6997,8 +6997,8 @@
    "nivel": 1,
    "foto": "b016-1.webp",
    "kit": true,
-   "estado": "pendiente",
-   "tanda": 1
+   "estado": "directa",
+   "nota": "Se queda la real: la foto mide 408×378."
   },
   {
    "ref": "B017",
@@ -7009,8 +7009,8 @@
    "nivel": 1,
    "foto": "b017-1.webp",
    "kit": false,
-   "estado": "pendiente",
-   "tanda": 1
+   "estado": "directa",
+   "nota": "Se queda la real: la foto mide 514×461."
   },
   {
    "ref": "B018",
@@ -7021,8 +7021,8 @@
    "nivel": 1,
    "foto": "b018-1.webp",
    "kit": false,
-   "estado": "pendiente",
-   "tanda": 1
+   "estado": "directa",
+   "nota": "Se queda la real: la foto mide 499×408."
   },
   {
    "ref": "B019",
@@ -7033,8 +7033,8 @@
    "nivel": 1,
    "foto": "b019-1.webp",
    "kit": false,
-   "estado": "pendiente",
-   "tanda": 1
+   "estado": "aprobada",
+   "nota": "Codex, fiel: el blíster holográfico con las cinco piezas de mango turquesa en forma de bambú (dos sombras, la brocha de polvo, el aplicador de esponja y el peine de cejas), sin la mano. Cinco piezas."
   },
   {
    "ref": "B022",
@@ -7045,8 +7045,8 @@
    "nivel": 1,
    "foto": "b022-1.webp",
    "kit": false,
-   "estado": "pendiente",
-   "tanda": 1
+   "estado": "aprobada",
+   "nota": "Codex, fiel: el blíster tornasol con las ocho brochas de mango degradado pastel y cerdas fucsia (polvo, dos rubores, la fina plateada, el abanico y tres de ojos), sin la mesa. Ocho brochas."
   },
   {
    "ref": "B024",
@@ -7057,8 +7057,8 @@
    "nivel": 1,
    "foto": "b024-1.webp",
    "kit": true,
-   "estado": "pendiente",
-   "tanda": 1
+   "estado": "directa",
+   "nota": "Se queda la real: la foto mide 514×491."
   },
   {
    "ref": "B025",
@@ -7069,8 +7069,8 @@
    "nivel": 1,
    "foto": "b025-1.webp",
    "kit": true,
-   "estado": "pendiente",
-   "tanda": 1
+   "estado": "aprobada",
+   "nota": "Codex, fiel: las siete brochas sirena de mango con escamas azul a fucsia, férula rosa dorado y cerdas blancas con punta rosada (cuatro grandes y tres finas), sin el mármol. Siete brochas."
   },
   {
    "ref": "B028",
@@ -7081,8 +7081,8 @@
    "nivel": 1,
    "foto": "b028-1.webp",
    "kit": false,
-   "estado": "pendiente",
-   "tanda": 1
+   "estado": "aprobada",
+   "nota": "Reintento: el soporte rosado con sus clips «C C» y la base blanca en cruz, y su caja entera con «BRUSH DRYING/STORAGE RACK» y las cuatro líneas cortas; la banda pequeña bajo el título queda lisa (en la primera salió «vniabing»). Dos piezas."
   },
   {
    "ref": "B031",
@@ -7093,8 +7093,8 @@
    "nivel": 1,
    "foto": "b031-1.webp",
    "kit": false,
-   "estado": "pendiente",
-   "tanda": 1
+   "estado": "directa",
+   "nota": "Se queda la real: la foto mide 522×507."
   },
   {
    "ref": "B032",
@@ -7105,8 +7105,8 @@
    "nivel": 1,
    "foto": "b032-1.webp",
    "kit": true,
-   "estado": "pendiente",
-   "tanda": 1
+   "estado": "directa",
+   "nota": "Se queda la real: las 12 brochas de escarcha salen en la mano, con los mangos cortados por el borde izquierdo."
   },
   {
    "ref": "B033",
@@ -7117,8 +7117,8 @@
    "nivel": 1,
    "foto": "b033-1.webp",
    "kit": true,
-   "estado": "pendiente",
-   "tanda": 1
+   "estado": "aprobada",
+   "nota": "Codex, fiel: el estuche RubyFace con colgador de dulces, las cinco brochas lilas de punta verde menta, el encrespador de mango menta y la esponja de corazón durazno; el personaje impreso abajo conserva sus rasgos y «Professional beauty tools» como en la real. Sin la mano. Siete piezas."
   },
   {
    "ref": "B034",
@@ -7129,8 +7129,8 @@
    "nivel": 1,
    "foto": "b034-1.webp",
    "kit": true,
-   "estado": "pendiente",
-   "tanda": 1
+   "estado": "aprobada",
+   "nota": "Codex, fiel: el estuche Sweetbeauty «Professional MAKEUP BRUSH · 12 PIECE MAKEUP BRUSH» con sus doce piezas de mango blanco con gatos (diez brochas, el cepillo de pestañas y el peine) y la faja con los dos gatos, sin la mano. Doce piezas."
   },
   {
    "ref": "B035",
@@ -7141,8 +7141,8 @@
    "nivel": 1,
    "foto": "b035-1.webp",
    "kit": true,
-   "estado": "pendiente",
-   "tanda": 1
+   "estado": "directa",
+   "nota": "Se queda la real: las 6 brochas salen en la mano, con los mangos cortados por el borde inferior."
   },
   {
    "ref": "B036",
@@ -7153,8 +7153,8 @@
    "nivel": 1,
    "foto": "b036-1.webp",
    "kit": false,
-   "estado": "pendiente",
-   "tanda": 1
+   "estado": "aprobada",
+   "nota": "Codex, fiel: el estuche enrollable morado abierto con sus 24 herramientas de mango morado y férula negra en el mismo orden que la real (cepillo de pestañas, peine, aplicador de esponja, abanico pequeño, las de ojos con varias aún en su funda transparente y las cuatro grandes de punta morada, la última un abanico grande), sin la mesa ni las orquídeas. 25 piezas con el estuche."
   },
   {
    "ref": "B038",
@@ -7214,7 +7214,7 @@
    "foto": "a009-1.webp",
    "kit": true,
    "estado": "pendiente",
-   "tanda": 2
+   "tanda": 1
   },
   {
    "ref": "A010",
@@ -7226,7 +7226,7 @@
    "foto": "a010-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 2
+   "tanda": 1
   },
   {
    "ref": "A014",
@@ -7238,7 +7238,7 @@
    "foto": "a014-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 2
+   "tanda": 1
   },
   {
    "ref": "A021",
@@ -7250,7 +7250,7 @@
    "foto": "a021-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 2
+   "tanda": 1
   },
   {
    "ref": "A022",
@@ -7262,7 +7262,7 @@
    "foto": "a022-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 2
+   "tanda": 1
   },
   {
    "ref": "A023",
@@ -7274,7 +7274,7 @@
    "foto": "a023-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 2
+   "tanda": 1
   },
   {
    "ref": "A025",
@@ -7286,7 +7286,7 @@
    "foto": "a025-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 2
+   "tanda": 1
   },
   {
    "ref": "A026",
@@ -7298,7 +7298,7 @@
    "foto": "a026-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 2
+   "tanda": 1
   },
   {
    "ref": "A027",
@@ -7310,7 +7310,7 @@
    "foto": "a027-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 2
+   "tanda": 1
   },
   {
    "ref": "A028",
@@ -7322,7 +7322,7 @@
    "foto": "a028-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 2
+   "tanda": 1
   },
   {
    "ref": "A030",
@@ -7334,7 +7334,7 @@
    "foto": "a030-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 2
+   "tanda": 1
   },
   {
    "ref": "A031",
@@ -7346,7 +7346,7 @@
    "foto": "a031-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 2
+   "tanda": 1
   },
   {
    "ref": "A035",
@@ -7358,7 +7358,7 @@
    "foto": "a035-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 2
+   "tanda": 1
   },
   {
    "ref": "A038",
@@ -7370,7 +7370,7 @@
    "foto": "a038-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 2
+   "tanda": 1
   },
   {
    "ref": "A039",
@@ -7382,7 +7382,7 @@
    "foto": "a039-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 2
+   "tanda": 1
   },
   {
    "ref": "A041",
@@ -7394,7 +7394,7 @@
    "foto": "a041-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 2
+   "tanda": 1
   },
   {
    "ref": "A042",
@@ -7406,7 +7406,7 @@
    "foto": "a042-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 2
+   "tanda": 1
   },
   {
    "ref": "A043",
@@ -7418,7 +7418,7 @@
    "foto": "a043-1.webp",
    "kit": true,
    "estado": "pendiente",
-   "tanda": 2
+   "tanda": 1
   },
   {
    "ref": "A044",
@@ -7430,7 +7430,7 @@
    "foto": "a044-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 2
+   "tanda": 1
   },
   {
    "ref": "A047",
@@ -7442,7 +7442,7 @@
    "foto": "a047-1.webp",
    "kit": true,
    "estado": "pendiente",
-   "tanda": 2
+   "tanda": 1
   },
   {
    "ref": "A048",
@@ -7454,7 +7454,7 @@
    "foto": "a048-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 2
+   "tanda": 1
   },
   {
    "ref": "A051",
@@ -7514,7 +7514,7 @@
    "foto": "a057-1.webp",
    "kit": true,
    "estado": "pendiente",
-   "tanda": 3
+   "tanda": 2
   },
   {
    "ref": "A058",
@@ -7526,7 +7526,7 @@
    "foto": "a058-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 3
+   "tanda": 2
   },
   {
    "ref": "A060",
@@ -7538,7 +7538,7 @@
    "foto": "a060-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 3
+   "tanda": 2
   },
   {
    "ref": "A061",
@@ -7550,7 +7550,7 @@
    "foto": "a061-1.webp",
    "kit": true,
    "estado": "pendiente",
-   "tanda": 3
+   "tanda": 2
   },
   {
    "ref": "A062",
@@ -7562,7 +7562,7 @@
    "foto": "a062-1.webp",
    "kit": true,
    "estado": "pendiente",
-   "tanda": 3
+   "tanda": 2
   },
   {
    "ref": "A063",
@@ -7574,7 +7574,7 @@
    "foto": "a063-1.webp",
    "kit": true,
    "estado": "pendiente",
-   "tanda": 3
+   "tanda": 2
   },
   {
    "ref": "A064",
@@ -7586,7 +7586,7 @@
    "foto": "a064-1.webp",
    "kit": true,
    "estado": "pendiente",
-   "tanda": 3
+   "tanda": 2
   },
   {
    "ref": "A065",
@@ -7598,7 +7598,7 @@
    "foto": "a065-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 3
+   "tanda": 2
   },
   {
    "ref": "A066",
@@ -7610,7 +7610,7 @@
    "foto": "a066-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 3
+   "tanda": 2
   },
   {
    "ref": "A067",
@@ -7622,7 +7622,7 @@
    "foto": "a067-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 3
+   "tanda": 2
   },
   {
    "ref": "A068",
@@ -7634,7 +7634,7 @@
    "foto": "a068-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 3
+   "tanda": 2
   },
   {
    "ref": "A069",
@@ -7646,7 +7646,7 @@
    "foto": "a069-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 3
+   "tanda": 2
   },
   {
    "ref": "A071",
@@ -7658,7 +7658,7 @@
    "foto": "a071-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 3
+   "tanda": 2
   },
   {
    "ref": "A073",
@@ -7670,7 +7670,7 @@
    "foto": "a073-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 3
+   "tanda": 2
   },
   {
    "ref": "A075",
@@ -7682,7 +7682,7 @@
    "foto": "a075-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 3
+   "tanda": 2
   },
   {
    "ref": "A076",
@@ -7694,7 +7694,7 @@
    "foto": "a076-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 3
+   "tanda": 2
   },
   {
    "ref": "A078",
@@ -7706,7 +7706,7 @@
    "foto": "a078-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 3
+   "tanda": 2
   },
   {
    "ref": "A083",
@@ -7718,7 +7718,7 @@
    "foto": "a083-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 3
+   "tanda": 2
   },
   {
    "ref": "A084",
@@ -7730,7 +7730,7 @@
    "foto": "a084-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 3
+   "tanda": 2
   },
   {
    "ref": "A086",
@@ -7742,7 +7742,7 @@
    "foto": "a086-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 3
+   "tanda": 2
   },
   {
    "ref": "A087",
@@ -7754,7 +7754,7 @@
    "foto": "a087-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 3
+   "tanda": 2
   },
   {
    "ref": "A088",
@@ -7814,7 +7814,7 @@
    "foto": "a093-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 4
+   "tanda": 3
   },
   {
    "ref": "A095",
@@ -7826,7 +7826,7 @@
    "foto": "a095-1.webp",
    "kit": true,
    "estado": "pendiente",
-   "tanda": 4
+   "tanda": 3
   },
   {
    "ref": "A096",
@@ -7838,7 +7838,7 @@
    "foto": "a096-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 4
+   "tanda": 3
   },
   {
    "ref": "A097",
@@ -7850,7 +7850,7 @@
    "foto": "a097-1.webp",
    "kit": true,
    "estado": "pendiente",
-   "tanda": 4
+   "tanda": 3
   },
   {
    "ref": "A098",
@@ -7862,7 +7862,7 @@
    "foto": "a098-1.webp",
    "kit": true,
    "estado": "pendiente",
-   "tanda": 4
+   "tanda": 3
   },
   {
    "ref": "A099",
@@ -7874,7 +7874,7 @@
    "foto": "a099-1.webp",
    "kit": true,
    "estado": "pendiente",
-   "tanda": 4
+   "tanda": 3
   },
   {
    "ref": "A100",
@@ -7886,7 +7886,7 @@
    "foto": "a100-1.webp",
    "kit": true,
    "estado": "pendiente",
-   "tanda": 4
+   "tanda": 3
   },
   {
    "ref": "A102",
@@ -7898,7 +7898,7 @@
    "foto": "a102-1.webp",
    "kit": true,
    "estado": "pendiente",
-   "tanda": 4
+   "tanda": 3
   },
   {
    "ref": "A103",
@@ -7910,7 +7910,7 @@
    "foto": "a103-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 4
+   "tanda": 3
   },
   {
    "ref": "A105",
@@ -7922,7 +7922,7 @@
    "foto": "a105-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 4
+   "tanda": 3
   },
   {
    "ref": "A107",
@@ -7934,7 +7934,7 @@
    "foto": "a107-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 4
+   "tanda": 3
   },
   {
    "ref": "A108",
@@ -7946,7 +7946,7 @@
    "foto": "a108-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 4
+   "tanda": 3
   },
   {
    "ref": "A109",
@@ -7958,7 +7958,7 @@
    "foto": "a109-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 4
+   "tanda": 3
   },
   {
    "ref": "A110",
@@ -7970,7 +7970,7 @@
    "foto": "a110-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 4
+   "tanda": 3
   },
   {
    "ref": "A111",
@@ -7982,7 +7982,7 @@
    "foto": "a111-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 4
+   "tanda": 3
   },
   {
    "ref": "A112",
@@ -7994,7 +7994,7 @@
    "foto": "a112-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 4
+   "tanda": 3
   },
   {
    "ref": "A113",
@@ -8006,7 +8006,7 @@
    "foto": "a113-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 4
+   "tanda": 3
   },
   {
    "ref": "A114",
@@ -8018,7 +8018,7 @@
    "foto": "a114-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 4
+   "tanda": 3
   },
   {
    "ref": "A115",
@@ -8030,7 +8030,7 @@
    "foto": "a115-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 4
+   "tanda": 3
   },
   {
    "ref": "A116",
@@ -8042,7 +8042,7 @@
    "foto": "a116-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 4
+   "tanda": 3
   },
   {
    "ref": "N009",
@@ -8054,7 +8054,7 @@
    "foto": "n009-1.webp",
    "kit": true,
    "estado": "pendiente",
-   "tanda": 4
+   "tanda": 3
   },
   {
    "ref": "N010",
