@@ -6,14 +6,14 @@
  "parada": {
   "fecha": "2026-12-17",
   "motivo": "Gemini llegó al tope de imágenes de la cuenta de Steven hacia las 17:35 del 2026-12-17 («Límite alcanzado. Restablecimiento: 21:08»); volvió a las 21:08 y desde entonces no ha vuelto a topar. Codex trabaja desde las 22:21.",
-  "siguiente": "Reparto desde el 2026-12-17 por indicación del orquestador: productos sueltos y de 2 o 3 piezas con Gemini; sets y kits de 4 piezas o más con Codex. Tandas 20 a 22 cerradas. Las tandas 23 a 25 del informe ya están generadas y revisadas; falta montarlas y subirlas.",
-  "pendiente": "Las 52 pendientes del plan son las tandas 23 a 25 del informe; mientras no se monten siguen con su foto real."
+  "siguiente": "Reparto desde el 2026-12-17 por indicación del orquestador: productos sueltos y de 2 o 3 piezas con Gemini; sets y kits de 4 piezas o más con Codex. Tandas 20 a 23 cerradas. Las tandas 24 y 25 del informe ya están generadas y revisadas; falta montarlas y subirlas.",
+  "pendiente": "Las 27 pendientes del plan son las tandas 24 y 25 del informe; mientras no se monten siguen con su foto real."
  },
  "cuenta": {
-  "aprobada": 412,
-  "descartada": 44,
-  "directa": 145,
-  "pendiente": 52
+  "aprobada": 431,
+  "descartada": 46,
+  "directa": 149,
+  "pendiente": 27
  },
  "prioridades": {
   "1": 99,
@@ -7465,8 +7465,8 @@
    "nivel": 1,
    "foto": "a051-1.webp",
    "kit": true,
-   "estado": "pendiente",
-   "tanda": 1
+   "estado": "descartada",
+   "nota": "Primer intento: añadió una línea en español y otra ilegible bajo «CONTÉM» y el recorte borró el cartón gris. Reintento: textos bien, pero cambió el agujero de colgar y puso dos flores en las esquinas de la franja morada, que en la real lleva puntos; se queda la foto real."
   },
   {
    "ref": "A053",
@@ -7477,8 +7477,8 @@
    "nivel": 1,
    "foto": "a053-1.webp",
    "kit": false,
-   "estado": "pendiente",
-   "tanda": 1
+   "estado": "aprobada",
+   "nota": "Los dos cartones RubyFace de pinzas fieles, el rosado sobre el turquesa: «RubyFace®», «Beauty tools», «Eyebrow Tweezers» tapado por la pinza, la etiqueta negra, el distintivo y «Just for you who Love beauty». Dos piezas."
   },
   {
    "ref": "A055",
@@ -7489,8 +7489,8 @@
    "nivel": 1,
    "foto": "a055-1.webp",
    "kit": false,
-   "estado": "pendiente",
-   "tanda": 1
+   "estado": "aprobada",
+   "nota": "Codex, fiel: el frasco «i love Mii's» con su moño rosado y las esponjas de adentro, y las cinco sueltas delante (amarilla de ocho, coral, morada, rosada triangular y fucsia), sin la pared ni el mármol."
   },
   {
    "ref": "A056",
@@ -7501,8 +7501,8 @@
    "nivel": 1,
    "foto": "a056-1.webp",
    "kit": true,
-   "estado": "pendiente",
-   "tanda": 1
+   "estado": "aprobada",
+   "nota": "Codex, fiel: la caja Engol collections «4PCS · Professional Makeup Tools» con su colgador de moño y las cuatro borlas de adentro, y las cuatro sueltas (blanca, rosada, fucsia y lila) con su cinta; la muchacha dibujada conserva sus rasgos. Sin el mármol."
   },
   {
    "ref": "A057",
@@ -7513,8 +7513,8 @@
    "nivel": 1,
    "foto": "a057-1.webp",
    "kit": true,
-   "estado": "pendiente",
-   "tanda": 1
+   "estado": "aprobada",
+   "nota": "Codex, fiel: la caja RubyFace «Fruits Garden · MakeUp Puff Collection» con su colgador, sus calcomanías de frutas y las cuatro esponjas de adentro, y las cuatro sueltas delante (fresa con puntos, pera verde, limón y durazno), sin la pared ni la mesa."
   },
   {
    "ref": "A058",
@@ -7525,8 +7525,8 @@
    "nivel": 1,
    "foto": "a058-1.webp",
    "kit": false,
-   "estado": "pendiente",
-   "tanda": 1
+   "estado": "aprobada",
+   "nota": "Codex, fiel: las dos cajas verde agua con colgador de moño y la etiqueta «Powder Puff», cada una con sus esponjas, y las tres sueltas delante (la verde grande, la durazno y la amarilla pequeñas), sin la pared ni la mesa."
   },
   {
    "ref": "A060",
@@ -7537,8 +7537,8 @@
    "nivel": 1,
    "foto": "a060-1.webp",
    "kit": false,
-   "estado": "pendiente",
-   "tanda": 1
+   "estado": "aprobada",
+   "nota": "Piedra gua sha de jade verde con sus vetas y la muesca de corazón, fiel. Una pieza."
   },
   {
    "ref": "A061",
@@ -7549,8 +7549,8 @@
    "nivel": 1,
    "foto": "a061-1.webp",
    "kit": true,
-   "estado": "pendiente",
-   "tanda": 1
+   "estado": "aprobada",
+   "nota": "Reintento: caja Malian fiel: «Malian» con su marca china y ®, «you're the best», «Full Package Of Net Keratin», «COTTON», «不易起球 / 柔润细腻 / 吸水性好», «全包裹净角质化妆棉», las dos etiquetas y «120片»; la línea gris menuda queda lisa (en la primera salió inventada). Una pieza."
   },
   {
    "ref": "A062",
@@ -7561,8 +7561,8 @@
    "nivel": 1,
    "foto": "a062-1.webp",
    "kit": true,
-   "estado": "pendiente",
-   "tanda": 1
+   "estado": "aprobada",
+   "nota": "Bolsa MXP fiel: «MXP®», «Wellness», «Rueditas Desmaquilladoras», «No se Deshacen ni dejan pelusa» y el distintivo de 50 tapado por el disco, con los dos discos sueltos. Tres piezas."
   },
   {
    "ref": "A063",
@@ -7573,8 +7573,8 @@
    "nivel": 1,
    "foto": "a063-1.webp",
    "kit": true,
-   "estado": "pendiente",
-   "tanda": 1
+   "estado": "directa",
+   "nota": "Se queda la real: los discos salen en la mano y el paquete cortado por el borde derecho."
   },
   {
    "ref": "A064",
@@ -7585,8 +7585,8 @@
    "nivel": 1,
    "foto": "a064-1.webp",
    "kit": true,
-   "estado": "pendiente",
-   "tanda": 1
+   "estado": "aprobada",
+   "nota": "Neceser transparente de margaritas con su estuche menta dentro, fiel: el gato blanco con corona y moño dorados, las estrellas, los corazones negros y «My Princess». Dos piezas."
   },
   {
    "ref": "A065",
@@ -7597,8 +7597,8 @@
    "nivel": 1,
    "foto": "a065-1.webp",
    "kit": false,
-   "estado": "pendiente",
-   "tanda": 1
+   "estado": "descartada",
+   "nota": "Las tres líneas menudas de la etiqueta salieron deformadas en los dos intentos («EXPLOIHVG GITTERENT», luego «MUIAWS», «PIEFERENT»); se queda la foto real."
   },
   {
    "ref": "A066",
@@ -7609,8 +7609,8 @@
    "nivel": 1,
    "foto": "a066-1.webp",
    "kit": false,
-   "estado": "pendiente",
-   "tanda": 1
+   "estado": "aprobada",
+   "nota": "Cosmetiquera acolchada coral fiel: estrellas y puntos pespunteados, «Beautiful» en cursiva y la correa plateada iridiscente; el mismo tono, algo más claro por la luz. Una pieza."
   },
   {
    "ref": "A067",
@@ -7621,8 +7621,8 @@
    "nivel": 1,
    "foto": "a067-1.webp",
    "kit": false,
-   "estado": "pendiente",
-   "tanda": 1
+   "estado": "aprobada",
+   "nota": "Cosmetiquera de rayas rojas y blancas fiel: el corazón rosado con «LOVE VICTORY», las estrellas, el diamante, la cremallera y el borde negros. Una pieza."
   },
   {
    "ref": "A068",
@@ -7633,8 +7633,8 @@
    "nivel": 1,
    "foto": "a068-1.webp",
    "kit": false,
-   "estado": "pendiente",
-   "tanda": 1
+   "estado": "aprobada",
+   "nota": "Cosmetiquera LOVE fiel: la parte magenta holográfica con «LOVE» en letras negras perfiladas, la cremallera dorada con su borla y las lentejuelas magenta y plata. Una pieza."
   },
   {
    "ref": "A069",
@@ -7645,8 +7645,8 @@
    "nivel": 1,
    "foto": "a069-1.webp",
    "kit": false,
-   "estado": "pendiente",
-   "tanda": 1
+   "estado": "aprobada",
+   "nota": "Codex, fiel: los cinco antifaces de peluche bordados (gato gris con corona, conejo celeste, gato blanco, rosado y conejo blanco) y la bolsa de gel azul, con sus caras como en la real. Sin la mesa ni la pared. Seis piezas."
   },
   {
    "ref": "A071",
@@ -7657,8 +7657,8 @@
    "nivel": 1,
    "foto": "a071-1.webp",
    "kit": false,
-   "estado": "pendiente",
-   "tanda": 1
+   "estado": "directa",
+   "nota": "Se queda la real: las colas de los 4 moños salen cortadas por los bordes izquierdo y derecho."
   },
   {
    "ref": "A073",
@@ -7669,8 +7669,8 @@
    "nivel": 1,
    "foto": "a073-1.webp",
    "kit": false,
-   "estado": "pendiente",
-   "tanda": 1
+   "estado": "directa",
+   "nota": "Se queda la real: la foto mide 500×500."
   },
   {
    "ref": "A075",
@@ -7681,8 +7681,8 @@
    "nivel": 1,
    "foto": "a075-1.webp",
    "kit": false,
-   "estado": "pendiente",
-   "tanda": 1
+   "estado": "aprobada",
+   "nota": "Codex, fiel: el exhibidor «HAIR COMB · FASHION CUTE · ME HAPPY · Better Combing Effect» con los cepillos de espejo de zorro, conejo y los dos osos en sus filas; sin la etiqueta de precio pegada en la caja ni la pared."
   },
   {
    "ref": "A076",
@@ -7693,8 +7693,8 @@
    "nivel": 1,
    "foto": "a076-1.webp",
    "kit": false,
-   "estado": "pendiente",
-   "tanda": 1
+   "estado": "directa",
+   "nota": "Se queda la real: ya es la composición de catálogo sobre blanco, y mide 642×698."
   },
   {
    "ref": "A078",
@@ -7705,8 +7705,8 @@
    "nivel": 1,
    "foto": "a078-1.webp",
    "kit": false,
-   "estado": "pendiente",
-   "tanda": 1
+   "estado": "aprobada",
+   "nota": "Reintento sobre fondo gris carbón: caja RubyFace entera con su colgador blanco, lunares, dibujos, «RubyFace», «I ♥ MAKE UP», la corona y el sello RubyFace; sin el código de barras (en la primera salió letra menuda inventada y el recorte se comió el borde). Dos cepillos en su caja."
   },
   {
    "ref": "A083",
@@ -7717,8 +7717,8 @@
    "nivel": 1,
    "foto": "a083-1.webp",
    "kit": false,
-   "estado": "pendiente",
-   "tanda": 1
+   "estado": "aprobada",
+   "nota": "Codex, fiel: el limpiador de poros rosa dorado en su bandeja blanca con la boquilla azul puesta, las tres de repuesto y el cable USB, sin el mármol. Cinco piezas y la bandeja."
   },
   {
    "ref": "A084",
@@ -7729,8 +7729,8 @@
    "nivel": 1,
    "foto": "a084-1.webp",
    "kit": false,
-   "estado": "pendiente",
-   "tanda": 1
+   "estado": "aprobada",
+   "nota": "Codex, fiel: el estuche Sweetbeauty «6pcs · NEW · ACNE NEEDLE · BORN FOR BEAUTY» con su colgador de moño, el fondo tornasol y las seis agujas de acero; la muchacha dibujada conserva sus rasgos. Sin la mano. Seis agujas."
   },
   {
    "ref": "A086",
@@ -7741,8 +7741,8 @@
    "nivel": 1,
    "foto": "a086-1.webp",
    "kit": false,
-   "estado": "pendiente",
-   "tanda": 1
+   "estado": "aprobada",
+   "nota": "Joyero redondo champaña fiel, abierto: los tres ganchos y el bolsillo fruncido en la tapa, los rollos para anillos y los compartimentos en la base; la foto real muestra dos unidades iguales y queda una. Sin texto. Una pieza."
   },
   {
    "ref": "A087",
@@ -7753,8 +7753,8 @@
    "nivel": 1,
    "foto": "a087-1.webp",
    "kit": false,
-   "estado": "pendiente",
-   "tanda": 1
+   "estado": "aprobada",
+   "nota": "Lámina Face shine fiel: «Face shine», las estrellas, el agujero para colgar, los ojos dibujados con las gemas azules y turquesa encima y la fila de rombos negros. Una pieza."
   },
   {
    "ref": "A088",
@@ -7766,7 +7766,7 @@
    "foto": "a088-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 2
+   "tanda": 1
   },
   {
    "ref": "A089",
@@ -7778,7 +7778,7 @@
    "foto": "a089-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 2
+   "tanda": 1
   },
   {
    "ref": "A090",
@@ -7790,7 +7790,7 @@
    "foto": "a090-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 2
+   "tanda": 1
   },
   {
    "ref": "A091",
@@ -7802,7 +7802,7 @@
    "foto": "a091-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 2
+   "tanda": 1
   },
   {
    "ref": "A093",
@@ -7814,7 +7814,7 @@
    "foto": "a093-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 2
+   "tanda": 1
   },
   {
    "ref": "A095",
@@ -7826,7 +7826,7 @@
    "foto": "a095-1.webp",
    "kit": true,
    "estado": "pendiente",
-   "tanda": 2
+   "tanda": 1
   },
   {
    "ref": "A096",
@@ -7838,7 +7838,7 @@
    "foto": "a096-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 2
+   "tanda": 1
   },
   {
    "ref": "A097",
@@ -7850,7 +7850,7 @@
    "foto": "a097-1.webp",
    "kit": true,
    "estado": "pendiente",
-   "tanda": 2
+   "tanda": 1
   },
   {
    "ref": "A098",
@@ -7862,7 +7862,7 @@
    "foto": "a098-1.webp",
    "kit": true,
    "estado": "pendiente",
-   "tanda": 2
+   "tanda": 1
   },
   {
    "ref": "A099",
@@ -7874,7 +7874,7 @@
    "foto": "a099-1.webp",
    "kit": true,
    "estado": "pendiente",
-   "tanda": 2
+   "tanda": 1
   },
   {
    "ref": "A100",
@@ -7886,7 +7886,7 @@
    "foto": "a100-1.webp",
    "kit": true,
    "estado": "pendiente",
-   "tanda": 2
+   "tanda": 1
   },
   {
    "ref": "A102",
@@ -7898,7 +7898,7 @@
    "foto": "a102-1.webp",
    "kit": true,
    "estado": "pendiente",
-   "tanda": 2
+   "tanda": 1
   },
   {
    "ref": "A103",
@@ -7910,7 +7910,7 @@
    "foto": "a103-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 2
+   "tanda": 1
   },
   {
    "ref": "A105",
@@ -7922,7 +7922,7 @@
    "foto": "a105-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 2
+   "tanda": 1
   },
   {
    "ref": "A107",
@@ -7934,7 +7934,7 @@
    "foto": "a107-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 2
+   "tanda": 1
   },
   {
    "ref": "A108",
@@ -7946,7 +7946,7 @@
    "foto": "a108-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 2
+   "tanda": 1
   },
   {
    "ref": "A109",
@@ -7958,7 +7958,7 @@
    "foto": "a109-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 2
+   "tanda": 1
   },
   {
    "ref": "A110",
@@ -7970,7 +7970,7 @@
    "foto": "a110-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 2
+   "tanda": 1
   },
   {
    "ref": "A111",
@@ -7982,7 +7982,7 @@
    "foto": "a111-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 2
+   "tanda": 1
   },
   {
    "ref": "A112",
@@ -7994,7 +7994,7 @@
    "foto": "a112-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 2
+   "tanda": 1
   },
   {
    "ref": "A113",
@@ -8006,7 +8006,7 @@
    "foto": "a113-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 2
+   "tanda": 1
   },
   {
    "ref": "A114",
@@ -8018,7 +8018,7 @@
    "foto": "a114-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 2
+   "tanda": 1
   },
   {
    "ref": "A115",
@@ -8030,7 +8030,7 @@
    "foto": "a115-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 2
+   "tanda": 1
   },
   {
    "ref": "A116",
@@ -8042,7 +8042,7 @@
    "foto": "a116-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 2
+   "tanda": 1
   },
   {
    "ref": "N009",
@@ -8054,7 +8054,7 @@
    "foto": "n009-1.webp",
    "kit": true,
    "estado": "pendiente",
-   "tanda": 2
+   "tanda": 1
   },
   {
    "ref": "N010",
@@ -8066,7 +8066,7 @@
    "foto": "n010-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 3
+   "tanda": 2
   },
   {
    "ref": "N011",
@@ -8078,7 +8078,7 @@
    "foto": "n011-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 3
+   "tanda": 2
   }
  ]
 }

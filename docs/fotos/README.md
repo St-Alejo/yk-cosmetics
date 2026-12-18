@@ -877,3 +877,47 @@ llegó a su tope en esta tanda.
 
 Conteo al cerrar la tanda 22: 412 aprobadas, 145 directas, 44 descartadas y 52 pendientes de 653,
 que salen en 3 tandas.
+
+## Tanda 23 · prioridad 3 (esponjas, cosmetiqueras, cepillos y herramientas)
+
+Hoja: [tanda-23.jpg](tanda-23.jpg), contra la foto original completa.
+
+Con el mismo reparto: los productos sueltos y de 2 o 3 piezas con Gemini (Nano Banana) en el Chrome de
+Steven, un chat nuevo por producto, y los sets de 4 piezas o más con Codex. Mismas reglas: un solo
+reintento, piezas contadas y cada candidata leída ampliada contra la original. Ninguna herramienta
+llegó a su tope en esta tanda.
+
+- **19 aprobadas**, 17 a la primera y 2 con el único reintento: 11 con Gemini (A053, A060, A061,
+  A062, A064, A066, A067, A068, A078, A086 y A087) y 8 con Codex (A055, A056, A057, A058, A069, A075,
+  A083 y A084).
+  - A061: la primera inventó la línea gris menuda de la caja Malian; en el reintento queda lisa y el
+    resto se lee como en la real, con «不易起球 / 柔润细腻 / 吸水性好», «全包裹净角质化妆棉» y «120片».
+  - A078: la primera inventó letra menuda y el recorte se comió el borde de la caja; el reintento,
+    sobre fondo gris carbón, deja la caja RubyFace entera con su colgador y sin el código de barras.
+  - A056 y A084: la muchacha dibujada en la caja conserva sus rasgos; A069: los cinco antifaces de
+    peluche conservan sus caras bordadas.
+  - A075: se quita la etiqueta de precio pegada en la caja.
+  - A086: la real muestra dos joyeros iguales y queda uno.
+- Piezas contadas contra la original: A053 (2 cartones de pinzas), A055 (frasco y 5 esponjas sueltas),
+  A056 (caja y 4 borlas sueltas), A057 (caja y 4 esponjas sueltas), A058 (2 cajas y 3 esponjas
+  sueltas), A060 (1 piedra), A061 (1 caja), A062 (bolsa y 2 discos), A064 (neceser y estuche), A066,
+  A067 y A068 (1 cosmetiquera cada una), A069 (5 antifaces y la bolsa de gel), A075 (exhibidor con los
+  cepillos de zorro, conejo y los dos osos en sus filas), A078 (caja con 2 cepillos), A083
+  (limpiador, 3 boquillas de repuesto, cable y bandeja),
+  A084 (estuche con 6 agujas), A086 (1 joyero) y A087 (1 lámina).
+- Lo que el producto tapa en la real no se escribe: «Eyebrow Tweezers» queda tapado por la pinza en
+  A053 y el distintivo de 50 por el disco en A062.
+- **2 descartadas**, se queda la real:
+  - A051: la primera añadió una línea en español y otra ilegible bajo «CONTÉM»; el reintento deja los
+    textos bien, pero cambia el agujero de colgar y pone dos flores donde la franja morada lleva puntos.
+  - A065: las tres líneas menudas de la etiqueta salen deformadas en los dos intentos («EXPLOIHVG
+    GITTERENT», luego «MUIAWS» y «PIEFERENT»).
+- **4 directas**, se queda la real:
+  - A063: los discos salen en la mano y el paquete cortado por el borde derecho.
+  - A071: las colas de los 4 moños salen cortadas por los bordes izquierdo y derecho.
+  - A073: la foto mide 500×500.
+  - A076: ya es la composición de catálogo sobre blanco.
+- Ninguna cambió el color del envase ni añadió tapas, cajas o caras que la original no muestra.
+
+Conteo al cerrar la tanda 23: 431 aprobadas, 149 directas, 46 descartadas y 27 pendientes de 653,
+que salen en 2 tandas.

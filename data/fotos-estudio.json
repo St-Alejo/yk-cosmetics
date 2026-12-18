@@ -213,33 +213,134 @@
   "estado": "aprobada",
   "nota": "Codex: el estuche rosado abierto con las 8 herramientas en sus mismos sitios (a la izquierda cortaúñas grande, empujador, cortaúñas pequeño y tijeras; a la derecha lima, pinza, cuchara y palillo). Sin la mano ni los estuches cerrados del fondo. Sin texto."
  },
+ "A051": {
+  "estado": "descartada",
+  "nota": "Primer intento: añadió una línea en español y otra ilegible bajo «CONTÉM» y el recorte borró el cartón gris. Reintento: textos bien, pero cambió el agujero de colgar y puso dos flores en las esquinas de la franja morada, que en la real lleva puntos; se queda la foto real.",
+  "herramienta": "Gemini"
+ },
  "A052": {
   "estado": "aprobada",
   "nota": "Codex: las 2 limas beige con el logo morado Paulis limas y 100/180 como en la real, enteras. Sin la mano."
+ },
+ "A053": {
+  "estado": "aprobada",
+  "nota": "Los dos cartones RubyFace de pinzas fieles, el rosado sobre el turquesa: «RubyFace®», «Beauty tools», «Eyebrow Tweezers» tapado por la pinza, la etiqueta negra, el distintivo y «Just for you who Love beauty». Dos piezas.",
+  "herramienta": "Gemini"
  },
  "A054": {
   "estado": "aprobada",
   "nota": "Codex: el paquete de aplicadores dobles de esponja durazno con palito celeste, la banda fucsia, la etiqueta «Meiguni makeup tools», el encabezado con flores y la cinta NEW como en la real. La foto real es de 302 px y no deja contarlos con exactitud (se ven entre 10 y 12 por fila); la de estudio muestra 11. Sin la mano ni los paquetes de atrás."
  },
+ "A055": {
+  "estado": "aprobada",
+  "nota": "Codex, fiel: el frasco «i love Mii's» con su moño rosado y las esponjas de adentro, y las cinco sueltas delante (amarilla de ocho, coral, morada, rosada triangular y fucsia), sin la pared ni el mármol.",
+  "herramienta": "Codex"
+ },
+ "A056": {
+  "estado": "aprobada",
+  "nota": "Codex, fiel: la caja Engol collections «4PCS · Professional Makeup Tools» con su colgador de moño y las cuatro borlas de adentro, y las cuatro sueltas (blanca, rosada, fucsia y lila) con su cinta; la muchacha dibujada conserva sus rasgos. Sin el mármol.",
+  "herramienta": "Codex"
+ },
+ "A057": {
+  "estado": "aprobada",
+  "nota": "Codex, fiel: la caja RubyFace «Fruits Garden · MakeUp Puff Collection» con su colgador, sus calcomanías de frutas y las cuatro esponjas de adentro, y las cuatro sueltas delante (fresa con puntos, pera verde, limón y durazno), sin la pared ni la mesa.",
+  "herramienta": "Codex"
+ },
+ "A058": {
+  "estado": "aprobada",
+  "nota": "Codex, fiel: las dos cajas verde agua con colgador de moño y la etiqueta «Powder Puff», cada una con sus esponjas, y las tres sueltas delante (la verde grande, la durazno y la amarilla pequeñas), sin la pared ni la mesa.",
+  "herramienta": "Codex"
+ },
  "A059": {
   "estado": "aprobada",
   "nota": "Codex: la bolsa NLILI con sus 5 borlas (blanca, celeste, lila, rosada y durazno) y la marca «Powder puff», más la borla rosada que está fuera de la bolsa: 6 piezas. Sin el dedo ni las perlas de la mesa."
+ },
+ "A060": {
+  "estado": "aprobada",
+  "nota": "Piedra gua sha de jade verde con sus vetas y la muesca de corazón, fiel. Una pieza.",
+  "herramienta": "Gemini"
+ },
+ "A061": {
+  "estado": "aprobada",
+  "nota": "Reintento: caja Malian fiel: «Malian» con su marca china y ®, «you're the best», «Full Package Of Net Keratin», «COTTON», «不易起球 / 柔润细腻 / 吸水性好», «全包裹净角质化妆棉», las dos etiquetas y «120片»; la línea gris menuda queda lisa (en la primera salió inventada). Una pieza.",
+  "herramienta": "Gemini"
+ },
+ "A062": {
+  "estado": "aprobada",
+  "nota": "Bolsa MXP fiel: «MXP®», «Wellness», «Rueditas Desmaquilladoras», «No se Deshacen ni dejan pelusa» y el distintivo de 50 tapado por el disco, con los dos discos sueltos. Tres piezas.",
+  "herramienta": "Gemini"
+ },
+ "A063": {
+  "estado": "directa",
+  "nota": "Se queda la real: los discos salen en la mano y el paquete cortado por el borde derecho."
+ },
+ "A064": {
+  "estado": "aprobada",
+  "nota": "Neceser transparente de margaritas con su estuche menta dentro, fiel: el gato blanco con corona y moño dorados, las estrellas, los corazones negros y «My Princess». Dos piezas.",
+  "herramienta": "Gemini"
+ },
+ "A065": {
+  "estado": "descartada",
+  "nota": "Las tres líneas menudas de la etiqueta salieron deformadas en los dos intentos («EXPLOIHVG GITTERENT», luego «MUIAWS», «PIEFERENT»); se queda la foto real.",
+  "herramienta": "Gemini"
+ },
+ "A066": {
+  "estado": "aprobada",
+  "nota": "Cosmetiquera acolchada coral fiel: estrellas y puntos pespunteados, «Beautiful» en cursiva y la correa plateada iridiscente; el mismo tono, algo más claro por la luz. Una pieza.",
+  "herramienta": "Gemini"
+ },
+ "A067": {
+  "estado": "aprobada",
+  "nota": "Cosmetiquera de rayas rojas y blancas fiel: el corazón rosado con «LOVE VICTORY», las estrellas, el diamante, la cremallera y el borde negros. Una pieza.",
+  "herramienta": "Gemini"
+ },
+ "A068": {
+  "estado": "aprobada",
+  "nota": "Cosmetiquera LOVE fiel: la parte magenta holográfica con «LOVE» en letras negras perfiladas, la cremallera dorada con su borla y las lentejuelas magenta y plata. Una pieza.",
+  "herramienta": "Gemini"
+ },
+ "A069": {
+  "estado": "aprobada",
+  "nota": "Codex, fiel: los cinco antifaces de peluche bordados (gato gris con corona, conejo celeste, gato blanco, rosado y conejo blanco) y la bolsa de gel azul, con sus caras como en la real. Sin la mesa ni la pared. Seis piezas.",
+  "herramienta": "Codex"
  },
  "A070": {
   "estado": "aprobada",
   "nota": "Codex, con el único reintento: la primera dejó sin el dije lila pequeño la cabeza de la tercera pinza. Ahora están las 4 pinzas con los 17 dijes en sus sitios (4, 5, 4 y 4, de izquierda a derecha), como en la real. Sin la mano."
  },
+ "A071": {
+  "estado": "directa",
+  "nota": "Se queda la real: las colas de los 4 moños salen cortadas por los bordes izquierdo y derecho."
+ },
  "A072": {
   "estado": "aprobada",
   "nota": "Codex: las 5 balacas de moño apiladas en el mismo orden y colores (lila, negra, blanca, roja y fucsia), con los corazones dorados. Sin la mano ni el mármol. Sin texto."
+ },
+ "A073": {
+  "estado": "directa",
+  "nota": "Se queda la real: la foto mide 500×500."
  },
  "A074": {
   "estado": "aprobada",
   "nota": "Codex: el cepillo negro con orejas redondas y el dibujo de líneas blancas, el mango rojo con el agujero en forma de cabeza como en la real. Sin la mano ni el cepillo pequeño del fondo."
  },
+ "A075": {
+  "estado": "aprobada",
+  "nota": "Codex, fiel: el exhibidor «HAIR COMB · FASHION CUTE · ME HAPPY · Better Combing Effect» con los cepillos de espejo de zorro, conejo y los dos osos en sus filas; sin la etiqueta de precio pegada en la caja ni la pared.",
+  "herramienta": "Codex"
+ },
+ "A076": {
+  "estado": "directa",
+  "nota": "Se queda la real: ya es la composición de catálogo sobre blanco, y mide 642×698."
+ },
  "A077": {
   "estado": "aprobada",
   "nota": "Codex, con el único reintento: la primera escribió «THE BEST HAIRBUSH» en el sello del mango, que en la real no se lee. Ahora el sello lleva solo el sol y las olas. Los 2 cepillos (durazno y lila, mangos coral con el agujero que también tiene la real) en el mismo orden. Sin la mano."
+ },
+ "A078": {
+  "estado": "aprobada",
+  "nota": "Reintento sobre fondo gris carbón: caja RubyFace entera con su colgador blanco, lunares, dibujos, «RubyFace», «I ♥ MAKE UP», la corona y el sello RubyFace; sin el código de barras (en la primera salió letra menuda inventada y el recorte se comió el borde). Dos cepillos en su caja.",
+  "herramienta": "Gemini"
  },
  "A079": {
   "estado": "aprobada",
@@ -257,9 +358,29 @@
   "estado": "aprobada",
   "nota": "Codex, con el único reintento: la primera reacomodó las dos líneas pequeñas que en la real tapan las herramientas. Ahora esa zona queda lisa y se conservan QIANLILI y BEAUTY TOOL como en la real, con las 2 herramientas (punta de triángulo y punta de aro). Sin la mano."
  },
+ "A083": {
+  "estado": "aprobada",
+  "nota": "Codex, fiel: el limpiador de poros rosa dorado en su bandeja blanca con la boquilla azul puesta, las tres de repuesto y el cable USB, sin el mármol. Cinco piezas y la bandeja.",
+  "herramienta": "Codex"
+ },
+ "A084": {
+  "estado": "aprobada",
+  "nota": "Codex, fiel: el estuche Sweetbeauty «6pcs · NEW · ACNE NEEDLE · BORN FOR BEAUTY» con su colgador de moño, el fondo tornasol y las seis agujas de acero; la muchacha dibujada conserva sus rasgos. Sin la mano. Seis agujas.",
+  "herramienta": "Codex"
+ },
  "A085": {
   "estado": "aprobada",
   "nota": "Codex, con el único reintento: la primera cambió el modelo a «NHC-5540» y escribió líneas pequeñas que en la real no se leen. Ahora la caja dice NOVA, Professional, Hair Curler, NHC-5300, Fast Heating, Wall Hanger y Diameter 19mm como en la real, y el resto queda liso. La rizadora con su cable delante de su caja: 2 piezas. Sin la mano."
+ },
+ "A086": {
+  "estado": "aprobada",
+  "nota": "Joyero redondo champaña fiel, abierto: los tres ganchos y el bolsillo fruncido en la tapa, los rollos para anillos y los compartimentos en la base; la foto real muestra dos unidades iguales y queda una. Sin texto. Una pieza.",
+  "herramienta": "Gemini"
+ },
+ "A087": {
+  "estado": "aprobada",
+  "nota": "Lámina Face shine fiel: «Face shine», las estrellas, el agujero para colgar, los ojos dibujados con las gemas azules y turquesa encima y la fila de rombos negros. Una pieza.",
+  "herramienta": "Gemini"
  },
  "A092": {
   "estado": "aprobada",
