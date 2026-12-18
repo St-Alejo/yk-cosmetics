@@ -843,3 +843,37 @@ original. Ninguna herramienta llegó a su tope en esta tanda.
 
 Conteo al cerrar la tanda 21: 396 aprobadas, 136 directas, 44 descartadas y 77 pendientes de 653,
 que salen en 4 tandas.
+
+## Tanda 22 · prioridad 3 (brochas, esponjas, espejos y accesorios)
+
+Hoja: [tanda-22.jpg](tanda-22.jpg), contra la foto original completa.
+
+Con el mismo reparto: los productos sueltos y de 2 o 3 piezas con Gemini (Nano Banana) en el Chrome de
+Steven, un chat nuevo por producto, y los sets de 4 piezas o más con Codex. Mismas reglas: un solo
+reintento, piezas contadas y cada candidata leída ampliada contra la original. Ninguna herramienta
+llegó a su tope en esta tanda.
+
+- **16 aprobadas**, todas a la primera: 10 con Gemini (B039, A010, A021, A026, A028, A030, A031,
+  A035, A044 y A048) y 6 con Codex (B038, A009, A025, A038, A039 y A043).
+  - A025: los cinco espejos conservan sus dibujos y textos, con «Cute girl, Lovely girl, girl.» en los
+    dos «Girl Lover's Club», como en la real; las niñas y el gato conservan sus rasgos.
+  - A038: los siete espejos con sus textos («Bu~», «LOVE~», «Princess», «finger heart» y «Love mom»)
+    y sus marcos rosado, turquesa y durazno.
+  - B039: «TRENDY BY CAMILA ORREGO» se escribe porque en la real se lee.
+- Piezas contadas contra la original: B038 (3 portabrochas y 5 brochas), B039 (frasco y caja), A009
+  (caja y 4 esponjas), A010 (2 borlas), A021 (1 neceser), A025 (5 espejos), A026 (2 esmaltes), A028
+  (3 diademas, en el mismo orden), A030 (1 diadema, con el moño de lunares 3, 1 y 3), A031 (3
+  diademas), A035 (2 brochas de silicona), A038 (7 espejos), A039 (4 cepillos en su bolsa), A043
+  (caja con 2 borlas y 3 sueltas), A044 (esponja y borla) y A048 (tijeras en su cartón).
+- Lo que la original no deja leer se quita: las líneas pequeñas del cartón de A035 y de A048 y la
+  letra menuda de la caja de A043. Lo que el producto tapa en la real no se escribe: «Eyebrow
+  Scissors» queda tapado por las tijeras en A048.
+- **Ninguna descartada.**
+- **9 directas**, se queda la real:
+  - B040, A014, A023 y A047: ya son la foto de catálogo sobre blanco.
+  - A022, A027, A041 y A042: la foto mide menos de 600 px de lado (de 370×359 a 563×581).
+  - B043: los pinceles salen en la mano, con los mangos cortados por el borde inferior.
+- Ninguna cambió el color del envase ni añadió tapas, cajas o caras que la original no muestra.
+
+Conteo al cerrar la tanda 22: 412 aprobadas, 145 directas, 44 descartadas y 52 pendientes de 653,
+que salen en 3 tandas.

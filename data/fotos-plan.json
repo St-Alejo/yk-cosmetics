@@ -6,14 +6,14 @@
  "parada": {
   "fecha": "2026-12-17",
   "motivo": "Gemini llegó al tope de imágenes de la cuenta de Steven hacia las 17:35 del 2026-12-17 («Límite alcanzado. Restablecimiento: 21:08»); volvió a las 21:08 y desde entonces no ha vuelto a topar. Codex trabaja desde las 22:21.",
-  "siguiente": "Reparto desde el 2026-12-17 por indicación del orquestador: productos sueltos y de 2 o 3 piezas con Gemini; sets y kits de 4 piezas o más con Codex. Tandas 20 y 21 cerradas. Las tandas 22 a 25 del informe ya están generadas y revisadas; falta montarlas y subirlas.",
-  "pendiente": "Las 77 pendientes del plan son las tandas 22 a 25 del informe; mientras no se monten siguen con su foto real."
+  "siguiente": "Reparto desde el 2026-12-17 por indicación del orquestador: productos sueltos y de 2 o 3 piezas con Gemini; sets y kits de 4 piezas o más con Codex. Tandas 20 a 22 cerradas. Las tandas 23 a 25 del informe ya están generadas y revisadas; falta montarlas y subirlas.",
+  "pendiente": "Las 52 pendientes del plan son las tandas 23 a 25 del informe; mientras no se monten siguen con su foto real."
  },
  "cuenta": {
-  "aprobada": 396,
+  "aprobada": 412,
   "descartada": 44,
-  "directa": 136,
-  "pendiente": 77
+  "directa": 145,
+  "pendiente": 52
  },
  "prioridades": {
   "1": 99,
@@ -7165,8 +7165,8 @@
    "nivel": 1,
    "foto": "b038-1.webp",
    "kit": true,
-   "estado": "pendiente",
-   "tanda": 1
+   "estado": "aprobada",
+   "nota": "Codex, fiel: los tres portabrochas de acrílico, los de los lados con bolitas turquesa y faja amarilla y el del medio con bolitas pastel, faja blanca y las cinco brochas de mango rosado; las etiquetas del osito conservan su dibujo. Sin la pared. Tres cajas y cinco brochas."
   },
   {
    "ref": "B039",
@@ -7177,8 +7177,8 @@
    "nivel": 1,
    "foto": "b039-1.webp",
    "kit": false,
-   "estado": "pendiente",
-   "tanda": 1
+   "estado": "aprobada",
+   "nota": "Frasco y caja de Trendy fieles: «Brush cleaner», «TRENDY BY CAMILA ORREGO» (legible en la real) y la misma ilustración. Dos piezas."
   },
   {
    "ref": "B040",
@@ -7189,8 +7189,8 @@
    "nivel": 1,
    "foto": "b040-1.webp",
    "kit": true,
-   "estado": "pendiente",
-   "tanda": 1
+   "estado": "directa",
+   "nota": "Se queda la real: ya es la foto de catálogo sobre blanco, y mide 680×595."
   },
   {
    "ref": "B043",
@@ -7201,8 +7201,8 @@
    "nivel": 1,
    "foto": "b043-1.webp",
    "kit": true,
-   "estado": "pendiente",
-   "tanda": 1
+   "estado": "directa",
+   "nota": "Se queda la real: los pinceles salen en la mano, con los mangos cortados por el borde inferior."
   },
   {
    "ref": "A009",
@@ -7213,8 +7213,8 @@
    "nivel": 1,
    "foto": "a009-1.webp",
    "kit": true,
-   "estado": "pendiente",
-   "tanda": 1
+   "estado": "aprobada",
+   "nota": "Codex, fiel: la caja transparente Sweetbeauty «MAKEUP SPONGE» con su colgador y las cuatro esponjas (coral, morada de ocho, naranja y fucsia con corte), derecha y sin la mano ni el mármol. Cuatro esponjas y la caja."
   },
   {
    "ref": "A010",
@@ -7225,8 +7225,8 @@
    "nivel": 1,
    "foto": "a010-1.webp",
    "kit": false,
-   "estado": "pendiente",
-   "tanda": 1
+   "estado": "aprobada",
+   "nota": "Las dos borlas RubyFace fieles: la suelta con la etiqueta «FACIAL PUFF» y la de la bolsa con «Princess», «I ♥ Pretty» y «Makeup beauty tools». Dos piezas."
   },
   {
    "ref": "A014",
@@ -7237,8 +7237,8 @@
    "nivel": 1,
    "foto": "a014-1.webp",
    "kit": false,
-   "estado": "pendiente",
-   "tanda": 1
+   "estado": "directa",
+   "nota": "Se queda la real: ya es la foto de catálogo sobre blanco, y mide 531×568."
   },
   {
    "ref": "A021",
@@ -7249,8 +7249,8 @@
    "nivel": 1,
    "foto": "a021-1.webp",
    "kit": false,
-   "estado": "pendiente",
-   "tanda": 1
+   "estado": "aprobada",
+   "nota": "Neceser negro fiel: las franjas amarilla, lila, verde y negra, la ventana con el forro arrugado y «WASHBAG». Una pieza."
   },
   {
    "ref": "A022",
@@ -7261,8 +7261,8 @@
    "nivel": 1,
    "foto": "a022-1.webp",
    "kit": false,
-   "estado": "pendiente",
-   "tanda": 1
+   "estado": "directa",
+   "nota": "Se queda la real: la foto mide 370×359."
   },
   {
    "ref": "A023",
@@ -7273,8 +7273,8 @@
    "nivel": 1,
    "foto": "a023-1.webp",
    "kit": false,
-   "estado": "pendiente",
-   "tanda": 1
+   "estado": "directa",
+   "nota": "Se queda la real: ya es la foto de catálogo sobre blanco, con las 5 planchas."
   },
   {
    "ref": "A025",
@@ -7285,8 +7285,8 @@
    "nivel": 1,
    "foto": "a025-1.webp",
    "kit": false,
-   "estado": "pendiente",
-   "tanda": 1
+   "estado": "aprobada",
+   "nota": "Codex, fiel: los cinco espejos redondos de bolsillo con sus dibujos y textos como en la real («Girl Lover's Club» con «Cute girl, Lovely girl, girl.» en los dos, «Swim in the space», «Cat Girl» y «Soil girl»); las niñas y el gato conservan sus rasgos. Sin las cuentas de vidrio ni la mesa. Cinco espejos."
   },
   {
    "ref": "A026",
@@ -7297,8 +7297,8 @@
    "nivel": 1,
    "foto": "a026-1.webp",
    "kit": false,
-   "estado": "pendiente",
-   "tanda": 1
+   "estado": "aprobada",
+   "nota": "Los dos esmaltes transparentes fieles, con la etiqueta de corazón «Paulis®» y «con amor». Dos piezas."
   },
   {
    "ref": "A027",
@@ -7309,8 +7309,8 @@
    "nivel": 1,
    "foto": "a027-1.webp",
    "kit": false,
-   "estado": "pendiente",
-   "tanda": 1
+   "estado": "directa",
+   "nota": "Se queda la real: la foto mide 469×423."
   },
   {
    "ref": "A028",
@@ -7321,8 +7321,8 @@
    "nivel": 1,
    "foto": "a028-1.webp",
    "kit": false,
-   "estado": "pendiente",
-   "tanda": 1
+   "estado": "aprobada",
+   "nota": "Las tres diademas de orejas fieles y en el mismo orden: gris con orejas rosadas, coral con doradas y celeste con plateadas. Tres piezas."
   },
   {
    "ref": "A030",
@@ -7333,8 +7333,8 @@
    "nivel": 1,
    "foto": "a030-1.webp",
    "kit": false,
-   "estado": "pendiente",
-   "tanda": 1
+   "estado": "aprobada",
+   "nota": "Diadema roja fiel: el moño de lunares blancos (3, 1 y 3, como en la real) delante de las orejas negras. Una pieza."
   },
   {
    "ref": "A031",
@@ -7345,8 +7345,8 @@
    "nivel": 1,
    "foto": "a031-1.webp",
    "kit": false,
-   "estado": "pendiente",
-   "tanda": 1
+   "estado": "aprobada",
+   "nota": "Las tres diademas de moño fieles: coral con lunares negros, blanca con lunares de colores y turquesa con lunares blancos. Tres piezas."
   },
   {
    "ref": "A035",
@@ -7357,8 +7357,8 @@
    "nivel": 1,
    "foto": "a035-1.webp",
    "kit": false,
-   "estado": "pendiente",
-   "tanda": 1
+   "estado": "aprobada",
+   "nota": "Las dos brochas de silicona fieles: la rosada suelta y la turquesa en su blíster; las líneas pequeñas del cartón quedan lisas. Dos piezas."
   },
   {
    "ref": "A038",
@@ -7369,8 +7369,8 @@
    "nivel": 1,
    "foto": "a038-1.webp",
    "kit": false,
-   "estado": "pendiente",
-   "tanda": 1
+   "estado": "aprobada",
+   "nota": "Codex, fiel: los siete espejos de bolsillo con escarcha y dibujos de patitas de gato (redondo del gato con flores, «Bu~», el de los corazones, «LOVE~», «Princess», «finger heart» y «Love mom»), con sus marcos rosado, turquesa y durazno como en la real. Sin el mármol. Siete espejos."
   },
   {
    "ref": "A039",
@@ -7381,8 +7381,8 @@
    "nivel": 1,
    "foto": "a039-1.webp",
    "kit": false,
-   "estado": "pendiente",
-   "tanda": 1
+   "estado": "aprobada",
+   "nota": "Codex, fiel: los cuatro cepillos YUANBO en su bolsa transparente con la tarjeta «EXQUISITE COMB» (rosado «GOOD», crema «i'm sweet» con el dinosaurio, gris «Hello» con el panda y celeste con el pollito), sin la mesa ni la pared. Cuatro cepillos."
   },
   {
    "ref": "A041",
@@ -7393,8 +7393,8 @@
    "nivel": 1,
    "foto": "a041-1.webp",
    "kit": false,
-   "estado": "pendiente",
-   "tanda": 1
+   "estado": "directa",
+   "nota": "Se queda la real: la foto mide 370×416."
   },
   {
    "ref": "A042",
@@ -7405,8 +7405,8 @@
    "nivel": 1,
    "foto": "a042-1.webp",
    "kit": false,
-   "estado": "pendiente",
-   "tanda": 1
+   "estado": "directa",
+   "nota": "Se queda la real: la foto mide 563×581."
   },
   {
    "ref": "A043",
@@ -7417,8 +7417,8 @@
    "nivel": 1,
    "foto": "a043-1.webp",
    "kit": true,
-   "estado": "pendiente",
-   "tanda": 1
+   "estado": "aprobada",
+   "nota": "Codex, fiel: la caja Sweetbeauty «3 Triangle puff · 3 PCS · TRIANGLE MAKEUP PUFF · WIDE APPLICATION» con su colgador y las dos borlas de adentro, y las tres sueltas (celeste, blanca y durazno) con su cinta; la letra menuda que la real no deja leer queda lisa. Sin el mármol."
   },
   {
    "ref": "A044",
@@ -7429,8 +7429,8 @@
    "nivel": 1,
    "foto": "a044-1.webp",
    "kit": false,
-   "estado": "pendiente",
-   "tanda": 1
+   "estado": "aprobada",
+   "nota": "Esponja rosada en gota y borla negra de corazón con la cinta de raso, fieles. Dos piezas."
   },
   {
    "ref": "A047",
@@ -7441,8 +7441,8 @@
    "nivel": 1,
    "foto": "a047-1.webp",
    "kit": true,
-   "estado": "pendiente",
-   "tanda": 1
+   "estado": "directa",
+   "nota": "Se queda la real: ya es la foto de catálogo sobre blanco, y mide 640×614."
   },
   {
    "ref": "A048",
@@ -7453,8 +7453,8 @@
    "nivel": 1,
    "foto": "a048-1.webp",
    "kit": false,
-   "estado": "pendiente",
-   "tanda": 1
+   "estado": "aprobada",
+   "nota": "Tijeras RubyFace en su cartón holográfico, fieles: «RubyFace®», «Beauty tools», «Eyebrow Scissors» tapado por las tijeras, la etiqueta negra y «Just for you who Love beauty»; la línea pequeña queda lisa. Una pieza."
   },
   {
    "ref": "A051",
@@ -7466,7 +7466,7 @@
    "foto": "a051-1.webp",
    "kit": true,
    "estado": "pendiente",
-   "tanda": 2
+   "tanda": 1
   },
   {
    "ref": "A053",
@@ -7478,7 +7478,7 @@
    "foto": "a053-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 2
+   "tanda": 1
   },
   {
    "ref": "A055",
@@ -7490,7 +7490,7 @@
    "foto": "a055-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 2
+   "tanda": 1
   },
   {
    "ref": "A056",
@@ -7502,7 +7502,7 @@
    "foto": "a056-1.webp",
    "kit": true,
    "estado": "pendiente",
-   "tanda": 2
+   "tanda": 1
   },
   {
    "ref": "A057",
@@ -7514,7 +7514,7 @@
    "foto": "a057-1.webp",
    "kit": true,
    "estado": "pendiente",
-   "tanda": 2
+   "tanda": 1
   },
   {
    "ref": "A058",
@@ -7526,7 +7526,7 @@
    "foto": "a058-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 2
+   "tanda": 1
   },
   {
    "ref": "A060",
@@ -7538,7 +7538,7 @@
    "foto": "a060-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 2
+   "tanda": 1
   },
   {
    "ref": "A061",
@@ -7550,7 +7550,7 @@
    "foto": "a061-1.webp",
    "kit": true,
    "estado": "pendiente",
-   "tanda": 2
+   "tanda": 1
   },
   {
    "ref": "A062",
@@ -7562,7 +7562,7 @@
    "foto": "a062-1.webp",
    "kit": true,
    "estado": "pendiente",
-   "tanda": 2
+   "tanda": 1
   },
   {
    "ref": "A063",
@@ -7574,7 +7574,7 @@
    "foto": "a063-1.webp",
    "kit": true,
    "estado": "pendiente",
-   "tanda": 2
+   "tanda": 1
   },
   {
    "ref": "A064",
@@ -7586,7 +7586,7 @@
    "foto": "a064-1.webp",
    "kit": true,
    "estado": "pendiente",
-   "tanda": 2
+   "tanda": 1
   },
   {
    "ref": "A065",
@@ -7598,7 +7598,7 @@
    "foto": "a065-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 2
+   "tanda": 1
   },
   {
    "ref": "A066",
@@ -7610,7 +7610,7 @@
    "foto": "a066-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 2
+   "tanda": 1
   },
   {
    "ref": "A067",
@@ -7622,7 +7622,7 @@
    "foto": "a067-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 2
+   "tanda": 1
   },
   {
    "ref": "A068",
@@ -7634,7 +7634,7 @@
    "foto": "a068-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 2
+   "tanda": 1
   },
   {
    "ref": "A069",
@@ -7646,7 +7646,7 @@
    "foto": "a069-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 2
+   "tanda": 1
   },
   {
    "ref": "A071",
@@ -7658,7 +7658,7 @@
    "foto": "a071-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 2
+   "tanda": 1
   },
   {
    "ref": "A073",
@@ -7670,7 +7670,7 @@
    "foto": "a073-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 2
+   "tanda": 1
   },
   {
    "ref": "A075",
@@ -7682,7 +7682,7 @@
    "foto": "a075-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 2
+   "tanda": 1
   },
   {
    "ref": "A076",
@@ -7694,7 +7694,7 @@
    "foto": "a076-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 2
+   "tanda": 1
   },
   {
    "ref": "A078",
@@ -7706,7 +7706,7 @@
    "foto": "a078-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 2
+   "tanda": 1
   },
   {
    "ref": "A083",
@@ -7718,7 +7718,7 @@
    "foto": "a083-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 2
+   "tanda": 1
   },
   {
    "ref": "A084",
@@ -7730,7 +7730,7 @@
    "foto": "a084-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 2
+   "tanda": 1
   },
   {
    "ref": "A086",
@@ -7742,7 +7742,7 @@
    "foto": "a086-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 2
+   "tanda": 1
   },
   {
    "ref": "A087",
@@ -7754,7 +7754,7 @@
    "foto": "a087-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 2
+   "tanda": 1
   },
   {
    "ref": "A088",
@@ -7766,7 +7766,7 @@
    "foto": "a088-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 3
+   "tanda": 2
   },
   {
    "ref": "A089",
@@ -7778,7 +7778,7 @@
    "foto": "a089-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 3
+   "tanda": 2
   },
   {
    "ref": "A090",
@@ -7790,7 +7790,7 @@
    "foto": "a090-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 3
+   "tanda": 2
   },
   {
    "ref": "A091",
@@ -7802,7 +7802,7 @@
    "foto": "a091-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 3
+   "tanda": 2
   },
   {
    "ref": "A093",
@@ -7814,7 +7814,7 @@
    "foto": "a093-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 3
+   "tanda": 2
   },
   {
    "ref": "A095",
@@ -7826,7 +7826,7 @@
    "foto": "a095-1.webp",
    "kit": true,
    "estado": "pendiente",
-   "tanda": 3
+   "tanda": 2
   },
   {
    "ref": "A096",
@@ -7838,7 +7838,7 @@
    "foto": "a096-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 3
+   "tanda": 2
   },
   {
    "ref": "A097",
@@ -7850,7 +7850,7 @@
    "foto": "a097-1.webp",
    "kit": true,
    "estado": "pendiente",
-   "tanda": 3
+   "tanda": 2
   },
   {
    "ref": "A098",
@@ -7862,7 +7862,7 @@
    "foto": "a098-1.webp",
    "kit": true,
    "estado": "pendiente",
-   "tanda": 3
+   "tanda": 2
   },
   {
    "ref": "A099",
@@ -7874,7 +7874,7 @@
    "foto": "a099-1.webp",
    "kit": true,
    "estado": "pendiente",
-   "tanda": 3
+   "tanda": 2
   },
   {
    "ref": "A100",
@@ -7886,7 +7886,7 @@
    "foto": "a100-1.webp",
    "kit": true,
    "estado": "pendiente",
-   "tanda": 3
+   "tanda": 2
   },
   {
    "ref": "A102",
@@ -7898,7 +7898,7 @@
    "foto": "a102-1.webp",
    "kit": true,
    "estado": "pendiente",
-   "tanda": 3
+   "tanda": 2
   },
   {
    "ref": "A103",
@@ -7910,7 +7910,7 @@
    "foto": "a103-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 3
+   "tanda": 2
   },
   {
    "ref": "A105",
@@ -7922,7 +7922,7 @@
    "foto": "a105-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 3
+   "tanda": 2
   },
   {
    "ref": "A107",
@@ -7934,7 +7934,7 @@
    "foto": "a107-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 3
+   "tanda": 2
   },
   {
    "ref": "A108",
@@ -7946,7 +7946,7 @@
    "foto": "a108-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 3
+   "tanda": 2
   },
   {
    "ref": "A109",
@@ -7958,7 +7958,7 @@
    "foto": "a109-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 3
+   "tanda": 2
   },
   {
    "ref": "A110",
@@ -7970,7 +7970,7 @@
    "foto": "a110-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 3
+   "tanda": 2
   },
   {
    "ref": "A111",
@@ -7982,7 +7982,7 @@
    "foto": "a111-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 3
+   "tanda": 2
   },
   {
    "ref": "A112",
@@ -7994,7 +7994,7 @@
    "foto": "a112-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 3
+   "tanda": 2
   },
   {
    "ref": "A113",
@@ -8006,7 +8006,7 @@
    "foto": "a113-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 3
+   "tanda": 2
   },
   {
    "ref": "A114",
@@ -8018,7 +8018,7 @@
    "foto": "a114-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 3
+   "tanda": 2
   },
   {
    "ref": "A115",
@@ -8030,7 +8030,7 @@
    "foto": "a115-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 3
+   "tanda": 2
   },
   {
    "ref": "A116",
@@ -8042,7 +8042,7 @@
    "foto": "a116-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 3
+   "tanda": 2
   },
   {
    "ref": "N009",
@@ -8054,7 +8054,7 @@
    "foto": "n009-1.webp",
    "kit": true,
    "estado": "pendiente",
-   "tanda": 3
+   "tanda": 2
   },
   {
    "ref": "N010",
@@ -8066,7 +8066,7 @@
    "foto": "n010-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 4
+   "tanda": 3
   },
   {
    "ref": "N011",
@@ -8078,7 +8078,7 @@
    "foto": "n011-1.webp",
    "kit": false,
    "estado": "pendiente",
-   "tanda": 4
+   "tanda": 3
   }
  ]
 }

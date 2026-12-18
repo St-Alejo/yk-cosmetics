@@ -31,6 +31,16 @@
   "estado": "aprobada",
   "nota": "ChatGPT: estuche lila con 4 esponjas (lila clara, lila, blanca, morada) y estuche rosado con 4 (rosa, palo de rosa, durazno), en los mismos puestos. Sin texto."
  },
+ "A009": {
+  "estado": "aprobada",
+  "nota": "Codex, fiel: la caja transparente Sweetbeauty «MAKEUP SPONGE» con su colgador y las cuatro esponjas (coral, morada de ocho, naranja y fucsia con corte), derecha y sin la mano ni el mármol. Cuatro esponjas y la caja.",
+  "herramienta": "Codex"
+ },
+ "A010": {
+  "estado": "aprobada",
+  "nota": "Las dos borlas RubyFace fieles: la suelta con la etiqueta «FACIAL PUFF» y la de la bolsa con «Princess», «I ♥ Pretty» y «Makeup beauty tools». Dos piezas.",
+  "herramienta": "Gemini"
+ },
  "A011": {
   "estado": "aprobada",
   "nota": "Codex: el tapete morado en forma de corazón con las seis texturas en los mismos sitios. Sin las brochas, la tela ni la marca @ykcosmetics01 que tenía la foto."
@@ -42,6 +52,10 @@
  "A013": {
   "estado": "aprobada",
   "nota": "Codex: el encrespador plateado con los mangos verde menta y blanco, el izquierdo con el apoyo para el dedo como en la real. Sin la mano ni el empaque del fondo. Sin texto."
+ },
+ "A014": {
+  "estado": "directa",
+  "nota": "Se queda la real: ya es la foto de catálogo sobre blanco, y mide 531×568."
  },
  "A015": {
   "estado": "aprobada",
@@ -67,13 +81,55 @@
   "estado": "aprobada",
   "nota": "Empaque, textos principales y número de piezas iguales al original."
  },
+ "A021": {
+  "estado": "aprobada",
+  "nota": "Neceser negro fiel: las franjas amarilla, lila, verde y negra, la ventana con el forro arrugado y «WASHBAG». Una pieza.",
+  "herramienta": "Gemini"
+ },
+ "A022": {
+  "estado": "directa",
+  "nota": "Se queda la real: la foto mide 370×359."
+ },
+ "A023": {
+  "estado": "directa",
+  "nota": "Se queda la real: ya es la foto de catálogo sobre blanco, con las 5 planchas."
+ },
  "A024": {
   "estado": "aprobada",
   "nota": "Codex: el espejo corazón verde azulado del gato con HAPPY y los corazones rosados, entero con el mango y su agujero. Sin la mano ni los otros espejos del fondo."
  },
+ "A025": {
+  "estado": "aprobada",
+  "nota": "Codex, fiel: los cinco espejos redondos de bolsillo con sus dibujos y textos como en la real («Girl Lover's Club» con «Cute girl, Lovely girl, girl.» en los dos, «Swim in the space», «Cat Girl» y «Soil girl»); las niñas y el gato conservan sus rasgos. Sin las cuentas de vidrio ni la mesa. Cinco espejos.",
+  "herramienta": "Codex"
+ },
+ "A026": {
+  "estado": "aprobada",
+  "nota": "Los dos esmaltes transparentes fieles, con la etiqueta de corazón «Paulis®» y «con amor». Dos piezas.",
+  "herramienta": "Gemini"
+ },
+ "A027": {
+  "estado": "directa",
+  "nota": "Se queda la real: la foto mide 469×423."
+ },
+ "A028": {
+  "estado": "aprobada",
+  "nota": "Las tres diademas de orejas fieles y en el mismo orden: gris con orejas rosadas, coral con doradas y celeste con plateadas. Tres piezas.",
+  "herramienta": "Gemini"
+ },
  "A029": {
   "estado": "aprobada",
   "nota": "Empaque, textos principales y número de piezas iguales al original."
+ },
+ "A030": {
+  "estado": "aprobada",
+  "nota": "Diadema roja fiel: el moño de lunares blancos (3, 1 y 3, como en la real) delante de las orejas negras. Una pieza.",
+  "herramienta": "Gemini"
+ },
+ "A031": {
+  "estado": "aprobada",
+  "nota": "Las tres diademas de moño fieles: coral con lunares negros, blanca con lunares de colores y turquesa con lunares blancos. Tres piezas.",
+  "herramienta": "Gemini"
  },
  "A032": {
   "estado": "aprobada",
@@ -87,6 +143,11 @@
   "estado": "aprobada",
   "nota": "Codex: la herramienta doble de silicona rosada (cabeza ovalada con cerdas, tallo blanco y espátula), entera. Una sola pieza; sin la mano, los empaques ni la canasta dorada. Sin texto."
  },
+ "A035": {
+  "estado": "aprobada",
+  "nota": "Las dos brochas de silicona fieles: la rosada suelta y la turquesa en su blíster; las líneas pequeñas del cartón quedan lisas. Dos piezas.",
+  "herramienta": "Gemini"
+ },
  "A036": {
   "estado": "aprobada",
   "nota": "Codex: el cepillo celeste con orejas de oso, el marco blanco, el oso polar con camiseta de rayas, «Lucky» y el corazón rojo como en la real. Sin la mano ni los empaques del fondo."
@@ -95,9 +156,37 @@
   "estado": "aprobada",
   "nota": "Codex, con el único reintento: la primera puso corazones y un agujero en la parte del mango que en la real queda tapada. Ahora el mango es liso, con solo la marca bajo la paleta. La cara impresa (sweet~, la cebra, el cocodrilo y los corazones) igual que en la real. Sin la mano ni los otros cepillos."
  },
+ "A038": {
+  "estado": "aprobada",
+  "nota": "Codex, fiel: los siete espejos de bolsillo con escarcha y dibujos de patitas de gato (redondo del gato con flores, «Bu~», el de los corazones, «LOVE~», «Princess», «finger heart» y «Love mom»), con sus marcos rosado, turquesa y durazno como en la real. Sin el mármol. Siete espejos.",
+  "herramienta": "Codex"
+ },
+ "A039": {
+  "estado": "aprobada",
+  "nota": "Codex, fiel: los cuatro cepillos YUANBO en su bolsa transparente con la tarjeta «EXQUISITE COMB» (rosado «GOOD», crema «i'm sweet» con el dinosaurio, gris «Hello» con el panda y celeste con el pollito), sin la mesa ni la pared. Cuatro cepillos.",
+  "herramienta": "Codex"
+ },
  "A040": {
   "estado": "aprobada",
   "nota": "Codex: los 2 cepillos con su personaje encima (el morado y el rosado), cada uno en su soporte de cartón blanco con mariposas rosadas, como en la real. Sin la mano."
+ },
+ "A041": {
+  "estado": "directa",
+  "nota": "Se queda la real: la foto mide 370×416."
+ },
+ "A042": {
+  "estado": "directa",
+  "nota": "Se queda la real: la foto mide 563×581."
+ },
+ "A043": {
+  "estado": "aprobada",
+  "nota": "Codex, fiel: la caja Sweetbeauty «3 Triangle puff · 3 PCS · TRIANGLE MAKEUP PUFF · WIDE APPLICATION» con su colgador y las dos borlas de adentro, y las tres sueltas (celeste, blanca y durazno) con su cinta; la letra menuda que la real no deja leer queda lisa. Sin el mármol.",
+  "herramienta": "Codex"
+ },
+ "A044": {
+  "estado": "aprobada",
+  "nota": "Esponja rosada en gota y borla negra de corazón con la cinta de raso, fieles. Dos piezas.",
+  "herramienta": "Gemini"
  },
  "A045": {
   "estado": "aprobada",
@@ -106,6 +195,15 @@
  "A046": {
   "estado": "aprobada",
   "nota": "Codex: la brocha doble de silicona celeste (espátula ancha y punta angosta) con el tallo blanco, entera. Una sola pieza; sin la mano, los empaques ni las flores. Sin texto."
+ },
+ "A047": {
+  "estado": "directa",
+  "nota": "Se queda la real: ya es la foto de catálogo sobre blanco, y mide 640×614."
+ },
+ "A048": {
+  "estado": "aprobada",
+  "nota": "Tijeras RubyFace en su cartón holográfico, fieles: «RubyFace®», «Beauty tools», «Eyebrow Scissors» tapado por las tijeras, la etiqueta negra y «Just for you who Love beauty»; la línea pequeña queda lisa. Una pieza.",
+  "herramienta": "Gemini"
  },
  "A049": {
   "estado": "aprobada",
@@ -339,6 +437,20 @@
   "estado": "aprobada",
   "nota": "Codex: las 10 brochas de mango negro, virola dorada y cerdas blanco y negro, en el mismo orden. Sin la mano ni los estuches del conejito del fondo. Sin texto."
  },
+ "B038": {
+  "estado": "aprobada",
+  "nota": "Codex, fiel: los tres portabrochas de acrílico, los de los lados con bolitas turquesa y faja amarilla y el del medio con bolitas pastel, faja blanca y las cinco brochas de mango rosado; las etiquetas del osito conservan su dibujo. Sin la pared. Tres cajas y cinco brochas.",
+  "herramienta": "Codex"
+ },
+ "B039": {
+  "estado": "aprobada",
+  "nota": "Frasco y caja de Trendy fieles: «Brush cleaner», «TRENDY BY CAMILA ORREGO» (legible en la real) y la misma ilustración. Dos piezas.",
+  "herramienta": "Gemini"
+ },
+ "B040": {
+  "estado": "directa",
+  "nota": "Se queda la real: ya es la foto de catálogo sobre blanco, y mide 680×595."
+ },
  "B041": {
   "estado": "aprobada",
   "nota": "Codex: las 7 brochas de mango transparente con cristales plateados, en el mismo orden y la última en abanico. Sin la mano ni el estuche del fondo. Sin texto."
@@ -346,6 +458,10 @@
  "B042": {
   "estado": "aprobada",
   "nota": "Codex: las 6 brochas de mango gris escarchado con la punta celeste, virola oro rosa y cerdas blancas con la punta azul, en el mismo orden. Sin la mano ni los estuches del fondo. Sin texto."
+ },
+ "B043": {
+  "estado": "directa",
+  "nota": "Se queda la real: los pinceles salen en la mano, con los mangos cortados por el borde inferior."
  },
  "B044": {
   "estado": "aprobada",
