@@ -19,8 +19,8 @@ async function contenidoCompleto(page: Page) {
   await expect(s.getByRole("link", { name: "Ver labios" })).toHaveAttribute("href", "/labios");
 }
 
-test("sin escena: tres fotos del labial, cada una con su frase", async ({ page }, info) => {
-  test.skip(info.project.name === "escritorio", "en escritorio corre la escena");
+test("en la tableta: tres fotos del labial, cada una con su frase", async ({ page }, info) => {
+  test.skip(info.project.name !== "tableta", "en escritorio corre la escena y en el celular el bloque corto");
   await page.goto("/");
   const s = seccion(page);
   await s.scrollIntoViewIfNeeded();
@@ -40,6 +40,71 @@ test("sin escena: tres fotos del labial, cada una con su frase", async ({ page }
   page.on("request", (r) => r.url().includes("/seq/beso/") && pedidos.push(r.url()));
   await page.waitForTimeout(3000);
   expect(pedidos).toEqual([]);
+});
+
+/*
+ * R10.1 · En el celular, un bloque de menos de una pantalla: el labial a todo el ancho corre solo
+ * (un video de 100 KB, no la secuencia), una frase por vuelta, con rayas y pausa.
+ */
+test.describe("celular", () => {
+  test.beforeEach(({}, info) => test.skip(info.project.name !== "celular", "solo en el celular"));
+
+  test("el labial corre solo, cambia la frase con cada vuelta y se puede detener", async ({ page }) => {
+    const secuencia: string[] = [];
+    page.on("request", (r) => r.url().includes("/seq/beso/") && secuencia.push(r.url()));
+    await page.goto("/");
+    const s = seccion(page);
+    await expect(s).toHaveAttribute("data-corto", "");
+    await s.locator("video").scrollIntoViewIfNeeded();
+    await contenidoCompleto(page);
+
+    // Un solo bloque: cabe en la pantalla, y el labial va de borde a borde.
+    const alto = await s.evaluate((e) => e.getBoundingClientRect().height);
+    expect(alto).toBeLessThanOrEqual(page.viewportSize()!.height);
+    const caja = await s.locator(".beso-corto").boundingBox();
+    expect(caja!.x).toBe(0);
+    expect(Math.round(caja!.width)).toBe(page.viewportSize()!.width);
+
+    // El video corre y la frase activa es una sola.
+    await expect(s).toHaveAttribute("data-corriendo", "", { timeout: 15_000 });
+    const activa = s.locator(".beso-pasos > li[data-activo]");
+    await expect(activa).toHaveCount(1);
+    await expect(activa).toContainText("referencias");
+    // Al terminar la vuelta estampa el beso y pasa a la frase siguiente.
+    await expect(s).toHaveAttribute("data-sello", "", { timeout: 8_000 });
+    await expect(activa).toContainText("Al detal y por mayor", { timeout: 8_000 });
+
+    // Las rayas eligen la frase; el botón detiene el video y lo deja seguir.
+    await s.getByRole("button", { name: "Tu pedido por WhatsApp" }).click();
+    await expect(activa).toContainText("Tu pedido por WhatsApp");
+    await s.getByRole("button", { name: "Detener la animación del labial" }).click();
+    expect(await s.locator("video").evaluate((v: HTMLVideoElement) => v.paused)).toBe(true);
+    await s.getByRole("button", { name: "Seguir la animación del labial" }).click();
+    await expect.poll(() => s.locator("video").evaluate((v: HTMLVideoElement) => v.paused)).toBe(false);
+
+    // Fuera de la vista se detiene. En el celular no se pide ni un fotograma de la secuencia.
+    await page.evaluate(() => window.scrollTo(0, document.body.scrollHeight));
+    await expect.poll(() => s.locator("video").evaluate((v: HTMLVideoElement) => v.paused)).toBe(true);
+    expect(secuencia).toEqual([]);
+  });
+
+  test.describe("con «reducir movimiento»", () => {
+    test.use({ reducedMotion: "reduce" });
+    test("queda la foto con las tres frases y no se pide el video", async ({ page }) => {
+      const videos: string[] = [];
+      page.on("request", (r) => /\.mp4|\/seq\/beso\//.test(r.url()) && videos.push(r.url()));
+      await page.goto("/");
+      const s = seccion(page);
+      await s.locator(".beso-corto-foto").scrollIntoViewIfNeeded();
+      await contenidoCompleto(page);
+      await expect(s).not.toHaveAttribute("data-corto");
+      await expect(s.locator("video")).toHaveCount(0);
+      await expect(s.locator(".beso-corto-foto")).toBeVisible();
+      for (const frase of await s.locator(".beso-frase").all()) await expect(frase).toBeVisible();
+      await page.waitForTimeout(2000);
+      expect(videos).toEqual([]);
+    });
+  });
 });
 
 test.describe("escritorio", () => {

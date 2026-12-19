@@ -267,8 +267,9 @@ html[data-modo="mayor"] .segmento-mayor {
 .portada-texto {
   padding: 1.75rem var(--margen) 0;
 }
+/* En el celular las cifras van en el bloque del beso, justo debajo (R10.1): aquí sobraban. */
 .portada-datos {
-  display: grid;
+  display: none;
   grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 1rem;
   padding: 1.5rem var(--margen) 0;
@@ -286,6 +287,11 @@ html[data-modo="mayor"] .segmento-mayor {
   line-height: 1;
   letter-spacing: -0.018em;
   color: var(--color-tinta);
+}
+@media (min-width: 768px) {
+  .portada-datos {
+    display: grid;
+  }
 }
 @media (min-width: 1024px) {
   .portada {
@@ -837,6 +843,135 @@ html:not([data-js]) .tocador-controles {
   max-height: 6em;
   margin-top: 0.5rem;
   opacity: 1;
+}
+
+/*
+ * R10.1 · En el celular, un solo bloque rosa de menos de una pantalla: el título, el labial a todo
+ * el ancho y debajo las frases. Sin movimiento queda la foto con las tres; con [data-corto] corre
+ * el video corto y se ve una frase a la vez, la de su vuelta. --avance (0 a 1) es el tiempo de la
+ * vuelta y llena la raya activa; [data-sello] estampa el beso del logo sobre la bala.
+ */
+.beso-corto {
+  display: none;
+}
+@media (max-width: 767px) {
+  .beso-escenario {
+    padding-block: 2.5rem 3rem;
+  }
+  .beso-corto {
+    position: relative;
+    display: block;
+    margin: 1rem calc(-1 * var(--margen)) 0;
+    aspect-ratio: 13 / 12;
+    overflow: clip;
+  }
+  .beso-corto-foto,
+  .beso-corto-video {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+  /* El video entra sobre la foto cuando ya corre (su primer fotograma es el rosa de la sección). */
+  .beso-corto-video {
+    opacity: 0;
+    transition: opacity 400ms var(--ease-salida);
+  }
+  .beso[data-corriendo] .beso-corto-video {
+    opacity: 1;
+  }
+  .beso-corto-sello {
+    position: absolute;
+    left: 50%;
+    top: 38%;
+    width: 48%;
+    height: auto;
+    translate: -50% -50%;
+    scale: 1.3;
+    opacity: 0;
+    pointer-events: none;
+    transition:
+      opacity 200ms var(--ease-salida),
+      scale 0ms linear 200ms;
+  }
+  .beso[data-sello] .beso-corto-sello {
+    scale: 1;
+    opacity: 1;
+    transition:
+      opacity 240ms var(--ease-salida),
+      scale 480ms var(--ease-sello);
+  }
+  .beso-corto-controles {
+    position: absolute;
+    top: 0.25rem;
+    right: calc(var(--margen) - 0.75rem);
+    display: flex;
+    align-items: center;
+  }
+  .beso-corto-raya {
+    display: grid;
+    place-items: center;
+    width: 2.25rem;
+    height: 2.75rem;
+  }
+  .beso-corto-raya::before,
+  .beso-corto-raya::after {
+    content: "";
+    grid-area: 1 / 1;
+    width: 1.5rem;
+    height: 3px;
+  }
+  .beso-corto-raya::before {
+    background: rgb(28 16 20 / 0.2);
+  }
+  .beso-corto-raya::after {
+    background: var(--color-tinta);
+    transform-origin: left;
+    scale: 0 1;
+  }
+  .beso-corto-raya[data-pasado]::after {
+    scale: 1 1;
+  }
+  .beso-corto-raya[aria-current="true"]::after {
+    scale: var(--avance, 0) 1;
+  }
+
+  .beso-pasos {
+    margin-top: 1.25rem;
+    gap: 1rem;
+  }
+  .beso-pasos > li {
+    display: block;
+  }
+  .beso-poster,
+  .beso-cierre > img {
+    display: none;
+  }
+  .beso-pasos h3 {
+    font-size: 1.5rem;
+  }
+  .beso-frase {
+    margin-top: 0.25rem;
+  }
+  .beso-cierre {
+    margin-top: 1.5rem;
+  }
+  /* Las tres frases en la misma celda: la alta manda y el bloque no salta al cambiar. */
+  .beso[data-corto] .beso-pasos > li {
+    grid-area: 1 / 1;
+    opacity: 0;
+    translate: 0 0.5rem;
+    transition:
+      opacity 240ms var(--ease-salida),
+      translate 240ms var(--ease-salida);
+  }
+  .beso[data-corto] .beso-pasos > li[data-activo] {
+    opacity: 1;
+    translate: 0 0;
+    transition-delay: 160ms;
+    transition-duration: 480ms;
+  }
 }
 
 /*
