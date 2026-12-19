@@ -214,95 +214,238 @@ html[data-modo="mayor"] .segmento-mayor {
 }
 
 /*
- * Arco de la portada (components/portada/ArcoPortada.tsx): fila que se arrastra con un producto
- * al centro. Cada paso hacia afuera es más pequeño, un poco más oscuro y un poco más alto; el
- * tamaño sale de la posición con una animación ligada al desplazamiento (sin JS). Donde no hay
- * animation-timeline, el componente hace lo mismo con JS.
+ * Fotos de grupo (lib/grupo.ts, R9.5): varios recortes sobre un mismo suelo. El escenario es un
+ * cuadrado de lado --u que se apoya abajo y al centro de su caja, así la misma composición sirve
+ * apaisada, cuadrada o alta. Las piezas no pasan de 0,7 del lado hacia arriba: el cuadrado puede
+ * ser más alto que la caja (hasta 1,4 veces su alto) sin que nada se corte, y el grupo la llena.
+ * Cada pieza es la caja del producto (su enlace y su foco); la foto entera va adentro, corrida
+ * para que el producto caiga justo ahí.
  */
-.arco {
-  /* En el celular la foto del centro es la protagonista (PLAN-R8 §C): 72 % del ancho, y las
-     de los lados asoman. */
-  --paso: 60vw;
-  --caja: 72vw;
-  display: flex;
-  overflow-x: auto;
-  overflow-y: hidden;
-  overscroll-behavior-x: contain;
-  scroll-snap-type: x mandatory;
-  scrollbar-width: none;
-  padding-inline: calc(50vw - var(--paso) / 2);
-  position: relative;
+.grupo {
+  /* Sin `position`: la pone quien la usa (relative con su proporción, o absolute sobre una baldosa). */
+  container-type: size;
+  --u: min(100cqw, 140cqh);
 }
-.arco::-webkit-scrollbar {
-  display: none;
-}
-.arco > li {
-  flex: 0 0 var(--paso);
-  min-width: 0; /* el paso manda aunque la foto sea más ancha: así se centra exacto */
-  display: flex;
-  justify-content: center;
-  scroll-snap-align: center;
-  transform-origin: 50% 100%;
-}
-.arco > li > a {
-  flex: 0 0 var(--caja);
-  aspect-ratio: 4 / 5;
-  position: relative;
+.grupo-pieza {
+  position: absolute;
+  left: calc(50% + var(--x) * var(--u));
+  bottom: calc(var(--b) * var(--u));
+  width: calc(var(--w) * var(--u));
+  height: calc(var(--h) * var(--u));
+  z-index: var(--z);
   -webkit-user-drag: none;
 }
-.arco > li[data-inicial] {
-  scroll-initial-target: nearest;
+.grupo-pieza img,
+.grupo-pieza .brillo[data-cruza] {
+  position: absolute;
+  inset: auto;
+  left: var(--fx);
+  top: var(--fy);
+  width: var(--fw);
+  height: var(--fh);
+  max-width: none;
 }
-.arco[data-arrastrando] {
-  scroll-snap-type: none;
-  cursor: grabbing;
+.grupo-pieza img {
+  pointer-events: none;
+  transition: translate var(--mov-puntero) var(--ease-salida);
 }
-@media (min-width: 640px) {
-  .arco {
-    --paso: 28vw;
-    --caja: 31vw;
+@media (hover: hover) {
+  a.grupo-pieza:hover img {
+    translate: 0 -0.375rem;
   }
+}
+
+/*
+ * Primer pantallazo (components/portada/PortadaTocador.tsx): en el celular el texto, el tocador
+ * y las cifras, uno bajo otro; en escritorio el texto y las cifras a la izquierda y el tocador
+ * en la mitad derecha, hasta el borde, con el alto de la pantalla.
+ */
+.portada {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+}
+.portada-texto {
+  padding: 1.75rem var(--margen) 0;
+}
+.portada-datos {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+  padding: 1.5rem var(--margen) 0;
+  font-size: 1rem;
+  line-height: 1.3;
+  color: var(--color-tinta-suave);
+}
+.portada-cifra {
+  display: block;
+  margin-bottom: 0.375rem;
+  font-family: var(--font-titular);
+  font-weight: 380;
+  font-variation-settings: "opsz" 144, "SOFT" 0;
+  font-size: clamp(1.375rem, 1.05rem + 1.1vw, 2.125rem);
+  line-height: 1;
+  letter-spacing: -0.018em;
+  color: var(--color-tinta);
 }
 @media (min-width: 1024px) {
-  .arco {
-    --paso: 19vw;
-    --caja: min(21vw, 36svh);
+  .portada {
+    --borde: max(var(--margen), calc((100vw - 90rem) / 2 + var(--margen)));
+    grid-template-columns: minmax(0, 1.08fr) minmax(0, 1fr);
+    grid-template-rows: minmax(0, 1fr) auto;
+    height: clamp(38rem, calc(100svh - 7.25rem), 58rem);
+  }
+  .portada-texto {
+    grid-column: 1;
+    grid-row: 1;
+    align-self: center;
+    padding: 2rem 3rem 2rem var(--borde);
+  }
+  .portada-datos {
+    grid-column: 1;
+    grid-row: 2;
+    padding: 0 3rem 2.5rem var(--borde);
+    gap: 2rem;
   }
 }
-@supports (animation-timeline: view()) {
-  .arco > li {
-    animation: arco-celular linear both;
-    animation-timeline: view(inline);
-  }
-  @media (min-width: 640px) {
-    .arco > li {
-      animation-name: arco-tableta;
-    }
-  }
-  @media (min-width: 1024px) {
-    .arco > li {
-      animation-name: arco-escritorio;
-    }
+
+/*
+ * El «Tocador» (components/portada/Tocador.tsx, PLAN-R9 §4): la composición nueva entra con un
+ * fundido de 800 ms y sus productos suben 12 px, escalonados de a 60 ms. Solo transform y
+ * opacity. Con «reducir movimiento» no hay cambios solos ni recorrido (y la regla general quita
+ * las transiciones).
+ */
+.tocador {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  /* En el celular, un poco más alto que ancho: aire entre los controles de arriba y los productos. */
+  height: clamp(22rem, calc(100vw + 2.5rem), 36rem);
+  margin-top: 2rem;
+  background: var(--color-escena);
+  overflow: hidden;
+}
+@media (min-width: 1024px) {
+  .tocador {
+    grid-column: 2;
+    grid-row: 1 / 3;
+    height: auto;
+    margin-top: 0;
   }
 }
-/* Pasos: 50 % ± (paso / (ancho + paso)). Celular 37,5 %, tableta 22 %, escritorio 16 %. */
-@keyframes arco-celular {
-  0%, 100% { transform: translateY(-6%) scale(0.5); filter: brightness(0.8); }
-  12.5%, 87.5% { transform: translateY(-4%) scale(0.6); filter: brightness(0.9); }
-  50% { transform: none; filter: none; }
+.tocador-escenario {
+  position: relative;
+  flex: 1 1 0;
+  min-height: 0;
 }
-@keyframes arco-tableta {
-  0%, 100% { transform: translateY(-8%) scale(0.36); filter: brightness(0.72); }
-  6%, 94% { transform: translateY(-7%) scale(0.42); filter: brightness(0.76); }
-  28%, 72% { transform: translateY(-3%) scale(0.65); filter: brightness(0.88); }
-  50% { transform: none; filter: none; }
+/*
+ * El cambio: la que sale se apaga en 480 ms y la que entra aparece en 800 ms, así a mitad del cruce
+ * no se ven las dos enteras una sobre otra. Las que no están a la vista quedan además ocultas
+ * (`visibility`, que cambia al final de su fundido): fuera del árbol accesible y sin texto invisible
+ * en la página quieta.
+ */
+.tocador-composicion {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  visibility: hidden;
+  transition:
+    opacity 480ms var(--ease-cruce),
+    visibility 0s linear 480ms;
 }
-@keyframes arco-escritorio {
-  0%, 100% { transform: translateY(-9%) scale(0.3); filter: brightness(0.66); }
-  2%, 98% { transform: translateY(-8.5%) scale(0.34); filter: brightness(0.68); }
-  18%, 82% { transform: translateY(-6%) scale(0.49); filter: brightness(0.76); }
-  34%, 66% { transform: translateY(-3%) scale(0.7); filter: brightness(0.88); }
-  50% { transform: none; filter: none; }
+.tocador-composicion[data-activa] {
+  opacity: 1;
+  visibility: visible;
+  transition:
+    opacity 800ms var(--ease-cruce),
+    visibility 0s;
+}
+.tocador-composicion > .grupo-pieza {
+  transform: translateY(0.75rem);
+  transition: transform var(--mov-camara) var(--ease-expo) calc(var(--i, 0) * 60ms);
+}
+.tocador-composicion[data-activa] > .grupo-pieza {
+  transform: none;
+}
+.tocador-pie {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.75rem var(--margen) 1rem;
+}
+@media (min-width: 1024px) {
+  .tocador-pie {
+    padding: 1rem 2rem 1.75rem;
+  }
+}
+/* El rótulo nuevo entra cuando el anterior ya se fue: los dos textos nunca se cruzan. */
+.tocador-rotulo {
+  opacity: 0;
+  visibility: hidden;
+  transition:
+    opacity var(--mov-toque) var(--ease-cruce),
+    visibility 0s linear var(--mov-toque);
+}
+.tocador-rotulo[data-activa] {
+  opacity: 1;
+  visibility: visible;
+  transition:
+    opacity var(--mov-cajon) var(--ease-salida) var(--mov-toque),
+    visibility 0s;
+}
+/* En el celular y la tableta los controles van arriba a la derecha, sobre el aire del escenario,
+   y el rótulo tiene todo el ancho; en escritorio, abajo a la derecha. */
+.tocador-controles {
+  position: absolute;
+  top: 0.25rem;
+  right: calc(var(--margen) - 0.75rem);
+  z-index: 5;
+}
+@media (min-width: 1024px) {
+  .tocador-controles {
+    position: static;
+    flex-shrink: 0;
+    margin-right: -0.75rem;
+  }
+}
+.tocador-punto,
+.tocador-pausa {
+  display: grid;
+  place-items: center;
+  width: 2.75rem;
+  height: 2.75rem;
+}
+.tocador-punto {
+  width: 2.25rem;
+}
+.tocador-punto::before {
+  content: "";
+  width: 1.5rem;
+  height: 3px;
+  background: rgb(28 16 20 / 0.22);
+  transition: background-color var(--mov-puntero);
+}
+.tocador-punto:hover::before {
+  background: rgb(28 16 20 / 0.5);
+}
+.tocador-punto[aria-current="true"]::before {
+  background: var(--color-tinta);
+}
+.tocador-pausa {
+  color: var(--color-tinta-suave);
+  transition: color var(--mov-puntero);
+}
+.tocador-pausa:hover {
+  color: var(--color-tinta);
+}
+@media (prefers-reduced-motion: reduce) {
+  .tocador-pausa {
+    display: none;
+  }
+}
+/* Sin JavaScript no hay cambios: queda la primera composición y no se ofrecen los controles. */
+html:not([data-js]) .tocador-controles {
+  visibility: hidden;
 }
 
 /* El beso del logo como forma: un bloque de color recortado con su silueta. */
@@ -700,7 +843,14 @@ html[data-modo="mayor"] .segmento-mayor {
  * Escena «El pedido se llena» (components/portada/EscenaPedido.tsx). Por defecto, la composición
  * terminada. Con [data-viva], escenario fijo; cada producto cae según --caida (0 arriba, fuera del
  * cuadro; 1 dentro de la bolsa), que escribe el componente.
+ *
+ * Desde R9.5 es la franja en tinta de la portada (PLAN-R9 §2: una franja fuerte por página): el
+ * fondo en tinta y la bolsa en porcelana, con el beso del logo al frente.
  */
+.pedido {
+  background: var(--color-tinta);
+  color: var(--color-fondo);
+}
 .pedido-escenario {
   padding-block: clamp(4.5rem, 9vw, 8rem);
 }
@@ -746,14 +896,14 @@ html[data-modo="mayor"] .segmento-mayor {
   width: 100%;
   height: 30%;
   fill: none;
-  stroke: var(--color-tinta);
+  stroke: var(--color-fondo);
   stroke-width: 9px;
   vector-effect: non-scaling-stroke;
 }
 .pedido-adentro {
   position: absolute;
   inset: 24% 3% 0;
-  background: color-mix(in oklab, var(--color-tinta) 70%, black);
+  background: color-mix(in oklab, var(--color-fondo) 72%, var(--color-tinta));
 }
 .pedido-producto {
   position: absolute;
@@ -770,7 +920,7 @@ html[data-modo="mayor"] .segmento-mayor {
   inset: 30% 0 0;
   display: grid;
   place-items: center;
-  background: var(--color-tinta);
+  background: var(--color-fondo);
 }
 .pedido-frente > .forma-beso {
   width: 56%;
@@ -808,11 +958,12 @@ html[data-modo="mayor"] .segmento-mayor {
   width: min(100%, 28rem, 50svh);
 }
 .pedido[data-viva] .pedido-pasos > li {
-  color: var(--color-tinta-suave);
+  /* Porcelana al 58 % sobre la tinta: 6,4:1. */
+  color: rgb(255 251 250 / 0.58);
   transition: color 300ms var(--ease-salida);
 }
 .pedido[data-viva] .pedido-pasos > li[data-activo] {
-  color: var(--color-tinta);
+  color: var(--color-fondo);
 }
 .pedido[data-viva] .pedido-linea {
   opacity: 0;
@@ -829,24 +980,10 @@ html[data-modo="mayor"] .segmento-mayor {
 
 /*
  * Movimiento ligado al scroll de la página, sin JS (donde el navegador no lo tiene, todo queda
- * quieto): el arco de la portada deriva al salir y el beso del pie crece al entrar.
+ * quieto): el beso del pie crece al entrar.
  */
 @media (prefers-reduced-motion: no-preference) {
   @supports (animation-timeline: view()) {
-    /* Las fotos (no la tira, que dejaría un hueco a la derecha) se corren con `translate`, que
-       no pisa el `transform` del arco; la línea de tiempo es la de la tira en la página. */
-    @media (min-width: 1024px) {
-      .arco {
-        view-timeline: --arco block;
-      }
-      .arco > li {
-        animation:
-          arco-escritorio linear both,
-          arco-deriva linear both;
-        animation-timeline: view(inline), --arco;
-        animation-range: normal, exit 0% exit 100%;
-      }
-    }
     .pie-beso {
       /* Crece desde la esquina de arriba: el espacio que deja mientras entra queda en su fila,
          junto al texto, y no como una franja vacía antes del pie. */
@@ -855,11 +992,6 @@ html[data-modo="mayor"] .segmento-mayor {
       animation-timeline: view(block);
       animation-range: entry 0% entry 100%;
     }
-  }
-}
-@keyframes arco-deriva {
-  to {
-    translate: -9vw 0;
   }
 }
 @keyframes pie-beso {

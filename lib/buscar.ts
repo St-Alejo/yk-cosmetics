@@ -30,9 +30,20 @@ export interface Seccion {
   sinonimos: string[];
 }
 
+/** Una marca del catálogo con cuántas referencias tiene. */
+export interface Marca {
+  nombre: string;
+  productos: number;
+}
+
 export interface DatosIndice {
   productos: ProductoBuscable[];
   secciones: Seccion[];
+  /**
+   * Las marcas con más referencias, de más a menos: los atajos del buscador vacío (R9.5). Se
+   * cuentan en el servidor (lib/indice.ts) para no mandar ese código a todas las páginas.
+   */
+  marcas: Marca[];
 }
 
 const VACIAS = new Set([
@@ -122,6 +133,7 @@ export interface Indice {
   docs: DocPreparado[];
   secciones: SeccionPreparada[];
   porRef: Map<string, ProductoBuscable>;
+  marcas: Marca[];
 }
 
 export function prepararIndice(datos: DatosIndice): Indice {
@@ -160,7 +172,7 @@ export function prepararIndice(datos: DatosIndice): Indice {
     frases: [s.nombre, ...s.sinonimos].map(normalizar),
   }));
 
-  return { docs, secciones, porRef: new Map(datos.productos.map((p) => [p.ref, p])) };
+  return { docs, secciones, porRef: new Map(datos.productos.map((p) => [p.ref, p])), marcas: datos.marcas };
 }
 
 /** Mejor puntaje de una palabra buscada dentro de los campos (0 = en ningún lado). */

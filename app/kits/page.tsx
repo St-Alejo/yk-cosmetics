@@ -3,7 +3,7 @@ import Link from "next/link";
 import { AgregarVarios } from "@/components/bolsa/AgregarVarios";
 import { BarraPedido } from "@/components/bolsa/BarraPedido";
 import { Migas } from "@/components/Migas";
-import { FotosKit } from "@/components/portada/KitsPresupuesto";
+import { FotoGrupo } from "@/components/FotoGrupo";
 import { TarjetaProducto } from "@/components/TarjetaProducto";
 import { categorias, productos } from "@/lib/catalogo";
 import { enlaceWhatsApp } from "@/lib/contacto";
@@ -21,7 +21,6 @@ export const metadata: Metadata = {
   alternates: { canonical: "/kits" },
 };
 
-const BALDOSAS_KIT = ["bg-hueso", "bg-rosa-claro", "bg-rosa"];
 const BOTON =
   "inline-flex min-h-13 items-center justify-center bg-fondo-hondo px-6 font-semibold transition-colors hover:bg-rosa";
 
@@ -80,7 +79,7 @@ export default function PaginaKits() {
             cobra al precio por mayor.
           </p>
           <div className="mt-10 grid gap-24">
-            {kits.map((k, i) => {
+            {kits.map((k) => {
               const mensaje = [
                 `Hola, quiero el kit «${k.nombre}» (hasta ${formatoCOP(k.tope)}):`,
                 ...k.productos.map((p) => `- ${p.ref} ${p.nombre} x1`),
@@ -88,9 +87,12 @@ export default function PaginaKits() {
               ].join("\n");
               return (
                 <article id={k.slug} key={k.slug} aria-labelledby={`titulo-${k.slug}`} className="grid scroll-mt-6 gap-8 lg:grid-cols-12">
-                  <div className={`relative aspect-[4/3] overflow-hidden lg:col-span-5 ${BALDOSAS_KIT[i % 3]}`}>
-                    <FotosKit tarjetas={k.tarjetas} tam="h-[78%]" />
-                  </div>
+                  {/* Foto de grupo (R9.5): los productos del kit juntos, y cada uno abre su ficha. */}
+                  <FotoGrupo
+                    tarjetas={k.tarjetas}
+                    sizes="(min-width: 1024px) 24vw, 60vw"
+                    className="relative aspect-[4/3] overflow-hidden lg:col-span-5"
+                  />
                   <div className="lg:col-span-7">
                     <h3 id={`titulo-${k.slug}`} className="text-[clamp(1.5rem,2.6vw,2.25rem)]">
                       Hasta {formatoCOP(k.tope)}: {k.nombre.toLowerCase()}
@@ -167,7 +169,7 @@ export default function PaginaKits() {
             cambiar cantidades o referencias: lo que cuenta es el total surtido.
           </p>
           <div className="mt-10 grid gap-24">
-            {paraVender.map((s, i) => {
+            {paraVender.map((s) => {
               const r = s.resumen;
               const mensaje = [
                 `Hola, quiero el ${s.nombre.toLowerCase()} para vender:`,
@@ -176,9 +178,11 @@ export default function PaginaKits() {
               ].join("\n");
               return (
                 <article id={s.slug} key={s.slug} aria-labelledby={`titulo-${s.slug}`} className="grid scroll-mt-6 gap-8 lg:grid-cols-12">
-                  <div className={`relative aspect-[4/3] overflow-hidden lg:col-span-5 ${["bg-rosa-claro", "bg-hueso"][i % 2]}`}>
-                    <FotosKit tarjetas={s.tarjetas} tam="h-[70%]" />
-                  </div>
+                  <FotoGrupo
+                    tarjetas={s.tarjetas}
+                    sizes="(min-width: 1024px) 24vw, 60vw"
+                    className="relative aspect-[4/3] overflow-hidden lg:col-span-5"
+                  />
                   <div className="lg:col-span-7">
                     <h3 id={`titulo-${s.slug}`} className="text-[clamp(1.5rem,2.6vw,2.25rem)]">
                       {s.nombre}

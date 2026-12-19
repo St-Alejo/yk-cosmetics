@@ -47,6 +47,18 @@ test("buscar «P034» abre su ficha", async ({ page }) => {
   await expect(page.getByRole("heading", { level: 1 })).toHaveText("Pestañina Sky High");
 });
 
+test("el buscador vacío ofrece las categorías y las marcas, y se eligen con el teclado", async ({ page }) => {
+  await page.goto("/");
+  await abrirBuscador(page);
+  await campo(page).focus();
+  // Atajos (R9.5): las 8 categorías del catálogo y las 6 marcas con más referencias.
+  await expect(page.getByRole("group", { name: "Categorías" }).getByRole("option")).toHaveCount(8);
+  await expect(page.getByRole("group", { name: "Marcas" }).getByRole("option")).toHaveCount(6);
+  await campo(page).press("ArrowDown");
+  await campo(page).press("Enter");
+  await expect(page).toHaveURL(/\/sombras$/);
+});
+
 test("un enlace a /buscar?q=p34 también abre la ficha", async ({ page }) => {
   await page.goto("/buscar?q=p34");
   await expect(page).toHaveURL(/\/producto\/pestanina-sky-high-p034$/);

@@ -1,14 +1,57 @@
 /**
  * Qué productos protagonizan la portada (PLAN §3.1). Son los que tienen foto de estudio
- * (data/fotos-estudio.json): el arco del primer pantallazo, una pieza por zona y una fila de
- * elegidos. Solo servidor.
+ * (data/fotos-estudio.json): el «Tocador» del primer pantallazo, una pieza por zona y una fila
+ * de elegidos. Solo servidor.
  */
 import { categorias, productoPorRef, productosDe, productosEnOferta, type Producto } from "./catalogo";
+import { colocar, type EstiloPieza, type Lugar } from "./grupo";
 import { KITS_PRESUPUESTO, SURTIDOS, SURTIDO_ESCENA, resolverKit, resolverSurtido } from "./kits";
 import { aTarjeta, type Tarjeta } from "./tarjeta";
 
-/** El del centro (índice 3) es el que se ve primero. */
-export const REFS_ARCO = ["A006", "S003", "P004", "C029", "L046", "A020", "B002"];
+/** Destacados de varias zonas: el menú los prefiere al elegir qué mostrar de cada una (lib/menu.ts). */
+export const REFS_DESTACADOS = ["A006", "S003", "P004", "C029", "L046", "A020", "B002"];
+
+/*
+ * El «Tocador» (R9.5, PLAN-R9 §6 y §4): cuatro composiciones de cinco recortes sobre un mismo
+ * suelo, una por tema. La primera pieza es la principal: la del rótulo y la que cruza el brillo.
+ * Atrás van dos más altas, adelante dos más bajas (lib/grupo.ts).
+ */
+const LUGARES_TOCADOR: Lugar[] = [
+  { cx: 0.5, base: 0.17, ancho: 0.58, z: 3 },
+  { cx: 0.21, base: 0.27, ancho: 0.4, z: 1 },
+  { cx: 0.79, base: 0.27, ancho: 0.4, z: 1 },
+  { cx: 0.2, base: 0.07, ancho: 0.34, z: 4 },
+  { cx: 0.8, base: 0.07, ancho: 0.34, z: 4 },
+];
+
+const COMPOSICIONES_TOCADOR: { tema: string; refs: string[]; anchos?: number[] }[] = [
+  { tema: "Cuidado facial", refs: ["C029", "C034", "C028", "C077", "C048"] },
+  { tema: "Labios", refs: ["L046", "L010", "L039", "L016", "L036"], anchos: [0.58, 0.42, 0.42, 0.36, 0.32] },
+  { tema: "Ojos", refs: ["P045", "P071", "P006", "P016", "P044"], anchos: [0.58, 0.42, 0.4, 0.36, 0.4] },
+  { tema: "Niñas", refs: ["N009", "N004", "N012", "N002", "N005"], anchos: [0.58, 0.4, 0.4, 0.32, 0.36] },
+];
+
+export interface PiezaTocador {
+  t: Tarjeta;
+  estilo: EstiloPieza;
+}
+
+export interface ComposicionTocador {
+  tema: string;
+  piezas: PiezaTocador[];
+}
+
+export function composicionesTocador(): ComposicionTocador[] {
+  return COMPOSICIONES_TOCADOR.map(({ tema, refs, anchos }) => ({
+    tema,
+    piezas: tarjetas(refs).map((t, i) => {
+      const lugar = { ...LUGARES_TOCADOR[i], ancho: anchos?.[i] ?? LUGARES_TOCADOR[i].ancho };
+      const estilo = t.foto?.nivel === 1 ? colocar(t.foto.base, lugar) : null;
+      if (!estilo) throw new Error(`El tocador necesita un recorte con caja: ${t.ref}`);
+      return { t, estilo };
+    }),
+  }));
+}
 
 export const REF_ZONA: Record<string, string> = {
   sombras: "S042",

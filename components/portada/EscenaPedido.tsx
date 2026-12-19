@@ -112,7 +112,7 @@ export function EscenaPedido({ pasos, lineas, minimo, surtido }: Props) {
 
   return (
     <div
-      className="pedido bg-hueso"
+      className="pedido"
       data-viva={viva ? "" : undefined}
       data-final={final ? "" : undefined}
     >
@@ -165,13 +165,13 @@ export function EscenaPedido({ pasos, lineas, minimo, surtido }: Props) {
                   ) : null,
                 )}
                 <div className="pedido-frente">
-                  <div className="forma-beso bg-rosa" />
+                  <div className="forma-beso bg-beso" />
                 </div>
               </div>
 
               <figcaption className="pedido-cuenta">
                 <p className="font-semibold">
-                  <Link href={surtido.href} className="underline-offset-4 hover:text-beso-hondo hover:underline">
+                  <Link href={surtido.href} className="underline-offset-4 hover:text-beso-claro hover:underline">
                     {surtido.nombre}
                   </Link>
                 </p>
@@ -192,9 +192,9 @@ export function EscenaPedido({ pasos, lineas, minimo, surtido }: Props) {
                   aria-valuemax={minimo}
                   aria-valuenow={Math.min(total, minimo)}
                   aria-valuetext={`${formatoCOP(total)} de ${formatoCOP(minimo)}`}
-                  className="mt-3 h-4 bg-fondo"
+                  className="mt-3 h-4 bg-fondo/15"
                 >
-                  <div ref={barra} className={`pedido-lleno h-full w-full origin-left ${alcanza ? "bg-beso" : "bg-tinta"}`} />
+                  <div ref={barra} className={`pedido-lleno h-full w-full origin-left ${alcanza ? "bg-beso" : "bg-fondo"}`} />
                 </div>
                 <p className="cifras mt-3 flex flex-wrap items-baseline justify-between gap-x-4 text-base">
                   <span>

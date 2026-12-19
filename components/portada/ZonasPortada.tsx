@@ -3,7 +3,7 @@
 import Link from "next/link";
 import { useState } from "react";
 import { formatoCOP } from "@/lib/precios";
-import { BALDOSAS } from "@/lib/tarjeta";
+import { ESCENA } from "@/lib/tarjeta";
 import { Imagen } from "@/components/Imagen";
 
 export interface ZonaVista {
@@ -17,10 +17,10 @@ export interface ZonaVista {
 }
 
 /**
- * Las 8 zonas del catálogo (dirección: «object on a disc»). El disco es el beso del logo: al
- * elegir una zona cambian su color y la pieza que tiene delante. Cada nombre lleva a su zona.
- * En el celular (PLAN-R8 §C) el disco no tiene cómo cambiar (no hay «pasar por encima»): las
- * zonas van en un carrusel, cada una con su pieza sobre su color.
+ * Las 8 zonas del catálogo. Desde R9.5 (PLAN-R9 §6) la pieza de cada zona está en una baldosa
+ * de vitrina, en la escena de siempre: al elegir una zona cambia la pieza. Cada nombre lleva a
+ * su zona. En el celular (PLAN-R8 §C) no hay «pasar por encima»: las zonas van en un carrusel,
+ * cada una con su pieza en su baldosa.
  */
 export function ZonasPortada({ zonas }: { zonas: ZonaVista[] }) {
   const [activa, setActiva] = useState(0);
@@ -33,9 +33,8 @@ export function ZonasPortada({ zonas }: { zonas: ZonaVista[] }) {
             href={`/${z.slug}`}
             tabIndex={-1}
             aria-hidden
-            className="relative mx-auto block aspect-[1.18/1] w-full max-w-[min(100%,82svh)]"
+            className={`relative mx-auto block aspect-[1.18/1] w-full max-w-[min(100%,82svh)] overflow-hidden ${ESCENA}`}
           >
-            <div className={`forma-beso absolute inset-0 transition-colors duration-300 ${BALDOSAS[activa % BALDOSAS.length]}`} />
             {zonas.map((zona, i) =>
               zona.foto ? (
                 <Imagen
@@ -47,7 +46,7 @@ export function ZonasPortada({ zonas }: { zonas: ZonaVista[] }) {
                   height={1000}
                   alt=""
                   loading="lazy"
-                  className={`absolute bottom-[4%] left-1/2 h-[96%] w-auto -translate-x-1/2 object-contain transition-opacity duration-300 ${i === activa ? "opacity-100" : "opacity-0"}`}
+                  className={`absolute bottom-0 left-1/2 h-[94%] w-auto -translate-x-1/2 object-contain transition-opacity duration-300 ${i === activa ? "opacity-100" : "opacity-0"}`}
                 />
               ) : null,
             )}
@@ -89,10 +88,10 @@ export function ZonasPortada({ zonas }: { zonas: ZonaVista[] }) {
             ))}
           </ul>
           <ul className="carrusel-movil mt-5 md:hidden">
-            {zonas.map((zona, i) => (
+            {zonas.map((zona) => (
               <li key={zona.slug}>
                 <Link href={`/${zona.slug}`} className="group block">
-                  <span className={`relative block aspect-[4/5] overflow-hidden ${BALDOSAS[i % BALDOSAS.length]}`}>
+                  <span className={`relative block aspect-[4/5] overflow-hidden ${ESCENA}`}>
                     {zona.foto && (
                       <Imagen
                         base={zona.foto.base}
@@ -101,7 +100,7 @@ export function ZonasPortada({ zonas }: { zonas: ZonaVista[] }) {
                         height={1000}
                         alt=""
                         loading="lazy"
-                        className="absolute inset-x-0 bottom-[4%] mx-auto h-[92%] w-auto object-contain"
+                        className="absolute inset-x-0 bottom-0 mx-auto h-full w-auto object-contain"
                       />
                     )}
                   </span>

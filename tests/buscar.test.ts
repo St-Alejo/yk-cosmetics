@@ -79,3 +79,19 @@ test("consulta vacía o sin resultados", () => {
   assert.deepEqual(buscar(indice, "de la para").productos, []);
   assert.deepEqual(buscar(indice, "qwxzk").productos, []);
 });
+
+test("el buscador vacío ofrece las categorías y las marcas con más referencias", () => {
+  // Las categorías son las secciones sin subcategoría, en el orden del catálogo.
+  assert.deepEqual(
+    indice.secciones.filter(({ seccion: s }) => !s.subcategoria).map(({ seccion: s }) => s.categoria),
+    categorias.map((c) => c.slug),
+  );
+  // Las marcas llegan contadas en el índice (lib/indice.ts).
+  const { marcas } = indice;
+  assert.equal(marcas.length, 6);
+  // Cada marca existe en el catálogo con esa cantidad de productos, y van de más a menos.
+  for (const m of marcas) {
+    assert.equal(productos.filter((p) => p.marca === m.nombre).length, m.productos);
+  }
+  for (let i = 1; i < marcas.length; i++) assert.ok(marcas[i - 1].productos >= marcas[i].productos);
+});

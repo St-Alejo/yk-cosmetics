@@ -4,7 +4,7 @@
  * vitrina, no un dato de ventas: nunca se dice «lo más vendido». Solo servidor.
  */
 import { categorias, productoPorRef, productosDe, type Producto } from "./catalogo";
-import { REF_ZONA, REFS_ARCO, REFS_ELEGIDOS } from "./portada";
+import { REF_ZONA, REFS_DESTACADOS, REFS_ELEGIDOS } from "./portada";
 import { aTarjeta, type Tarjeta } from "./tarjeta";
 
 export interface EntradaMenu {
@@ -18,9 +18,9 @@ export interface EntradaMenu {
 
 const conEstudio = (p: Producto | undefined): p is Producto => !!p?.fotos[0]?.estudio && !!p.fotos[0].base;
 
-/** Los de la vitrina de la portada primero (la pieza de su zona, los elegidos, el arco) y luego el catálogo. */
+/** Los de la vitrina de la portada primero (la pieza de su zona, los elegidos, los destacados) y luego el catálogo. */
 function elegidosDe(slug: string, n: number): Tarjeta[] {
-  const candidatos = [REF_ZONA[slug], ...REFS_ELEGIDOS, ...REFS_ARCO]
+  const candidatos = [REF_ZONA[slug], ...REFS_ELEGIDOS, ...REFS_DESTACADOS]
     .map((ref) => (ref ? productoPorRef(ref) : undefined))
     .filter((p) => p?.categoria === slug);
   const vistos = new Set<string>();

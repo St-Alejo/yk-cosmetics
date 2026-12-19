@@ -48,7 +48,14 @@ function CajaBusqueda({ children }: { children: React.ReactNode }) {
 type Opcion =
   | { tipo: "seccion"; s: Seccion; href: string }
   | { tipo: "producto"; p: Tarjeta; href: string }
-  | { tipo: "todos"; n: number; href: string };
+  | { tipo: "todos"; n: number; href: string }
+  | { tipo: "atajo"; texto: string; cuenta: number; href: string };
+
+/** Los atajos del buscador vacío (R9.5), en dos grupos: categorías y marcas. */
+interface GrupoAtajos {
+  titulo: string;
+  opciones: Extract<Opcion, { tipo: "atajo" }>[];
+}
 
 function CampoBusqueda({ inicial }: { inicial: string }) {
   const router = useRouter();
@@ -64,7 +71,31 @@ function CampoBusqueda({ inicial }: { inicial: string }) {
   const resultado = useMemo(() => (indice && listo ? buscar(indice, consulta) : null), [indice, listo, consulta]);
   const hrefTodos = `/buscar?q=${encodeURIComponent(consulta)}`;
 
+  // Vacío (o con una sola letra): atajos a las categorías y a las marcas del catálogo. Las marcas
+  // llegan contadas en el índice (lib/indice.ts).
+  const grupos = useMemo((): GrupoAtajos[] => {
+    if (!indice || listo) return [];
+    return [
+      {
+        titulo: "Categorías",
+        opciones: indice.secciones
+          .filter(({ seccion: c }) => !c.subcategoria)
+          .map(({ seccion: c }) => ({ tipo: "atajo", texto: c.nombre, cuenta: c.productos, href: c.ruta })),
+      },
+      {
+        titulo: "Marcas",
+        opciones: indice.marcas.map((m) => ({
+          tipo: "atajo",
+          texto: m.nombre,
+          cuenta: m.productos,
+          href: `/buscar?q=${encodeURIComponent(m.nombre)}`,
+        })),
+      },
+    ];
+  }, [indice, listo]);
+
   const opciones = useMemo((): Opcion[] => {
+    if (grupos.length) return grupos.flatMap((g) => g.opciones);
     if (!resultado) return [];
     if (resultado.exacta) return [{ tipo: "producto", p: resultado.exacta, href: rutaProducto(resultado.exacta.slug) }];
     const ops: Opcion[] = [
@@ -73,7 +104,7 @@ function CampoBusqueda({ inicial }: { inicial: string }) {
     ];
     if (resultado.productos.length) ops.push({ tipo: "todos", n: resultado.productos.length, href: hrefTodos });
     return ops;
-  }, [resultado, hrefTodos]);
+  }, [grupos, resultado, hrefTodos]);
 
   const ir = (href: string) => {
     setAbierto(false);
@@ -83,20 +114,27 @@ function CampoBusqueda({ inicial }: { inicial: string }) {
 
   const enviar = (e: React.FormEvent) => {
     e.preventDefault();
-    if (!consulta) return;
     if (activo >= 0 && opciones[activo]) return ir(opciones[activo].href);
+    if (!consulta) return;
     if (resultado?.exacta) return ir(rutaProducto(resultado.exacta.slug));
     ir(hrefTodos);
+  };
+
+  // Con aria-activedescendant el foco se queda en el campo y el navegador no desplaza la lista:
+  // la opción activa se trae a la vista a mano.
+  const mover = (i: number) => {
+    setActivo(i);
+    document.getElementById(`${id}-op-${i}`)?.scrollIntoView({ block: "nearest" });
   };
 
   const teclas = (e: React.KeyboardEvent) => {
     if (e.key === "ArrowDown") {
       e.preventDefault();
       setAbierto(true);
-      setActivo((i) => Math.min(i + 1, opciones.length - 1));
+      mover(Math.min(activo + 1, opciones.length - 1));
     } else if (e.key === "ArrowUp") {
       e.preventDefault();
-      setActivo((i) => Math.max(i - 1, -1));
+      mover(Math.max(activo - 1, -1));
     } else if (e.key === "Escape") {
       if (abierto) setAbierto(false);
       else setValor("");
@@ -104,7 +142,7 @@ function CampoBusqueda({ inicial }: { inicial: string }) {
     }
   };
 
-  const mostrar = abierto && listo;
+  const mostrar = abierto;
   const idLista = `${id}-lista`;
 
   return (
@@ -161,20 +199,56 @@ function CampoBusqueda({ inicial }: { inicial: string }) {
       </CajaBusqueda>
 
       <div
-        className={`absolute top-full right-0 left-0 z-40 mt-2 xl:left-auto xl:w-[28rem] max-h-[min(70vh,36rem)] overflow-y-auto bg-fondo shadow-[0_18px_50px_-12px_rgb(28_16_20/0.28)] ${mostrar ? "" : "hidden"}`} // taste-skill-ignore: desplegable que flota sobre la página
+        className={`absolute top-full right-0 left-0 z-40 mt-2 xl:left-auto xl:w-[28rem] bg-fondo shadow-[0_18px_50px_-12px_rgb(28_16_20/0.28)] ${mostrar ? "" : "hidden"}`} // taste-skill-ignore: desplegable que flota sobre la página
       >
         {mostrar && !indice && (
           <p className="px-4 py-4 text-base text-tinta-suave">
             {fallo ? "No pudimos cargar el catálogo. Presiona Enter para buscar." : "Cargando el catálogo…"}
           </p>
         )}
-        {mostrar && indice && opciones.length === 0 && (
+        {mostrar && indice && listo && opciones.length === 0 && (
           <p className="px-4 py-4 text-base">
             No encontramos «{consulta}». Prueba con otra palabra o con la referencia del catálogo.
           </p>
         )}
-        <ul id={idLista} role="listbox" aria-label="Sugerencias" className={opciones.length ? "py-2" : "hidden"}>
-          {opciones.map((o, i) => (
+        {/* El scroll va en la lista misma (el desplegable del combobox), no en su envoltura. */}
+        <ul
+          id={idLista}
+          role="listbox"
+          aria-label="Sugerencias"
+          className={opciones.length ? "max-h-[min(70vh,36rem)] overflow-y-auto overscroll-contain py-2" : "hidden"}
+        >
+          {grupos.map((g, k) => {
+            const desde = k ? grupos[0].opciones.length : 0;
+            return (
+              <li key={g.titulo} role="group" aria-labelledby={`${id}-grupo-${k}`} className="px-4 py-2">
+                <span id={`${id}-grupo-${k}`} className="block pb-2 text-sm text-tinta-suave">
+                  {g.titulo}
+                </span>
+                <ul role="none" className="flex flex-wrap gap-2">
+                  {g.opciones.map((o, j) => {
+                    const i = desde + j;
+                    return (
+                      <li
+                        key={o.href}
+                        id={`${id}-op-${i}`}
+                        role="option"
+                        aria-selected={i === activo}
+                        onMouseDown={(e) => e.preventDefault()}
+                        onClick={() => ir(o.href)}
+                        onMouseEnter={() => setActivo(i)}
+                        className={`inline-flex min-h-11 cursor-pointer items-center gap-2 px-3 text-base transition-colors ${i === activo ? "bg-rosa" : "bg-fondo-hondo"}`}
+                      >
+                        <span className="font-semibold">{o.texto}</span>
+                        <span className="cifras text-sm text-tinta-suave">{o.cuenta}</span>
+                      </li>
+                    );
+                  })}
+                </ul>
+              </li>
+            );
+          })}
+          {!grupos.length && opciones.map((o, i) => (
             <li
               key={o.href}
               id={`${id}-op-${i}`}
@@ -196,15 +270,19 @@ function CampoBusqueda({ inicial }: { inicial: string }) {
               )}
               {o.tipo === "producto" && (
                 <>
-                  <span className={`relative aspect-[4/5] w-11 shrink-0 ${ESCENA}`}>
-                    <FotoProducto foto={o.p.foto} alt="" sizes="44px" />
+                  {/* La foto de vitrina (R9.5): el recorte en la escena, como en la rejilla. */}
+                  <span className={`relative aspect-[4/5] w-14 shrink-0 ${ESCENA}`}>
+                    <FotoProducto foto={o.p.foto} alt="" sizes="56px" />
                   </span>
                   <span className="min-w-0 flex-1">
                     <span className="block truncate text-base">{o.p.nombre}</span>
-                    <span className="cifras block text-sm text-tinta-suave">
-                      {o.p.ref} ·{" "}
-                      <span className="solo-detal">{formatoCOP(o.p.detal)}</span>
-                      <span className="solo-mayor">{formatoCOP(o.p.mayor)} por mayor</span>
+                    <span className="cifras block text-sm text-tinta-suave">{o.p.ref}</span>
+                  </span>
+                  <span className="cifras shrink-0 text-right text-base font-semibold">
+                    <span className="solo-detal">{formatoCOP(o.p.detal)}</span>
+                    <span className="solo-mayor">
+                      {formatoCOP(o.p.mayor)}
+                      <span className="block text-sm font-normal text-tinta-suave">por mayor</span>
                     </span>
                   </span>
                 </>

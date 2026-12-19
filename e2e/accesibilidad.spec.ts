@@ -85,6 +85,22 @@ test("axe sin fallos graves en la bolsa llena y en modo por mayor", async ({ pag
   expect(await graves(page)).toEqual([]);
 });
 
+test("axe sin fallos graves con el buscador abierto, vacío y con resultados", async ({ page }) => {
+  await page.goto("/");
+  // En el celular el campo va plegado bajo la lupa de la cabecera.
+  const lupa = page.getByRole("button", { name: "Buscar en el catálogo" });
+  if (await lupa.isVisible()) await lupa.click();
+  const campo = page.getByRole("combobox", { name: "Buscar en el catálogo" });
+  await campo.focus();
+  // Vacío: los atajos a categorías y marcas, en grupos dentro de la lista (R9.5).
+  await expect(page.getByRole("group", { name: "Marcas" })).toBeVisible();
+  expect(await graves(page)).toEqual([]);
+  // Con resultados: filas con foto, referencia y precio.
+  await campo.fill("labial");
+  await expect(page.getByRole("option", { name: /^Ver los \d+ resultados$/ })).toBeVisible();
+  expect(await graves(page)).toEqual([]);
+});
+
 test("axe sin fallos graves con la barra del pedido y el selector de tono abiertos", async ({ page }) => {
   await page.goto("/ojos/cejas");
   await page.evaluate(() => localStorage.setItem("yk-modo", "mayor"));

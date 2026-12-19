@@ -4,7 +4,7 @@ import { expect, test, type Locator, type Page } from "@playwright/test";
  * Criterios de aceptación de la fase 3 (PLAN §8):
  * 1. El primer pantallazo dice qué es, dónde y qué hacer en 5 segundos.
  * 2. Cada kit muestra su contenido y un ahorro que suma bien.
- * Además: el arco responde y /ofertas trae las 4 rebajas y la promo por cantidad.
+ * Además: el tocador rota y se detiene (R9.5), y /ofertas trae las 4 rebajas y la promo por cantidad.
  */
 
 const pesos = (texto: string) => Number(texto.replace(/[^\d]/g, ""));
@@ -38,41 +38,73 @@ test("el primer pantallazo dice qué es, dónde y qué hacer", async ({ page }) 
   await expect(page).toHaveURL(/\/mayoristas\/pedido-rapido$/);
 });
 
-test("el arco trae al centro el producto que se toca", async ({ page }, info) => {
-  test.skip(info.project.name !== "escritorio", "en táctil los de los lados quedan cortados por el borde");
+const tocador = (page: Page) => page.getByRole("group", { name: "El tocador: productos del catálogo" });
+const enEscena = (page: Page) => page.locator(".tocador-composicion[data-activa]");
+const rotulo = (page: Page) => page.locator(".tocador-rotulo[data-activa]");
+
+/** Saca el puntero y el foco del tocador, que lo detienen. */
+async function soltar(page: Page) {
+  await page.mouse.move(5, 5);
+  await page.evaluate(() => (document.activeElement as HTMLElement | null)?.blur());
+}
+
+test("el tocador cambia cada 7 s y se detiene con el puntero y con su botón", async ({ page }, info) => {
+  await page.clock.install();
   await page.goto("/");
-  const arco = page.getByRole("list", { name: /Productos destacados/ });
-  const pie = page.locator("section[aria-labelledby='titulo-portada'] [aria-hidden] p").first();
-  await expect(pie).toHaveText("Suero Nicotinamida Bioaqua");
-  // El de la derecha viene al centro en vez de abrir su ficha.
-  await arco.getByRole("link", { name: "Tinta Pink Ushas" }).click();
-  await expect(pie).toHaveText("Tinta Pink Ushas");
-  await expect(page).toHaveURL(/\/$/);
-  // Espera a que el arco se detenga con ella justo al centro.
-  await expect
-    .poll(() =>
-      page.evaluate(() => {
-        const ul = document.querySelector(".arco")!;
-        const li = ul.children[4] as HTMLElement;
-        return Math.abs(li.offsetLeft + li.offsetWidth / 2 - ul.scrollLeft - ul.clientWidth / 2);
-      }),
-    )
-    .toBeLessThan(3);
-  // Tocar el del centro abre la ficha.
-  await arco.getByRole("link", { name: "Tinta Pink Ushas" }).click();
-  await expect(page).toHaveURL(/\/producto\/tinta-pink-ushas-l046$/);
+  await tocador(page).scrollIntoViewIfNeeded();
+  await expect(enEscena(page)).toHaveAttribute("aria-label", "Cuidado facial, 1 de 4");
+  await expect(rotulo(page)).toContainText("Suero Nicotinamida Bioaqua");
+  await expect(rotulo(page)).toContainText("Ref. C029");
+
+  await page.clock.fastForward(7100);
+  await expect(enEscena(page)).toHaveAttribute("aria-label", "Labios, 2 de 4");
+  // El rótulo de espécimen sigue a la composición.
+  await expect(rotulo(page)).toContainText("Tinta Pink Ushas");
+  await expect(rotulo(page)).toContainText("Ref. L046");
+
+  if (info.project.name === "escritorio") {
+    await tocador(page).hover();
+    await page.clock.fastForward(15_000);
+    await expect(enEscena(page)).toHaveAttribute("aria-label", "Labios, 2 de 4");
+    await soltar(page);
+  }
+
+  await tocador(page).getByRole("button", { name: "Detener las composiciones" }).click();
+  await soltar(page);
+  await page.clock.fastForward(15_000);
+  await expect(enEscena(page)).toHaveAttribute("aria-label", "Labios, 2 de 4");
+
+  await tocador(page).getByRole("button", { name: "Seguir cambiando las composiciones" }).click();
+  await soltar(page);
+  await page.clock.fastForward(7100);
+  await expect(enEscena(page)).toHaveAttribute("aria-label", "Ojos, 3 de 4");
 });
 
-test("el arco se mueve con las flechas y Enter abre la ficha del centro", async ({ page }) => {
+test("los puntos eligen la composición y sus productos abren la ficha", async ({ page }) => {
   await page.goto("/");
-  const arco = page.getByRole("list", { name: /Productos destacados/ });
-  const pie = page.locator("section[aria-labelledby='titulo-portada'] [aria-hidden] p").first();
-  await arco.getByRole("link", { name: "Suero Nicotinamida Bioaqua" }).focus();
-  await page.keyboard.press("ArrowRight");
-  await expect(pie).toHaveText("Tinta Pink Ushas");
-  await expect(arco.getByRole("link", { name: "Tinta Pink Ushas" })).toBeFocused();
-  await page.keyboard.press("Enter");
-  await expect(page).toHaveURL(/\/producto\/tinta-pink-ushas-l046$/);
+  const t = tocador(page);
+  await t.getByRole("button", { name: "Niñas", exact: true }).click();
+  await expect(enEscena(page)).toHaveAttribute("aria-label", "Niñas, 4 de 4");
+  await expect(t.getByRole("button", { name: "Niñas", exact: true })).toHaveAttribute("aria-current", "true");
+  // Solo la composición a la vista entra en el orden del teclado: las otras son inertes.
+  await expect(page.locator(".tocador-composicion[inert]")).toHaveCount(3);
+  await enEscena(page).getByRole("link", { name: "Morral Gatico" }).click();
+  await expect(page).toHaveURL(/\/producto\/morral-gatico-n009$/);
+});
+
+test.describe("con «reducir movimiento»", () => {
+  test.use({ reducedMotion: "reduce" });
+
+  test("el tocador se queda en la primera composición y sin botón de pausa", async ({ page }) => {
+    await page.clock.install();
+    await page.goto("/");
+    await page.clock.fastForward(20_000);
+    await expect(enEscena(page)).toHaveAttribute("aria-label", "Cuidado facial, 1 de 4");
+    await expect(tocador(page).getByRole("button", { name: "Detener las composiciones" })).toBeHidden();
+    // Los puntos siguen sirviendo para elegir.
+    await tocador(page).getByRole("button", { name: "Ojos", exact: true }).click();
+    await expect(enEscena(page)).toHaveAttribute("aria-label", "Ojos, 3 de 4");
+  });
 });
 
 test("cada kit por presupuesto suma bien y cabe en su tope", async ({ page }) => {

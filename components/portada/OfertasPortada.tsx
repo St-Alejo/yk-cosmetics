@@ -1,9 +1,8 @@
 import Link from "next/link";
 import { formatoCOP, precioDetalDesdeMayor } from "@/lib/precios";
 import type { PromoCantidad } from "@/lib/pedido";
-import { ESCENA, rutaProducto, type Tarjeta } from "@/lib/tarjeta";
-import { Imagen } from "@/components/Imagen";
-import { encuadreFoto } from "../FotoProducto";
+import type { Tarjeta } from "@/lib/tarjeta";
+import { TarjetaProducto } from "@/components/TarjetaProducto";
 
 export interface Oferta {
   t: Tarjeta;
@@ -40,50 +39,31 @@ export function DetalleOferta({ t, promo }: { t: Tarjeta; promo?: PromoCantidad 
 }
 
 /**
- * Ofertas del catálogo (dirección: «two-column menu, photo bullets»): cada oferta con su foto
- * pequeña donde iría la viñeta, el precio de ahora a la derecha y el ahorro en el color de acento.
- * En el celular (PLAN-R8 §C) es un carrusel: la foto arriba, grande, y se desliza de lado.
+ * Ofertas del catálogo (R9.5, PLAN-R9 §6: «las ofertas en rejilla»): la misma baldosa de vitrina
+ * del catálogo, con la etiqueta «Oferta −N %» en beso y el precio de antes tachado, y debajo el
+ * ahorro o la promoción por cantidad. En el celular (PLAN-R8 §C) es un carrusel.
  */
 export function OfertasPortada({ ofertas }: { ofertas: Oferta[] }) {
   return (
     <section data-entra aria-labelledby="titulo-ofertas" className="marco mt-28 sm:mt-40">
       <div data-entra className="flex items-baseline justify-between gap-6">
-        <h2 data-lineas id="titulo-ofertas" className="text-[clamp(2rem,8.5vw,3.125rem)] lg:text-[clamp(2rem,3.4vw,3.125rem)]">
+        <h2 data-lineas id="titulo-ofertas" className="text-titular-2">
           Ofertas del catálogo
         </h2>
         <Link href="/ofertas" className="cifras inline-flex min-h-11 shrink-0 items-center text-base font-semibold underline hover:text-beso">
-          {ofertas.length} ofertas
+          Ver las {ofertas.length} ofertas
         </Link>
       </div>
-      <ul data-entra="filas" className="carrusel-movil mt-8 md:mt-10 md:grid md:grid-cols-2 md:gap-x-16 md:gap-y-9">
-        {ofertas.map(({ t, promo, descripcion }) => (
-          <li key={t.ref}>
-            <Link href={rutaProducto(t.slug)} className="group flex flex-col md:grid md:grid-cols-[4rem_1fr] md:gap-x-5">
-              <span className={`relative row-span-3 block aspect-[4/5] overflow-hidden ${ESCENA}`}>
-                {t.foto && (
-                  <Imagen
-                    base={t.foto.base}
-                    sizes="(min-width: 768px) 4rem, 64vw"
-                    width={800}
-                    height={1000}
-                    alt=""
-                    loading="lazy"
-                    className={`absolute ${encuadreFoto(t.foto.nivel)}`}
-                  />
-                )}
-              </span>
-              <span className="mt-3 flex flex-col md:mt-0 md:flex-row md:items-baseline md:justify-between md:gap-4">
-                <span className="line-clamp-2 text-lg font-semibold group-hover:underline md:line-clamp-none">{t.nombre}</span>
-                <span className="cifras shrink-0 text-xl font-semibold md:text-lg">
-                  <span className="solo-detal">{formatoCOP(t.detal)}</span>
-                  <span className="solo-mayor">{formatoCOP(t.mayor)}</span>
-                </span>
-              </span>
-              {descripcion && <span className="mt-1 line-clamp-2 max-w-[24.36em] text-[0.9375rem] text-tinta-suave md:line-clamp-3">{descripcion}</span>}
-              <span className="cifras mt-1 text-[0.9375rem] font-semibold text-beso-hondo">
-                <DetalleOferta t={t} promo={promo} />
-              </span>
-            </Link>
+      <ul
+        data-entra="baldosas"
+        className="carrusel-movil mt-8 md:mt-10 md:grid md:grid-cols-3 md:gap-x-4 md:gap-y-10 lg:grid-cols-5"
+      >
+        {ofertas.map(({ t, promo }) => (
+          <li key={t.ref} className="flex flex-col">
+            <TarjetaProducto t={t} titulo="h3" sizes="(min-width: 1024px) 18vw, (min-width: 768px) 30vw, 64vw" />
+            <p className="cifras mt-1 text-sm font-semibold text-beso-hondo">
+              <DetalleOferta t={t} promo={promo} />
+            </p>
           </li>
         ))}
       </ul>

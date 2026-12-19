@@ -1,27 +1,28 @@
 import type { Metadata } from "next";
 import { DatosEstructurados } from "@/components/DatosEstructurados";
 import { FilaProductos } from "@/components/FilaProductos";
-import { ArcoPortada } from "@/components/portada/ArcoPortada";
 import { EscenaBeso } from "@/components/portada/EscenaBeso";
 import { FranjaMayorista } from "@/components/portada/FranjaMayorista";
 import { KitsPresupuesto } from "@/components/portada/KitsPresupuesto";
 import { MarcasPortada } from "@/components/portada/MarcasPortada";
 import { OfertasPortada } from "@/components/portada/OfertasPortada";
+import { PortadaTocador } from "@/components/portada/PortadaTocador";
 import { VisitanosPortada } from "@/components/portada/VisitanosPortada";
 import { ZonasPortada } from "@/components/portada/ZonasPortada";
 import {
-  REFS_ARCO,
   REFS_ELEGIDOS,
   REFS_TIRA,
   REF_FRANJA,
   kitsPresupuesto,
   surtidoEscena,
   marcasPrincipales,
+  composicionesTocador,
   ofertas,
   tarjetas,
   zonas,
 } from "@/lib/portada";
 import { productos, rangoDetal } from "@/lib/catalogo";
+import { DIRECCION } from "@/lib/contacto";
 import { esquemaTienda } from "@/lib/esquema";
 import { MINIMO_PRIMERA_COMPRA, formatoCOP } from "@/lib/precios";
 import { Pagina } from "@/components/Pagina";
@@ -32,7 +33,7 @@ export const metadata: Metadata = {
   alternates: { canonical: "/" },
 };
 
-/* Portada (PLAN §3.1): de arriba abajo, qué es y qué hacer, la escena «El beso» (PLAN-REDISENO §5.1), las zonas, los elegidos, los kits
+/* Portada (PLAN §3.1): de arriba abajo, qué es y qué hacer con el «Tocador» (R9.5), la escena «El beso» (PLAN-REDISENO §5.1), las zonas, los elegidos, los kits
    por presupuesto, la compra por mayor, las ofertas, las marcas y dónde queda la tienda. */
 export default function Inicio() {
   const vistas = zonas().map((z) => ({
@@ -47,7 +48,12 @@ export default function Inicio() {
   return (
     <Pagina>
       <DatosEstructurados datos={esquemaTienda(rangoDetal())} />
-      <ArcoPortada items={tarjetas(REFS_ARCO)} inicial={Math.floor(REFS_ARCO.length / 2)} />
+      <PortadaTocador
+        composiciones={composicionesTocador()}
+        referencias={productos.length}
+        minimo={MINIMO_PRIMERA_COMPRA}
+        barrio={DIRECCION.barrio}
+      />
       <EscenaBeso referencias={productos.length} minimo={formatoCOP(MINIMO_PRIMERA_COMPRA)} />
       <ZonasPortada zonas={vistas} />
       <FilaProductos titulo="Elegidos de cada zona" items={tarjetas(REFS_ELEGIDOS)} />

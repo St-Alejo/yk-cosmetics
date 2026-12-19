@@ -24,7 +24,7 @@ type Props = {
  */
 export function FranjaMayorista({ foto, surtido }: Props) {
   return (
-    <section id="por-mayor" aria-labelledby="titulo-mayor" className="mt-28 scroll-mt-6 sm:mt-40">
+    <section id="por-mayor" aria-labelledby="titulo-mayor" className="mt-32 scroll-mt-6 sm:mt-40">
       <EscenaPedido
         pasos={PASOS}
         lineas={surtido.lineas}
@@ -34,7 +34,7 @@ export function FranjaMayorista({ foto, surtido }: Props) {
       <div data-entra className="marco mt-1.5 grid grid-cols-2 gap-1.5 lg:mt-2 lg:grid-cols-12 lg:gap-2">
         <Link
           href={`/producto/${foto.slug}`}
-          className="relative col-span-2 block aspect-[4/3] overflow-hidden bg-rosa-claro lg:col-[1/6] lg:row-[1/3] lg:aspect-auto"
+          className="relative col-span-2 block aspect-[4/3] overflow-hidden bg-escena lg:col-[1/6] lg:row-[1/3] lg:aspect-auto"
         >
           {foto.foto && (
             <Imagen
