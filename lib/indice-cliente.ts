@@ -1,9 +1,11 @@
 /**
  * El índice del catálogo en el navegador (/indice-busqueda.json, ≈30 KB comprimido). Lo
- * comparten el buscador, la bolsa y el pedido rápido: se pide una sola vez por visita.
+ * comparten el buscador, la bolsa y el pedido rápido: se pide una sola vez por visita. El código
+ * que lo prepara (lib/buscar.ts) llega junto con los datos, con import(): no pesa en la primera
+ * carga de cada página (R9.6, PLAN-R9 §5).
  */
 import { useEffect, useState } from "react";
-import { prepararIndice, type DatosIndice, type Indice } from "./buscar";
+import type { DatosIndice, Indice } from "./buscar";
 import type { ProductoParaPedido } from "./pedido";
 
 let promesa: Promise<Indice> | null = null;
@@ -13,7 +15,7 @@ let promesa: Promise<Indice> | null = null;
  * hace en reposo, después del siguiente pintado: si lo pidió un toque (la barra del pedido
  * aparece con el primer «Agregar»), el toque se ve primero (INP, PLAN-R9 §5).
  */
-function enReposo(datos: DatosIndice): Promise<Indice> {
+function enReposo(datos: DatosIndice, prepararIndice: (d: DatosIndice) => Indice): Promise<Indice> {
   return new Promise((listo) => {
     const preparar = () => listo(prepararIndice(datos));
     if ("requestIdleCallback" in window) requestIdleCallback(preparar, { timeout: 600 });
@@ -22,12 +24,13 @@ function enReposo(datos: DatosIndice): Promise<Indice> {
 }
 
 function cargarIndice(): Promise<Indice> {
-  promesa ??= fetch("/indice-busqueda.json")
-    .then((r) => {
+  promesa ??= Promise.all([
+    fetch("/indice-busqueda.json").then((r) => {
       if (!r.ok) throw new Error(`Índice: ${r.status}`);
       return r.json() as Promise<DatosIndice>;
-    })
-    .then(enReposo);
+    }),
+    import("./buscar"),
+  ]).then(([datos, { prepararIndice }]) => enReposo(datos, prepararIndice));
   promesa.catch(() => {
     promesa = null;
   });

@@ -885,7 +885,11 @@ html:not([data-js]) .tocador-controles {
   justify-self: center;
   width: min(100%, 28rem);
 }
-/* La bolsa YK, dibujada: asa, el fondo que se ve por la boca, los productos y el frente con el beso. */
+/*
+ * La bolsa YK, dibujada: asa, los productos que asoman por la boca y el frente con el beso. No hay
+ * pared de atrás: los productos salen de la boca sobre la tinta, y una sombra de contacto en el
+ * borde (.pedido-frente::before) los hunde en la bolsa en vez de cortarlos en seco (R9.6).
+ */
 .pedido-bolsa {
   position: relative;
   aspect-ratio: 1 / 1.05;
@@ -900,14 +904,9 @@ html:not([data-js]) .tocador-controles {
   stroke-width: 9px;
   vector-effect: non-scaling-stroke;
 }
-.pedido-adentro {
-  position: absolute;
-  inset: 24% 3% 0;
-  background: color-mix(in oklab, var(--color-fondo) 72%, var(--color-tinta));
-}
 .pedido-producto {
   position: absolute;
-  bottom: 45%;
+  bottom: calc(45% + var(--y, 0%));
   left: var(--x);
   width: 38%;
   height: auto;
@@ -921,6 +920,16 @@ html:not([data-js]) .tocador-controles {
   display: grid;
   place-items: center;
   background: var(--color-fondo);
+}
+/* La sombra de contacto: oscurece la parte de cada producto que entra a la bolsa. Sobre la tinta
+   del fondo no se nota; sobre el producto, lo hunde en la boca. */
+.pedido-frente::before {
+  content: "";
+  position: absolute;
+  inset: auto 1.5% 100%;
+  height: 16%;
+  background: linear-gradient(to top, rgb(28 16 20 / 0.62), rgb(28 16 20 / 0.22) 45%, rgb(28 16 20 / 0)); /* taste-skill-ignore: sombra de contacto, no un fondo */
+  pointer-events: none;
 }
 .pedido-frente > .forma-beso {
   width: 56%;

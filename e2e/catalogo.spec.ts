@@ -95,7 +95,10 @@ test("filtrar, abrir una ficha y volver conserva filtros y posición", async ({ 
   expect(antes).toBeGreaterThan(800);
   const nombre = (await elegida.locator("h2").textContent())!.trim();
   await elegida.click();
-  await expect(page.getByRole("heading", { level: 1 })).toHaveText(nombre);
+  // La ficha es estática y en reposo llega en milisegundos, pero con tres navegadores en paralelo
+  // esta máquina la llegó a servir en 4,3 s (R9.5): aquí se prueba que vuelvan los filtros y la
+  // posición, no la velocidad, así que la espera es la de una navegación y no la de un cambio en pantalla.
+  await expect(page.getByRole("heading", { level: 1 })).toHaveText(nombre, { timeout: 10_000 });
 
   await page.goBack();
   await expect(page).toHaveURL(/\/cuidado-facial\?marca=bioaqua&orden=menor-precio$/);

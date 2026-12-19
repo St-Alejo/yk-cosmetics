@@ -38,11 +38,12 @@ const CORTES = [0, 0.16, 0.64, 0.82];
 const CAE_DESDE = 0.17;
 const CAE_DURA = 0.115;
 /** Dónde queda cada producto en la bolsa (% del ancho) y cuánto se ladea. */
+/** Dónde cae cada producto: a lo ancho (x), girado y a qué altura asoma por la boca (y), todo en %. */
 const LUGARES = [
-  { x: 1, giro: -8 },
-  { x: 22, giro: 5 },
-  { x: 43, giro: -4 },
-  { x: 63, giro: 7 },
+  { x: 1, giro: -8, y: 6 },
+  { x: 22, giro: 5, y: 12 },
+  { x: 43, giro: -4, y: 8 },
+  { x: 63, giro: 7, y: 4 },
 ];
 
 const BOTON =
@@ -144,7 +145,6 @@ export function EscenaPedido({ pasos, lineas, minimo, surtido }: Props) {
                 <svg className="pedido-asa" viewBox="0 0 100 40" preserveAspectRatio="none">
                   <path d="M28 40 V22 a22 18 0 0 1 44 0 V40" />
                 </svg>
-                <div className="pedido-adentro" />
                 {lineas.map((l, i) =>
                   l.foto ? (
                     <Imagen
@@ -160,7 +160,7 @@ export function EscenaPedido({ pasos, lineas, minimo, surtido }: Props) {
                       loading="lazy"
                       decoding="async"
                       className="pedido-producto"
-                      style={{ "--x": `${LUGARES[i % LUGARES.length].x}%`, "--giro": `${LUGARES[i % LUGARES.length].giro}deg` } as CSSProperties}
+                      style={{ "--x": `${LUGARES[i % LUGARES.length].x}%`, "--y": `${LUGARES[i % LUGARES.length].y}%`, "--giro": `${LUGARES[i % LUGARES.length].giro}deg` } as CSSProperties}
                     />
                   ) : null,
                 )}
