@@ -1,4 +1,5 @@
 import path from "node:path";
+import { agregarDesdeRejilla, tocarEnBaldosa } from "./rejilla";
 import { expect, test, type Page } from "@playwright/test";
 
 /*
@@ -83,11 +84,11 @@ test("axe sin fallos graves con la barra del pedido y el selector de tono abiert
   await page.goto("/ojos/cejas");
   await page.evaluate(() => localStorage.setItem("yk-modo", "mayor"));
   await page.reload();
-  await page.getByRole("button", { name: "Agregar Voluminizador de Cejas a la bolsa" }).click();
+  await agregarDesdeRejilla(page, "Voluminizador de Cejas");
   await expect(page.getByRole("region", { name: "Tu pedido" })).toBeVisible();
   expect(await graves(page)).toEqual([]);
 
-  await page.getByRole("button", { name: /^Elegir tono de Lápiz 2 en 1/ }).click();
+  await tocarEnBaldosa(page.getByRole("button", { name: /^Elegir tono de Lápiz 2 en 1/ }));
   await expect(page.getByRole("dialog", { name: "Elige el tono" })).toBeVisible();
   expect(await graves(page)).toEqual([]);
 });

@@ -114,6 +114,30 @@ La primera pantalla muestra foto, nombre y referencia sin nada encima.
 - el teclado completo;
 - la fila de 1280 px con la lupa.
 
+## Inspector: los 4 FAIL de 390 px, defendidos
+
+A 1440 y 768 px las 13 páginas salen con 0 FAIL. A 390 px quedan 4 FAIL `covered-text`. En los
+cuatro casos, un texto grande cae justo bajo la barra fija de abajo (la barra al pulgar de R8-C) en el
+borde de una pantalla del inspector:
+
+| Página | Texto | Dónde |
+|---|---|---|
+| Portada | «Elige por presupuesto» | pantalla 4 |
+| Mayoristas | «+45 %» | pantalla 2 |
+| Ficha | «$8.000» | borde de abajo de la primera pantalla |
+| Ficha recortada | «$5.000» | lo mismo |
+
+El inspector no cuenta las barras fijas de arriba, pero sí las de abajo. Con la página quieta, una
+barra al pie siempre tapa la franja de abajo; al bajar, el texto sale de debajo. El orquestador
+los aceptó como defendidos el 18-dic-2026, con estas condiciones:
+
+- no se esconde la barra al bajar, porque cambiaría la navegación del celular y no está en el plan;
+- no se mueve nada solo para esquivar al inspector.
+
+En R9.3 la ficha pone el precio antes de la referencia, porque el precio es lo que se busca. Con
+eso, el precio sube de forma natural y los FAIL de «$8.000» y «$5.000» desaparecen. El estado del
+inspector después de R9.3 está en `docs/r9/baldosa-ficha.md`.
+
 ## Capturas
 
 - `cabecera/cabecera-1440.jpg`: arriba, a 1440 px.

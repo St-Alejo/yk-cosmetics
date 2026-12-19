@@ -1,4 +1,5 @@
 import { expect, test, type Locator, type Page } from "@playwright/test";
+import { agregarDesdeRejilla, tocarEnBaldosa } from "./rejilla";
 
 /*
  * Criterios de aceptación de la fase 4 (PLAN §8):
@@ -215,15 +216,15 @@ test("la rejilla agrega sin abrir la ficha, con tono, y la barra cuenta hacia el
   const barra = page.getByRole("region", { name: "Tu pedido" });
 
   // Sin tonos: el «+» suma una unidad y se vuelve «− 1 +».
-  await page.getByRole("button", { name: "Agregar Fijador Cejas Ushas Aqua a la bolsa" }).click();
+  await agregarDesdeRejilla(page, "Fijador Cejas Ushas Aqua");
   await expect(page.getByRole("spinbutton", { name: "Cantidad de Fijador Cejas Ushas Aqua" })).toHaveValue("1");
   await page.getByRole("button", { name: "Una más de Fijador Cejas Ushas Aqua" }).click();
   for (const nombre of ["Voluminizador de Cejas", "Sombra Cejas Osito", "Fijador Tratamiento Cejas"]) {
-    await page.getByRole("button", { name: `Agregar ${nombre} a la bolsa` }).click();
+    await agregarDesdeRejilla(page, nombre);
   }
 
   // Con tonos: abre el selector y cada tono es su línea.
-  await page.getByRole("button", { name: /^Elegir tono de Lápiz 2 en 1/ }).click();
+  await tocarEnBaldosa(page.getByRole("button", { name: /^Elegir tono de Lápiz 2 en 1/ }));
   const tonos = page.getByRole("dialog", { name: "Elige el tono" });
   await tonos.getByRole("button", { name: /Lápiz negro$/ }).click();
   await expect(tonos.getByRole("spinbutton", { name: /Lápiz negro$/ })).toHaveValue("1");
@@ -241,7 +242,7 @@ test("la rejilla agrega sin abrir la ficha, con tono, y la barra cuenta hacia el
   await page.getByRole("button", { name: "Agregar Fijador Tratamiento Cejas a la bolsa" }).waitFor({ state: "detached" });
   await page.getByRole("button", { name: "Una menos de Fijador Tratamiento Cejas" }).click();
   await expect(page.getByRole("button", { name: "Agregar Fijador Tratamiento Cejas a la bolsa" })).toBeFocused();
-  await page.getByRole("button", { name: "Agregar Marcador 4 Pelos Café a la bolsa" }).click();
+  await agregarDesdeRejilla(page, "Marcador 4 Pelos Café");
 
   await barra.getByRole("link", { name: "Ver pedido" }).click();
   await expect(page).toHaveURL(/\/pedido$/);

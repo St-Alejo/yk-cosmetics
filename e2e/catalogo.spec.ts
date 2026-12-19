@@ -1,4 +1,5 @@
 import { expect, test, type Page } from "@playwright/test";
+import { agregarDesdeRejilla } from "./rejilla";
 
 /*
  * Criterios de aceptación de la fase 2 (PLAN §8):
@@ -131,8 +132,8 @@ test("en escritorio los filtros van en una barra que se queda arriba, con desple
 
 test("«Ya en mi bolsa» deja lo que hay en la bolsa y «Más ganancia» solo sale al por mayor", async ({ page }, info) => {
   await page.goto("/ojos/cejas");
-  await page.getByRole("button", { name: "Agregar Fijador Cejas Ushas Aqua a la bolsa" }).click();
-  await page.getByRole("button", { name: "Agregar Sombra Cejas Osito a la bolsa" }).click();
+  await agregarDesdeRejilla(page, "Fijador Cejas Ushas Aqua");
+  await agregarDesdeRejilla(page, "Sombra Cejas Osito");
   await expect(page.getByRole("link", { name: "Bolsa 2 unidades" })).toBeVisible();
 
   const ordenar = page.getByRole("combobox", { name: "Ordenar" });
@@ -186,7 +187,7 @@ test("la vista «Lista» trae filas con miniatura, referencia, precio y cantidad
   expect(Math.round((await fila.locator("[data-foto]").boundingBox())!.width)).toBe(64);
   await expect(fila.getByRole("button", { name: "Copiar la referencia P001" })).toBeVisible();
   await expect(fila).toContainText("Por mayor $");
-  await fila.getByRole("button", { name: "Agregar Fijador Cejas Ushas Aqua a la bolsa" }).click();
+  await agregarDesdeRejilla(fila, "Fijador Cejas Ushas Aqua");
   await expect(fila.getByRole("spinbutton", { name: "Cantidad de Fijador Cejas Ushas Aqua" })).toHaveValue("1");
 
   // Al por mayor dice lo que se gana, y la vista se queda al recargar.
@@ -290,15 +291,19 @@ test("la tarjeta dice marca, etiquetas y, al por mayor, cuánto se gana", async 
   await expect(page.getByText("Oferta −31 %").first()).toBeVisible();
 });
 
-test("al pasar el ratón la baldosa muestra la segunda foto", async ({ page, isMobile }) => {
+test("al pasar el ratón la baldosa pide la segunda foto y la muestra con «Ver foto real»", async ({ page, isMobile }) => {
   test.skip(isMobile || test.info().project.name !== "escritorio", "solo con ratón");
   await page.goto("/ojos");
   const tarjeta = page.locator("[data-tarjeta]", { has: page.locator("img[data-foto2]") }).first();
   const segunda = tarjeta.locator("img[data-foto2]");
   await expect(segunda).not.toHaveAttribute("src", /./);
   await tarjeta.scrollIntoViewIfNeeded();
+  // Pasar por la foto la pide (R9.3) pero no la cambia: la escena de estudio se queda.
   await tarjeta.locator("[data-foto]").hover();
   await expect(segunda).toHaveAttribute("data-lista", "");
+  await expect(segunda).toHaveCSS("opacity", "0");
+  // La pastilla de arriba la muestra mientras el puntero está encima.
+  await tarjeta.locator("button[data-ver-real]").hover();
   await expect(segunda).toHaveCSS("opacity", "1");
   await expect(tarjeta.locator(".foto-uno")).toHaveCSS("opacity", "0");
 });

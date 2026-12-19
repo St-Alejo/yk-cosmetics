@@ -6,7 +6,6 @@ import { EnlaceBaldosa } from "./EnlaceBaldosa";
 import { FotoProducto, encuadreFoto } from "./FotoProducto";
 import { Imagen } from "./Imagen";
 import { PrecioTarjeta } from "./Precio";
-import { SegundaFoto } from "./SegundaFoto";
 
 interface Props {
   t: Tarjeta;
@@ -32,40 +31,39 @@ interface Props {
 const SIZES = "(min-width: 1536px) 18vw, (min-width: 1280px) 23vw, (min-width: 768px) 31vw, 48vw";
 
 /**
- * Un «espécimen»: el producto solo sobre su baldosa, y debajo, fuera del color, la marca, el
- * nombre, el precio y la referencia (dirección de arte, PLAN §4). El enlace a la ficha lleva
- * la foto y el nombre; el «+» y la referencia que se copia van al lado, porque son botones.
- * El precio baja hasta el pie de la tarjeta (crece dentro de un `li` en columna), así los
- * precios de una fila quedan parejos.
+ * Un «espécimen» en la vitrina (R9.3, PLAN-R9 §3 y §4): el producto sobre la escena común y,
+ * debajo, la marca, el nombre, el precio con su ahorro por mayor y la referencia. El enlace a la
+ * ficha lleva la foto y el nombre; «Agregar», «Ver foto real» y la referencia que se copia van
+ * aparte, en una capa encima de la escena, porque son botones.
+ *
+ * Con ratón, al pasar el puntero la cámara se acerca a 1,055 desde el suelo, una franja de luz
+ * cruza la silueta (components/Vitrina.tsx), sube la barra «Agregar a la bolsa» y baja «Ver foto
+ * real». En el celular queda el «+» de siempre. El precio baja hasta el pie de la tarjeta (crece
+ * dentro de un `li` en columna), así los precios de una fila quedan parejos.
  */
 export function TarjetaProducto({ t, prioridad = false, sizes = SIZES, titulo: Titulo = "h2", morph = true, dormida = false }: Props) {
+  const conSegunda = !!t.foto2 && !dormida;
   const foto = (
     <div data-foto className={`relative aspect-[4/5] overflow-hidden ${ESCENA}`}>
-      {t.foto2 && !dormida && (
-        // Sin src: SegundaFoto la pide al primer paso del ratón (ver ese archivo).
-        <Imagen
-          base={t.foto2.base}
-          diferida
-          data-foto2
-          sizes={sizes}
-          width={800}
-          height={1000}
-          alt=""
-          decoding="async"
-          className={`absolute ${encuadreFoto(t.foto2.nivel)}`}
-        />
-      )}
-      <FotoProducto
-        foto={t.foto}
-        alt=""
-        sizes={sizes}
-        prioridad={prioridad}
-        className={
-          t.foto2 && !dormida
-            ? "foto-uno transition-opacity duration-300 motion-reduce:transition-none"
-            : "transition-transform duration-500 ease-[cubic-bezier(0.16,1,0.3,1)] group-hover:scale-[1.04] motion-reduce:transition-none"
-        }
-      />
+      <div data-camara className="camara absolute inset-0">
+        {conSegunda && t.foto2 && (
+          // Sin src: Vitrina la pide al primer paso del ratón (ver ese archivo).
+          <Imagen
+            base={t.foto2.base}
+            diferida
+            data-foto2
+            sizes={sizes}
+            width={800}
+            height={1000}
+            alt=""
+            decoding="async"
+            className={`absolute ${encuadreFoto(t.foto2.nivel)}`}
+          />
+        )}
+        <FotoProducto foto={t.foto} alt="" sizes={sizes} prioridad={prioridad} className={conSegunda ? "foto-uno" : ""} />
+        {/* La luz recorre la silueta recortada; la foto real a sangre no tiene silueta. */}
+        {t.foto?.nivel === 1 && !dormida && <span aria-hidden data-brillo className="brillo" />}
+      </div>
     </div>
   );
   const texto = (
@@ -105,8 +103,16 @@ export function TarjetaProducto({ t, prioridad = false, sizes = SIZES, titulo: T
   return (
     <div data-tarjeta className="relative flex grow flex-col">
       {enlace}
-      <div className="pointer-events-none absolute inset-x-0 top-0 aspect-[4/5]">
-        <AgregarTarjeta t={t} className="pointer-events-auto absolute right-2 bottom-2" />
+      {/* Encima de la escena y recortada a ella: la barra «Agregar» sube desde su pie. */}
+      <div className="pointer-events-none absolute inset-x-0 top-0 aspect-[4/5] overflow-hidden">
+        {conSegunda && (
+          // Lo prende y apaga Vitrina (un solo oyente para todo el sitio): sin JavaScript no se muestra.
+          <button type="button" data-ver-real aria-pressed="false" className="ver-real pointer-events-auto">
+            {t.estudio ? "Ver foto real" : "Ver otra foto"}
+            <span className="sr-only"> de {t.nombre}</span>
+          </button>
+        )}
+        <AgregarTarjeta t={t} barra className="pointer-events-auto absolute right-2 bottom-2" />
       </div>
       <div className="mt-auto">
         <PrecioTarjeta t={t} />
@@ -198,14 +204,11 @@ export function Rejilla({
     }
   });
   return (
-    <>
-      <ul
-        data-entra="baldosas"
-        className="grid grid-cols-2 gap-x-3 gap-y-9 sm:gap-x-4 md:grid-cols-3 xl:grid-cols-4 2xl:grid-cols-5"
-      >
-        {hijos}
-      </ul>
-      <SegundaFoto />
-    </>
+    <ul
+      data-entra="baldosas"
+      className="grid grid-cols-2 gap-x-3 gap-y-9 sm:gap-x-4 md:grid-cols-3 xl:grid-cols-4 2xl:grid-cols-5"
+    >
+      {hijos}
+    </ul>
   );
 }

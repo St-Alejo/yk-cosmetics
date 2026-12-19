@@ -25,7 +25,7 @@ import {
   type Orden,
   type Vista,
 } from "@/lib/filtros";
-import { useBolsa } from "@/lib/bolsa";
+import { useRefsEnBolsa } from "@/lib/bolsa";
 import { useModo, type Modo } from "@/lib/modo";
 import { enlaceWhatsApp } from "@/lib/contacto";
 import type { Tarjeta } from "@/lib/tarjeta";
@@ -96,11 +96,14 @@ export function Catalogo({ items, franjas }: { items: Tarjeta[]; franjas?: Franj
   const [enRejilla, setEnRejilla] = useState<{ base: Filtros; f: Filtros } | null>(null);
   const filtros = marcado?.base === desdeUrl ? marcado.f : desdeUrl;
   const filtrosRejilla = enRejilla?.base === desdeUrl ? enRejilla.f : desdeUrl;
-  const bolsa = useBolsa();
-  const enBolsa = useMemo(() => new Set(bolsa?.lineas.map((l) => l.ref)), [bolsa]);
+  // Las referencias en la bolsa como texto: cambiar una cantidad no toca el catálogo, y la
+  // rejilla solo depende de la bolsa con «Ya en mi bolsa» marcado (INP de «Agregar»).
+  const refsEnBolsa = useRefsEnBolsa() ?? "";
+  const enBolsa = useMemo(() => new Set(refsEnBolsa ? refsEnBolsa.split(" ") : []), [refsEnBolsa]);
+  const bolsaRejilla = filtrosRejilla.bolsa ? enBolsa : null;
   const visibles = useMemo(
-    () => aplicarFiltros(items, filtrosRejilla, modo, enBolsa),
-    [items, filtrosRejilla, modo, enBolsa],
+    () => aplicarFiltros(items, filtrosRejilla, modo, bolsaRejilla ?? undefined),
+    [items, filtrosRejilla, modo, bolsaRejilla],
   );
   const opciones = useMemo(() => opcionesFiltro(items, filtros, modo, enBolsa), [items, filtros, modo, enBolsa]);
 
@@ -191,6 +194,13 @@ export function VistaCatalogo({
   const hayFiltros = ops.rangos.some((r) => r.n > 0) || ops.marcas.length > 1;
   // Sin `cambiar` es la vista estática (antes de hidratar): los controles esperan quietos.
   const quieto = !cambiar;
+  // La rejilla es lo más caro de pintar: se rehace solo si cambian sus baldosas, sus franjas o
+  // la tanda, no cuando cambia un contador del panel (las cifras de «Ya en mi bolsa»).
+  const franjasRejilla = activos === 0 ? franjas : undefined;
+  const rejilla = useMemo(
+    () => <Rejilla items={visibles} franjas={franjasRejilla} mostrar={mostrar} />,
+    [visibles, franjasRejilla, mostrar],
+  );
 
   const rango = ops.rangos.find((r) => r.id === filtros.precio);
   const masMarcados = Number(filtros.tonos) + Number(filtros.kit) + Number(filtros.oferta) + Number(filtros.bolsa);
@@ -246,7 +256,7 @@ export function VistaCatalogo({
           <Lista items={visibles} />
         ) : visibles.length > 0 ? (
           <>
-            <Rejilla items={visibles} franjas={activos === 0 ? franjas : undefined} mostrar={mostrar} />
+            {rejilla}
             <VerMas vistos={Math.min(mostrar, visibles.length)} total={visibles.length} verMas={verMas} />
           </>
         ) : (

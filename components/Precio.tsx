@@ -1,5 +1,5 @@
 import { MINIMO_PRIMERA_COMPRA, formatoCOP, gananciaPorUnidad } from "@/lib/precios";
-import type { Tarjeta } from "@/lib/tarjeta";
+import { ahorroMayor, type Tarjeta } from "@/lib/tarjeta";
 import { CopiarRef } from "./CopiarRef";
 
 /*
@@ -8,25 +8,35 @@ import { CopiarRef } from "./CopiarRef";
  */
 
 /**
- * Precio de la tarjeta de la rejilla: el del modo, la referencia que se copia y una sola línea
- * más debajo: al detal, el precio por mayor; al por mayor, lo que se gana por unidad. Va fuera
- * del enlace de la tarjeta, porque la pastilla de la referencia es un botón.
+ * Precio de la tarjeta de la rejilla (R9.3, PLAN-R9 §3): el del modo, grande, con «al detal» o
+ * «por mayor» al lado; la referencia que se copia; y una línea en oro con lo que importa del otro
+ * precio. Al detal, cuánto cuesta por mayor y cuánto menos es («Por mayor $2.300 (−34 %)»); al
+ * por mayor, lo que se gana por unidad. Va fuera del enlace de la tarjeta, porque la pastilla de
+ * la referencia es un botón.
  */
 export function PrecioTarjeta({ t, dormida = false }: { t: Tarjeta; dormida?: boolean }) {
   const oferta = !!t.antes;
+  const ahorro = ahorroMayor(t);
   return (
     <div className="mt-1">
       <div className="flex items-center justify-between gap-2">
-        <p className={`cifras flex flex-wrap items-baseline gap-x-2 text-[1.0625rem] font-semibold ${oferta ? "text-beso" : ""}`}>
-          <span className="solo-detal">{formatoCOP(t.detal)}</span>
-          <span className="solo-mayor">{formatoCOP(t.mayor)}</span>
+        <p className="cifras flex flex-wrap items-baseline gap-x-1.5">
+          <span className={`text-[1.0625rem] font-semibold sm:text-xl ${oferta ? "text-beso" : ""}`}>
+            <span className="solo-detal">{formatoCOP(t.detal)}</span>
+            <span className="solo-mayor">{formatoCOP(t.mayor)}</span>
+          </span>
           {t.antes && (
-            <s className="text-sm font-normal text-tinta-suave [&>span]:line-through">
+            <s className="text-sm text-tinta-suave">
               <span className="sr-only">antes </span>
               <span className="solo-detal">{formatoCOP(t.antes.detal)}</span>
               <span className="solo-mayor">{formatoCOP(t.antes.mayor)}</span>
             </s>
           )}
+          {/* En el celular la baldosa es angosta: el modo ya lo dice el interruptor. */}
+          <span className="text-sm text-tinta-suave max-sm:sr-only">
+            <span className="solo-detal">al detal</span>
+            <span className="solo-mayor">por mayor</span>
+          </span>
         </p>
         {/* En una baldosa dormida (TarjetaProducto) la referencia va como texto: sin botón que hidratar. */}
         {dormida ? (
@@ -35,10 +45,13 @@ export function PrecioTarjeta({ t, dormida = false }: { t: Tarjeta; dormida?: bo
           <CopiarRef codigo={t.ref} pastilla />
         )}
       </div>
-      <p className="cifras text-sm text-tinta-suave">
-        <span className="solo-detal">Por mayor {formatoCOP(t.mayor)}</span>
+      <p className="cifras text-sm text-oro">
+        <span className="solo-detal">
+          Por mayor {formatoCOP(t.mayor)}
+          {ahorro > 0 && <span className="whitespace-nowrap"> (−{ahorro}&nbsp;%)</span>}
+        </span>
         <span className="solo-mayor">
-          Ganas <strong className="font-semibold text-tinta">{formatoCOP(gananciaPorUnidad(t.mayor, t.detal))}</strong> c/u
+          Ganas <strong className="font-semibold">{formatoCOP(gananciaPorUnidad(t.mayor, t.detal))}</strong> c/u
           <span className="sr-only">, vendiéndolo a {formatoCOP(t.detal)}</span>
         </span>
       </p>
@@ -46,9 +59,13 @@ export function PrecioTarjeta({ t, dormida = false }: { t: Tarjeta; dormida?: bo
   );
 }
 
-/** Bloque de precio de la ficha, con la ganancia por unidad para quien revende. */
+/**
+ * Bloque de precio de la ficha: el del modo, grande, y en oro lo del otro precio: al detal, el
+ * precio por mayor con lo que se ahorra; al por mayor, lo que se gana por unidad.
+ */
 export function PrecioFicha({ t }: { t: Tarjeta }) {
   const ganancia = gananciaPorUnidad(t.mayor, t.detal);
+  const ahorro = ahorroMayor(t);
   return (
     <div className="cifras">
       <div className="solo-detal">
@@ -63,8 +80,11 @@ export function PrecioFicha({ t }: { t: Tarjeta }) {
           <span className="text-base text-tinta-suave">al detal</span>
         </p>
         <p className="mt-2 text-base">
-          Por mayor: <strong className="font-semibold">{formatoCOP(t.mayor)}</strong>, surtiendo desde{" "}
-          {formatoCOP(MINIMO_PRIMERA_COMPRA)}.
+          <strong className="font-semibold text-oro">
+            Por mayor {formatoCOP(t.mayor)}
+            {ahorro > 0 && <span className="whitespace-nowrap"> (−{ahorro}&nbsp;%)</span>}
+          </strong>
+          , surtiendo desde {formatoCOP(MINIMO_PRIMERA_COMPRA)}.
         </p>
       </div>
       <div className="solo-mayor">
@@ -79,8 +99,8 @@ export function PrecioFicha({ t }: { t: Tarjeta }) {
           <span className="text-base text-tinta-suave">por mayor</span>
         </p>
         <p className="mt-2 text-base">
-          Se vende a <strong className="font-semibold">{formatoCOP(t.detal)}</strong>: ganas{" "}
-          <strong className="font-semibold">{formatoCOP(ganancia)}</strong> por unidad.
+          Se vende a <strong className="font-semibold">{formatoCOP(t.detal)}</strong>:{" "}
+          <strong className="font-semibold text-oro">ganas {formatoCOP(ganancia)} por unidad</strong>.
         </p>
       </div>
     </div>

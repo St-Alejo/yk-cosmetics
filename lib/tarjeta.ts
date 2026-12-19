@@ -24,8 +24,20 @@ export interface Tarjeta {
   /** Los tonos mismos, para elegir uno al agregar desde la rejilla (solo si hay). */
   variantes?: string[];
   foto: { base: string; nivel: 1 | 2 } | null;
-  /** Segunda foto, que aparece al pasar el puntero por la baldosa (si el producto tiene). */
+  /**
+   * La primera foto es la recreación de estudio (R8) y la segunda, la foto real del catálogo:
+   * la baldosa ofrece «Ver foto real» para compararlas (R9.3, PLAN-R9 §2.1).
+   */
+  estudio?: boolean;
+  /** Segunda foto, que se ve con «Ver foto real» (o «Ver otra foto») sobre la baldosa. */
   foto2?: { base: string; nivel: 1 | 2 };
+}
+
+/** Una foto de la galería de la ficha y del visor (la recreación de estudio va primero). */
+export interface FotoGaleria {
+  base: string;
+  nivel: 1 | 2;
+  estudio?: boolean;
 }
 
 export function aTarjeta(p: Producto): Tarjeta {
@@ -44,6 +56,7 @@ export function aTarjeta(p: Producto): Tarjeta {
     tonos: p.variantes?.length ?? 0,
     ...(p.variantes?.length ? { variantes: p.variantes } : {}),
     foto: foto?.base ? { base: foto.base, nivel: foto.nivel ?? 2 } : null,
+    ...(foto?.estudio && segunda?.base ? { estudio: true } : {}),
     ...(segunda?.base ? { foto2: { base: segunda.base, nivel: segunda.nivel ?? 2 } } : {}),
   };
 }
@@ -52,6 +65,15 @@ export function aTarjeta(p: Producto): Tarjeta {
 export function porcentajeOferta(t: Pick<Tarjeta, "detal" | "antes">): number | null {
   if (!t.antes || t.antes.detal <= t.detal) return null;
   return Math.round(((t.antes.detal - t.detal) / t.antes.detal) * 100);
+}
+
+/**
+ * Cuánto menos cuesta por mayor que al detal, en por ciento del precio al detal
+ * («Por mayor $2.300 (−34 %)», PLAN-R9 §3). Sale de los dos precios del catálogo.
+ */
+export function ahorroMayor(t: Pick<Tarjeta, "detal" | "mayor">): number {
+  if (t.detal <= 0 || t.mayor >= t.detal) return 0;
+  return Math.round(((t.detal - t.mayor) / t.detal) * 100);
 }
 
 /** En maquillaje las variantes son tonos; en brochas, accesorios o cuidado, opciones. */

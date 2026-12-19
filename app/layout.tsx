@@ -7,6 +7,7 @@ import { Pie } from "@/components/Pie";
 import { PreciosEnVista } from "@/components/PreciosEnVista";
 import { CifrasQueRuedan } from "@/components/CifrasQueRuedan";
 import { ScrollSuave } from "@/components/ScrollSuave";
+import { Vitrina } from "@/components/Vitrina";
 import { SCRIPT_MODO } from "@/lib/modo-script";
 import { INDEXAR, SITIO } from "@/lib/sitio";
 import "./globals.css";
@@ -77,6 +78,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         <ScrollSuave />
         <PreciosEnVista />
         <CifrasQueRuedan />
+        <Vitrina />
       </body>
     </html>
   );

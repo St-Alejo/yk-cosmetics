@@ -7,6 +7,7 @@ import { defineConfig, devices } from "@playwright/test";
  */
 const PUERTO = 3100;
 const EXTERNA = process.env.YK_BASE_URL?.trim().replace(/\/+$/, "");
+const RENDIMIENTO = /rendimiento\.spec\.ts$/;
 
 export default defineConfig({
   testDir: "e2e",
@@ -20,11 +21,21 @@ export default defineConfig({
     trace: "retain-on-failure",
   },
   projects: [
-    { name: "escritorio", use: { viewport: { width: 1440, height: 900 } } },
-    { name: "tableta", use: { viewport: { width: 768, height: 1024 }, hasTouch: true } },
+    { name: "escritorio", testIgnore: RENDIMIENTO, use: { viewport: { width: 1440, height: 900 } } },
+    { name: "tableta", testIgnore: RENDIMIENTO, use: { viewport: { width: 768, height: 1024 }, hasTouch: true } },
     {
       name: "celular",
+      testIgnore: RENDIMIENTO,
       use: { ...devices["Pixel 7"], viewport: { width: 390, height: 844 }, channel: "chrome" },
+    },
+    // Las medidas de tiempo (INP) van al final y solas: con las demás en paralelo la CPU está
+    // repartida y la medida sale inflada (e2e/rendimiento.spec.ts).
+    {
+      name: "rendimiento",
+      testMatch: RENDIMIENTO,
+      dependencies: ["escritorio", "tableta", "celular"],
+      // Sin traza: grabarla toma instantáneas del DOM en cada acción y suma a lo que se mide.
+      use: { viewport: { width: 1440, height: 900 }, trace: "off" },
     },
   ],
   webServer: EXTERNA

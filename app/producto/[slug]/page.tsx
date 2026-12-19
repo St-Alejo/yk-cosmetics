@@ -4,7 +4,8 @@ import { categoriaPorSlug, productoPorSlug, productos, productosDe, type Product
 import { rutaSeccion } from "@/lib/indice";
 import { esquemaProducto } from "@/lib/esquema";
 import { DOMICILIO_PASTO, formatoCOP } from "@/lib/precios";
-import { aTarjeta, srcFoto } from "@/lib/tarjeta";
+import { aTarjeta, srcFoto, type FotoGaleria } from "@/lib/tarjeta";
+import { Completalo } from "@/components/Completalo";
 import { CopiarRef } from "@/components/CopiarRef";
 import { DatosEstructurados } from "@/components/DatosEstructurados";
 import { FilaProductos } from "@/components/FilaProductos";
@@ -14,6 +15,7 @@ import { ComprarFicha } from "@/components/bolsa/ComprarFicha";
 import { InterruptorModo } from "@/components/InterruptorModo";
 import { PrecioFicha } from "@/components/Precio";
 import { Pagina } from "@/components/Pagina";
+import { VistosHacePoco } from "@/components/VistosHacePoco";
 
 export function generateStaticParams() {
   return productos.map((p) => ({ slug: p.slug }));
@@ -47,6 +49,28 @@ function deLaZona(p: Producto, n: number): Producto[] {
   return salida;
 }
 
+/**
+ * Candidatos de «Complétalo con» (PLAN-R9 §3): primero de la misma marca en otras secciones
+ * (lo que acompaña), luego de la misma sección por precio cercano. Siempre con foto; el
+ * navegador quita los que ya están en la bolsa y, al por mayor, reordena por precio (Completalo).
+ */
+function paraCompletar(p: Producto, n: number): Producto[] {
+  const conFoto = productos.filter((x) => x.ref !== p.ref && x.fotos.some((f) => f.base));
+  const cerca = (a: Producto, b: Producto) => Math.abs(a.precioDetal - p.precioDetal) - Math.abs(b.precioDetal - p.precioDetal);
+  const deMarca = p.marca ? conFoto.filter((x) => x.marca === p.marca && x.subcategoria !== p.subcategoria).sort(cerca) : [];
+  const deSeccion = conFoto
+    .filter((x) => x.categoria === p.categoria && x.subcategoria === p.subcategoria && x.marca !== p.marca)
+    .sort(cerca);
+  const mismas = p.marca ? conFoto.filter((x) => x.marca === p.marca && x.subcategoria === p.subcategoria).sort(cerca) : [];
+  const salida: Producto[] = [];
+  // Hasta dos de la marca y el resto de la sección, así no son tres del mismo frasco.
+  for (const x of [...deMarca.slice(0, 2), ...deSeccion, ...mismas, ...deMarca.slice(2)]) {
+    if (salida.length >= n) break;
+    if (!salida.includes(x)) salida.push(x);
+  }
+  return salida;
+}
+
 export default async function Ficha({ params }: PageProps<"/producto/[slug]">) {
   const { slug } = await params;
   const p = productoPorSlug(slug);
@@ -54,9 +78,12 @@ export default async function Ficha({ params }: PageProps<"/producto/[slug]">) {
   const categoria = categoriaPorSlug(p.categoria);
   const seccion = categoria?.subcategorias.find((s) => s.slug === p.subcategoria);
   const t = aTarjeta(p);
-  const fotos = p.fotos.flatMap((f) => (f.base ? [{ base: f.base, nivel: f.nivel ?? (2 as const) }] : []));
+  const fotos = p.fotos.flatMap((f): FotoGaleria[] =>
+    f.base ? [{ base: f.base, nivel: f.nivel ?? 2, ...(f.estudio ? { estudio: true } : {}) }] : [],
+  );
   const hermanos = productosDe(p.categoria, p.subcategoria).filter((x) => x.ref !== p.ref);
   const zona = deLaZona(p, 12);
+  const completar = paraCompletar(p, 9);
   const largo = p.nombre.length;
   const tamTitulo =
     largo > 40 ? "text-[clamp(1.75rem,2.6vw,2.25rem)]" : largo > 24 ? "text-[clamp(2rem,3.4vw,2.875rem)]" : "text-[clamp(2.5rem,4.4vw,3.75rem)]";
@@ -81,33 +108,49 @@ export default async function Ficha({ params }: PageProps<"/producto/[slug]">) {
       <DatosEstructurados datos={esquema} />
       <div className="marco pt-3 sm:pt-8">
         <Migas pasos={pasos} actualEnCelular={false} />
-        <div className="mt-3 grid gap-x-8 gap-y-6 sm:mt-6 sm:gap-y-10 md:grid-cols-[minmax(0,5fr)_minmax(0,7fr)] lg:grid-cols-[min(56%,78svh)_minmax(0,1fr)] lg:gap-x-16 xl:gap-x-20">
-          <Galeria fotos={fotos} nombre={p.nombre} codigo={p.ref} />
+        {/*
+         * Tres zonas (app/globals.css, .ficha): la galería, la compra y el detalle. Desde 1024 px el
+         * detalle baja bajo la galería y la caja de compra queda fija al bajar (PLAN-R9 §6).
+         */}
+        <div className="ficha mt-3 grid gap-x-8 gap-y-6 sm:mt-6 sm:gap-y-10 md:grid-cols-[minmax(0,5fr)_minmax(0,7fr)] lg:grid-cols-[min(56%,78svh)_minmax(0,1fr)] lg:gap-x-16 xl:gap-x-20">
+          <div className="ficha-galeria">
+            <Galeria fotos={fotos} nombre={p.nombre} codigo={p.ref} />
+          </div>
 
-          <div className="md:pt-2">
+          <div className="ficha-compra md:pt-2">
             <h1 className={tamTitulo}>{p.nombre}</h1>
             {p.marca && <p className="mt-3 text-lg text-tinta-suave">{p.marca}</p>}
 
-            <div className={`mt-6 flex items-center justify-between gap-4 py-2 pr-2 pl-4 bg-rosa-claro`}>
-              <p className="cifras text-lg">
-                Ref. <strong className="text-2xl font-semibold">{p.ref}</strong>
-              </p>
-              <CopiarRef codigo={p.ref} />
-            </div>
+            <div className="caja-compra">
+              {/* El precio va primero: es lo que se busca; la referencia, justo debajo para copiarla. */}
+              <div className="mt-5 sm:mt-6">
+                <PrecioFicha t={t} />
+              </div>
+              <div className="mt-5 flex items-center justify-between gap-4 bg-rosa-claro py-2 pr-2 pl-4">
+                <p className="cifras text-lg">
+                  Ref. <strong className="text-2xl font-semibold">{p.ref}</strong>
+                </p>
+                <CopiarRef codigo={p.ref} />
+              </div>
+              {/* En el celular el interruptor de precios no está en la cabecera: va junto al precio. */}
+              <div className="mt-4 md:hidden">
+                <InterruptorModo grupo="modo-compra-contenido" />
+              </div>
+              {p.promo && <p className="mt-5 bg-rosa px-4 py-3 text-base font-semibold">{p.promo.texto}</p>}
 
-            <div className="mt-8">
-              <PrecioFicha t={t} />
+              <ComprarFicha codigo={p.ref} nombre={p.nombre} variantes={p.variantes} precio={{ detal: t.detal, mayor: t.mayor }} />
             </div>
-            {/* En el celular el interruptor de precios no está en la cabecera: va junto al precio. */}
-            <div className="mt-4 md:hidden">
-              <InterruptorModo grupo="modo-compra-contenido" />
-            </div>
-            {p.promo && <p className="mt-5 bg-rosa px-4 py-3 text-base font-semibold">{p.promo.texto}</p>}
+          </div>
 
-            <ComprarFicha codigo={p.ref} nombre={p.nombre} variantes={p.variantes} precio={{ detal: t.detal, mayor: t.mayor }} />
+          <div className="ficha-detalle">
+            {completar.length > 0 && (
+              <div className="mb-12">
+                <Completalo candidatos={completar.map(aTarjeta)} mayor={t.mayor} />
+              </div>
+            )}
 
             {p.incluye && p.incluye.length > 0 && (
-              <section className="mt-12" aria-labelledby="incluye">
+              <section className="mb-12" aria-labelledby="incluye">
                 <h2 id="incluye" className="text-2xl">
                   Qué trae
                 </h2>
@@ -120,7 +163,7 @@ export default async function Ficha({ params }: PageProps<"/producto/[slug]">) {
             )}
 
             {p.descripcion && (
-              <section className="mt-12" aria-labelledby="detalle">
+              <section className="mb-12" aria-labelledby="detalle">
                 <h2 id="detalle" className="text-2xl">
                   Detalles
                 </h2>
@@ -128,7 +171,7 @@ export default async function Ficha({ params }: PageProps<"/producto/[slug]">) {
               </section>
             )}
 
-            <section className="mt-12 bg-fondo-hondo px-5 py-6" aria-labelledby="entrega">
+            <section className="bg-fondo-hondo px-5 py-6" aria-labelledby="entrega">
               <h2 id="entrega" className="font-texto text-lg font-semibold tracking-normal">
                 Entrega y pago
               </h2>
@@ -165,6 +208,7 @@ export default async function Ficha({ params }: PageProps<"/producto/[slug]">) {
           enlace={{ href: rutaSeccion(categoria.slug), texto: `Ver ${categoria.nombre.toLowerCase()}` }}
         />
       )}
+      <VistosHacePoco actual={p.ref} />
     </Pagina>
   );
 }

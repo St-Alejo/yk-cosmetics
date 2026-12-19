@@ -8,13 +8,26 @@ import type { ProductoParaPedido } from "./pedido";
 
 let promesa: Promise<Indice> | null = null;
 
+/**
+ * Preparar el índice (normalizar los 653 nombres) cuesta unos 25 ms con un celular lento. Se
+ * hace en reposo, después del siguiente pintado: si lo pidió un toque (la barra del pedido
+ * aparece con el primer «Agregar»), el toque se ve primero (INP, PLAN-R9 §5).
+ */
+function enReposo(datos: DatosIndice): Promise<Indice> {
+  return new Promise((listo) => {
+    const preparar = () => listo(prepararIndice(datos));
+    if ("requestIdleCallback" in window) requestIdleCallback(preparar, { timeout: 600 });
+    else setTimeout(preparar, 50);
+  });
+}
+
 function cargarIndice(): Promise<Indice> {
   promesa ??= fetch("/indice-busqueda.json")
     .then((r) => {
       if (!r.ok) throw new Error(`Índice: ${r.status}`);
       return r.json() as Promise<DatosIndice>;
     })
-    .then(prepararIndice);
+    .then(enReposo);
   promesa.catch(() => {
     promesa = null;
   });

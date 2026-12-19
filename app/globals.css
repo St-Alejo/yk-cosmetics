@@ -994,29 +994,262 @@ html[data-modo="mayor"] .segmento-mayor {
 }
 
 /*
- * Segunda foto de la baldosa (TarjetaProducto, SegundaFoto): está debajo de la primera y sin
- * pintar; al pasar el ratón, si ya cargó, la primera se desvanece y queda la segunda.
+ * La vitrina de la baldosa (R9.3, PLAN-R9 §4; TarjetaProducto y Vitrina).
+ *
+ * Cámara: con ratón, al pasar el puntero la foto crece a 1,055 desde el punto donde el producto
+ * toca el suelo (el 84 % del alto, scripts/vitrina.py): no flota, la cámara se acerca.
  */
-[data-foto2] {
-  opacity: 0;
-  transition: opacity 300ms var(--ease-salida);
+.camara {
+  transform-origin: 50% 84%;
+  transition: transform 600ms var(--ease-expo);
 }
-.group:hover [data-foto2][data-lista],
-.group:focus-visible [data-foto2][data-lista] {
-  opacity: 1;
+@media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
+  [data-tarjeta]:hover .camara {
+    transform: scale(1.055);
+  }
 }
-/* Cada foto va en su <picture> (components/Imagen.tsx): ya no son hermanas, de ahí el :has(). */
-.group:hover [data-foto]:has([data-foto2][data-lista]) .foto-uno,
-.group:focus-visible [data-foto]:has([data-foto2][data-lista]) .foto-uno {
+
+/*
+ * Brillo, la firma: una franja de luz con la silueta del producto como máscara (lib/brillo.ts
+ * pone la foto que ya se ve y la anima una vez). En reposo no existe para el navegador: la
+ * fusión y la máscara solo se calculan mientras cruza (data-cruza), no en cada baldosa.
+ */
+.brillo {
+  display: none;
+}
+.brillo[data-cruza] {
+  position: absolute;
+  inset: 0;
+  display: block;
+  pointer-events: none;
   opacity: 0;
+  background: linear-gradient(
+    104deg,
+    transparent 38%,
+    rgb(255 250 245 / 0) 42%,
+    rgb(255 250 245 / 0.85) 50%,
+    rgb(255 250 245 / 0) 58%,
+    transparent 62%
+  );
+  background-size: 260% 100%;
+  background-position: 115% 0;
+  mix-blend-mode: screen;
+  mask-image: var(--silueta, none);
+  mask-position: center;
+  mask-size: contain;
+  mask-repeat: no-repeat;
 }
 
 /*
  * Agregar desde la rejilla (components/bolsa/AgregarTarjeta.tsx): sin JavaScript no hay bolsa,
  * así que el «+» no se muestra y la ficha sigue siendo el camino.
  */
-html:not([data-js]) .agregar-tarjeta {
+html:not([data-js]) .agregar-tarjeta,
+html:not([data-js]) .ver-real {
   display: none;
+}
+.agregar-texto {
+  display: none;
+}
+
+/* «Ver foto real» solo existe con ratón: en el celular la comparación está en la ficha. */
+.ver-real {
+  display: none;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  /* Con ratón el «+» es una barra en tinta a lo ancho del pie de la escena, que sube de ahí. */
+  .agregar-tarjeta[data-barra] {
+    inset-inline: 0;
+    bottom: 0;
+    translate: 0 100%;
+    transition: translate var(--mov-puntero) var(--ease-expo);
+  }
+  .agregar-tarjeta[data-barra] > button {
+    display: flex;
+    width: 100%;
+    height: 3.5rem;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    padding-inline: 1.25rem;
+    background: var(--color-tinta);
+    color: var(--color-fondo);
+    font-weight: 600;
+  }
+  .agregar-tarjeta[data-barra] > button:hover {
+    background: var(--color-beso);
+    color: #fff;
+  }
+  .agregar-tarjeta[data-barra] .agregar-texto {
+    display: inline;
+  }
+
+  html[data-js] .ver-real {
+    position: absolute;
+    top: 0.5rem;
+    right: 0.5rem;
+    display: flex;
+    height: 2rem;
+    align-items: center;
+    padding-inline: 0.625rem;
+    background: var(--color-fondo);
+    color: var(--color-tinta);
+    font-size: 0.875rem;
+    font-weight: 600;
+    /*
+     * Baja desde arriba (PLAN-R9 §4), como la barra sube desde el pie: en reposo queda entera
+     * por encima del borde de la escena, que la recorta (overflow del velo de la baldosa). Su
+     * zona de toque (::before, 6 px más arriba) también queda fuera.
+     */
+    translate: 0 calc(-100% - 0.875rem);
+    transition:
+      translate var(--mov-puntero) var(--ease-expo),
+      background-color var(--mov-puntero);
+  }
+  /* El blanco del botón llega a 44 px de alto aunque se dibuje de 32. */
+  .ver-real::before {
+    content: "";
+    position: absolute;
+    inset: -0.375rem 0;
+  }
+  .ver-real:hover {
+    background: var(--color-rosa);
+  }
+  .ver-real[aria-pressed="true"] {
+    background: var(--color-tinta);
+    color: var(--color-fondo);
+  }
+
+  [data-tarjeta]:is(:hover, :focus-within) .agregar-tarjeta[data-barra] {
+    translate: 0 0;
+  }
+  [data-tarjeta]:is(:hover, :focus-within) .ver-real {
+    translate: 0 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .camara,
+  .agregar-tarjeta[data-barra],
+  html[data-js] .ver-real {
+    transition: none;
+  }
+}
+
+/*
+ * Segunda foto: está debajo de la primera y sin pintar; con el puntero o el foco en «Ver foto
+ * real» (o el botón prendido), si ya cargó, la primera se desvanece y queda la segunda.
+ */
+[data-foto2] {
+  opacity: 0;
+  transition: opacity 300ms var(--ease-salida);
+}
+.foto-uno {
+  transition: opacity 300ms var(--ease-salida);
+}
+[data-tarjeta]:has(.ver-real:is(:hover, :focus-visible, [aria-pressed="true"])) [data-foto2][data-lista] {
+  opacity: 1;
+}
+/* Cada foto va en su <picture> (components/Imagen.tsx): ya no son hermanas, de ahí el :has(). */
+[data-tarjeta]:has(.ver-real:is(:hover, :focus-visible, [aria-pressed="true"])) [data-foto]:has([data-foto2][data-lista]) .foto-uno {
+  opacity: 0;
+}
+@media (prefers-reduced-motion: reduce) {
+  [data-foto2],
+  .foto-uno {
+    transition: none;
+  }
+}
+
+/*
+ * Ficha (app/producto/[slug]/page.tsx, R9.3): la galería, la compra y el detalle. En el celular,
+ * una columna en ese orden. Desde 768 px, la galería a la izquierda y, a la derecha, la compra
+ * con el detalle debajo. Desde 1024 px el detalle pasa bajo la galería y la caja de compra
+ * (precio, referencia y «Agregar») queda fija al bajar mientras se recorren las fotos y el detalle.
+ */
+@media (min-width: 48rem) {
+  .ficha {
+    grid-template-areas:
+      "galeria compra"
+      "galeria detalle";
+    grid-template-rows: auto 1fr;
+  }
+  .ficha-galeria {
+    grid-area: galeria;
+  }
+  .ficha-compra {
+    grid-area: compra;
+  }
+  .ficha-detalle {
+    grid-area: detalle;
+  }
+}
+@media (min-width: 64rem) {
+  .ficha {
+    grid-template-areas:
+      "galeria compra"
+      "detalle compra";
+  }
+  .caja-compra {
+    position: sticky;
+    top: calc(var(--alto-fijo) + 1.5rem);
+  }
+}
+
+/*
+ * Galería de la ficha (components/Galeria.tsx, R9.3). El pellizco y el doble toque abren el visor:
+ * el navegador no acerca la página sobre la tira.
+ */
+.galeria {
+  touch-action: pan-x pan-y;
+}
+/* La lupa 2× sigue al puntero, solo con ratón y desde 1024 px. */
+@media (hover: hover) and (pointer: fine) and (min-width: 64rem) {
+  .galeria [data-diapositiva] {
+    cursor: zoom-in;
+  }
+  .galeria [data-diapositiva] img {
+    transition: transform var(--mov-puntero) var(--ease-expo);
+  }
+  .galeria [data-diapositiva][data-lupa] img {
+    transform: scale(2);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .galeria [data-diapositiva] img {
+    transition: none;
+  }
+}
+
+/* Visor a pantalla completa (components/VisorFotos.tsx): la página de atrás no se mueve. */
+html:has(dialog.visor[open]) {
+  overflow: hidden;
+}
+dialog.visor[open] {
+  opacity: 1;
+  transition: opacity var(--mov-puntero) var(--ease-salida);
+}
+@starting-style {
+  dialog.visor[open] {
+    opacity: 0;
+  }
+}
+.visor-raton {
+  display: none;
+}
+@media (hover: hover) and (pointer: fine) {
+  .visor-tactil {
+    display: none;
+  }
+  .visor-raton {
+    display: inline;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  dialog.visor[open] {
+    transition: none;
+  }
 }
 
 /*

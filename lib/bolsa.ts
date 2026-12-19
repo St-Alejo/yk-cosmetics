@@ -117,6 +117,30 @@ export function unidades(e: EstadoBolsa): number {
   return e.lineas.reduce((t, l) => t + l.cantidad, 0);
 }
 
+/** Las unidades de una referencia, sumando sus tonos. */
+export function unidadesDe(e: EstadoBolsa, ref: string): number {
+  return e.lineas.reduce((t, l) => (l.ref === ref ? t + l.cantidad : t), 0);
+}
+
+/**
+ * Las unidades de una referencia; null en el servidor y mientras hidrata. La lectura es una
+ * cifra: solo vuelve a pintar el botón cuya cifra cambió, no las 84 baldosas de una sección
+ * (INP de «Agregar», PLAN-R9 §5).
+ */
+export function useUnidadesDe(ref: string): number | null {
+  return useSyncExternalStore(suscribir, () => unidadesDe(leer(), ref), () => null);
+}
+
+/** Las referencias que hay en la bolsa, ordenadas y separadas por espacios ("" si ninguna). */
+export function refsDe(e: EstadoBolsa): string {
+  return [...new Set(e.lineas.map((l) => l.ref))].sort().join(" ");
+}
+
+/** Igual que refsDe, como texto: cambia al entrar o salir una referencia, no con las cantidades. */
+export function useRefsEnBolsa(): string | null {
+  return useSyncExternalStore(suscribir, () => refsDe(leer()), () => null);
+}
+
 const mismaLinea = (l: LineaBolsa, ref: string, variante?: string) =>
   l.ref === ref && (l.variante ?? "") === (variante ?? "");
 

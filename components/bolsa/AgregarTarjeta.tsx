@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { useEffect, useRef, useState, type MouseEvent } from "react";
-import { agregarABolsa, fijarCantidad, unidades, useBolsa } from "@/lib/bolsa";
+import { agregarABolsa, fijarCantidad, unidades, useBolsa, useUnidadesDe } from "@/lib/bolsa";
 import { volarABolsa } from "@/lib/vuelo";
 import type { Tarjeta } from "@/lib/tarjeta";
 import { Cerrar, Mas } from "../Iconos";
@@ -13,6 +13,12 @@ interface Props {
   className?: string;
   /** Fondo del «+» y del «− n +»: claro sobre la foto, hondo en las filas de la lista. */
   fondo?: "bg-fondo" | "bg-fondo-hondo";
+  /**
+   * En la baldosa (R9.3): con ratón, el «+» es una barra «Agregar a la bolsa» que sube desde el
+   * pie de la escena al pasar el puntero o con el foco (globals.css, .agregar-tarjeta[data-barra]).
+   * En pantallas táctiles sigue siendo el «+». Ya en la bolsa, queda el «− n +» a la vista.
+   */
+  barra?: boolean;
 }
 
 /** La foto de la tarjeta a la que pertenece el botón, para el vuelo a la bolsa. */
@@ -26,11 +32,10 @@ const fotoDe = (el: HTMLElement) => el.closest<HTMLElement>("[data-tarjeta]")?.q
  * Va fuera del enlace de la tarjeta (hermano, encima de la foto), para no anidar controles.
  * Sin JavaScript no se muestra (globals.css): la ficha sigue siendo el camino.
  */
-export function AgregarTarjeta({ t, className = "", fondo = "bg-fondo" }: Props) {
-  const bolsa = useBolsa();
+export function AgregarTarjeta({ t, className = "", fondo = "bg-fondo", barra = false }: Props) {
+  // Solo la cifra de esta referencia: agregar otra no vuelve a pintar este botón.
+  const enBolsa = useUnidadesDe(t.ref) ?? 0;
   const tonos = t.variantes ?? [];
-  const lineas = bolsa?.lineas.filter((l) => l.ref === t.ref) ?? [];
-  const enBolsa = lineas.reduce((n, l) => n + l.cantidad, 0);
   const caja = useRef<HTMLDivElement>(null);
   // Al pasar de «+» a «− n +» (o al revés) el botón tocado desaparece: el foco va al que lo reemplaza.
   const enfocar = useRef<"mas" | "agregar" | null>(null);
@@ -46,7 +51,7 @@ export function AgregarTarjeta({ t, className = "", fondo = "bg-fondo" }: Props)
 
   if (tonos.length > 0) {
     return (
-      <div ref={caja} className={`agregar-tarjeta ${className}`}>
+      <div ref={caja} data-barra={barra && enBolsa === 0 ? "" : undefined} className={`agregar-tarjeta ${className}`}>
         <button
           type="button"
           data-agregar
@@ -55,7 +60,14 @@ export function AgregarTarjeta({ t, className = "", fondo = "bg-fondo" }: Props)
           aria-label={enBolsa > 0 ? `${enBolsa} en la bolsa. Cambiar tonos de ${t.nombre}` : `Elegir tono de ${t.nombre}`}
           aria-haspopup="dialog"
         >
-          {enBolsa > 0 ? enBolsa : <Mas />}
+          {enBolsa > 0 ? (
+            enBolsa
+          ) : (
+            <>
+              {barra && <span className="agregar-texto">Elegir tono</span>}
+              <Mas />
+            </>
+          )}
         </button>
         {eligiendo && <ElegirTono t={t} tonos={tonos} cerrar={() => setEligiendo(false)} />}
       </div>
@@ -69,7 +81,7 @@ export function AgregarTarjeta({ t, className = "", fondo = "bg-fondo" }: Props)
   };
 
   return (
-    <div ref={caja} className={`agregar-tarjeta ${className}`}>
+    <div ref={caja} data-barra={barra && enBolsa === 0 ? "" : undefined} className={`agregar-tarjeta ${className}`}>
       {enBolsa > 0 ? (
         <Cantidad
           compacto
@@ -90,6 +102,7 @@ export function AgregarTarjeta({ t, className = "", fondo = "bg-fondo" }: Props)
           className={`grid size-11 place-items-center ${fondo} text-tinta transition-colors hover:bg-beso hover:text-white`}
           aria-label={`Agregar ${t.nombre} a la bolsa`}
         >
+          {barra && <span className="agregar-texto">Agregar a la bolsa</span>}
           <Mas />
         </button>
       )}
