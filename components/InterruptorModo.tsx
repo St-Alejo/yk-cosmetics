@@ -14,7 +14,16 @@ const OPCIONES: { modo: Modo; largo: string; corto: string }[] = [
  * Puede haber tres en una página (cabecera, contenido del celular y hoja de «Categorías»): cada
  * uno lleva su propio grupo de radios, o el navegador los trataría como uno solo.
  */
-export function InterruptorModo({ ancho = false, grupo }: { ancho?: boolean; grupo?: string }) {
+export function InterruptorModo({
+  ancho = false,
+  cabecera = false,
+  grupo,
+}: {
+  ancho?: boolean;
+  /** En la cabecera el espacio es del buscador y de las categorías: va con los nombres cortos. */
+  cabecera?: boolean;
+  grupo?: string;
+}) {
   const modo = useModo();
   return (
     <fieldset className={`flex shrink-0 p-1 ${ancho ? "w-full bg-fondo" : "bg-fondo-hondo"}`}>
@@ -34,6 +43,8 @@ export function InterruptorModo({ ancho = false, grupo }: { ancho?: boolean; gru
           />
           {ancho ? (
             o.largo
+          ) : cabecera ? (
+            o.corto
           ) : (
             <>
               <span className="sm:hidden">{o.corto}</span>

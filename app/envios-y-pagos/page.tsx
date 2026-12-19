@@ -47,7 +47,7 @@ export default function PaginaEnviosYPagos() {
         />
         <div className="mt-6 grid gap-x-12 gap-y-8 lg:grid-cols-12">
           <div className="lg:col-span-7">
-            <h1 className="titular-lineas text-[clamp(2.5rem,6.4vw,5.5rem)] leading-[0.98] font-semibold">
+            <h1 className="titular-lineas text-[clamp(2.5rem,6.4vw,5.5rem)] leading-[0.98]">
               <TitularLineas partes={["Envíos", "y pagos"]} />
             </h1>
             <p className="mt-8 max-w-[30.77em] text-xl leading-relaxed">
@@ -79,13 +79,13 @@ export default function PaginaEnviosYPagos() {
         </div>
 
         <section data-entra aria-labelledby="entregas" className="mt-24 sm:mt-32">
-          <h2 data-lineas id="entregas" className="text-[clamp(1.875rem,4vw,3.25rem)] font-semibold">
+          <h2 data-lineas id="entregas" className="text-[clamp(1.875rem,4vw,3.25rem)]">
             Cuatro formas de recibirlo
           </h2>
           <ul data-entra="baldosas" className="mt-10 grid gap-2 sm:grid-cols-2 lg:grid-cols-4">
             {ENTREGAS.map((e, i) => (
               <li key={e.id} className={`flex min-h-64 flex-col p-6 ${FONDOS[i]}`}>
-                <p className="cifras font-titular text-[clamp(2.25rem,3.4vw,3rem)] leading-none font-semibold">
+                <p className="cifras font-titular text-[clamp(2.25rem,3.4vw,3rem)] leading-none">
                   {e.costo === null ? "Se cotiza" : e.costo === 0 ? "Sin costo" : formatoCOP(e.costo)}
                 </p>
                 <h3 className="mt-6 font-texto text-xl font-semibold tracking-normal">{e.nombre}</h3>
@@ -101,7 +101,7 @@ export default function PaginaEnviosYPagos() {
 
         <section data-entra aria-labelledby="pagos" className="mt-28 grid gap-x-12 gap-y-8 sm:mt-40 lg:grid-cols-12">
           <div data-entra className="lg:col-span-5">
-            <h2 data-lineas id="pagos" className="text-[clamp(1.875rem,4vw,3.25rem)] font-semibold">
+            <h2 data-lineas id="pagos" className="text-[clamp(1.875rem,4vw,3.25rem)]">
               Cómo pagas
             </h2>
             <p className="mt-5 max-w-[28.2em] text-lg">{AVISO_DATOS_DE_PAGO}</p>
@@ -109,7 +109,7 @@ export default function PaginaEnviosYPagos() {
           <dl data-entra="filas" className="grid gap-10 lg:col-span-7">
             {MEDIOS_DE_PAGO.map((m) => (
               <div key={m.nombre}>
-                <dt className="font-titular text-[clamp(1.75rem,3vw,2.5rem)] leading-tight font-semibold">{m.nombre}</dt>
+                <dt className="font-titular text-[clamp(1.75rem,3vw,2.5rem)] leading-tight">{m.nombre}</dt>
                 <dd className="mt-2 max-w-[30.77em] text-lg">{m.texto}</dd>
               </div>
             ))}
@@ -117,7 +117,7 @@ export default function PaginaEnviosYPagos() {
         </section>
 
         <section data-entra aria-labelledby="recorrido" className="mt-28 sm:mt-40">
-          <h2 data-lineas id="recorrido" className="text-[clamp(1.875rem,4vw,3.25rem)] font-semibold">
+          <h2 data-lineas id="recorrido" className="text-[clamp(1.875rem,4vw,3.25rem)]">
             Del pedido a tu puerta
           </h2>
           <ol data-entra="filas" className="mt-10 grid gap-x-6 gap-y-8 sm:grid-cols-2 lg:grid-cols-5">

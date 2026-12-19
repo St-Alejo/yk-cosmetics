@@ -113,7 +113,7 @@ export function BarraMovil({ categorias }: Props) {
         onClick={(e) => e.target === e.currentTarget && e.currentTarget.close()}
       >
         <div className="flex items-center justify-between gap-4 px-[var(--margen)] pt-5">
-          <h2 id="hoja-titulo" className="text-3xl font-semibold">
+          <h2 id="hoja-titulo" className="text-3xl">
             Categorías
           </h2>
           <button

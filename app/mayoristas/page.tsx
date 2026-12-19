@@ -44,7 +44,7 @@ export default function PaginaMayoristas() {
         />
         <div className="mt-6 grid items-center gap-x-12 gap-y-10 lg:grid-cols-12">
           <div className="lg:col-span-6">
-            <h1 className="titular-lineas text-[clamp(2.5rem,6.4vw,5.5rem)] leading-[0.98] font-semibold">
+            <h1 className="titular-lineas text-[clamp(2.5rem,6.4vw,5.5rem)] leading-[0.98]">
               <TitularLineas partes={["Maquillaje al por", "mayor en Pasto"]} />
             </h1>
             <p className="mt-8 max-w-[29.49em] text-xl leading-relaxed">
@@ -76,12 +76,12 @@ export default function PaginaMayoristas() {
       </div>
 
       <section data-entra aria-labelledby="minimos" className="marco mt-28 sm:mt-40">
-        <h2 data-lineas id="minimos" className="text-[clamp(1.875rem,4vw,3.25rem)] font-semibold">
+        <h2 data-lineas id="minimos" className="text-[clamp(1.875rem,4vw,3.25rem)]">
           Los mínimos, sin letra pequeña
         </h2>
         <div className="mt-10 grid gap-2 md:grid-cols-3">
           <div className="bg-beso p-6 text-fondo sm:p-8">
-            <p className="cifras font-titular text-[clamp(3rem,6vw,5rem)] leading-none font-semibold">
+            <p className="cifras font-titular text-[clamp(3rem,6vw,5rem)] leading-none">
               {formatoCOP(MINIMO_PRIMERA_COMPRA)}
             </p>
             <p className="mt-6 max-w-[19.23em] text-lg">
@@ -89,13 +89,13 @@ export default function PaginaMayoristas() {
             </p>
           </div>
           <div className="bg-rosa-claro p-6 sm:p-8">
-            <p className="cifras font-titular text-[clamp(3rem,6vw,5rem)] leading-none font-semibold">
+            <p className="cifras font-titular text-[clamp(3rem,6vw,5rem)] leading-none">
               {formatoCOP(MINIMO_RECOMPRA)}
             </p>
             <p className="mt-6 max-w-[19.23em] text-lg">cuando ya nos has comprado antes. Lo marcas en la bolsa.</p>
           </div>
           <div className="bg-hueso p-6 sm:p-8">
-            <p className="cifras font-titular text-[clamp(3rem,6vw,5rem)] leading-none font-semibold">
+            <p className="cifras font-titular text-[clamp(3rem,6vw,5rem)] leading-none">
               +{MARGEN_DETAL_POR_CIEN - 100} %
             </p>
             <p className="mt-6 max-w-[19.23em] text-lg">
@@ -111,7 +111,7 @@ export default function PaginaMayoristas() {
 
       <section data-entra aria-labelledby="pasos" className="marco mt-28 grid gap-x-12 gap-y-10 sm:mt-40 lg:grid-cols-12">
         <div data-entra className="lg:col-span-6">
-          <h2 data-lineas id="pasos" className="text-[clamp(1.875rem,4vw,3.25rem)] font-semibold">
+          <h2 data-lineas id="pasos" className="text-[clamp(1.875rem,4vw,3.25rem)]">
             Así haces tu pedido
           </h2>
           <ol data-entra="filas" className="mt-8 grid gap-6">
@@ -129,7 +129,7 @@ export default function PaginaMayoristas() {
       </section>
 
       <section data-entra aria-labelledby="ganancia" className="marco mt-28 sm:mt-40">
-        <h2 data-lineas id="ganancia" className="text-[clamp(1.875rem,4vw,3.25rem)] font-semibold">
+        <h2 data-lineas id="ganancia" className="text-[clamp(1.875rem,4vw,3.25rem)]">
           Cuánto ganas con una docena
         </h2>
         <p className="mt-4 max-w-[38.46em] text-lg">
@@ -174,7 +174,7 @@ export default function PaginaMayoristas() {
       </section>
 
       <section data-entra aria-labelledby="preguntas" className="marco mt-28 sm:mt-40">
-        <h2 data-lineas id="preguntas" className="text-[clamp(1.875rem,4vw,3.25rem)] font-semibold">
+        <h2 data-lineas id="preguntas" className="text-[clamp(1.875rem,4vw,3.25rem)]">
           Preguntas de mayoristas
         </h2>
         <dl data-entra="filas" className="mt-10 grid gap-x-12 gap-y-10 md:grid-cols-2">
@@ -190,7 +190,7 @@ export default function PaginaMayoristas() {
       <section aria-labelledby="cierre" className="mt-28 bg-beso py-16 text-fondo sm:mt-40 sm:py-24">
         <div data-entra className="marco grid items-end gap-8 lg:grid-cols-12">
           <div data-entra className="lg:col-span-7">
-            <h2 data-lineas id="cierre" className="text-[clamp(2rem,5vw,4rem)] font-semibold">
+            <h2 data-lineas id="cierre" className="text-[clamp(2rem,5vw,4rem)]">
               ¿Ya tienes tu lista?
             </h2>
             <p className="mt-5 max-w-[30.77em] text-xl">

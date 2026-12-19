@@ -31,20 +31,33 @@ export function ComprarFicha({ codigo, nombre, variantes = [], precio }: Props) 
   const [agregadas, setAgregadas] = useState(0);
   const [sellos, setSellos] = useState(0);
   const [fuera, setFuera] = useState(false);
+  const [bajo, setBajo] = useState(false);
   const fila = useRef<HTMLDivElement>(null);
   const tonos = useRef<HTMLFieldSetElement>(null);
   const modo = useModo();
   const bolsa = useBolsa();
   const enBolsa = bolsa ? unidades(bolsa) : 0;
 
-  // La barra del celular sale solo cuando la fila de compra no se ve (por arriba o por abajo).
+  // La barra del celular sale cuando la fila de compra no se ve (por arriba o por abajo), una vez
+  // que la persona empieza a bajar: en la primera pantalla taparía el nombre y el precio (R9.2).
   useEffect(() => {
     const el = fila.current;
     if (!el) return;
     const io = new IntersectionObserver(([e]) => setFuera(!e.isIntersecting), { rootMargin: "0px 0px -60px 0px" });
     io.observe(el);
-    return () => io.disconnect();
+    const alBajar = () => {
+      if (scrollY < 8) return;
+      setBajo(true);
+      removeEventListener("scroll", alBajar);
+    };
+    alBajar();
+    addEventListener("scroll", alBajar, { passive: true });
+    return () => {
+      io.disconnect();
+      removeEventListener("scroll", alBajar);
+    };
   }, []);
+  const conBarra = fuera && bajo;
 
   const mensaje = [
     "Hola YK, quiero pedir:",
@@ -140,8 +153,8 @@ export function ComprarFicha({ codigo, nombre, variantes = [], precio }: Props) 
       {precio && (
         <div
           data-barra-ficha
-          data-visible={fuera ? "" : undefined}
-          inert={!fuera}
+          data-visible={conBarra ? "" : undefined}
+          inert={!conBarra}
           className="barra-ficha fixed inset-x-0 z-40 bg-tinta text-fondo md:hidden"
         >
           <div className="marco flex min-h-16 items-center justify-between gap-4 py-2">

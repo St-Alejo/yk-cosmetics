@@ -53,7 +53,7 @@ export function FranjaMayorista({ foto, surtido }: Props) {
           Los precios por mayor se ven en todo el sitio, sin registrarte.
         </p>
         <div className="col-span-2 flex flex-col justify-between bg-hueso p-6 lg:col-[6/13] lg:row-[1] lg:min-h-[20rem]">
-          <p className="cifras font-titular text-[clamp(2.75rem,13vw,4rem)] lg:text-[clamp(3rem,5.5vw,6rem)] leading-none font-semibold tracking-[-0.03em]">
+          <p className="cifras font-titular text-[clamp(2.75rem,13vw,4rem)] lg:text-[clamp(3rem,5.5vw,6rem)] leading-none">
             {formatoCOP(MINIMO_PRIMERA_COMPRA)}
           </p>
           <p className="mt-4 max-w-[21.79em] text-base">

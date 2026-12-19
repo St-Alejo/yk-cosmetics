@@ -96,7 +96,7 @@ export function PedidoRapido() {
       </div>
 
       <section aria-labelledby={`${id}-vista`} className="lg:col-span-7">
-        <h2 id={`${id}-vista`} className="text-[clamp(1.375rem,2.4vw,1.75rem)] leading-snug font-semibold">
+        <h2 id={`${id}-vista`} className="text-[clamp(1.375rem,2.4vw,1.75rem)] leading-snug">
           Lo que entendimos
         </h2>
         {!indice ? (
@@ -176,7 +176,7 @@ export function PedidoRapido() {
                 <button
                   type="button"
                   onClick={pasarABolsa}
-                  className="mt-5 flex min-h-14 w-full items-center justify-center bg-beso px-6 text-lg font-semibold text-white transition-colors hover:bg-beso-hondo active:translate-y-px"
+                  className="mt-5 flex min-h-14 w-full items-center justify-center bg-beso px-6 text-lg font-semibold text-white transition-colors hover:bg-beso-hondo"
                 >
                   <Rueda>
                     Agregar {resumen.lineas.length} {resumen.lineas.length === 1 ? "referencia" : "referencias"} a la

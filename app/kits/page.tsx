@@ -50,7 +50,7 @@ export default function PaginaKits() {
             { nombre: "Kits y surtidos", href: "/kits" },
           ]}
         />
-        <h1 className="titular-lineas mt-6 text-[clamp(2.25rem,6vw,4.5rem)] font-semibold">
+        <h1 className="titular-lineas mt-6 text-[clamp(2.25rem,6vw,4.5rem)]">
           <TitularLineas partes={["Kits", "y surtidos"]} />
         </h1>
         <p className="mt-5 max-w-[38.46em] text-lg">
@@ -72,7 +72,7 @@ export default function PaginaKits() {
 
       <div className="marco">
         <section data-entra id="por-presupuesto" aria-labelledby="titulo-por-presupuesto" className="mt-20 scroll-mt-6">
-          <h2 data-lineas id="titulo-por-presupuesto" className="text-[clamp(1.875rem,3.5vw,2.75rem)] font-semibold">
+          <h2 data-lineas id="titulo-por-presupuesto" className="text-[clamp(1.875rem,3.5vw,2.75rem)]">
             Por presupuesto
           </h2>
           <p className="mt-3 max-w-[38.46em]">
@@ -92,7 +92,7 @@ export default function PaginaKits() {
                     <FotosKit tarjetas={k.tarjetas} tam="h-[78%]" />
                   </div>
                   <div className="lg:col-span-7">
-                    <h3 id={`titulo-${k.slug}`} className="text-[clamp(1.5rem,2.6vw,2.25rem)] font-semibold">
+                    <h3 id={`titulo-${k.slug}`} className="text-[clamp(1.5rem,2.6vw,2.25rem)]">
                       Hasta {formatoCOP(k.tope)}: {k.nombre.toLowerCase()}
                     </h3>
                     <p className="mt-3 max-w-[33.33em]">{k.idea}</p>
@@ -159,7 +159,7 @@ export default function PaginaKits() {
         </section>
 
         <section data-entra id="para-vender" aria-labelledby="titulo-para-vender" className="mt-28 scroll-mt-6">
-          <h2 data-lineas id="titulo-para-vender" className="text-[clamp(1.875rem,3.5vw,2.75rem)] font-semibold">
+          <h2 data-lineas id="titulo-para-vender" className="text-[clamp(1.875rem,3.5vw,2.75rem)]">
             Surtidos para vender
           </h2>
           <p className="mt-3 max-w-[38.46em]">
@@ -180,7 +180,7 @@ export default function PaginaKits() {
                     <FotosKit tarjetas={s.tarjetas} tam="h-[70%]" />
                   </div>
                   <div className="lg:col-span-7">
-                    <h3 id={`titulo-${s.slug}`} className="text-[clamp(1.5rem,2.6vw,2.25rem)] font-semibold">
+                    <h3 id={`titulo-${s.slug}`} className="text-[clamp(1.5rem,2.6vw,2.25rem)]">
                       {s.nombre}
                     </h3>
                     <p className="mt-3 max-w-[33.33em]">{s.idea}</p>
@@ -251,7 +251,7 @@ export default function PaginaKits() {
 
         <section data-entra id="del-catalogo" aria-labelledby="titulo-del-catalogo" className="mt-28 scroll-mt-6">
           <div data-entra className="flex flex-wrap items-baseline justify-between gap-x-6">
-            <h2 data-lineas id="titulo-del-catalogo" className="text-[clamp(1.875rem,3.5vw,2.75rem)] font-semibold">
+            <h2 data-lineas id="titulo-del-catalogo" className="text-[clamp(1.875rem,3.5vw,2.75rem)]">
               Kits del catálogo
             </h2>
             <p className="cifras text-base text-tinta-suave">{delCatalogo.length} kits y sets</p>

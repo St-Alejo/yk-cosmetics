@@ -11,6 +11,7 @@ import { SCRIPT_MODO } from "@/lib/modo-script";
 import { INDEXAR, SITIO } from "@/lib/sitio";
 import "./globals.css";
 import "./celular.css";
+import "./cabecera.css";
 
 // Todo el sitio se genera en el build: catálogo estático, sin datos por petición.
 export const ensureStatic = "navigation";

@@ -19,7 +19,7 @@ export function MarcasPortada({
           <h2
             data-lineas
             id="titulo-marcas"
-            className="text-[clamp(1.875rem,3vw,3rem)] font-semibold"
+            className="text-[clamp(1.875rem,3vw,3rem)]"
           >
             Las marcas de la casa
           </h2>

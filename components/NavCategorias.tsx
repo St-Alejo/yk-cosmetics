@@ -47,7 +47,7 @@ export function NavCategorias({ categorias }: { categorias: { slug: string; nomb
   }, []);
 
   return (
-    <nav aria-label="Categorías" className="nav-categorias marco">
+    <nav aria-label="Categorías" className="nav-categorias marco xl:hidden">
       <ul className="-mx-[var(--margen)] flex gap-1 overflow-x-auto px-[calc(var(--margen)-0.75rem)] pb-2 [scrollbar-width:none]">
         {categorias.map((c) => {
           const activa = c.slug === actual;

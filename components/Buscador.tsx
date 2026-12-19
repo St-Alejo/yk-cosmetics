@@ -9,7 +9,7 @@ import { formatoCOP } from "@/lib/precios";
 import { FotoProducto } from "./FotoProducto";
 import { Cerrar, Lupa } from "./Iconos";
 
-const MARCADOR = "Busca labial, rímel o una referencia (P034)";
+const MARCADOR = "Busca labial, rímel o P034";
 
 /** Versión sin JavaScript (y la del HTML estático): un formulario que va a /buscar. */
 export function BuscadorEstatico() {
@@ -142,7 +142,7 @@ function CampoBusqueda({ inicial }: { inicial: string }) {
           autoComplete="off"
           enterKeyHint="search"
           placeholder={MARCADOR}
-          className="h-12 w-full bg-transparent pr-12 pl-11 text-base outline-none [&::-webkit-search-cancel-button]:appearance-none"
+          className={`h-12 w-full bg-transparent pl-11 text-base outline-none [&::-webkit-search-cancel-button]:appearance-none ${valor ? "pr-12" : "pr-4"}`}
         />
         {valor && (
           <button
@@ -161,7 +161,7 @@ function CampoBusqueda({ inicial }: { inicial: string }) {
       </CajaBusqueda>
 
       <div
-        className={`absolute top-full right-0 left-0 z-40 mt-2 max-h-[min(70vh,36rem)] overflow-y-auto bg-fondo shadow-[0_18px_50px_-12px_rgb(28_16_20/0.28)] ${mostrar ? "" : "hidden"}`} // taste-skill-ignore: desplegable que flota sobre la página
+        className={`absolute top-full right-0 left-0 z-40 mt-2 xl:left-auto xl:w-[28rem] max-h-[min(70vh,36rem)] overflow-y-auto bg-fondo shadow-[0_18px_50px_-12px_rgb(28_16_20/0.28)] ${mostrar ? "" : "hidden"}`} // taste-skill-ignore: desplegable que flota sobre la página
       >
         {mostrar && !indice && (
           <p className="px-4 py-4 text-base text-tinta-suave">

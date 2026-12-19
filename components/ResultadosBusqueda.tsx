@@ -23,7 +23,7 @@ const SUGERENCIAS = [
 export function EncabezadoBusqueda() {
   return (
     <div>
-      <h1 className="text-[clamp(2.5rem,7vw,5.5rem)] font-semibold">Busca en el catálogo</h1>
+      <h1 className="text-[clamp(2.5rem,7vw,5.5rem)]">Busca en el catálogo</h1>
       <p className="mt-4 max-w-xl text-lg">
         Escribe el nombre, la marca o la referencia del catálogo de YK (por ejemplo P034). También entendemos «rímel»,
         «blush» o «bloqueador».
@@ -64,7 +64,7 @@ export function ResultadosBusqueda() {
 
   return (
     <div>
-      <h1 className="text-[clamp(2.5rem,7vw,5.5rem)] font-semibold break-words">«{q}»</h1>
+      <h1 className="text-[clamp(2.5rem,7vw,5.5rem)] break-words">«{q}»</h1>
       <p className="cifras mt-3 text-lg" aria-live="polite">
         {!r && !fallo && "Buscando…"}
         {fallo && "No pudimos cargar el catálogo. Revisa tu conexión y vuelve a intentar."}
@@ -101,7 +101,7 @@ export function ResultadosBusqueda() {
 
       {r && !exacta && r.productos.length === 0 && (
         <div className="mt-8 bg-fondo-hondo px-6 py-10 sm:px-10">
-          <p className="font-titular text-3xl font-semibold">No encontramos «{q}».</p>
+          <p className="font-titular text-3xl">No encontramos «{q}».</p>
           <p className="mt-3 max-w-[41.66em] text-base">
             Revisa cómo se escribe, prueba con una palabra más corta o con la referencia del catálogo. Si no está, pregúntanos:
           </p>

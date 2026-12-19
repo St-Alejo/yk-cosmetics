@@ -27,6 +27,22 @@
   /* Rosa vivo: detalles sobre tinta (8,1:1), nunca texto sobre claro. */
   --color-beso-claro: #ef8faa;
   --color-etiqueta: #d9989a;
+  /* Oro rosa (R9, PLAN-R9 §2.2): solo para «por mayor». 5,4:1 sobre el fondo, 4,8:1 sobre la escena. */
+  --color-oro: #95593f;
+
+  /*
+   * Escala de cinco tamaños (R9, PLAN-R9 §2.3): 80 / 56 / 24 / 20 / 16 px en escritorio y
+   * 36 / 32 / 20 / 17 / 16 en el celular, en línea recta entre 390 y 1440 px de ancho. El texto
+   * corrido no baja de 16 px en ningún ancho.
+   */
+  --text-titular-1: clamp(2.25rem, 1.229rem + 4.19vw, 5rem);
+  --text-titular-1--line-height: 1;
+  --text-titular-2: clamp(2rem, 1.443rem + 2.286vw, 3.5rem);
+  --text-titular-2--line-height: 1.04;
+  --text-titular-3: clamp(1.25rem, 1.157rem + 0.381vw, 1.5rem);
+  --text-titular-3--line-height: 1.15;
+  --text-entrada: clamp(1.0625rem, 0.993rem + 0.286vw, 1.25rem);
+  --text-entrada--line-height: 1.5;
 
   --radius-baldosa: 0;
   /* Curvas de movimiento (PLAN-REDISENO, sección 2). Sin rebotes ni elásticos. */
@@ -34,6 +50,19 @@
   --ease-salida: cubic-bezier(0.22, 1, 0.36, 1);
   --ease-expo: cubic-bezier(0.16, 1, 0.3, 1);
   --ease-cruce: cubic-bezier(0.76, 0, 0.24, 1);
+  /* Las transiciones sin duración propia van al tiempo del puntero (PLAN-R9 §4). */
+  --default-transition-duration: 240ms;
+}
+
+/*
+ * Tiempos de movimiento (R9, PLAN-R9 §4): toque, puntero y menús, cajón y cambios, cámara y
+ * entradas. Solo transform y opacity; la respuesta empieza antes de 100 ms.
+ */
+:root {
+  --mov-toque: 120ms;
+  --mov-puntero: 240ms;
+  --mov-cajon: 400ms;
+  --mov-camara: 640ms;
 }
 
 @theme inline {
@@ -53,18 +82,37 @@
     background: var(--color-fondo);
     color: var(--color-tinta);
     font-family: var(--font-texto);
-    font-size: 1.0625rem;
+    font-size: 1rem;
     line-height: 1.55;
   }
 
+  /*
+   * Titulares finos de alto contraste (R9, PLAN-R9 §2.3): el mismo Fraunces, en peso 380, con
+   * el eje óptico al máximo (trazo fino, como de revista de belleza) y sin el redondeo de SOFT.
+   * Los h3 son chicos (20–36 px): ahí el eje óptico sigue al tamaño y el peso sube un punto,
+   * para que el trazo fino no se pierda.
+   */
   h1,
   h2,
   h3 {
     font-family: var(--font-titular);
-    font-variation-settings: "SOFT" 100;
-    letter-spacing: -0.02em;
     line-height: 1;
     text-wrap: balance;
+  }
+
+  h1,
+  h2,
+  h3,
+  .font-titular {
+    font-weight: 380;
+    font-variation-settings: "opsz" 144, "SOFT" 0;
+    letter-spacing: -0.018em;
+  }
+
+  h3,
+  :is(h1, h2, .font-titular):is(.text-xl, .text-2xl, .text-3xl) {
+    font-weight: 420;
+    font-variation-settings: "SOFT" 0;
   }
 
   :focus-visible {
@@ -1075,10 +1123,22 @@ html.lenis body {
   }
 }
 
-/* Respuesta bajo el dedo: botones y enlaces con forma de botón bajan un pixel al presionarlos. */
+/*
+ * Respuesta bajo el dedo (R9, PLAN-R9 §4): botones y enlaces con forma de botón se hunden a 0,97
+ * en 120 ms al presionarlos. Va como animación y no como transición: así no pisa las transiciones
+ * de color de cada botón. El fondo pasa del beso al beso hondo con el tiempo del puntero (240 ms,
+ * la duración por defecto de las transiciones).
+ */
 @layer base {
   :is(button, a[class*="min-h-"]):active:not(:disabled) {
-    translate: 0 1px;
+    scale: 0.97;
+    animation: hundir var(--mov-toque) var(--ease-expo);
+  }
+}
+
+@keyframes hundir {
+  from {
+    scale: 1;
   }
 }
 

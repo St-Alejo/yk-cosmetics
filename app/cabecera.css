@@ -1,0 +1,363 @@
+/*
+ * Cabecera de la vitrina (R9, PLAN-R9 §3, §4 y §6): barra de anuncios, fila pegada arriba que se
+ * encoge al bajar y menú de categorías con paneles. Todo lo que se mueve lo hace con transform y
+ * opacity; el encogido es una línea de tiempo de scroll de CSS (0 KB de JavaScript).
+ */
+
+:root {
+  --alto-anuncio: 2.125rem;
+  /* Lo que queda a la vista de la cabecera pegada: lo usan las barras pegajosas de cada página. */
+  --alto-fijo: 3.5rem;
+}
+
+@media (width >= 48rem) {
+  :root {
+    --alto-anuncio: 2.375rem;
+    --alto-fijo: 4.75rem;
+  }
+}
+
+/* ---------- Barra de anuncios ---------- */
+
+.anuncio {
+  font-size: 0.8125rem;
+  line-height: var(--alto-anuncio);
+}
+
+@media (width >= 48rem) {
+  .anuncio {
+    font-size: 0.875rem;
+  }
+}
+
+.anuncio :focus-visible {
+  outline-color: var(--color-beso-claro);
+  outline-offset: -3px;
+}
+
+.anuncio-flecha {
+  display: grid;
+  flex: none;
+  place-items: center;
+  width: 2.75rem;
+  height: var(--alto-anuncio);
+  color: rgb(255 251 250 / 0.72);
+  transition: color var(--mov-puntero);
+}
+
+.anuncio-flecha:hover {
+  color: var(--color-fondo);
+}
+
+/* Sin JavaScript se queda el primer dato, sin flechas. */
+html:not([data-js]) .anuncio-flecha {
+  visibility: hidden;
+}
+
+.anuncio-pista {
+  display: grid;
+  flex: 0 1 auto;
+  min-width: 0;
+  overflow: hidden;
+}
+
+/* Los datos van apilados en la misma celda: el que entra sube desde abajo y el que sale se va
+   por arriba (400 ms). Los demás esperan abajo, invisibles y fuera del orden del teclado. */
+.anuncio-dato {
+  grid-area: 1 / 1;
+  overflow: hidden;
+  padding-inline: 0.5rem;
+  text-align: center;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  opacity: 0;
+  translate: 0 100%;
+  visibility: hidden;
+  transition:
+    opacity var(--mov-cajon) var(--ease-expo),
+    translate var(--mov-cajon) var(--ease-expo),
+    visibility 0s var(--mov-cajon);
+}
+
+.anuncio-dato[data-antes] {
+  translate: 0 -100%;
+}
+
+.anuncio-dato[data-activo] {
+  opacity: 1;
+  translate: 0 0;
+  visibility: visible;
+  transition-delay: 0s;
+}
+
+.anuncio-dato:hover strong {
+  text-decoration: underline;
+}
+
+/* ---------- Fila de la cabecera ---------- */
+
+.cabecera {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+}
+
+.cabecera-fila {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  column-gap: 1.5rem;
+  min-height: 3.5rem;
+}
+
+.cabecera-logo {
+  display: flex;
+  flex: none;
+  align-items: center;
+  min-height: 2.75rem;
+}
+
+.cabecera-logo img {
+  width: auto;
+  height: 2.5rem;
+  transform-origin: left center;
+}
+
+.cabecera-acciones {
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+  margin-left: auto;
+}
+
+@media (width >= 48rem) {
+  .cabecera-fila {
+    flex-wrap: nowrap;
+    min-height: 4.75rem;
+  }
+
+  .cabecera-logo img {
+    height: 3.5rem;
+  }
+
+  .buscador-cabecera {
+    flex: 1 1 0%;
+    min-width: 0;
+    max-width: 42rem;
+  }
+
+  .cabecera-acciones > * {
+    flex: none;
+  }
+
+  .cabecera-acciones {
+    gap: 1.25rem;
+  }
+}
+
+/* Desde 1280 px: logo · categorías · buscador · modo · bolsa, en una sola fila. Las categorías
+   ocupan todo el alto de la fila, así el puntero baja de la palabra al panel sin perderlo. */
+@media (width >= 80rem) {
+  .cabecera-fila {
+    align-items: stretch;
+    column-gap: 2rem;
+  }
+
+  .cabecera-logo,
+  .buscador-cabecera,
+  .cabecera-acciones {
+    align-self: center;
+  }
+
+  .cabecera-acciones {
+    gap: 1rem;
+  }
+}
+
+/* Entre 1280 y 1440 px no caben las categorías y el buscador abierto: el buscador se pliega bajo
+   la lupa, como en el celular (lib/buscador-movil.ts). Sin JavaScript queda abierto y angosto. */
+@media (80rem <= width < 90rem) {
+  html[data-js] .buscador-cabecera {
+    position: absolute;
+    top: 100%;
+    right: var(--margen);
+    display: none;
+    width: 30rem;
+    padding: 0.75rem;
+    background: var(--color-fondo);
+    box-shadow: 0 28px 48px -20px rgb(28 16 20 / 0.28); /* taste-skill-ignore: el buscador plegado flota */
+  }
+
+  html[data-js][data-buscando] .buscador-cabecera {
+    display: block;
+  }
+
+  html:not([data-js]) .buscador-cabecera {
+    flex: 0 1 12rem;
+  }
+}
+
+@media (width >= 90rem) {
+  .buscador-cabecera {
+    flex: 0 1 16.5rem;
+  }
+}
+
+/*
+ * Se encoge de 76 a 60 px al bajar: la cabecera se pega 16 px más arriba (top: -1rem) y, mientras
+ * esos 16 px se esconden, la fila baja 8 px y el logo se achica, así todo queda centrado en lo que
+ * se ve. Sin líneas de tiempo de scroll (o con «reducir movimiento») se queda fija de 76 px.
+ */
+@supports (animation-timeline: scroll()) {
+  @media (width >= 48rem) and (prefers-reduced-motion: no-preference) {
+    :root {
+      --alto-fijo: 3.75rem;
+    }
+
+    .cabecera {
+      top: -1rem;
+    }
+
+    /* Con propiedades sueltas: el minificador convierte «animation: linear both» en «none». */
+    .cabecera-fila,
+    .cabecera-logo img {
+      animation-timing-function: linear;
+      animation-fill-mode: both;
+      animation-timeline: scroll(root);
+      animation-range: var(--alto-anuncio) calc(var(--alto-anuncio) + 1rem);
+    }
+
+    .cabecera-fila {
+      animation-name: cabecera-encoge;
+    }
+
+    .cabecera-logo img {
+      animation-name: logo-encoge;
+    }
+  }
+}
+
+@keyframes cabecera-encoge {
+  to {
+    translate: 0 0.5rem;
+  }
+}
+
+@keyframes logo-encoge {
+  to {
+    scale: 0.78;
+  }
+}
+
+/* Al saltar a un ancla, lo buscado no queda bajo la cabecera pegada (en el celular lo dice
+   app/celular.css, que cuenta también la fila de categorías). */
+@media (width >= 48rem) {
+  html {
+    scroll-padding-top: calc(var(--alto-fijo) + 1rem);
+  }
+}
+
+/* ---------- Menú de categorías (desde 1280 px) ---------- */
+
+.menu {
+  flex: 1 1 auto;
+  min-width: 0;
+}
+
+.menu-lista {
+  display: flex;
+  column-gap: 1.25rem;
+}
+
+.menu-item {
+  display: flex;
+}
+
+.menu-enlace {
+  display: flex;
+  align-items: center;
+  font-size: 0.9375rem;
+  font-weight: 500;
+  white-space: nowrap;
+  transition: color var(--mov-puntero);
+}
+
+.menu-enlace[aria-current="page"],
+.menu-item:not([data-cerrado]):hover > .menu-enlace,
+.menu-item[data-abierto] > .menu-enlace {
+  color: var(--color-beso);
+}
+
+.menu-enlace:focus-visible {
+  outline-offset: -3px;
+}
+
+/*
+ * El panel ocupa el ancho de la cabecera, justo debajo. Abre con el puntero tras 120 ms y cierra
+ * 120 ms después de que sale: así cruzar las categorías de camino al buscador no enciende paneles,
+ * y bajar en diagonal hacia el panel abierto no lo cambia por el vecino. Con el teclado abre al
+ * instante. Cerrado va con display: none: sus fotos no se piden hasta abrirlo.
+ */
+.menu-panel {
+  position: absolute;
+  inset-inline: 0;
+  top: 100%;
+  z-index: 40;
+  display: none;
+  background: var(--color-fondo);
+  box-shadow: 0 28px 48px -20px rgb(28 16 20 / 0.28); /* taste-skill-ignore: el menú flota sobre la página */
+  opacity: 0;
+  translate: 0 -0.5rem;
+  transition:
+    opacity 200ms var(--ease-expo) 120ms,
+    translate 200ms var(--ease-expo) 120ms,
+    display 200ms allow-discrete 120ms;
+}
+
+.menu-item:not([data-cerrado]):hover > .menu-panel,
+.menu-item[data-abierto] > .menu-panel {
+  display: block;
+  opacity: 1;
+  translate: 0 0;
+}
+
+.menu-item:not([data-cerrado]):hover > .menu-panel {
+  z-index: 41;
+}
+
+.menu-item[data-abierto] > .menu-panel {
+  transition-delay: 0s;
+}
+
+@starting-style {
+  .menu-item:not([data-cerrado]):hover > .menu-panel,
+  .menu-item[data-abierto] > .menu-panel {
+    opacity: 0;
+    translate: 0 -0.5rem;
+  }
+}
+
+/* Las dos columnas del panel entran escalonadas, 30 ms una de otra. */
+.menu-item:not([data-cerrado]):hover > .menu-panel > * > *,
+.menu-item[data-abierto] > .menu-panel > * > * {
+  animation: menu-columna 280ms var(--ease-expo) 120ms both;
+}
+
+.menu-item:not([data-cerrado]):hover > .menu-panel > * > :nth-child(2) {
+  animation-delay: 150ms;
+}
+
+.menu-item[data-abierto] > .menu-panel > * > * {
+  animation-delay: 0s;
+}
+
+.menu-item[data-abierto] > .menu-panel > * > :nth-child(2) {
+  animation-delay: 30ms;
+}
+
+@keyframes menu-columna {
+  from {
+    opacity: 0;
+    translate: 0 0.5rem;
+  }
+}

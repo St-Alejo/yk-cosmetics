@@ -137,7 +137,7 @@ export function ArcoPortada({ items, inicial }: Props) {
         <div className="max-w-[36rem] lg:max-w-[52rem]">
           <h1
             id="titulo-portada"
-            className="titular-lineas text-[clamp(2rem,9.2vw,2.75rem)] font-semibold lg:text-[clamp(3rem,4.8vw,5rem)] lg:leading-[1.02]"
+            className="titular-lineas text-[clamp(2rem,9.2vw,2.75rem)] lg:text-[clamp(3rem,4.8vw,5rem)] lg:leading-[1.02]"
           >
             <TitularLineas partes={["Maquillaje en Pasto,", "al detal y por mayor"]} />
           </h1>
@@ -203,7 +203,7 @@ export function ArcoPortada({ items, inicial }: Props) {
 
       <div className="marco pt-2 pb-8 text-center sm:pb-10 lg:pt-0 lg:pb-8" aria-hidden>
         <div className="flex min-h-[2em] flex-col justify-end text-[clamp(1.5rem,6vw,2.5rem)] lg:text-[clamp(1.75rem,2.6vw,2.5rem)]">
-          <p className="mx-auto max-w-[13.25em] font-titular leading-none font-semibold tracking-[-0.02em] text-balance">
+          <p className="mx-auto max-w-[13.25em] font-titular leading-none text-balance">
             {t.nombre}
           </p>
         </div>

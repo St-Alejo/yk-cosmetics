@@ -17,7 +17,7 @@ export function AgregarVarios({ lineas, className = "" }: { lineas: LineaBolsa[]
           agregarABolsa(lineas);
           setListo(true);
         }}
-        className="inline-flex min-h-13 items-center bg-beso px-6 text-base font-semibold text-white transition-colors hover:bg-beso-hondo active:translate-y-px"
+        className="inline-flex min-h-13 items-center bg-beso px-6 text-base font-semibold text-white transition-colors hover:bg-beso-hondo"
       >
         <Rueda>Llevar a la bolsa</Rueda>
       </button>

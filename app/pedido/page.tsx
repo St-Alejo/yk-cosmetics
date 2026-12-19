@@ -26,7 +26,7 @@ export default function PaginaPedido() {
             { nombre: "Tu bolsa", href: "/pedido" },
           ]}
         />
-        <h1 className="mt-6 text-[clamp(2.25rem,6vw,4.5rem)] font-semibold">Tu bolsa</h1>
+        <h1 className="mt-6 text-[clamp(2.25rem,6vw,4.5rem)]">Tu bolsa</h1>
         <Bolsa />
         <noscript>
           <p className="mt-8 max-w-[41.66em] text-lg">

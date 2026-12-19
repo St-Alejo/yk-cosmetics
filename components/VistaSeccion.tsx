@@ -34,7 +34,7 @@ export function VistaSeccion({ categoria, subcategoria, items }: Props) {
     <div className="marco pt-6 sm:pt-8">
       <Migas pasos={pasos} />
       <div className="mt-5 grid gap-x-12 gap-y-4 lg:grid-cols-[minmax(0,1fr)_minmax(0,25rem)] lg:items-end">
-        <h1 className="text-[clamp(2.5rem,7.5vw,6rem)] font-semibold">{titulo}</h1>
+        <h1 className="text-[clamp(2.5rem,7.5vw,6rem)]">{titulo}</h1>
         {intro && <p className="max-w-md text-lg lg:pb-2">{intro}</p>}
         {/* En el celular el interruptor de precios baja de la cabecera al contenido (PLAN-R8 §C). */}
         <div className="flex items-center gap-3 md:hidden">

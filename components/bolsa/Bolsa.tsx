@@ -69,7 +69,7 @@ function BolsaLlena({ bolsa, indice }: { bolsa: EstadoBolsa; indice: Indice }) {
     <div className="mt-8 grid gap-x-12 gap-y-12 lg:grid-cols-12">
       <section aria-labelledby={`${id}-lineas`} className="lg:col-span-7">
         <div className="flex flex-wrap items-baseline justify-between gap-x-6 gap-y-2">
-          <h2 id={`${id}-lineas`} className="text-[clamp(1.5rem,3vw,2rem)] font-semibold">
+          <h2 id={`${id}-lineas`} className="text-[clamp(1.5rem,3vw,2rem)]">
             {r.unidades} {r.unidades === 1 ? "unidad" : "unidades"} en {r.lineas.length}{" "}
             {r.lineas.length === 1 ? "referencia" : "referencias"}
           </h2>
@@ -115,8 +115,8 @@ function BolsaLlena({ bolsa, indice }: { bolsa: EstadoBolsa; indice: Indice }) {
       </section>
 
       <section aria-labelledby={`${id}-resumen`} className="lg:col-span-5">
-        <div className="bg-fondo-hondo p-5 sm:p-6 lg:sticky lg:top-6">
-          <h2 id={`${id}-resumen`} className="text-[clamp(1.5rem,3vw,2rem)] font-semibold">
+        <div className="bg-fondo-hondo p-5 sm:p-6 lg:sticky lg:top-[calc(var(--alto-fijo)+1.5rem)]">
+          <h2 id={`${id}-resumen`} className="text-[clamp(1.5rem,3vw,2rem)]">
             Resumen
           </h2>
           <div className="mt-5">
@@ -186,7 +186,7 @@ function BolsaLlena({ bolsa, indice }: { bolsa: EstadoBolsa; indice: Indice }) {
           <a
             ref={enviar}
             href={enlaceWhatsApp(mensaje)}
-            className="mt-6 flex min-h-14 items-center justify-center bg-beso px-6 text-center text-lg font-semibold text-white transition-colors hover:bg-beso-hondo active:translate-y-px"
+            className="mt-6 flex min-h-14 items-center justify-center bg-beso px-6 text-center text-lg font-semibold text-white transition-colors hover:bg-beso-hondo"
           >
             <Rueda>Enviar el pedido por WhatsApp</Rueda>
           </a>
@@ -395,7 +395,7 @@ function BolsaVacia() {
               href={o.href}
               className={`flex min-h-40 flex-col justify-between p-6 transition-colors hover:bg-tinta hover:text-fondo ${o.fondo}`}
             >
-              <span className="font-titular text-[clamp(1.5rem,2.4vw,2rem)] leading-tight font-semibold">
+              <span className="font-titular text-[clamp(1.5rem,2.4vw,2rem)] leading-tight">
                 {o.titulo}
               </span>
               <span className="mt-4 text-base">{o.texto}</span>

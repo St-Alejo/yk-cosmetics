@@ -79,13 +79,13 @@ export default async function Ficha({ params }: PageProps<"/producto/[slug]">) {
   return (
     <Pagina>
       <DatosEstructurados datos={esquema} />
-      <div className="marco pt-6 sm:pt-8">
-        <Migas pasos={pasos} />
-        <div className="mt-6 grid gap-x-8 gap-y-10 md:grid-cols-[minmax(0,5fr)_minmax(0,7fr)] lg:grid-cols-[min(56%,78svh)_minmax(0,1fr)] lg:gap-x-16 xl:gap-x-20">
+      <div className="marco pt-3 sm:pt-8">
+        <Migas pasos={pasos} actualEnCelular={false} />
+        <div className="mt-3 grid gap-x-8 gap-y-6 sm:mt-6 sm:gap-y-10 md:grid-cols-[minmax(0,5fr)_minmax(0,7fr)] lg:grid-cols-[min(56%,78svh)_minmax(0,1fr)] lg:gap-x-16 xl:gap-x-20">
           <Galeria fotos={fotos} nombre={p.nombre} codigo={p.ref} />
 
           <div className="md:pt-2">
-            <h1 className={`${tamTitulo} font-semibold`}>{p.nombre}</h1>
+            <h1 className={tamTitulo}>{p.nombre}</h1>
             {p.marca && <p className="mt-3 text-lg text-tinta-suave">{p.marca}</p>}
 
             <div className={`mt-6 flex items-center justify-between gap-4 py-2 pr-2 pl-4 bg-rosa-claro`}>
@@ -108,7 +108,7 @@ export default async function Ficha({ params }: PageProps<"/producto/[slug]">) {
 
             {p.incluye && p.incluye.length > 0 && (
               <section className="mt-12" aria-labelledby="incluye">
-                <h2 id="incluye" className="text-2xl font-semibold">
+                <h2 id="incluye" className="text-2xl">
                   Qué trae
                 </h2>
                 <ul className="mt-4 list-disc space-y-1 pl-5 text-base marker:text-beso">
@@ -121,7 +121,7 @@ export default async function Ficha({ params }: PageProps<"/producto/[slug]">) {
 
             {p.descripcion && (
               <section className="mt-12" aria-labelledby="detalle">
-                <h2 id="detalle" className="text-2xl font-semibold">
+                <h2 id="detalle" className="text-2xl">
                   Detalles
                 </h2>
                 <p className="mt-3 max-w-[41.66em] text-base">{p.descripcion}</p>

@@ -39,7 +39,7 @@ export function KitsPresupuesto({ kits }: { kits: KitConFotos[] }) {
     <section aria-labelledby="titulo-presupuesto" className="marco mt-28 sm:mt-40">
       <div data-entra className="grid gap-y-4 lg:grid-cols-12 lg:gap-x-2.5 lg:gap-y-0">
         <div data-entra className="mb-4 lg:col-[1/8] lg:row-[1] lg:mb-0 lg:pb-10">
-          <h2 data-lineas id="titulo-presupuesto" className="text-[clamp(1.875rem,4vw,3.25rem)] font-semibold">
+          <h2 data-lineas id="titulo-presupuesto" className="text-[clamp(1.875rem,4vw,3.25rem)]">
             Elige por presupuesto
           </h2>
           <p className="mt-4 max-w-[29.49em]">

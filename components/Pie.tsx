@@ -28,7 +28,7 @@ export function Pie() {
           loading="lazy"
           className="pie-beso h-auto w-[min(100%,34rem)] lg:col-span-6 lg:w-full lg:max-w-[38rem]"
         />
-        <p className="font-titular text-[clamp(1.375rem,3.6vw,2rem)] leading-tight lg:text-[clamp(1.75rem,2.4vw,2.25rem)] font-semibold tracking-[-0.02em] text-balance lg:col-span-6 lg:pb-8">
+        <p className="font-titular text-[clamp(1.375rem,3.6vw,2rem)] leading-tight lg:text-[clamp(1.75rem,2.4vw,2.25rem)] text-balance lg:col-span-6 lg:pb-8">
           Maquillaje y cuidado facial por mayor y al detal, desde el Barrio Obrero de Pasto para toda Colombia.
         </p>
       </div>

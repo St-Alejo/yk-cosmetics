@@ -29,6 +29,7 @@ import { useBolsa } from "@/lib/bolsa";
 import { useModo, type Modo } from "@/lib/modo";
 import { enlaceWhatsApp } from "@/lib/contacto";
 import type { Tarjeta } from "@/lib/tarjeta";
+import { useScrollAlVolver } from "@/lib/volver";
 import { Lista } from "./FilaLista";
 import { Rejilla, type Franja } from "./TarjetaProducto";
 import { Abajo, Ajustes, Cerrar, Chulo, Cuadricula, Filas } from "./Iconos";
@@ -81,6 +82,7 @@ function useTanda(clave: string): [number, (n: number) => void] {
  * también lo que ve quien no tiene JavaScript.
  */
 export function Catalogo({ items, franjas }: { items: Tarjeta[]; franjas?: Franja[] }) {
+  useScrollAlVolver();
   const parametros = useSearchParams();
   const router = useRouter();
   const ruta = usePathname();
@@ -200,7 +202,7 @@ export function VistaCatalogo({
         desplegable (los mismos grupos del panel del celular). En el celular, el botón «Filtrar»
         abre el panel en un diálogo.
       */}
-      <div className="z-30 mb-6 flex flex-wrap items-center gap-x-4 gap-y-3 bg-fondo lg:sticky lg:top-0 lg:flex-nowrap lg:py-3">
+      <div className="z-30 mb-6 flex flex-wrap items-center gap-x-4 gap-y-3 bg-fondo lg:sticky lg:top-[var(--alto-fijo)] lg:flex-nowrap lg:py-3">
         {hayFiltros && (
           <div role="group" aria-label="Filtros" className="hidden gap-2 lg:flex">
             <Desplegable etiqueta={rango?.nombre ?? "Precio"} marcados={rango ? 1 : 0} quieto={quieto} cerrarAlElegir contar={false}>
@@ -249,7 +251,7 @@ export function VistaCatalogo({
           </>
         ) : (
           <div className="bg-fondo-hondo px-6 py-12 sm:px-10">
-            <p className="font-titular text-3xl font-semibold">Nada con esos filtros.</p>
+            <p className="font-titular text-3xl">Nada con esos filtros.</p>
             <p className="mt-3 max-w-[41.66em] text-base">
               Quita alguno para ver más productos, o escríbenos por WhatsApp con lo que buscas.
             </p>
@@ -281,7 +283,7 @@ export function VistaCatalogo({
         >
           <div className="flex h-full max-h-[88svh] flex-col sm:max-h-none">
             <div className="flex items-center justify-between px-5 py-4">
-              <p className="font-titular text-2xl font-semibold">Filtrar</p>
+              <p className="font-titular text-2xl">Filtrar</p>
               <button
                 type="button"
                 onClick={() => panel.current?.close()}
@@ -395,7 +397,7 @@ function VerMas({ vistos, total, verMas }: { vistos: number; total: number; verM
         type="button"
         disabled={!verMas}
         onClick={verMas}
-        className="cifras min-h-12 bg-tinta px-6 text-base font-semibold text-fondo transition-colors hover:bg-beso active:translate-y-px"
+        className="cifras min-h-12 bg-tinta px-6 text-base font-semibold text-fondo transition-colors hover:bg-beso"
       >
         {faltan > TANDA ? `Ver ${TANDA} más (${faltan} restantes)` : `Ver ${faltan === 1 ? "el último" : `los ${faltan} restantes`}`}
       </button>

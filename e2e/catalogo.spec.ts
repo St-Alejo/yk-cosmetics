@@ -102,7 +102,8 @@ test("en escritorio los filtros van en una barra que se queda arriba, con desple
   test.skip(info.project.name !== "escritorio", "en celular y tableta los filtros van en un diálogo");
   await page.goto("/cuidado-facial");
   const barra = page.getByRole("group", { name: "Filtros" });
-  await expect(page.getByRole("complementary")).toHaveCount(0);
+  // Sin panel lateral de filtros en el contenido (la barra de anuncios de arriba es otro «aside»).
+  await expect(page.locator("main").getByRole("complementary")).toHaveCount(0);
 
   // El precio es una sola opción: al elegirla el desplegable se cierra y el botón la dice.
   await barra.getByRole("button", { name: "Precio" }).click();

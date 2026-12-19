@@ -120,7 +120,7 @@ function ElegirTono({ t, tonos, cerrar }: { t: Props["t"]; tonos: string[]; cerr
     >
       <div className="flex items-start justify-between gap-4 px-5 pt-5">
         <div>
-          <h2 id={titulo} className="text-2xl font-semibold">
+          <h2 id={titulo} className="text-2xl">
             Elige el tono
           </h2>
           <p className="mt-1 text-base">{t.nombre}</p>

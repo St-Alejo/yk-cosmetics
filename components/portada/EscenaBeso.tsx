@@ -174,7 +174,7 @@ export function EscenaBeso({ referencias, minimo }: Props) {
             <img src="/marca/yk-logo.svg" alt="" aria-hidden className="beso-sello" />
           )}
           <div className="marco beso-texto">
-            <h2 id="titulo-beso" data-lineas className="text-[clamp(1.875rem,4vw,3.25rem)] font-semibold">
+            <h2 id="titulo-beso" data-lineas className="text-[clamp(1.875rem,4vw,3.25rem)]">
               Todo empieza con un beso
             </h2>
             <ol className="beso-pasos">
@@ -197,7 +197,7 @@ export function EscenaBeso({ referencias, minimo }: Props) {
                     decoding="async"
                   />
                   <div>
-                    <h3 className="text-[1.625rem] leading-tight font-semibold lg:text-[2rem]">{p.titulo}</h3>
+                    <h3 className="text-[1.625rem] leading-tight lg:text-[2rem]">{p.titulo}</h3>
                     <p className="beso-frase mt-2 max-w-[21.79em] text-[1.0625rem]">{p.texto}</p>
                   </div>
                 </li>

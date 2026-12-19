@@ -31,7 +31,7 @@ export default function PaginaContacto() {
             { nombre: "Contacto", href: "/contacto" },
           ]}
         />
-        <h1 className="titular-lineas mt-6 text-[clamp(2.5rem,6.4vw,5.5rem)] leading-[0.98] font-semibold">
+        <h1 className="titular-lineas mt-6 text-[clamp(2.5rem,6.4vw,5.5rem)] leading-[0.98]">
           <TitularLineas partes={["Contacto"]} />
         </h1>
         <p className="mt-8 max-w-[32.05em] text-xl leading-relaxed">
@@ -44,7 +44,7 @@ export default function PaginaContacto() {
               WhatsApp
             </h2>
             <div className="mt-16">
-              <p className="cifras font-titular text-[clamp(3rem,7.4vw,6.5rem)] leading-none font-semibold">{TELEFONO}</p>
+              <p className="cifras font-titular text-[clamp(3rem,7.4vw,6.5rem)] leading-none">{TELEFONO}</p>
               <div className="mt-8 flex flex-wrap gap-3">
                 <a
                   href={enlaceWhatsApp("Hola YK, quiero hacer una consulta.")}
@@ -88,7 +88,7 @@ export default function PaginaContacto() {
 
         <section data-entra aria-labelledby="antes" className="mt-28 grid gap-x-12 gap-y-10 sm:mt-40 lg:grid-cols-12">
           <div data-entra className="lg:col-span-5">
-            <h2 data-lineas id="antes" className="text-[clamp(1.875rem,4vw,3.25rem)] font-semibold">
+            <h2 data-lineas id="antes" className="text-[clamp(1.875rem,4vw,3.25rem)]">
               Para que te respondan rápido
             </h2>
             <ul data-entra="filas" className="mt-8 grid gap-6 text-lg">

@@ -44,6 +44,13 @@ export const Abajo = (p: SVGProps<SVGSVGElement>) => (
   </Icono>
 );
 
+/** Chevrón hacia la derecha (el «›» de la barra de anuncios); girado 180° es el anterior. */
+export const Flecha = (p: SVGProps<SVGSVGElement>) => (
+  <Icono {...p}>
+    <path d="m9 6 6 6-6 6" />
+  </Icono>
+);
+
 export const Ajustes = (p: SVGProps<SVGSVGElement>) => (
   <Icono {...p}>
     <path d="M4 7h10M18 7h2M4 17h4M12 17h8" />

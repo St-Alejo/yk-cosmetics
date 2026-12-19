@@ -63,7 +63,7 @@ export function ZonasPortada({ zonas }: { zonas: ZonaVista[] }) {
           <h2
             data-lineas
             id="titulo-zonas"
-            className="font-titular text-[clamp(1.75rem,7vw,2.75rem)] leading-[1.15] font-semibold text-tinta-suave lg:text-[clamp(1.75rem,2.9vw,2.75rem)]"
+            className="font-titular text-[clamp(1.75rem,7vw,2.75rem)] leading-[1.15] text-tinta-suave lg:text-[clamp(1.75rem,2.9vw,2.75rem)]"
           >
             Compra por zonas
           </h2>
@@ -74,7 +74,7 @@ export function ZonasPortada({ zonas }: { zonas: ZonaVista[] }) {
                   href={`/${zona.slug}`}
                   onMouseEnter={() => setActiva(i)}
                   onFocus={() => setActiva(i)}
-                  className={`group flex min-h-11 items-baseline justify-between gap-3 font-titular text-[clamp(1.375rem,5.5vw,2.75rem)] leading-[1.15] font-semibold tracking-[-0.02em] transition-colors duration-200 lg:text-[clamp(1.75rem,2.9vw,2.75rem)] ${
+                  className={`group flex min-h-11 items-baseline justify-between gap-3 font-titular text-[clamp(1.375rem,5.5vw,2.75rem)] leading-[1.15] transition-colors duration-200 lg:text-[clamp(1.75rem,2.9vw,2.75rem)] ${
                     i === activa ? "text-tinta" : "text-tinta-suave hover:text-tinta"
                   }`}
                 >
@@ -106,7 +106,7 @@ export function ZonasPortada({ zonas }: { zonas: ZonaVista[] }) {
                     )}
                   </span>
                   <span className="mt-3 flex items-baseline justify-between gap-3">
-                    <span className="font-titular text-2xl leading-tight font-semibold group-hover:underline">{zona.nombre}</span>
+                    <span className="font-titular text-2xl leading-tight group-hover:underline">{zona.nombre}</span>
                     <span className="cifras text-sm font-semibold text-beso-hondo">{zona.productos}</span>
                   </span>
                   <span className="cifras mt-1 block text-base text-tinta-suave">

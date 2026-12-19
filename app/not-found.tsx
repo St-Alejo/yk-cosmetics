@@ -6,7 +6,7 @@ export default function NoEncontrada() {
   return (
     <Pagina>
       <div className="marco pt-12 sm:pt-20">
-        <h1 className="text-[clamp(2.5rem,7vw,5.5rem)] font-semibold">Esta página no existe</h1>
+        <h1 className="text-[clamp(2.5rem,7vw,5.5rem)]">Esta página no existe</h1>
         <p className="mt-4 max-w-xl text-lg">
           Puede que el enlace esté incompleto o que el producto ya no esté en el catálogo. Búscalo arriba por nombre o
           referencia, o entra por una categoría:

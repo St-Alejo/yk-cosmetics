@@ -12,7 +12,8 @@ function suscribir(avisar: () => void) {
 }
 
 /**
- * La lupa de la cabecera del celular: abre y cierra el buscador plegado (lib/buscador-movil.ts).
+ * La lupa de la cabecera del celular y de las pantallas de 1280 a 1440 px: abre y cierra el
+ * buscador plegado (lib/buscador-movil.ts).
  * Se cierra solo al cambiar de página, al buscar, con Escape y al tocar fuera de la cabecera.
  * Sin JavaScript no se muestra: el buscador queda abierto como segunda fila.
  */
@@ -52,7 +53,7 @@ export function BotonBuscar() {
       aria-expanded={abierto}
       aria-controls="buscador-cabecera"
       aria-label={abierto ? "Cerrar el buscador" : "Buscar en el catálogo"}
-      className="boton-buscar grid size-11 place-items-center transition-colors hover:text-beso md:hidden"
+      className="boton-buscar grid size-11 place-items-center transition-colors hover:text-beso md:hidden xl:grid min-[90rem]:hidden"
     >
       {abierto ? <Cerrar width={24} height={24} /> : <Lupa width={24} height={24} />}
     </button>

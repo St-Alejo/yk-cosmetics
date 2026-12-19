@@ -120,7 +120,7 @@ export function EscenaPedido({ pasos, lineas, minimo, surtido }: Props) {
         <div className="pedido-escenario">
           <div className="marco pedido-rejilla">
             <div className="pedido-texto">
-              <h2 id="titulo-mayor" className="text-[clamp(1.875rem,4vw,3.25rem)] font-semibold">
+              <h2 id="titulo-mayor" className="text-[clamp(1.875rem,4vw,3.25rem)]">
                 Compra por mayor
               </h2>
               <ol className="pedido-pasos">

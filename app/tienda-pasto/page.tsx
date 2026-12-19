@@ -62,7 +62,7 @@ export default function PaginaTienda() {
             { nombre: "Tienda en Pasto", href: "/tienda-pasto" },
           ]}
         />
-        <h1 className="titular-lineas mt-6 text-[clamp(2.125rem,5.6vw,5rem)] leading-[0.98] font-semibold">
+        <h1 className="titular-lineas mt-6 text-[clamp(2.125rem,5.6vw,5rem)] leading-[0.98]">
           <TitularLineas partes={["Tienda de maquillaje", "en Pasto"]} />
         </h1>
         <div className="mt-10 grid gap-x-12 gap-y-10 lg:grid-cols-12">
@@ -121,7 +121,7 @@ export default function PaginaTienda() {
           <h2
             data-lineas
             id="visita"
-            className="text-[clamp(1.875rem,4vw,3.25rem)] font-semibold"
+            className="text-[clamp(1.875rem,4vw,3.25rem)]"
           >
             Antes de venir
           </h2>
@@ -176,7 +176,7 @@ export default function PaginaTienda() {
         <h2
           data-lineas
           id="encuentras"
-          className="text-[clamp(1.875rem,4vw,3.25rem)] font-semibold"
+          className="text-[clamp(1.875rem,4vw,3.25rem)]"
         >
           Lo que encuentras en la tienda
         </h2>

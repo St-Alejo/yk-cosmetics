@@ -34,7 +34,7 @@ export default function PaginaOfertas() {
             { nombre: "Ofertas", href: "/ofertas" },
           ]}
         />
-        <h1 className="titular-lineas mt-6 text-[clamp(2.25rem,6vw,4.5rem)] font-semibold">
+        <h1 className="titular-lineas mt-6 text-[clamp(2.25rem,6vw,4.5rem)]">
           <TitularLineas partes={["Ofertas", "del catálogo"]} />
         </h1>
         <p className="mt-5 max-w-[38.46em] text-lg">
@@ -76,7 +76,7 @@ export default function PaginaOfertas() {
               )}
             </Link>
             <div className="px-6 pb-10 lg:col-span-6 lg:py-14 lg:pr-12 lg:pl-0">
-              <h2 id="titulo-promo" className="text-[clamp(1.875rem,3.5vw,3rem)] font-semibold">
+              <h2 id="titulo-promo" className="text-[clamp(1.875rem,3.5vw,3rem)]">
                 {promo.t.nombre}: {promo.promo.unidades} por{" "}
                 <span className="solo-detal">{formatoCOP(precioDetalDesdeMayor(promo.promo.precio))}</span>
                 <span className="solo-mayor">{formatoCOP(promo.promo.precio)}</span>
