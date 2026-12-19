@@ -1,4 +1,5 @@
-import { srcFoto, srcSetFoto, type Tarjeta } from "@/lib/tarjeta";
+import type { Tarjeta } from "@/lib/tarjeta";
+import { Imagen } from "./Imagen";
 
 interface Props {
   foto: Tarjeta["foto"];
@@ -15,8 +16,8 @@ export function encuadreFoto(nivel: 1 | 2): string {
 }
 
 /**
- * Foto tratada sobre su baldosa (el contenedor pone el color y la proporción 4:5).
- * Nivel 1: el producto recortado, flotando sobre el color.
+ * Foto tratada sobre su baldosa (el contenedor pone la escena y la proporción 4:5).
+ * Nivel 1: el producto en la vitrina (R9): recortado, apoyado en el suelo y con su sombra.
  * Nivel 2: la foto real con su propio fondo, a sangre (R7). Ya viene cortada a 4:5 y centrada
  * en el producto (scripts/tratar_fotos.py), así que llena la baldosa sin perderlo; antes iba
  * con un marco de color alrededor, que la hacía ver como una foto pegada.
@@ -30,10 +31,8 @@ export function FotoProducto({ foto, alt, sizes, prioridad = false, className = 
   }
   const encuadre = encuadreFoto(foto.nivel);
   return (
-    // eslint-disable-next-line @next/next/no-img-element -- fotos pregeneradas en 400 y 800 px (scripts/tratar_fotos.py)
-    <img
-      src={srcFoto(foto.base, 400)}
-      srcSet={srcSetFoto(foto.base)}
+    <Imagen
+      base={foto.base}
       sizes={sizes}
       width={800}
       height={1000}

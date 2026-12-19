@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { productoPorRef } from "@/lib/catalogo";
 import { MINIMO_PRIMERA_COMPRA, MINIMO_RECOMPRA, formatoCOP } from "@/lib/precios";
-import { baldosa, porcentajeOferta, rutaProducto, type Tarjeta } from "@/lib/tarjeta";
+import { ESCENA, porcentajeOferta, rutaProducto, type Tarjeta } from "@/lib/tarjeta";
 import { FotoProducto } from "./FotoProducto";
 import { DetalleOferta } from "./portada/OfertasPortada";
 import type { Franja } from "./TarjetaProducto";
@@ -54,7 +54,7 @@ function FranjaSurte({ muestra }: { muestra: Tarjeta[] }) {
       {muestra.length > 0 && (
         <div className="grid grid-cols-3 gap-2 sm:gap-3">
           {muestra.map((t) => (
-            <div key={t.ref} className={`relative aspect-[4/5] ${baldosa(t.ref)}`}>
+            <div key={t.ref} className={`relative aspect-[4/5] ${ESCENA}`}>
               <FotoProducto foto={t.foto} alt="" sizes="(min-width: 1024px) 12vw, 30vw" />
             </div>
           ))}
@@ -124,7 +124,7 @@ function FranjaProducto({
 }) {
   return (
     <div className={`grid gap-6 p-6 sm:grid-cols-[minmax(0,2fr)_minmax(0,3fr)] sm:items-center sm:gap-10 sm:p-10 ${fondo}`}>
-      <div className={`relative h-56 sm:h-80 ${baldosa(t.ref)}`}>
+      <div className={`relative h-56 sm:h-80 ${ESCENA}`}>
         <FotoProducto foto={t.foto} alt="" sizes={SIZES} />
       </div>
       <div>

@@ -17,6 +17,9 @@ function pedir(e: Event) {
   const tarjeta = el?.closest?.("[data-tarjeta]");
   const img = tarjeta?.querySelector<HTMLImageElement>("img[data-foto2]:not([srcset])");
   if (!img?.dataset.srcset) return;
+  // La fuente AVIF del <picture> (components/Imagen.tsx) va antes que el <img>.
+  const avif = img.parentElement?.querySelector<HTMLSourceElement>("source[data-srcset]");
+  if (avif?.dataset.srcset) avif.srcset = avif.dataset.srcset;
   img.srcset = img.dataset.srcset;
   img.src = img.dataset.src ?? "";
   img.decode().then(

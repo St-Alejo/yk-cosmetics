@@ -6,12 +6,13 @@ Entradas:
   research/revision/mascaras/<foto>.png   recorte de rembg (scripts/mascaras.py)
   data/ajustes-fotos.json                 decisiones a mano: {"<foto>": 1 | 2}
 Salidas:
-  public/productos/<foto>-800.webp y -400.webp   lienzo 4:5
+  public/productos/<foto>-{800,400}.{webp,avif}  lienzo 4:5
   data/fotos.json                                {<foto>: {base, ancho, alto, nivel, motivo}}
   research/revision/hojas/<categoria>-<n>.jpg    hojas de contacto (con --hojas)
 
 Niveles:
-  1. Recorte sobre fondo transparente: el sitio lo pone sobre la baldosa de su categoría.
+  1. Recorte sobre fondo transparente, normalizado y con sombra de contacto (scripts/vitrina.py):
+     el sitio lo pone sobre el tono de la escena.
   2. Foto real encuadrada a 4:5, cuando el recorte falla (mano que sostiene el producto,
      tono sobre piel, objeto que llena la foto, máscara dudosa).
 Nunca se altera el producto: solo un estiramiento leve de niveles y un enfoque suave.
@@ -28,12 +29,8 @@ MASCARAS = RAIZ / "research/revision/mascaras"
 HOJAS = RAIZ / "research/revision/hojas"
 SALIDA = RAIZ / "public/productos"
 ANCHO, ALTO = 800, 1000
-CAJA = (0.80, 0.76)  # el objeto ocupa como mucho este ancho x alto del lienzo
-# Solo para las hojas de revisión: la familia rosa del logo (R8-B, app/globals.css).
-BALDOSAS = {
-    "sombras": "#F6D7E0", "ojos": "#FBE6EC", "labios": "#F6D7E0", "rostro": "#F7EFED",
-    "cuidado-facial": "#F7EFED", "brochas": "#FBE6EC", "accesorios": "#FBE6EC", "ninas": "#F6D7E0",
-}
+# Solo para las hojas de revisión: el tono de la escena de la vitrina (R9, --color-escena).
+ESCENA = "#F5ECEA"
 
 
 def mascara_de(nombre, tam):
@@ -133,22 +130,21 @@ def quitar_islas(alfa, minimo=0.003):
     return salida
 
 
-def nivel1(rgb, m):
+def recorte(rgb, m):
+    """El producto solo, cortado a su contorno, con fondo transparente y el ajuste suave."""
     alfa = quitar_islas(rellenar_huecos(m))
     alfa = np.clip((alfa.astype(np.float32) - 20) * (255 / 215), 0, 255).astype(np.uint8)
     ys, xs = np.where(alfa > 40)
     x0, x1, y0, y1 = xs.min(), xs.max() + 1, ys.min(), ys.max() + 1
     rgba = np.dstack([rgb, alfa])[y0:y1, x0:x1]
-    obj = ajuste_suave(Image.fromarray(rgba, "RGBA"))
-    escala = min(ANCHO * CAJA[0] / obj.width, ALTO * CAJA[1] / obj.height)
-    escala = min(escala, 2.0)
-    obj = obj.resize((max(1, round(obj.width * escala)), max(1, round(obj.height * escala))), Image.LANCZOS)
-    lienzo = Image.new("RGBA", (ANCHO, ALTO), (0, 0, 0, 0))
-    # apoyado un poco abajo del centro, como sobre una mesa
-    x = (ANCHO - obj.width) // 2
-    y = int((ALTO - obj.height) * 0.58)
-    lienzo.alpha_composite(obj, (x, y))
-    return lienzo
+    return ajuste_suave(Image.fromarray(rgba, "RGBA"))
+
+
+def nivel1(rgb, m):
+    """Desde R9, el recorte va a la vitrina: misma caja, mismo suelo y sombra de contacto."""
+    from vitrina import escena
+
+    return escena(recorte(rgb, m))
 
 
 def nivel2(rgb, m):
@@ -170,11 +166,15 @@ def nivel2(rgb, m):
     return ajuste_suave(rec.resize((ANCHO, ALTO), Image.LANCZOS)).convert("RGB")
 
 
-def guardar(img, nombre):
-    SALIDA.mkdir(parents=True, exist_ok=True)
-    for lado in (800, 400):
-        v = img if lado == ANCHO else img.resize((lado, lado * ALTO // ANCHO), Image.LANCZOS)
-        v.save(SALIDA / f"{nombre}-{lado}.webp", "WEBP", quality=82, method=4)
+def guardar(img, nombre, nivel=2):
+    """WebP y AVIF de 800 y 400 px (scripts/vitrina.py): el nivel 1 con la calidad de la vitrina,
+    el nivel 2 con la de siempre (82)."""
+    from vitrina import guardar as guardar_vitrina
+
+    if nivel == 1:
+        guardar_vitrina(img, nombre)
+    else:
+        guardar_vitrina(img, nombre, calidad=82, metodo=4)
 
 
 def fuente(tam):
@@ -211,7 +211,7 @@ def hojas(productos, fotos):
                 hoja.paste(cruda, (x + (tw - cruda.width) // 2, y + (th - cruda.height) // 2))
                 info = fotos[nombre]
                 trat = Image.open(SALIDA / f"{nombre}-400.webp").convert("RGBA").resize((tw, th), Image.LANCZOS)
-                fondo = Image.new("RGBA", (tw, th), BALDOSAS.get(p["categoria"], "#F7EFED"))
+                fondo = Image.new("RGBA", (tw, th), ESCENA)
                 fondo.alpha_composite(trat)
                 hoja.paste(fondo.convert("RGB"), (x + tw + 6, y))
                 color = "#1C1014" if info["nivel"] == 1 else "#B00F37"
@@ -245,7 +245,7 @@ def main():
             if nombre in ajustes:
                 nivel, motivo = int(ajustes[nombre]), "a mano"
             img = nivel1(rgb, m) if nivel == 1 else nivel2(rgb, m)
-            guardar(img, nombre)
+            guardar(img, nombre, nivel)
             fotos[nombre] = {"base": f"/productos/{nombre}", "ancho": ANCHO, "alto": ALTO,
                              "nivel": nivel, "motivo": motivo, **medidas}
             hechas += 1

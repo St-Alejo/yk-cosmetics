@@ -4,7 +4,7 @@ import { useId, useMemo, useState } from "react";
 import { usePathname, useRouter, useSearchParams } from "next/navigation";
 import { buscar, formatoRef, type Seccion } from "@/lib/buscar";
 import { useIndice } from "@/lib/indice-cliente";
-import { baldosa, rutaProducto, type Tarjeta } from "@/lib/tarjeta";
+import { ESCENA, rutaProducto, type Tarjeta } from "@/lib/tarjeta";
 import { formatoCOP } from "@/lib/precios";
 import { FotoProducto } from "./FotoProducto";
 import { Cerrar, Lupa } from "./Iconos";
@@ -196,7 +196,7 @@ function CampoBusqueda({ inicial }: { inicial: string }) {
               )}
               {o.tipo === "producto" && (
                 <>
-                  <span className={`relative aspect-[4/5] w-11 shrink-0 ${baldosa(o.p.ref)}`}>
+                  <span className={`relative aspect-[4/5] w-11 shrink-0 ${ESCENA}`}>
                     <FotoProducto foto={o.p.foto} alt="" sizes="44px" />
                   </span>
                   <span className="min-w-0 flex-1">

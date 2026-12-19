@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { baldosa, rutaProducto, type Tarjeta } from "@/lib/tarjeta";
+import { ESCENA, rutaProducto, type Tarjeta } from "@/lib/tarjeta";
 import { FotoProducto } from "../FotoProducto";
 
 interface Props {
@@ -9,12 +9,12 @@ interface Props {
   className?: string;
 }
 
-/** Un producto como espécimen (PLAN §4): solo, sobre su baldosa, con el código a la vista. */
+/** Un producto como espécimen (PLAN §4): solo, sobre la escena de la vitrina, con el código a la vista. */
 export function Especimen({ t, sizes, prioridad = false, className = "" }: Props) {
   return (
     <Link
       href={rutaProducto(t.slug)}
-      className={`group relative block overflow-hidden ${baldosa(t.ref)} ${className}`}
+      className={`group relative block overflow-hidden ${ESCENA} ${className}`}
       aria-label={`${t.nombre}, referencia ${t.ref}`}
     >
       <FotoProducto

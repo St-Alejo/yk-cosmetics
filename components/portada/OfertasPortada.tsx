@@ -1,7 +1,8 @@
 import Link from "next/link";
 import { formatoCOP, precioDetalDesdeMayor } from "@/lib/precios";
 import type { PromoCantidad } from "@/lib/pedido";
-import { fondoBaldosa, rutaProducto, srcFoto, srcSetFoto, type Tarjeta } from "@/lib/tarjeta";
+import { ESCENA, rutaProducto, type Tarjeta } from "@/lib/tarjeta";
+import { Imagen } from "@/components/Imagen";
 import { encuadreFoto } from "../FotoProducto";
 
 export interface Oferta {
@@ -58,12 +59,10 @@ export function OfertasPortada({ ofertas }: { ofertas: Oferta[] }) {
         {ofertas.map(({ t, promo, descripcion }) => (
           <li key={t.ref}>
             <Link href={rutaProducto(t.slug)} className="group flex flex-col md:grid md:grid-cols-[4rem_1fr] md:gap-x-5">
-              <span className={`relative row-span-3 block aspect-[4/5] overflow-hidden ${fondoBaldosa(t.ref, t.foto)}`}>
+              <span className={`relative row-span-3 block aspect-[4/5] overflow-hidden ${ESCENA}`}>
                 {t.foto && (
-                  // eslint-disable-next-line @next/next/no-img-element -- fotos pregeneradas
-                  <img
-                    src={srcFoto(t.foto.base, 400)}
-                    srcSet={srcSetFoto(t.foto.base)}
+                  <Imagen
+                    base={t.foto.base}
                     sizes="(min-width: 768px) 4rem, 64vw"
                     width={800}
                     height={1000}

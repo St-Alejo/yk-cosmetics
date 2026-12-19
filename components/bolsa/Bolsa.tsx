@@ -19,7 +19,7 @@ import { mensajePedido } from "@/lib/mensaje-pedido";
 import { resumirPedido, type LineaResumen } from "@/lib/pedido";
 import { formatoCOP, precioDetalDesdeMayor } from "@/lib/precios";
 import { PROMO_INSTAGRAM } from "@/lib/promo";
-import { baldosa, rutaProducto } from "@/lib/tarjeta";
+import { ESCENA, rutaProducto } from "@/lib/tarjeta";
 import { FotoProducto } from "../FotoProducto";
 import { BarraMinimo } from "./BarraMinimo";
 import { Cantidad } from "./Cantidad";
@@ -295,7 +295,7 @@ function LineaBolsa({
         href={rutaProducto(p.slug)}
         tabIndex={-1}
         aria-hidden
-        className={`relative block aspect-[4/5] overflow-hidden ${baldosa(l.ref)}`}
+        className={`relative block aspect-[4/5] overflow-hidden ${ESCENA}`}
       >
         <FotoProducto foto={p.foto} alt="" sizes="104px" />
       </Link>

@@ -3,10 +3,11 @@
 import Link from "next/link";
 import { useEffect, useLayoutEffect, useRef, useState, type KeyboardEvent, type MouseEvent, type PointerEvent } from "react";
 import { formatoCOP } from "@/lib/precios";
-import { baldosa, rutaProducto, srcFoto, srcSetFoto, type Tarjeta } from "@/lib/tarjeta";
+import { baldosa, rutaProducto, type Tarjeta } from "@/lib/tarjeta";
 import { AccionPortada } from "./AccionPortada";
 import { InterruptorModo } from "@/components/InterruptorModo";
 import { TitularLineas } from "@/components/TitularLineas";
+import { Imagen } from "@/components/Imagen";
 
 interface Props {
   items: Tarjeta[];
@@ -182,10 +183,9 @@ export function ArcoPortada({ items, inicial }: Props) {
               className="outline-offset-[-6px]"
             >
               {p.foto && (
-                // eslint-disable-next-line @next/next/no-img-element -- fotos pregeneradas en 400 y 800 px
-                <img
-                  src={srcFoto(p.foto.base, 800)}
-                  srcSet={srcSetFoto(p.foto.base)}
+                <Imagen
+                  base={p.foto.base}
+                  ancho={800}
                   sizes="(min-width: 1024px) 22vw, (min-width: 640px) 31vw, 72vw"
                   width={800}
                   height={1000}

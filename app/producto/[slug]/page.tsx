@@ -4,7 +4,7 @@ import { categoriaPorSlug, productoPorSlug, productos, productosDe, type Product
 import { rutaSeccion } from "@/lib/indice";
 import { esquemaProducto } from "@/lib/esquema";
 import { DOMICILIO_PASTO, formatoCOP } from "@/lib/precios";
-import { aTarjeta, baldosa, srcFoto } from "@/lib/tarjeta";
+import { aTarjeta, srcFoto } from "@/lib/tarjeta";
 import { CopiarRef } from "@/components/CopiarRef";
 import { DatosEstructurados } from "@/components/DatosEstructurados";
 import { FilaProductos } from "@/components/FilaProductos";
@@ -88,7 +88,7 @@ export default async function Ficha({ params }: PageProps<"/producto/[slug]">) {
             <h1 className={`${tamTitulo} font-semibold`}>{p.nombre}</h1>
             {p.marca && <p className="mt-3 text-lg text-tinta-suave">{p.marca}</p>}
 
-            <div className={`mt-6 flex items-center justify-between gap-4 py-2 pr-2 pl-4 ${baldosa(p.ref)}`}>
+            <div className={`mt-6 flex items-center justify-between gap-4 py-2 pr-2 pl-4 bg-rosa-claro`}>
               <p className="cifras text-lg">
                 Ref. <strong className="text-2xl font-semibold">{p.ref}</strong>
               </p>

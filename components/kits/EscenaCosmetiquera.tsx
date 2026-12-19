@@ -4,6 +4,7 @@ import { useEffect, useRef, useState, type CSSProperties, type ReactNode } from 
 import { BOCA, LUGARES } from "@/lib/cosmetiquera";
 import { cuandoLibre } from "@/lib/movimiento";
 import { Secuencia } from "@/lib/secuencia";
+import { Imagen } from "@/components/Imagen";
 
 /**
  * Cabecera de /kits: «La cosmetiquera» (PLAN-REDISENO §5.2). Una cosmetiquera YK renderizada en
@@ -41,13 +42,13 @@ function Capa({ productos, refs }: { productos: ProductoEscena[]; refs?: React.R
       {productos.map((p, i) => {
         const l = LUGARES[i % LUGARES.length];
         return p.foto ? (
-          // eslint-disable-next-line @next/next/no-img-element -- fotos pregeneradas en 400 y 800 px
-          <img
+          <Imagen
             key={p.ref}
             ref={(el) => {
               if (refs) refs.current[i] = el;
             }}
-            src={`${p.foto}-400.webp`}
+            base={p.foto}
+            sizes="(min-width: 1024px) 14vw, 30vw"
             width={400}
             height={500}
             alt=""

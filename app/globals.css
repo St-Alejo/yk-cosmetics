@@ -12,7 +12,12 @@
   --color-tinta-suave: #5c4a51;
   /* Un paso más hondo que el fondo: campos, controles y paneles (sin bordes). */
   --color-fondo-hondo: #f5ecea;
-  /* Baldosas y campos de sección: rosa claro, rosa y hueso. */
+  /*
+   * La escena de la vitrina (R9, PLAN-R9 §2.1): el único tono detrás de cada producto. Las fotos
+   * traen su sombra de contacto horneada (scripts/vitrina.py) y el lienzo transparente.
+   */
+  --color-escena: #f5ecea;
+  /* Campos de sección: rosa claro, rosa y hueso (desde R9 ya no van detrás de los productos). */
   --color-hueso: #f7efed;
   --color-rosa-claro: #fbe6ec;
   --color-rosa: #f6d7e0;
@@ -952,8 +957,9 @@ html[data-modo="mayor"] .segmento-mayor {
 .group:focus-visible [data-foto2][data-lista] {
   opacity: 1;
 }
-.group:hover [data-foto2][data-lista] ~ .foto-uno,
-.group:focus-visible [data-foto2][data-lista] ~ .foto-uno {
+/* Cada foto va en su <picture> (components/Imagen.tsx): ya no son hermanas, de ahí el :has(). */
+.group:hover [data-foto]:has([data-foto2][data-lista]) .foto-uno,
+.group:focus-visible [data-foto]:has([data-foto2][data-lista]) .foto-uno {
   opacity: 0;
 }
 

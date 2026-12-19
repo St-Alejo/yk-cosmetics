@@ -61,9 +61,12 @@ test("cada producto tiene al menos una foto tratada y sus archivos existen", () 
     assert.ok(tratadas.length > 0, `${p.ref} sin foto tratada`);
     for (const f of tratadas) {
       assert.ok(f.nivel === 1 || f.nivel === 2, `${f.origen} sin nivel`);
+      // WebP y su gemelo AVIF (R9.1, scripts/vitrina.py), que el sitio sirve primero.
       for (const tam of ["800", "400"]) {
-        const archivo = new URL(`public${f.base}-${tam}.webp`, raiz);
-        assert.ok(existsSync(archivo), `falta ${archivo.pathname}`);
+        for (const formato of ["webp", "avif"]) {
+          const archivo = new URL(`public${f.base}-${tam}.${formato}`, raiz);
+          assert.ok(existsSync(archivo), `falta ${archivo.pathname}`);
+        }
       }
     }
   }

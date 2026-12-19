@@ -58,7 +58,7 @@ export function BarraMovil({ categorias }: Props) {
   return (
     <>
       <nav aria-label="Atajos" className="barra-movil fixed inset-x-0 bottom-0 z-50 bg-tinta md:hidden">
-        <ul className="grid grid-cols-5 pb-[env(safe-area-inset-bottom)]">
+        <ul className="grid grid-cols-5 px-3 pb-[env(safe-area-inset-bottom)]">
           <li>
             <Link href="/" aria-current={ruta === "/" ? "page" : undefined} className={`${ITEM} ${activo(ruta === "/")}`}>
               <Casa width={22} height={22} />

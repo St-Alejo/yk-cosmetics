@@ -3,7 +3,8 @@
 import Link from "next/link";
 import { useState } from "react";
 import { formatoCOP } from "@/lib/precios";
-import { BALDOSAS, srcFoto, srcSetFoto } from "@/lib/tarjeta";
+import { BALDOSAS } from "@/lib/tarjeta";
+import { Imagen } from "@/components/Imagen";
 
 export interface ZonaVista {
   slug: string;
@@ -37,11 +38,10 @@ export function ZonasPortada({ zonas }: { zonas: ZonaVista[] }) {
             <div className={`forma-beso absolute inset-0 transition-colors duration-300 ${BALDOSAS[activa % BALDOSAS.length]}`} />
             {zonas.map((zona, i) =>
               zona.foto ? (
-                // eslint-disable-next-line @next/next/no-img-element -- fotos pregeneradas en 400 y 800 px
-                <img
+                <Imagen
                   key={zona.slug}
-                  src={srcFoto(zona.foto.base, 800)}
-                  srcSet={srcSetFoto(zona.foto.base)}
+                  base={zona.foto.base}
+                  ancho={800}
                   sizes="(min-width: 1024px) 34vw, 70vw"
                   width={800}
                   height={1000}
@@ -94,10 +94,8 @@ export function ZonasPortada({ zonas }: { zonas: ZonaVista[] }) {
                 <Link href={`/${zona.slug}`} className="group block">
                   <span className={`relative block aspect-[4/5] overflow-hidden ${BALDOSAS[i % BALDOSAS.length]}`}>
                     {zona.foto && (
-                      // eslint-disable-next-line @next/next/no-img-element -- fotos pregeneradas en 400 y 800 px
-                      <img
-                        src={srcFoto(zona.foto.base, 400)}
-                        srcSet={srcSetFoto(zona.foto.base)}
+                      <Imagen
+                        base={zona.foto.base}
                         sizes="64vw"
                         width={800}
                         height={1000}

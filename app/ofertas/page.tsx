@@ -7,10 +7,11 @@ import { TarjetaProducto } from "@/components/TarjetaProducto";
 import { enlaceWhatsApp } from "@/lib/contacto";
 import { REF_PROMO, ofertas } from "@/lib/portada";
 import { formatoCOP, precioDetalDesdeMayor } from "@/lib/precios";
-import { rutaProducto, srcFoto, srcSetFoto } from "@/lib/tarjeta";
+import { rutaProducto } from "@/lib/tarjeta";
 import { TitularLineas } from "@/components/TitularLineas";
 import { Pagina } from "@/components/Pagina";
 import { Rueda } from "@/components/Rueda";
+import { Imagen } from "@/components/Imagen";
 
 export const metadata: Metadata = {
   title: "Ofertas del catálogo",
@@ -62,10 +63,9 @@ export default function PaginaOfertas() {
           <section data-entra aria-labelledby="titulo-promo" className="mt-24 grid gap-8 bg-rosa-claro lg:grid-cols-12">
             <Link href={rutaProducto(promo.t.slug)} className="relative block aspect-[4/3] overflow-hidden lg:col-span-6 lg:aspect-auto lg:min-h-[28rem]">
               {promo.t.foto && (
-                // eslint-disable-next-line @next/next/no-img-element -- fotos pregeneradas en 400 y 800 px
-                <img
-                  src={srcFoto(promo.t.foto.base, 800)}
-                  srcSet={srcSetFoto(promo.t.foto.base)}
+                <Imagen
+                  base={promo.t.foto.base}
+                  ancho={800}
                   sizes="(min-width: 1024px) 50vw, 100vw"
                   width={800}
                   height={1000}

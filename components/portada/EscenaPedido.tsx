@@ -5,6 +5,7 @@ import { useEffect, useRef, useState, type CSSProperties } from "react";
 import { Rueda } from "@/components/Rueda";
 import { prefiereQuieto } from "@/lib/movimiento";
 import { formatoCOP } from "@/lib/precios";
+import { Imagen } from "@/components/Imagen";
 
 /**
  * Escena «El pedido se llena» (PLAN-REDISENO §6), al abrir la franja mayorista de la portada.
@@ -146,13 +147,13 @@ export function EscenaPedido({ pasos, lineas, minimo, surtido }: Props) {
                 <div className="pedido-adentro" />
                 {lineas.map((l, i) =>
                   l.foto ? (
-                    // eslint-disable-next-line @next/next/no-img-element -- fotos pregeneradas en 400 y 800 px
-                    <img
+                    <Imagen
                       key={l.ref}
                       ref={(el) => {
                         productos.current[i] = el;
                       }}
-                      src={`${l.foto}-400.webp`}
+                      base={l.foto}
+                      sizes="(min-width: 1024px) 12vw, 30vw"
                       width={400}
                       height={500}
                       alt=""

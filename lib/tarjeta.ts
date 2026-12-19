@@ -67,37 +67,43 @@ export function rutaProducto(slug: string): string {
 }
 
 /**
- * Baldosas de la familia rosa del logo (R8-B, research/colorimetria.md): cada producto vive
- * siempre sobre el mismo tono, que sale de su referencia. Como el catálogo va en orden de
- * referencia, la rejilla rota sola entre rosa claro, rosa y hueso.
+ * La vitrina (R9, PLAN-R9 §2.1): todos los productos están fotografiados en el mismo estudio,
+ * sobre un único tono de escena. Las fotos recortadas (nivel 1, scripts/vitrina.py) traen su
+ * sombra de contacto y el lienzo transparente, así que el tono lo pone la baldosa; las fotos
+ * reales a sangre (nivel 2) la cubren entera y solo lo dejan ver mientras cargan.
  */
-export const BALDOSAS = ["bg-rosa-claro", "bg-rosa", "bg-hueso"] as const;
+export const ESCENA = "bg-escena";
 
 /**
- * Fondo de la baldosa según la foto: el tono de la serie para las recortadas (nivel 1); hueso
- * para las de nivel 2, que la cubren entera con su propio fondo y solo dejan ver el color
- * mientras cargan.
+ * Los campos rosa de la familia del logo (R8-B, research/colorimetria.md). Desde R9 ya no van
+ * detrás de los productos: quedan para campos editoriales, como el de la portada, que cambia
+ * con el producto que muestra.
  */
-export function fondoBaldosa(ref: string, foto: { nivel: 1 | 2 } | null | undefined): string {
-  return foto?.nivel === 2 ? "bg-hueso" : baldosa(ref);
-}
+export const BALDOSAS = ["bg-rosa-claro", "bg-rosa", "bg-hueso"] as const;
 
 /** Desfase por serie, para que dos categorías vecinas no empiecen en el mismo tono. */
 const DESFASE_SERIE: Record<string, number> = { S: 1, P: 2, L: 0, R: 1, C: 2, B: 1, A: 0, N: 0, T: 0 };
 
+/** El campo rosa que le toca a una referencia (lo usa el campo de la portada). */
 export function baldosa(ref: string): (typeof BALDOSAS)[number] {
   const numero = Number.parseInt(ref.slice(1), 10) || 0;
   const desfase = DESFASE_SERIE[ref[0]?.toUpperCase() ?? ""] ?? 0;
   return BALDOSAS[(numero + desfase) % BALDOSAS.length];
 }
 
-/** Las fotos tratadas salen en 400 y 800 px de ancho (scripts/tratar_fotos.py). */
-export function srcFoto(base: string, ancho: 400 | 800 = 400): string {
-  return `${base}-${ancho}.webp`;
+/** Las fotos tratadas salen en 400 y 800 px de ancho (scripts/tratar_fotos.py, scripts/vitrina.py). */
+export type Formato = "webp" | "avif";
+
+/**
+ * Cada foto sale en WebP y en AVIF (scripts/vitrina.py, R9.1): el AVIF pesa un 26 % menos con la
+ * misma fidelidad y va primero en el `<picture>` (components/Imagen.tsx); el WebP es el respaldo.
+ */
+export function srcFoto(base: string, ancho: 400 | 800 = 400, formato: Formato = "webp"): string {
+  return `${base}-${ancho}.${formato}`;
 }
 
-export function srcSetFoto(base: string): string {
-  return `${srcFoto(base, 400)} 400w, ${srcFoto(base, 800)} 800w`;
+export function srcSetFoto(base: string, formato: Formato = "webp"): string {
+  return `${srcFoto(base, 400, formato)} 400w, ${srcFoto(base, 800, formato)} 800w`;
 }
 
 /** Nombre de la transición compartida entre la baldosa y la foto de la ficha (ViewTransition). */

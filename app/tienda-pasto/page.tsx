@@ -15,7 +15,7 @@ import {
 } from "@/lib/contacto";
 import { esquemaTienda } from "@/lib/esquema";
 import { zonas } from "@/lib/portada";
-import { baldosa } from "@/lib/tarjeta";
+import { ESCENA } from "@/lib/tarjeta";
 import { TitularLineas } from "@/components/TitularLineas";
 import { Pagina } from "@/components/Pagina";
 import { Rueda } from "@/components/Rueda";
@@ -185,7 +185,7 @@ export default function PaginaTienda() {
             <li key={z.slug}>
               <Link href={`/${z.slug}`} className="group block">
                 <span
-                  className={`relative block aspect-square overflow-hidden ${baldosa(z.t.ref)}`}
+                  className={`relative block aspect-square overflow-hidden ${ESCENA}`}
                 >
                   <FotoProducto
                     foto={z.t.foto}

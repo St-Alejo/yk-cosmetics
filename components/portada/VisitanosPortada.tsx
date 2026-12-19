@@ -1,7 +1,8 @@
 import Link from "next/link";
 import { BODEGA, LOCAL, MAPA_BODEGA, MAPA_LOCAL, TELEFONO, enlaceWhatsApp } from "@/lib/contacto";
 import { DOMICILIO_PASTO, formatoCOP } from "@/lib/precios";
-import { baldosa, srcFoto, type Tarjeta } from "@/lib/tarjeta";
+import { ESCENA, type Tarjeta } from "@/lib/tarjeta";
+import { Imagen } from "@/components/Imagen";
 
 const ANCHOS = ["w-[112px] sm:w-[150px]", "w-[84px] sm:w-[112px]", "w-[168px] sm:w-[225px]"];
 
@@ -9,11 +10,11 @@ function Tira({ fotos, copia = false }: { fotos: Tarjeta[]; copia?: boolean }) {
   return (
     <ul className="flex gap-2 pr-2" aria-hidden={copia || undefined}>
       {fotos.map((t, i) => (
-        <li key={t.ref} className={`relative h-[110px] shrink-0 sm:h-[150px] ${ANCHOS[i % ANCHOS.length]} ${baldosa(t.ref)}`}>
+        <li key={t.ref} className={`relative h-[110px] shrink-0 sm:h-[150px] ${ANCHOS[i % ANCHOS.length]} ${ESCENA}`}>
           {t.foto && (
-            // eslint-disable-next-line @next/next/no-img-element -- fotos pregeneradas
-            <img
-              src={srcFoto(t.foto.base, 400)}
+            <Imagen
+              base={t.foto.base}
+              sizes="(min-width: 640px) 225px, 168px"
               width={800}
               height={1000}
               alt={copia ? "" : t.nombre}

@@ -1,8 +1,9 @@
 import Link from "next/link";
 import { MINIMO_PRIMERA_COMPRA, MINIMO_RECOMPRA, formatoCOP } from "@/lib/precios";
-import { srcFoto, srcSetFoto, type Tarjeta } from "@/lib/tarjeta";
+import type { Tarjeta } from "@/lib/tarjeta";
 import { BarraDemo } from "./BarraDemo";
 import { EscenaPedido, type LineaEscena } from "./EscenaPedido";
+import { Imagen } from "@/components/Imagen";
 
 const PASOS = [
   "Pon «Compro para vender» y mira los precios por mayor.",
@@ -36,10 +37,9 @@ export function FranjaMayorista({ foto, surtido }: Props) {
           className="relative col-span-2 block aspect-[4/3] overflow-hidden bg-rosa-claro lg:col-[1/6] lg:row-[1/3] lg:aspect-auto"
         >
           {foto.foto && (
-            // eslint-disable-next-line @next/next/no-img-element -- fotos pregeneradas en 400 y 800 px
-            <img
-              src={srcFoto(foto.foto.base, 800)}
-              srcSet={srcSetFoto(foto.foto.base)}
+            <Imagen
+              base={foto.foto.base}
+              ancho={800}
               sizes="(min-width: 1024px) 38vw, 100vw"
               width={800}
               height={1000}

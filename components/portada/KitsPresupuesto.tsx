@@ -1,7 +1,8 @@
 import Link from "next/link";
 import type { KitPresupuestoResuelto } from "@/lib/kits";
 import { formatoCOP } from "@/lib/precios";
-import { srcFoto, type Tarjeta } from "@/lib/tarjeta";
+import type { Tarjeta } from "@/lib/tarjeta";
+import { Imagen } from "@/components/Imagen";
 
 export type KitConFotos = KitPresupuestoResuelto & { tarjetas: Tarjeta[] };
 
@@ -17,10 +18,10 @@ export function FotosKit({ tarjetas, tam = "h-[72%]" }: { tarjetas: Tarjeta[]; t
     <div className="absolute inset-x-[4%] bottom-0 flex h-full items-end justify-center">
       {tarjetas.map((t, i) =>
         t.foto ? (
-          // eslint-disable-next-line @next/next/no-img-element -- fotos pregeneradas en 400 y 800 px
-          <img
+          <Imagen
             key={t.ref}
-            src={srcFoto(t.foto.base, 400)}
+            base={t.foto.base}
+            sizes="(min-width: 1024px) 24vw, 40vw"
             width={800}
             height={1000}
             alt=""

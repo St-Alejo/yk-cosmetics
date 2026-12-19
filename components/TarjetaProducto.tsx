@@ -1,9 +1,10 @@
 import Link from "next/link";
 import { ViewTransition, type ReactNode } from "react";
-import { etiquetaTonos, fondoBaldosa, nombreFoto, porcentajeOferta, rutaProducto, srcFoto, srcSetFoto, type Tarjeta } from "@/lib/tarjeta";
+import { ESCENA, etiquetaTonos, nombreFoto, porcentajeOferta, rutaProducto, type Tarjeta } from "@/lib/tarjeta";
 import { AgregarTarjeta } from "./bolsa/AgregarTarjeta";
 import { EnlaceBaldosa } from "./EnlaceBaldosa";
 import { FotoProducto, encuadreFoto } from "./FotoProducto";
+import { Imagen } from "./Imagen";
 import { PrecioTarjeta } from "./Precio";
 import { SegundaFoto } from "./SegundaFoto";
 
@@ -39,14 +40,13 @@ const SIZES = "(min-width: 1536px) 18vw, (min-width: 1280px) 23vw, (min-width: 7
  */
 export function TarjetaProducto({ t, prioridad = false, sizes = SIZES, titulo: Titulo = "h2", morph = true, dormida = false }: Props) {
   const foto = (
-    <div data-foto className={`relative aspect-[4/5] overflow-hidden ${fondoBaldosa(t.ref, t.foto)}`}>
+    <div data-foto className={`relative aspect-[4/5] overflow-hidden ${ESCENA}`}>
       {t.foto2 && !dormida && (
         // Sin src: SegundaFoto la pide al primer paso del ratón (ver ese archivo).
-        // eslint-disable-next-line @next/next/no-img-element -- fotos pregeneradas en 400 y 800 px
-        <img
+        <Imagen
+          base={t.foto2.base}
+          diferida
           data-foto2
-          data-src={srcFoto(t.foto2.base, 400)}
-          data-srcset={srcSetFoto(t.foto2.base)}
           sizes={sizes}
           width={800}
           height={1000}
@@ -190,7 +190,7 @@ export function Rejilla({
           exit={{ filtro: "sale", default: "none" }}
           default="none"
         >
-          <li className={`${clase} py-3`} data-tanda={n >= mostrar ? "" : undefined}>
+          <li className={`${clase} py-6 sm:py-3`} data-tanda={n >= mostrar ? "" : undefined}>
             {franja.nodo}
           </li>
         </ViewTransition>,
