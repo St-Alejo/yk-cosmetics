@@ -34,7 +34,7 @@ function Tira({ fotos, copia = false }: { fotos: Tarjeta[]; copia?: boolean }) {
  */
 export function VisitanosPortada({ fotos }: { fotos: Tarjeta[] }) {
   return (
-    <section aria-labelledby="titulo-visitanos" className="mt-28 overflow-hidden bg-beso pt-12 pb-16 text-fondo sm:mt-40 sm:pb-20">
+    <section aria-labelledby="titulo-visitanos" className="mt-16 overflow-hidden bg-beso pt-12 pb-16 text-fondo sm:mt-40 sm:pb-20">
       <div className="marquesina">
         <Tira fotos={fotos} />
         <Tira fotos={fotos} copia />

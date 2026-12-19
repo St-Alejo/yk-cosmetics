@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { useEffect, useMemo } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 import { useRouter, useSearchParams } from "next/navigation";
 import { buscar } from "@/lib/buscar";
 import { enlaceWhatsApp } from "@/lib/contacto";
@@ -9,6 +9,7 @@ import { rutaProducto } from "@/lib/tarjeta";
 import { useIndice } from "@/lib/indice-cliente";
 import { BarraPedido } from "./bolsa/BarraPedido";
 import { Rejilla } from "./TarjetaProducto";
+import { TANDA, VerMas, animarTanda, baldosasEntre } from "./VerMas";
 
 const SUGERENCIAS = [
   { nombre: "Pestañinas", href: "/ojos/pestaninas" },
@@ -53,6 +54,21 @@ export function ResultadosBusqueda() {
   const router = useRouter();
   const { indice, fallo } = useIndice(q.length > 0);
   const r = useMemo(() => (indice && q ? buscar(indice, q) : null), [indice, q]);
+  // De a 24 baldosas, como el catálogo (R10.2: «labial» traía 66 de una vez, 17 pantallas en el
+  // celular). Cada búsqueda nueva vuelve a la primera tanda.
+  const [tanda, setTanda] = useState({ q, n: TANDA });
+  const mostrar = tanda.q === q ? tanda.n : TANDA;
+  // Tras «Ver 24 más», el foco pasa a la primera baldosa nueva y la tanda sube en cascada.
+  const resultados = useRef<HTMLDivElement>(null);
+  const desde = useRef<number | null>(null);
+  useEffect(() => {
+    const i = desde.current;
+    const lista = resultados.current?.querySelector("ul");
+    if (i === null || !lista) return;
+    desde.current = null;
+    lista.querySelector<HTMLElement>(`li[data-i="${i}"] a`)?.focus({ preventScroll: true });
+    animarTanda(baldosasEntre(lista, i, mostrar));
+  }, [mostrar]);
 
   // Una referencia exacta abre su ficha (criterio de la fase 2: «P034»).
   const exacta = r?.exacta;
@@ -94,8 +110,16 @@ export function ResultadosBusqueda() {
       )}
 
       {r && !exacta && r.productos.length > 0 && (
-        <div className="mt-10">
-          <Rejilla items={r.productos} />
+        <div ref={resultados} className="mt-10">
+          <Rejilla items={r.productos} mostrar={mostrar} />
+          <VerMas
+            vistos={Math.min(mostrar, r.productos.length)}
+            total={r.productos.length}
+            verMas={() => {
+              desde.current = mostrar;
+              setTanda({ q, n: mostrar + TANDA });
+            }}
+          />
         </div>
       )}
 

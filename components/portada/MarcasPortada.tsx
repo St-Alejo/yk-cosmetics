@@ -13,7 +13,7 @@ export function MarcasPortada({
   marcas: { nombre: string; productos: number }[];
 }) {
   return (
-    <section aria-labelledby="titulo-marcas" className="marco mt-28 sm:mt-40">
+    <section aria-labelledby="titulo-marcas" className="marco mt-16 sm:mt-40">
       <div data-entra className="grid grid-cols-2 gap-1.5 lg:grid-cols-4 lg:gap-2">
         <div data-entra className="col-span-2 flex min-h-30 flex-col justify-between bg-beso p-6 text-fondo lg:aspect-[3/1] lg:min-h-0">
           <h2

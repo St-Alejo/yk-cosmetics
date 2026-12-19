@@ -67,7 +67,7 @@ function BolsaLlena({ bolsa, indice }: { bolsa: EstadoBolsa; indice: Indice }) {
   const enviar = useRef<HTMLAnchorElement>(null);
 
   return (
-    <div className="mt-8 grid gap-x-12 gap-y-12 lg:grid-cols-12">
+    <div className="mt-8 grid grid-cols-[minmax(0,1fr)] gap-x-12 gap-y-12 lg:grid-cols-12">
       {/* La barra hacia el precio por mayor va arriba, a todo el ancho (PLAN-R9 §6): en el celular
           ya no queda debajo de todas las líneas. */}
       <section aria-label="Precio por mayor" data-minimo className="bg-fondo-hondo p-5 sm:p-6 lg:col-span-12">

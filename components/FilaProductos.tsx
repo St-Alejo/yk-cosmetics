@@ -19,7 +19,7 @@ interface Props {
 export function FilaProductos({ titulo, items, enlace, morph = true }: Props) {
   const id = `fila-${slug(titulo)}`;
   return (
-    <section data-entra className="mt-24" aria-labelledby={id}>
+    <section data-entra className="mt-16 sm:mt-24" aria-labelledby={id}>
       <div data-entra className="marco flex flex-wrap items-baseline justify-between gap-x-6 gap-y-2">
         <h2 data-lineas id={id} className="text-[clamp(1.875rem,3.5vw,2.75rem)]">
           {titulo}

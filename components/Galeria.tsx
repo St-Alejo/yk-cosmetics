@@ -123,7 +123,7 @@ export function Galeria({ fotos, nombre, codigo }: { fotos: FotoGaleria[]; nombr
                 key={f.base}
                 data-diapositiva
                 data-actual={i === actual ? "" : undefined}
-                className={`relative aspect-[4/5] w-full shrink-0 snap-center overflow-hidden ${ESCENA}`}
+                className={`relative aspect-square w-full shrink-0 snap-center overflow-hidden sm:aspect-[4/5] ${ESCENA}`}
               >
                 <FotoProducto
                   foto={f}

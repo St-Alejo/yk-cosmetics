@@ -56,7 +56,7 @@ export function PedidoRapido() {
   }
 
   return (
-    <div className="mt-10 grid gap-x-12 gap-y-10 lg:grid-cols-12">
+    <div className="mt-10 grid grid-cols-[minmax(0,1fr)] gap-x-12 gap-y-10 lg:grid-cols-12">
       <div className="lg:col-span-5">
         <label htmlFor={`${id}-lista`} className="text-[clamp(1.375rem,2.4vw,1.75rem)] leading-snug font-semibold">
           Tu lista

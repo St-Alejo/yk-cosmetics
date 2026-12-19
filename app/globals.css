@@ -1020,6 +1020,31 @@ html:not([data-js]) .tocador-controles {
   justify-self: center;
   width: min(100%, 28rem);
 }
+/* En el celular (R10.2) la franja se aprieta: menos aire, pasos más chicos y la bolsa a tres
+   cuartos del ancho. Mide 1.300 px en vez de 1.700. */
+@media (max-width: 767px) {
+  .pedido-escenario {
+    padding-block: 3.5rem;
+  }
+  .pedido-rejilla {
+    gap: 2.5rem;
+  }
+  .pedido-pasos {
+    margin-top: 1.25rem;
+    gap: 0.75rem;
+    font-size: 1.0625rem;
+  }
+  .pedido-accion {
+    margin-top: 1.75rem;
+  }
+  .pedido-figura {
+    width: 100%;
+  }
+  .pedido-bolsa {
+    width: 72%;
+    margin-inline: auto;
+  }
+}
 /*
  * La bolsa YK, dibujada: asa, los productos que asoman por la boca y el frente con el beso. No hay
  * pared de atrás: los productos salen de la boca sobre la tinta, y una sombra de contacto en el
@@ -1647,6 +1672,63 @@ body:has([data-barra-pedido]) {
 }
 
 /*
+ * Preguntas de /mayoristas (R10.2): en el celular, un acordeón sobre baldosas hueso; desde 768 px
+ * se ven todas abiertas, como antes. Donde el navegador no sabe abrir el contenido con CSS
+ * (::details-content), queda el acordeón también en pantallas anchas.
+ */
+.pregunta > summary {
+  list-style: none;
+}
+.pregunta > summary::-webkit-details-marker {
+  display: none;
+}
+.pregunta-signo {
+  flex-shrink: 0;
+  font-size: 1.75rem;
+  font-weight: 400;
+  line-height: 1;
+  transition: rotate var(--mov-puntero) var(--ease-salida);
+}
+.pregunta[open] .pregunta-signo {
+  rotate: 45deg;
+}
+@media (max-width: 767px) {
+  .pregunta {
+    background: var(--color-hueso);
+    padding-inline: 1rem;
+  }
+  .pregunta > summary {
+    font-size: 1.0625rem;
+    line-height: 1.35;
+  }
+  .pregunta > p {
+    font-size: 1rem;
+    padding-bottom: 1.125rem;
+  }
+}
+@supports selector(::details-content) {
+  @media (min-width: 768px) {
+    .pregunta > summary {
+      min-height: 0;
+      padding-block: 0;
+      pointer-events: none;
+      cursor: default;
+    }
+    .pregunta-signo {
+      display: none;
+    }
+    .pregunta::details-content {
+      content-visibility: visible;
+      block-size: auto;
+    }
+    .pregunta > p {
+      margin-top: 0.5rem;
+      padding-bottom: 0;
+    }
+  }
+}
+
+/*
  * Lo que se despliega (el detalle del pedido en la bolsa) abre con altura animada donde el
  * navegador sabe interpolar hasta «auto»; en los demás abre de golpe, como siempre.
  */
@@ -1771,4 +1853,18 @@ html.lenis body {
   width: 100%;
   max-width: 90rem;
   padding-inline: var(--margen);
+}
+
+/* La tanda que trae «Ver más» sube en cascada (components/VerMas.tsx, animarTanda). */
+@keyframes tanda-sube {
+  from {
+    opacity: 0;
+    translate: 0 1.25rem;
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  [data-recien] {
+    animation: tanda-sube 520ms var(--ease-salida) backwards;
+    animation-delay: calc(var(--k, 0) * 45ms);
+  }
 }

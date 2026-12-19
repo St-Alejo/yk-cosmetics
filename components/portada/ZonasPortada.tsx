@@ -26,7 +26,7 @@ export function ZonasPortada({ zonas }: { zonas: ZonaVista[] }) {
   const [activa, setActiva] = useState(0);
   const z = zonas[activa];
   return (
-    <section id="zonas" aria-labelledby="titulo-zonas" className="marco mt-24 scroll-mt-6 sm:mt-32">
+    <section id="zonas" aria-labelledby="titulo-zonas" className="marco mt-16 scroll-mt-6 sm:mt-32">
       <div data-entra className="grid items-end gap-x-10 gap-y-8 lg:grid-cols-12">
         <div className="relative hidden md:block lg:order-2 lg:col-span-7">
           <Link
@@ -104,12 +104,11 @@ export function ZonasPortada({ zonas }: { zonas: ZonaVista[] }) {
                       />
                     )}
                   </span>
-                  <span className="mt-3 flex items-baseline justify-between gap-3">
-                    <span className="font-titular text-2xl leading-tight group-hover:underline">{zona.nombre}</span>
-                    <span className="cifras text-sm font-semibold text-beso-hondo">{zona.productos}</span>
-                  </span>
+                  {/* El conteo va con el precio: suelto a la derecha se leía junto al nombre de la baldosa
+                      siguiente («60 Ojos»). */}
+                  <span className="mt-3 block font-titular text-2xl leading-tight group-hover:underline">{zona.nombre}</span>
                   <span className="cifras mt-1 block text-base text-tinta-suave">
-                    Desde <span className="solo-detal">{formatoCOP(zona.desde.detal)}</span>
+                    {zona.productos} productos, desde <span className="solo-detal">{formatoCOP(zona.desde.detal)}</span>
                     <span className="solo-mayor">{formatoCOP(zona.desde.mayor)}</span>
                   </span>
                 </Link>

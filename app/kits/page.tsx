@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { Fragment } from "react";
 import { AgregarVarios } from "@/components/bolsa/AgregarVarios";
 import { BarraPedido } from "@/components/bolsa/BarraPedido";
 import { Migas } from "@/components/Migas";
@@ -13,6 +14,7 @@ import { aTarjeta, rutaProducto } from "@/lib/tarjeta";
 import { TitularLineas } from "@/components/TitularLineas";
 import { Pagina } from "@/components/Pagina";
 import { EscenaCosmetiquera } from "@/components/kits/EscenaCosmetiquera";
+import { KitsEnTandas } from "@/components/kits/KitsEnTandas";
 
 export const metadata: Metadata = {
   title: "Kits y surtidos de maquillaje",
@@ -78,7 +80,7 @@ export default function PaginaKits() {
             El precio del kit es la suma de lo que trae, al detal. Si lo pides dentro de un pedido surtido por mayor, se
             cobra al precio por mayor.
           </p>
-          <div className="mt-10 grid gap-24">
+          <div className="mt-10 grid gap-16 sm:gap-24">
             {kits.map((k) => {
               const mensaje = [
                 `Hola, quiero el kit «${k.nombre}» (hasta ${formatoCOP(k.tope)}):`,
@@ -86,7 +88,7 @@ export default function PaginaKits() {
                 `Total al detal: ${formatoCOP(k.totalDetal)}`,
               ].join("\n");
               return (
-                <article id={k.slug} key={k.slug} aria-labelledby={`titulo-${k.slug}`} className="grid scroll-mt-6 gap-8 lg:grid-cols-12">
+                <article id={k.slug} key={k.slug} aria-labelledby={`titulo-${k.slug}`} className="grid scroll-mt-6 gap-5 sm:gap-8 lg:grid-cols-12">
                   {/* Foto de grupo (R9.5): los productos del kit juntos, y cada uno abre su ficha. */}
                   <FotoGrupo
                     tarjetas={k.tarjetas}
@@ -160,7 +162,7 @@ export default function PaginaKits() {
           </div>
         </section>
 
-        <section data-entra id="para-vender" aria-labelledby="titulo-para-vender" className="mt-28 scroll-mt-6">
+        <section data-entra id="para-vender" aria-labelledby="titulo-para-vender" className="mt-20 scroll-mt-6 sm:mt-28">
           <h2 data-lineas id="titulo-para-vender" className="text-[clamp(1.875rem,3.5vw,2.75rem)]">
             Surtidos para vender
           </h2>
@@ -168,7 +170,7 @@ export default function PaginaKits() {
             Pedidos por mayor que ya pasan el mínimo de la primera compra ({formatoCOP(MINIMO_PRIMERA_COMPRA)}). Puedes
             cambiar cantidades o referencias: lo que cuenta es el total surtido.
           </p>
-          <div className="mt-10 grid gap-24">
+          <div className="mt-10 grid gap-16 sm:gap-24">
             {paraVender.map((s) => {
               const r = s.resumen;
               const mensaje = [
@@ -177,7 +179,7 @@ export default function PaginaKits() {
                 `Total por mayor: ${formatoCOP(r.subtotalMayor)}`,
               ].join("\n");
               return (
-                <article id={s.slug} key={s.slug} aria-labelledby={`titulo-${s.slug}`} className="grid scroll-mt-6 gap-8 lg:grid-cols-12">
+                <article id={s.slug} key={s.slug} aria-labelledby={`titulo-${s.slug}`} className="grid scroll-mt-6 gap-5 sm:gap-8 lg:grid-cols-12">
                   <FotoGrupo
                     tarjetas={s.tarjetas}
                     sizes="(min-width: 1024px) 24vw, 60vw"
@@ -195,7 +197,11 @@ export default function PaginaKits() {
                             Producto
                           </th>
                           <th scope="col" className="py-2 pr-2 sm:pr-4 text-right font-normal">
-                            Cantidad
+                            {/* A 360 px la palabra entera desbordaba la tabla 7 px. */}
+                            <abbr title="Cantidad" className="no-underline sm:hidden">
+                              Cant.
+                            </abbr>
+                            <span className="max-sm:hidden">Cantidad</span>
                           </th>
                           <th scope="col" className="py-2 pr-2 sm:pr-4 text-right font-normal">
                             Pagas
@@ -253,25 +259,26 @@ export default function PaginaKits() {
           </div>
         </section>
 
-        <section data-entra id="del-catalogo" aria-labelledby="titulo-del-catalogo" className="mt-28 scroll-mt-6">
+        <section data-entra id="del-catalogo" aria-labelledby="titulo-del-catalogo" className="mt-20 scroll-mt-6 sm:mt-28">
           <div data-entra className="flex flex-wrap items-baseline justify-between gap-x-6">
             <h2 data-lineas id="titulo-del-catalogo" className="text-[clamp(1.875rem,3.5vw,2.75rem)]">
               Kits del catálogo
             </h2>
             <p className="cifras text-base text-tinta-suave">{delCatalogo.length} kits y sets</p>
           </div>
-          <ul data-entra="baldosas" className="mt-8 grid grid-cols-2 gap-x-3 gap-y-10 sm:gap-x-4 md:grid-cols-3 2xl:grid-cols-4">
+          <KitsEnTandas>
             {delCatalogo.map((p) => (
-              <li key={p.ref} className="flex flex-col">
+              <Fragment key={p.ref}>
                 <TarjetaProducto t={aTarjeta(p)} titulo="h3" />
+                {/* Tres líneas a lo sumo: la lista completa está en la ficha. */}
                 {p.incluye && (
-                  <p className="mt-2 text-base text-tinta-suave">
+                  <p className="mt-2 line-clamp-3 text-base text-tinta-suave">
                     Incluye: {p.incluye.join(", ").replace(/^./, (c) => c.toLowerCase())}.
                   </p>
                 )}
-              </li>
+              </Fragment>
             ))}
-          </ul>
+          </KitsEnTandas>
         </section>
       </div>
       <BarraPedido />

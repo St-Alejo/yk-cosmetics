@@ -33,9 +33,7 @@ import { useScrollAlVolver } from "@/lib/volver";
 import { Lista } from "./FilaLista";
 import { Rejilla, type Franja } from "./TarjetaProducto";
 import { Abajo, Ajustes, Cerrar, Chulo, Cuadricula, Filas } from "./Iconos";
-
-/** Baldosas por tanda: llena filas enteras con 2, 3 y 4 columnas. */
-export const TANDA = 24;
+import { TANDA, VerMas, animarTanda, baldosasEntre } from "./VerMas";
 
 /*
  * Cuántas baldosas se ven, por sección y filtros. Vive fuera de React (y en sessionStorage) para
@@ -140,6 +138,8 @@ export function Catalogo({ items, franjas }: { items: Tarjeta[]; franjas?: Franj
     if (i === null) return;
     enfocarDesde.current = null;
     document.querySelector<HTMLElement>(`main li[data-i="${i}"] a`)?.focus({ preventScroll: true });
+    const lista = document.querySelector("main li[data-i]")?.parentElement;
+    if (lista) animarTanda(baldosasEntre(lista, i, mostrar));
   }, [mostrar]);
   const verMas = () => {
     enfocarDesde.current = mostrar;
@@ -212,7 +212,7 @@ export function VistaCatalogo({
         desplegable (los mismos grupos del panel del celular). En el celular, el botón «Filtrar»
         abre el panel en un diálogo.
       */}
-      <div className="z-30 mb-6 flex flex-wrap items-center gap-x-4 gap-y-3 bg-fondo lg:sticky lg:top-[var(--alto-fijo)] lg:flex-nowrap lg:py-3">
+      <div className="z-30 mb-5 flex flex-wrap items-center gap-x-4 gap-y-3 bg-fondo sm:mb-6 lg:sticky lg:top-[var(--alto-fijo)] lg:flex-nowrap lg:py-3">
         {hayFiltros && (
           <div role="group" aria-label="Filtros" className="hidden gap-2 lg:flex">
             <Desplegable etiqueta={rango?.nombre ?? "Precio"} marcados={rango ? 1 : 0} quieto={quieto} cerrarAlElegir contar={false}>
@@ -384,33 +384,6 @@ function SelectorVista({ vista, poner, quieto }: { vista: Vista; poner: (v: Vist
           <span className="sr-only xl:not-sr-only">{nombre}</span>
         </button>
       ))}
-    </div>
-  );
-}
-
-/**
- * Pie de la rejilla mientras quedan baldosas por ver: cuántas van, una barra de avance y el
- * botón por la tanda siguiente. Sin JavaScript no aparece (se ven todas).
- */
-function VerMas({ vistos, total, verMas }: { vistos: number; total: number; verMas?: () => void }) {
-  const faltan = total - vistos;
-  if (faltan <= 0) return null;
-  return (
-    <div className="ver-mas mx-auto mt-14 flex max-w-sm flex-col items-center gap-4 text-center">
-      <p className="cifras text-base">
-        Viendo {vistos} de {total} productos
-      </p>
-      <div aria-hidden className="h-1.5 w-full bg-fondo-hondo">
-        <div className="h-full bg-tinta" style={{ width: `${(vistos / total) * 100}%` }} />
-      </div>
-      <button
-        type="button"
-        disabled={!verMas}
-        onClick={verMas}
-        className="cifras min-h-12 bg-tinta px-6 text-base font-semibold text-fondo transition-colors hover:bg-beso"
-      >
-        {faltan > TANDA ? `Ver ${TANDA} más (${faltan} restantes)` : `Ver ${faltan === 1 ? "el último" : `los ${faltan} restantes`}`}
-      </button>
     </div>
   );
 }

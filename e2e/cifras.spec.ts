@@ -8,6 +8,10 @@ import { expect, test } from "@playwright/test";
 
 test("los totales de /kits ruedan al llegar, una sola vez", async ({ page }) => {
   await page.goto("/kits");
+  // El componente arranca cuando el navegador queda libre (cuandoLibre): bajar antes haría que
+  // la cifra ya estuviera a la vista al empezar, y esas no ruedan.
+  await page.waitForLoadState("networkidle");
+  await page.evaluate(() => new Promise((listo) => requestIdleCallback(() => listo(null))));
   const cifras = page.locator(".cifra-una");
   expect(await cifras.count()).toBeGreaterThan(4);
   const ultima = cifras.last();

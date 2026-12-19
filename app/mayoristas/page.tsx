@@ -75,30 +75,30 @@ export default function PaginaMayoristas() {
         </div>
       </div>
 
-      <section data-entra aria-labelledby="minimos" className="marco mt-28 sm:mt-40">
+      <section data-entra aria-labelledby="minimos" className="marco mt-20 sm:mt-40">
         <h2 data-lineas id="minimos" className="text-[clamp(1.875rem,4vw,3.25rem)]">
           Los mínimos, sin letra pequeña
         </h2>
-        <div className="mt-10 grid gap-2 md:grid-cols-3">
-          <div className="bg-beso p-6 text-fondo sm:p-8">
-            <p className="cifras font-titular text-[clamp(3rem,6vw,5rem)] leading-none">
+        <div className="mt-8 grid gap-2 md:mt-10 md:grid-cols-3">
+          <div className="bg-beso p-5 text-fondo sm:p-8">
+            <p className="cifras font-titular text-[clamp(3rem,6vw,5rem)] leading-none max-md:text-[2.75rem]">
               {formatoCOP(MINIMO_PRIMERA_COMPRA)}
             </p>
-            <p className="mt-6 max-w-[19.23em] text-lg">
+            <p className="mt-6 max-w-[19.23em] text-lg max-md:mt-3 max-md:text-base">
               en tu primera compra, sumando todo el pedido a precio por mayor.
             </p>
           </div>
-          <div className="bg-rosa-claro p-6 sm:p-8">
-            <p className="cifras font-titular text-[clamp(3rem,6vw,5rem)] leading-none">
+          <div className="bg-rosa-claro p-5 sm:p-8">
+            <p className="cifras font-titular text-[clamp(3rem,6vw,5rem)] leading-none max-md:text-[2.75rem]">
               {formatoCOP(MINIMO_RECOMPRA)}
             </p>
-            <p className="mt-6 max-w-[19.23em] text-lg">cuando ya nos has comprado antes. Lo marcas en la bolsa.</p>
+            <p className="mt-6 max-w-[19.23em] text-lg max-md:mt-3 max-md:text-base">cuando ya nos has comprado antes. Lo marcas en la bolsa.</p>
           </div>
-          <div className="bg-hueso p-6 sm:p-8">
-            <p className="cifras font-titular text-[clamp(3rem,6vw,5rem)] leading-none">
+          <div className="bg-hueso p-5 sm:p-8">
+            <p className="cifras font-titular text-[clamp(3rem,6vw,5rem)] leading-none max-md:text-[2.75rem]">
               +{MARGEN_DETAL_POR_CIEN - 100} %
             </p>
-            <p className="mt-6 max-w-[19.23em] text-lg">
+            <p className="mt-6 max-w-[19.23em] text-lg max-md:mt-3 max-md:text-base">
               es el precio de venta que sugerimos sobre el precio por mayor. El tuyo lo pones tú.
             </p>
           </div>
@@ -109,7 +109,7 @@ export default function PaginaMayoristas() {
         </p>
       </section>
 
-      <section data-entra aria-labelledby="pasos" className="marco mt-28 grid gap-x-12 gap-y-10 sm:mt-40 lg:grid-cols-12">
+      <section data-entra aria-labelledby="pasos" className="marco mt-20 grid gap-x-12 gap-y-10 sm:mt-40 lg:grid-cols-12">
         <div data-entra className="lg:col-span-6">
           <h2 data-lineas id="pasos" className="text-[clamp(1.875rem,4vw,3.25rem)]">
             Así haces tu pedido
@@ -128,7 +128,7 @@ export default function PaginaMayoristas() {
         </div>
       </section>
 
-      <section data-entra aria-labelledby="ganancia" className="marco mt-28 sm:mt-40">
+      <section data-entra aria-labelledby="ganancia" className="marco mt-20 sm:mt-40">
         <h2 data-lineas id="ganancia" className="text-[clamp(1.875rem,4vw,3.25rem)]">
           Cuánto ganas con una docena
         </h2>
@@ -173,21 +173,28 @@ export default function PaginaMayoristas() {
         </div>
       </section>
 
-      <section data-entra aria-labelledby="preguntas" className="marco mt-28 sm:mt-40">
+      <section data-entra aria-labelledby="preguntas" className="marco mt-20 sm:mt-40">
         <h2 data-lineas id="preguntas" className="text-[clamp(1.875rem,4vw,3.25rem)]">
           Preguntas de mayoristas
         </h2>
-        <dl data-entra="filas" className="mt-10 grid gap-x-12 gap-y-10 md:grid-cols-2">
+        {/* En el celular, un acordeón (eran 1.750 px de texto corrido); desde 768 px se ven todas
+            abiertas, como antes (globals.css, .pregunta). */}
+        <div data-entra="filas" className="mt-8 grid gap-2 md:mt-10 md:grid-cols-2 md:gap-x-12 md:gap-y-10">
           {PREGUNTAS_MAYOR.map((q) => (
-            <div key={q.pregunta}>
-              <dt className="font-texto text-xl font-semibold tracking-normal">{q.pregunta}</dt>
-              <dd className="mt-2 max-w-[35.9em] text-lg">{q.respuesta}</dd>
-            </div>
+            <details key={q.pregunta} className="pregunta">
+              <summary className="flex min-h-14 cursor-pointer items-center justify-between gap-4 py-3 font-texto text-xl font-semibold tracking-normal">
+                <span>{q.pregunta}</span>
+                <span aria-hidden className="pregunta-signo">
+                  +
+                </span>
+              </summary>
+              <p className="max-w-[35.9em] pb-5 text-lg">{q.respuesta}</p>
+            </details>
           ))}
-        </dl>
+        </div>
       </section>
 
-      <section aria-labelledby="cierre" className="mt-28 bg-beso py-16 text-fondo sm:mt-40 sm:py-24">
+      <section aria-labelledby="cierre" className="mt-20 bg-beso py-16 text-fondo sm:mt-40 sm:py-24">
         <div data-entra className="marco grid items-end gap-8 lg:grid-cols-12">
           <div data-entra className="lg:col-span-7">
             <h2 data-lineas id="cierre" className="text-[clamp(2rem,5vw,4rem)]">

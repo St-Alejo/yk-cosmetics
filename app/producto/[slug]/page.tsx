@@ -69,7 +69,11 @@ export default async function Ficha({ params }: PageProps<"/producto/[slug]">) {
   const completar = paraCompletar(t, tarjetas, 9);
   const largo = p.nombre.length;
   const tamTitulo =
-    largo > 40 ? "text-[clamp(1.75rem,2.6vw,2.25rem)]" : largo > 24 ? "text-[clamp(2rem,3.4vw,2.875rem)]" : "text-[clamp(2.5rem,4.4vw,3.75rem)]";
+    largo > 40
+      ? "text-[clamp(1.75rem,2.6vw,2.25rem)]"
+      : largo > 24
+        ? "text-[1.875rem] sm:text-[clamp(2rem,3.4vw,2.875rem)]"
+        : "text-[2.125rem] sm:text-[clamp(2.5rem,4.4vw,3.75rem)]";
 
   const pasos = [
     { nombre: "Inicio", href: "/" },
@@ -95,7 +99,7 @@ export default async function Ficha({ params }: PageProps<"/producto/[slug]">) {
          * Tres zonas (app/globals.css, .ficha): la galería, la compra y el detalle. Desde 1024 px el
          * detalle baja bajo la galería y la caja de compra queda fija al bajar (PLAN-R9 §6).
          */}
-        <div className="ficha mt-3 grid gap-x-8 gap-y-6 sm:mt-6 sm:gap-y-10 md:grid-cols-[minmax(0,5fr)_minmax(0,7fr)] lg:grid-cols-[min(56%,78svh)_minmax(0,1fr)] lg:gap-x-16 xl:gap-x-20">
+        <div className="ficha mt-3 grid grid-cols-[minmax(0,1fr)] gap-x-8 gap-y-6 sm:mt-6 sm:gap-y-10 md:grid-cols-[minmax(0,5fr)_minmax(0,7fr)] lg:grid-cols-[min(56%,78svh)_minmax(0,1fr)] lg:gap-x-16 xl:gap-x-20">
           <div className="ficha-galeria">
             <Galeria fotos={fotos} nombre={p.nombre} codigo={p.ref} />
           </div>

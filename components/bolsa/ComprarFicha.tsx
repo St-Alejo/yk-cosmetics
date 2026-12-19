@@ -134,7 +134,7 @@ export function ComprarFicha({ codigo, nombre, variantes = [], precio, producto 
         <button
           type="button"
           onClick={agregar}
-          className="relative flex min-h-14 flex-1 items-center justify-center gap-3 bg-beso px-6 text-lg font-semibold text-white transition-colors hover:bg-beso-hondo"
+          className="relative flex min-h-14 flex-1 items-center justify-center gap-3 bg-beso px-4 text-base font-semibold text-white transition-colors hover:bg-beso-hondo min-[380px]:px-6 min-[380px]:text-lg"
         >
           {agregadas > 0 && <span key={sellos} aria-hidden className="sello forma-beso h-6 w-8 shrink-0 bg-white" />}
           <Rueda>{agregadas > 0 ? "Agregar otra vez" : "Agregar a la bolsa"}</Rueda>
