@@ -2,6 +2,7 @@ import type { Metadata, Viewport } from "next";
 import { Figtree, Fraunces } from "next/font/google";
 import { AvisoPromo } from "@/components/AvisoPromo";
 import { Cabecera } from "@/components/Cabecera";
+import { Cajon } from "@/components/bolsa/Cajon";
 import { Entradas } from "@/components/Entradas";
 import { Pie } from "@/components/Pie";
 import { PreciosEnVista } from "@/components/PreciosEnVista";
@@ -79,6 +80,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         <PreciosEnVista />
         <CifrasQueRuedan />
         <Vitrina />
+        <Cajon />
       </body>
     </html>
   );

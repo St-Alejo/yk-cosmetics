@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { useEffect, useId, useRef, useState } from "react";
+import { useEffect, useId, useRef, useState, type ComponentType } from "react";
 import type { Indice, ProductoBuscable } from "@/lib/buscar";
 import {
   fijarCantidad,
@@ -17,9 +17,10 @@ import { ENTREGAS, opcionEntrega } from "@/lib/envio";
 import { productosParaPedido, useIndice } from "@/lib/indice-cliente";
 import { mensajePedido } from "@/lib/mensaje-pedido";
 import { resumirPedido, type LineaResumen } from "@/lib/pedido";
-import { formatoCOP, precioDetalDesdeMayor } from "@/lib/precios";
+import { MINIMO_RECOMPRA, formatoCOP, precioDetalDesdeMayor } from "@/lib/precios";
 import { PROMO_INSTAGRAM } from "@/lib/promo";
 import { ESCENA, rutaProducto } from "@/lib/tarjeta";
+import { useVistos } from "@/lib/vistos";
 import { FotoProducto } from "../FotoProducto";
 import { BarraMinimo } from "./BarraMinimo";
 import { Cantidad } from "./Cantidad";
@@ -67,6 +68,12 @@ function BolsaLlena({ bolsa, indice }: { bolsa: EstadoBolsa; indice: Indice }) {
 
   return (
     <div className="mt-8 grid gap-x-12 gap-y-12 lg:grid-cols-12">
+      {/* La barra hacia el precio por mayor va arriba, a todo el ancho (PLAN-R9 §6): en el celular
+          ya no queda debajo de todas las líneas. */}
+      <section aria-label="Precio por mayor" data-minimo className="bg-fondo-hondo p-5 sm:p-6 lg:col-span-12">
+        <BarraMinimo resumen={r} recompra={bolsa.recompra} />
+      </section>
+
       <section aria-labelledby={`${id}-lineas`} className="lg:col-span-7">
         <div className="flex flex-wrap items-baseline justify-between gap-x-6 gap-y-2">
           <h2 id={`${id}-lineas`} className="text-[clamp(1.5rem,3vw,2rem)]">
@@ -119,15 +126,21 @@ function BolsaLlena({ bolsa, indice }: { bolsa: EstadoBolsa; indice: Indice }) {
           <h2 id={`${id}-resumen`} className="text-[clamp(1.5rem,3vw,2rem)]">
             Resumen
           </h2>
-          <div className="mt-5">
-            <BarraMinimo
-              resumen={r}
-              recompra={bolsa.recompra}
-              alCambiarRecompra={PROMO_INSTAGRAM.activa ? undefined : fijarRecompra}
-            />
-          </div>
 
-          <fieldset className="mt-6">
+          {/* La recompra cambia el mínimo de la barra de arriba; se elige aquí, con la entrega. */}
+          {!PROMO_INSTAGRAM.activa && (
+            <label className="mt-4 flex min-h-11 cursor-pointer items-center gap-3 text-base">
+              <input
+                type="checkbox"
+                checked={bolsa.recompra}
+                onChange={(e) => fijarRecompra(e.target.checked)}
+                className="size-5 accent-beso"
+              />
+              Ya les he comprado antes (mínimo {formatoCOP(MINIMO_RECOMPRA)})
+            </label>
+          )}
+
+          <fieldset className="mt-5">
             <legend className="text-lg font-semibold">Entrega</legend>
             <div className="mt-2 grid gap-1">
               {ENTREGAS.map((e) => (
@@ -191,8 +204,8 @@ function BolsaLlena({ bolsa, indice }: { bolsa: EstadoBolsa; indice: Indice }) {
             <Rueda>Enviar el pedido por WhatsApp</Rueda>
           </a>
           <p className="mt-3 text-base">
-            YK te confirma existencias y te manda la foto del pedido antes de pagar. Pagas por transferencia
-            Bancolombia, Nequi o contra entrega en Pasto; los datos de pago llegan por WhatsApp.
+            Pagas por transferencia Bancolombia, Nequi o contra entrega en Pasto; los datos de pago llegan por
+            WhatsApp.
           </p>
           <details className="mt-4 text-base">
             <summary className="min-h-11 cursor-pointer py-2 font-semibold hover:text-beso">
@@ -371,6 +384,42 @@ function VaciarBolsa() {
         No
       </button>
     </span>
+  );
+}
+
+/**
+ * «Vistos hace poco» con la bolsa vacía (R9.4, PLAN-R9 §6): las fichas que se abrieron en este
+ * navegador, para volver a ellas y agregar desde la baldosa. Va fuera del marco de la página, a
+ * todo el ancho como en la ficha; con algo en la bolsa no aparece. La fila (baldosas, precios,
+ * «Agregar») se pide solo cuando hay algo que mostrar: la bolsa no la carga de entrada.
+ */
+type PropsVistos = { actual?: string };
+let Vistos: ComponentType<PropsVistos> | null = null;
+
+export function VistosSiVacia() {
+  const bolsa = useBolsa();
+  const vistos = useVistos();
+  const mostrar = !!bolsa && bolsa.lineas.length === 0 && !!vistos && vistos.length > 0;
+  const [, setListo] = useState(!!Vistos);
+  useEffect(() => {
+    if (!mostrar || Vistos) return;
+    let vivo = true;
+    import("../VistosHacePoco").then(
+      (m) => {
+        Vistos = m.VistosHacePoco;
+        if (vivo) setListo(true);
+      },
+      () => {},
+    );
+    return () => {
+      vivo = false;
+    };
+  }, [mostrar]);
+  if (!mostrar || !Vistos) return null;
+  return (
+    <div className="pb-8">
+      <Vistos />
+    </div>
   );
 }
 

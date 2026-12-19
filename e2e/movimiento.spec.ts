@@ -1,4 +1,7 @@
 import { expect, test } from "@playwright/test";
+import { sinCajon } from "./rejilla";
+
+test.beforeEach(({ page }) => sinCajon(page));
 
 /*
  * El movimiento nunca esconde lo que ya se ve ni deja nada escondido (components/Entradas.tsx),

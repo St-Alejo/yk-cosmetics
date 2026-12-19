@@ -1,6 +1,11 @@
 import path from "node:path";
-import { agregarDesdeRejilla, tocarEnBaldosa } from "./rejilla";
+import { agregarDesdeRejilla, sinCajon, tocarEnBaldosa } from "./rejilla";
 import { expect, test, type Page } from "@playwright/test";
+
+// El cajón al agregar se prueba abierto en su propia prueba (abajo); en las demás ya se vio.
+test.beforeEach(async ({ page }, info) => {
+  if (!info.title.includes("cajón")) await sinCajon(page);
+});
 
 /*
  * Criterio de la fase 6 (PLAN §8): axe sin fallos graves. Corre en los tres tamaños del
@@ -90,5 +95,15 @@ test("axe sin fallos graves con la barra del pedido y el selector de tono abiert
 
   await tocarEnBaldosa(page.getByRole("button", { name: /^Elegir tono de Lápiz 2 en 1/ }));
   await expect(page.getByRole("dialog", { name: "Elige el tono" })).toBeVisible();
+  expect(await graves(page)).toEqual([]);
+});
+
+test("axe sin fallos graves con el cajón al agregar abierto", async ({ page }) => {
+  await page.goto("/labios");
+  await page.waitForLoadState("networkidle");
+  await agregarDesdeRejilla(page, "Brillo Mariposa MyK");
+  const cajon = page.getByRole("dialog", { name: "Agregado a tu bolsa" });
+  await expect(cajon).toBeVisible();
+  await expect(cajon.getByRole("heading", { name: "Complétalo con" })).toBeVisible();
   expect(await graves(page)).toEqual([]);
 });

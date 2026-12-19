@@ -151,6 +151,8 @@
   .fila {
     display: grid;
     grid-auto-flow: column;
+    /* Con pocas baldosas (dos «Vistos hace poco») quedan juntas a la izquierda, no repartidas. */
+    justify-content: start;
     overflow-x: auto;
     overscroll-behavior-x: contain;
     scroll-snap-type: x mandatory;
@@ -1222,6 +1224,91 @@ html:not([data-js]) .ver-real {
   }
 }
 
+/*
+ * Cajón al agregar (components/bolsa/CajonPanel.tsx, PLAN-R9 §4): en el celular una hoja que sube
+ * desde abajo; desde 768 px un panel que entra por la derecha. Entra en 400 ms con la curva expo
+ * sobre un velo de 240 ms y sale con la de cruce. Es un popover a pantalla completa en la capa
+ * superior: él mismo es el velo (el ::backdrop de un popover no recibe toques; el velo sí, y
+ * tocarlo cierra) y la hoja va dentro. El navegador anima la entrada (@starting-style) y la salida
+ * (overlay y display discretos). La página de atrás no se mueve mientras está abierto, y con
+ * «reducir movimiento» aparece abierto.
+ */
+/* La barra de desplazamiento guarda su hueco siempre (donde ocupa lugar, como en Windows): al
+   bloquear la página con el cajón o el visor abiertos nada se corre de lado, y abrir no cambia
+   el ancho de la página ni obliga a medirla (INP, PLAN-R9 §5). Con barras que flotan no hay hueco. */
+html {
+  scrollbar-gutter: stable;
+}
+html.cajon-abierto {
+  overflow: hidden;
+}
+[data-cajon] {
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  max-height: none;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  overflow: hidden;
+  background: rgb(28 16 20 / 0);
+  transition:
+    background-color var(--mov-puntero) var(--ease-salida),
+    overlay var(--mov-puntero) allow-discrete,
+    display var(--mov-puntero) allow-discrete;
+}
+[data-cajon]:popover-open {
+  background: rgb(28 16 20 / 0.42);
+}
+@starting-style {
+  [data-cajon]:popover-open {
+    background: rgb(28 16 20 / 0);
+  }
+}
+.cajon-hoja {
+  position: absolute;
+  inset: auto 0 0;
+  max-height: 88svh;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  background: var(--color-fondo);
+  color: var(--color-tinta);
+  box-shadow: 0 -16px 48px rgb(28 16 20 / 0.2); /* taste-skill-ignore: el cajón flota sobre el velo */
+  translate: 0 100%;
+  transition: translate var(--mov-puntero) var(--ease-cruce);
+}
+[data-cajon]:popover-open .cajon-hoja {
+  translate: 0 0;
+  transition-duration: var(--mov-cajon);
+  transition-timing-function: var(--ease-expo);
+}
+@starting-style {
+  [data-cajon]:popover-open .cajon-hoja {
+    translate: 0 100%;
+  }
+}
+@media (min-width: 48rem) {
+  .cajon-hoja {
+    inset: 0 0 0 auto;
+    width: min(30rem, 100vw);
+    max-height: none;
+    box-shadow: -24px 0 60px rgb(28 16 20 / 0.18); /* taste-skill-ignore: el cajón flota sobre el velo */
+    translate: 100% 0;
+  }
+  @starting-style {
+    [data-cajon]:popover-open .cajon-hoja {
+      translate: 100% 0;
+    }
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  [data-cajon],
+  .cajon-hoja {
+    transition: none;
+  }
+}
+
 /* Visor a pantalla completa (components/VisorFotos.tsx): la página de atrás no se mueve. */
 html:has(dialog.visor[open]) {
   overflow: hidden;
@@ -1271,7 +1358,12 @@ body:has([data-barra-pedido]) {
 .vuelo {
   position: fixed;
   z-index: 60;
+  /* Hacia el cajón va como popover (lib/vuelo.ts): sin el marco ni el centrado que trae. */
+  inset: auto;
   margin: 0;
+  padding: 0;
+  border: 0;
+  overflow: hidden;
   pointer-events: none;
   transform-origin: center;
   contain: layout paint;

@@ -1,5 +1,7 @@
 import { expect, test, type Locator, type Page } from "@playwright/test";
-import { agregarDesdeRejilla, tocarEnBaldosa } from "./rejilla";
+import { agregarDesdeRejilla, sinCajon, tocarEnBaldosa } from "./rejilla";
+
+test.beforeEach(({ page }) => sinCajon(page));
 
 /*
  * Criterios de aceptación de la fase 4 (PLAN §8):
@@ -21,6 +23,8 @@ async function bolsaCon(page: Page, estado: object) {
 }
 
 const resumen = (page: Page) => page.locator("section", { has: page.getByRole("heading", { name: "Resumen" }) });
+/** La barra hacia el precio por mayor, arriba de la bolsa desde R9.4. */
+const minimo = (page: Page) => page.getByRole("region", { name: "Precio por mayor", exact: true });
 
 async function cobra(page: Page, unidades: number, porMayor: boolean) {
   const r = resumen(page);
@@ -31,18 +35,18 @@ async function cobra(page: Page, unidades: number, porMayor: boolean) {
 
 test("la barra del mínimo cobra al detal por debajo de $150.000 y por mayor desde ahí", async ({ page }) => {
   await bolsaCon(page, { lineas: [{ ref: POLVO.ref, cantidad: 19 }] });
-  const r = resumen(page);
+  const m = minimo(page);
 
   // 19 × $7.500 = $142.500: faltan $7.500 y se cobra al detal.
-  await expect(r.getByText(`Te faltan ${cop(7_500)} para el precio por mayor`)).toBeVisible();
+  await expect(m.getByText(`Te faltan ${cop(7_500)} para el precio por mayor`)).toBeVisible();
   await cobra(page, 19, false);
-  await expect(r.getByRole("progressbar")).toHaveAttribute("aria-valuenow", "142500");
+  await expect(m.getByRole("progressbar")).toHaveAttribute("aria-valuenow", "142500");
 
   // Justo en $150.000 ya es precio por mayor.
   await page.getByRole("button", { name: `Una más de ${POLVO.nombre}` }).click();
-  await expect(r.getByText("Ya tienes precio por mayor")).toBeVisible();
+  await expect(m.getByText("Ya tienes precio por mayor")).toBeVisible();
   await cobra(page, 20, true);
-  await expect(r.getByText(`ahorras ${cop(20 * (POLVO.detal - POLVO.mayor))} frente al detal`)).toBeVisible();
+  await expect(m.getByText(`ahorras ${cop(20 * (POLVO.detal - POLVO.mayor))} frente al detal`)).toBeVisible();
 
   // Por encima sigue por mayor.
   await page.getByRole("button", { name: `Una más de ${POLVO.nombre}` }).click();
@@ -57,16 +61,17 @@ test("la barra del mínimo cobra al detal por debajo de $150.000 y por mayor des
 test("con «ya les he comprado antes» el mínimo baja a $120.000", async ({ page }) => {
   await bolsaCon(page, { lineas: [{ ref: POLVO.ref, cantidad: 15 }] });
   const r = resumen(page);
+  const m = minimo(page);
   const recompra = r.getByRole("checkbox", { name: /Ya les he comprado antes/ });
 
   // 15 × $7.500 = $112.500: contra $150.000 faltan $37.500; contra $120.000, $7.500.
-  await expect(r.getByText(`Te faltan ${cop(37_500)}`)).toBeVisible();
+  await expect(m.getByText(`Te faltan ${cop(37_500)}`)).toBeVisible();
   await recompra.check();
-  await expect(r.getByText(`Te faltan ${cop(7_500)}`)).toBeVisible();
+  await expect(m.getByText(`Te faltan ${cop(7_500)}`)).toBeVisible();
   await cobra(page, 15, false);
 
   await page.getByRole("button", { name: `Una más de ${POLVO.nombre}` }).click();
-  await expect(r.getByText("Ya tienes precio por mayor")).toBeVisible();
+  await expect(m.getByText("Ya tienes precio por mayor")).toBeVisible();
   await cobra(page, 16, true);
 
   await page.getByRole("button", { name: `Una más de ${POLVO.nombre}` }).click();
@@ -74,7 +79,7 @@ test("con «ya les he comprado antes» el mínimo baja a $120.000", async ({ pag
 
   // Sin la recompra, $127.500 vuelve a quedar por debajo de $150.000.
   await recompra.uncheck();
-  await expect(r.getByText(`Te faltan ${cop(22_500)}`)).toBeVisible();
+  await expect(m.getByText(`Te faltan ${cop(22_500)}`)).toBeVisible();
   await cobra(page, 17, false);
 
   // La elección queda guardada al volver a la página.
@@ -124,7 +129,7 @@ test("pegar 10 referencias arma la bolsa y marca la que no existe", async ({ pag
   for (const ref of REFS) await expect(lineas.filter({ hasText: `Ref. ${ref}` })).toHaveCount(1);
 
   const r = resumen(page);
-  await expect(r.getByText("Ya tienes precio por mayor")).toBeVisible();
+  await expect(minimo(page).getByText("Ya tienes precio por mayor")).toBeVisible();
   await expect(r.locator("dd").first()).toHaveText(cop(TOTAL_LISTA));
   await expect(page.getByRole("link", { name: "Bolsa 63 unidades" })).toBeVisible();
 });
@@ -197,7 +202,7 @@ test("un surtido de /kits pasa entero a la bolsa", async ({ page }) => {
   await surtido.getByRole("link", { name: "Ver la bolsa" }).click();
   await expect(page).toHaveURL(/\/pedido$/);
   await expect(lineasBolsa(page)).toHaveCount(filas);
-  await expect(resumen(page).getByText("Ya tienes precio por mayor")).toBeVisible();
+  await expect(minimo(page).getByText("Ya tienes precio por mayor")).toBeVisible();
 });
 
 test("la bolsa vacía ofrece por dónde empezar", async ({ page }) => {

@@ -7,9 +7,8 @@
  * («todavía no se sabe»), para no pintar «bolsa vacía» y luego cambiar.
  */
 import { useSyncExternalStore } from "react";
-import { ENTREGA_INICIAL, esEntrega, type Entrega } from "./envio";
-import { normalizarBolsa, type LineaBolsa } from "./pedido";
-import { CANTIDAD_MAXIMA } from "./pedido-rapido";
+import { ENTREGA_INICIAL, esEntrega, type Entrega } from "./entrega";
+import { CANTIDAD_MAXIMA, normalizarBolsa, type LineaBolsa } from "./pedido";
 
 export interface EstadoBolsa {
   lineas: LineaBolsa[];

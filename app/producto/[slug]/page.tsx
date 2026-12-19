@@ -5,6 +5,7 @@ import { rutaSeccion } from "@/lib/indice";
 import { esquemaProducto } from "@/lib/esquema";
 import { DOMICILIO_PASTO, formatoCOP } from "@/lib/precios";
 import { aTarjeta, srcFoto, type FotoGaleria } from "@/lib/tarjeta";
+import { paraCompletar } from "@/lib/completar";
 import { Completalo } from "@/components/Completalo";
 import { CopiarRef } from "@/components/CopiarRef";
 import { DatosEstructurados } from "@/components/DatosEstructurados";
@@ -34,6 +35,9 @@ export async function generateMetadata({ params }: PageProps<"/producto/[slug]">
   };
 }
 
+/** Las tarjetas de todo el catálogo, una sola vez por build. */
+const tarjetas = productos.map(aTarjeta);
+
 /** Hasta `n` productos de otras secciones de la misma categoría, repartidos entre ellas. */
 function deLaZona(p: Producto, n: number): Producto[] {
   const porSeccion = new Map<string, Producto[]>();
@@ -45,28 +49,6 @@ function deLaZona(p: Producto, n: number): Producto[] {
   const salida: Producto[] = [];
   for (let i = 0; salida.length < n && listas.some((l) => l[i]); i++) {
     for (const l of listas) if (l[i] && salida.length < n) salida.push(l[i]);
-  }
-  return salida;
-}
-
-/**
- * Candidatos de «Complétalo con» (PLAN-R9 §3): primero de la misma marca en otras secciones
- * (lo que acompaña), luego de la misma sección por precio cercano. Siempre con foto; el
- * navegador quita los que ya están en la bolsa y, al por mayor, reordena por precio (Completalo).
- */
-function paraCompletar(p: Producto, n: number): Producto[] {
-  const conFoto = productos.filter((x) => x.ref !== p.ref && x.fotos.some((f) => f.base));
-  const cerca = (a: Producto, b: Producto) => Math.abs(a.precioDetal - p.precioDetal) - Math.abs(b.precioDetal - p.precioDetal);
-  const deMarca = p.marca ? conFoto.filter((x) => x.marca === p.marca && x.subcategoria !== p.subcategoria).sort(cerca) : [];
-  const deSeccion = conFoto
-    .filter((x) => x.categoria === p.categoria && x.subcategoria === p.subcategoria && x.marca !== p.marca)
-    .sort(cerca);
-  const mismas = p.marca ? conFoto.filter((x) => x.marca === p.marca && x.subcategoria === p.subcategoria).sort(cerca) : [];
-  const salida: Producto[] = [];
-  // Hasta dos de la marca y el resto de la sección, así no son tres del mismo frasco.
-  for (const x of [...deMarca.slice(0, 2), ...deSeccion, ...mismas, ...deMarca.slice(2)]) {
-    if (salida.length >= n) break;
-    if (!salida.includes(x)) salida.push(x);
   }
   return salida;
 }
@@ -83,7 +65,8 @@ export default async function Ficha({ params }: PageProps<"/producto/[slug]">) {
   );
   const hermanos = productosDe(p.categoria, p.subcategoria).filter((x) => x.ref !== p.ref);
   const zona = deLaZona(p, 12);
-  const completar = paraCompletar(p, 9);
+  // «Complétalo con» (lib/completar.ts): la misma regla que el cajón al agregar.
+  const completar = paraCompletar(t, tarjetas, 9);
   const largo = p.nombre.length;
   const tamTitulo =
     largo > 40 ? "text-[clamp(1.75rem,2.6vw,2.25rem)]" : largo > 24 ? "text-[clamp(2rem,3.4vw,2.875rem)]" : "text-[clamp(2.5rem,4.4vw,3.75rem)]";
@@ -138,14 +121,30 @@ export default async function Ficha({ params }: PageProps<"/producto/[slug]">) {
               </div>
               {p.promo && <p className="mt-5 bg-rosa px-4 py-3 text-base font-semibold">{p.promo.texto}</p>}
 
-              <ComprarFicha codigo={p.ref} nombre={p.nombre} variantes={p.variantes} precio={{ detal: t.detal, mayor: t.mayor }} />
+              <ComprarFicha
+                codigo={p.ref}
+                nombre={p.nombre}
+                variantes={p.variantes}
+                precio={{ detal: t.detal, mayor: t.mayor }}
+                producto={{
+                  ref: t.ref,
+                  slug: t.slug,
+                  nombre: t.nombre,
+                  marca: t.marca,
+                  categoria: t.categoria,
+                  subcategoria: t.subcategoria,
+                  mayor: t.mayor,
+                  detal: t.detal,
+                  foto: t.foto,
+                }}
+              />
             </div>
           </div>
 
           <div className="ficha-detalle">
             {completar.length > 0 && (
               <div className="mb-12">
-                <Completalo candidatos={completar.map(aTarjeta)} mayor={t.mayor} />
+                <Completalo candidatos={completar} mayor={t.mayor} />
               </div>
             )}
 

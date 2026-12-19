@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import { CANTIDAD_MAXIMA } from "@/lib/pedido-rapido";
+import { CANTIDAD_MAXIMA } from "@/lib/pedido";
 import { Mas, Menos } from "../Iconos";
 
 interface Props {

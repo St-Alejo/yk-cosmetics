@@ -1,5 +1,7 @@
 import { expect, test, type Page } from "@playwright/test";
-import { agregarDesdeRejilla } from "./rejilla";
+import { agregarDesdeRejilla, sinCajon } from "./rejilla";
+
+test.beforeEach(({ page }) => sinCajon(page));
 
 /*
  * Criterios de aceptación de la fase 2 (PLAN §8):

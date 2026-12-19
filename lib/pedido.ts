@@ -9,6 +9,9 @@
  */
 import { minimoMayorista, precioDetalDesdeMayor } from "./precios.ts";
 
+/** Tope de unidades por línea (también lo usa el pedido rápido, lib/pedido-rapido.ts). */
+export const CANTIDAD_MAXIMA = 999;
+
 export interface PromoCantidad {
   unidades: number;
   /** Precio por mayor del bloque completo. */

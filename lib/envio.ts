@@ -6,8 +6,9 @@
  * Código puro, cubierto por tests/envio.test.ts.
  */
 import { DOMICILIO_PASTO } from "./precios.ts";
+import { ENTREGA_INICIAL, esEntrega, type Entrega } from "./entrega.ts";
 
-export type Entrega = "pasto-cercano" | "pasto-periferico" | "recoger" | "nacional";
+export { ENTREGA_INICIAL, esEntrega, type Entrega };
 
 export interface OpcionEntrega {
   id: Entrega;
@@ -43,12 +44,6 @@ export const ENTREGAS: readonly OpcionEntrega[] = [
     costo: null,
   },
 ];
-
-export const ENTREGA_INICIAL: Entrega = "pasto-cercano";
-
-export function esEntrega(valor: unknown): valor is Entrega {
-  return ENTREGAS.some((e) => e.id === valor);
-}
 
 export function opcionEntrega(id: Entrega): OpcionEntrega {
   const o = ENTREGAS.find((e) => e.id === id);

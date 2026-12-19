@@ -1,4 +1,7 @@
 import { expect, test, type Page } from "@playwright/test";
+import { sinCajon } from "./rejilla";
+
+test.beforeEach(({ page }) => sinCajon(page));
 
 /*
  * Transiciones y microinteracciones (PLAN-REDISENO.md, R2): cruce entre páginas, la foto de la

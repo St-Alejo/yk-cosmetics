@@ -1,4 +1,7 @@
 import { expect, test, type Locator, type Page } from "@playwright/test";
+import { sinCajon } from "./rejilla";
+
+test.beforeEach(({ page }) => sinCajon(page));
 
 /*
  * Criterios de aceptación de R9.3 «Baldosa y ficha» (PLAN-R9 §7):

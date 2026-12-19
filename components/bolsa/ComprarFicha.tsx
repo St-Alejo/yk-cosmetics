@@ -3,10 +3,11 @@
 import Link from "next/link";
 import { useEffect, useRef, useState, type MouseEvent } from "react";
 import { agregarABolsa, unidades, useBolsa } from "@/lib/bolsa";
+import { avisarAgregado, type ProductoCajon } from "@/lib/cajon";
 import { enlaceWhatsApp } from "@/lib/contacto";
 import { useModo } from "@/lib/modo";
 import { formatoCOP } from "@/lib/precios";
-import { volarABolsa } from "@/lib/vuelo";
+import { origenVuelo, volarABolsa } from "@/lib/vuelo";
 import { Cantidad } from "./Cantidad";
 import { Rueda } from "@/components/Rueda";
 
@@ -16,6 +17,8 @@ interface Props {
   variantes?: string[];
   /** Precios para la barra fija del celular. */
   precio?: { detal: number; mayor: number };
+  /** Lo que el cajón al agregar muestra del producto (lib/cajon.ts). */
+  producto?: ProductoCajon;
 }
 
 /**
@@ -25,7 +28,7 @@ interface Props {
  * En el celular (PLAN-R8 §C), cuando el botón sale de la pantalla aparece abajo una barra con
  * el precio y «Agregar», encima de la barra al pulgar: se compra sin volver a subir.
  */
-export function ComprarFicha({ codigo, nombre, variantes = [], precio }: Props) {
+export function ComprarFicha({ codigo, nombre, variantes = [], precio, producto }: Props) {
   const [tono, setTono] = useState<string | null>(null);
   const [cantidad, setCantidad] = useState(1);
   const [agregadas, setAgregadas] = useState(0);
@@ -66,11 +69,18 @@ export function ComprarFicha({ codigo, nombre, variantes = [], precio }: Props) 
     "¿Está disponible?",
   ].filter(Boolean);
 
+  // Con la primera «Agregar» de la visita abre el cajón y la foto vuela hasta él (lib/cajon.ts);
+  // las demás veces vuela a la bolsa de la cabecera.
   function agregar(e: MouseEvent<HTMLButtonElement>) {
-    volarABolsa(document.querySelector<HTMLElement>("[data-galeria] [data-actual]"), e.currentTarget);
+    const boton = e.currentTarget;
+    const foto = document.querySelector<HTMLElement>("[data-galeria] [data-actual]");
+    const desde = foto ? { foto, inicio: origenVuelo(foto, boton) } : undefined;
     agregarABolsa([{ ref: codigo, cantidad, ...(tono ? { variante: tono } : {}) }]);
     setAgregadas(cantidad);
     setSellos((n) => n + 1);
+    const enCajon =
+      !!producto && avisarAgregado({ producto, cantidad, ...(tono ? { variante: tono } : {}), ...(desde ? { desde } : {}) });
+    if (!enCajon) volarABolsa(foto, boton);
   }
 
   // Con tonos y ninguno elegido, la barra lleva a elegirlo en vez de agregar a ciegas.

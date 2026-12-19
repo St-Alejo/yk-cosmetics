@@ -24,7 +24,9 @@ export interface Interpretacion {
   sinReferencia: string[];
 }
 
-export const CANTIDAD_MAXIMA = 999;
+// El tope vive con la bolsa (lib/pedido.ts): así la bolsa no arrastra este lector a cada página.
+import { CANTIDAD_MAXIMA } from "./pedido.ts";
+export { CANTIDAD_MAXIMA };
 
 const SERIES = "SPLRCBANT";
 
