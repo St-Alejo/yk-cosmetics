@@ -92,7 +92,7 @@ las siete rutas.
 
 | Límite | Resultado |
 |---|---|
-| JS de primera carga ≤ 140 KB (br, etiquetas del HTML) | / 136,0 · /labios 137,7 · ficha 136,0 · /pedido 132,7 · /kits 133,7 · /mayoristas 127,6 · /buscar 134,9 · /bolsa 123,6 |
+| JS de primera carga ≤ 140 KB (br, etiquetas del HTML) | / 136,0 · /labios 137,7 · ficha 136,0 · /pedido 132,7 · /kits 133,7 · /mayoristas 127,6 · /buscar 134,9 |
 | Lighthouse móvil local, mediana de 3 | rendimiento: portada 99, /labios 100, ficha 99, /kits 99, /pedido 100; accesibilidad 100; buenas prácticas 100; CLS 0 |
 | SEO | 69 en local: solo falla `is-crawlable`, por el noindex que la propuesta mantiene |
 | Pruebas unitarias | 69/69 |

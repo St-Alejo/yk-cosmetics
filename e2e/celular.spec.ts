@@ -57,7 +57,7 @@ test.describe("a 360 px", () => {
   test.skip(({ isMobile }) => !isMobile, "solo en el celular");
   test.use({ viewport: { width: 360, height: 780 } });
 
-  const RUTAS = ["/", "/labios", "/producto/pestanina-sky-high-p034", "/bolsa", "/kits", "/mayoristas", "/buscar?q=labial"];
+  const RUTAS = ["/", "/labios", "/producto/pestanina-sky-high-p034", "/pedido", "/kits", "/mayoristas", "/buscar?q=labial"];
   for (const ruta of RUTAS) {
     test(`${ruta} no se sale de la pantalla`, async ({ page }) => {
       await page.addInitScript(() => {
